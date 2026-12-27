@@ -22,7 +22,7 @@ from matplotlib.collections import LineCollection
 from matplotlib.colors import to_rgb, LinearSegmentedColormap
 import katalog
 from koncepty_spolecne import *  # noqa: F401,F403
-from koncepty_spolecne import (nacti, osy_mapy, osy_volne, kresli, okno, vyhlad, vyhlad2, stinovani, stin_rgba,
+from koncepty_spolecne import (nacti, adresa, osy_mapy, osy_volne, kresli, okno, vyhlad, vyhlad2, stinovani, stin_rgba,
                                Popisovac, HALO, zkrat, meritko_graficke, ruzice, papir, uloz, mm,
                                popisy_nutnych_okrsku, polozky_okrsku, polozky_sidel, polozky_vrcholu, sirka_mm,
                                ztmav, zesvetli, ctverec, jas, sidla_vyber, popis_reky, vyber_vrcholy, hlas_nepopsana,
@@ -175,6 +175,7 @@ def koncept_A(D):
     axv.text(px, y, "MAPA A – „podrobná“", fontsize=6.4, family="Open Sans", weight="bold")
     axv.text(px + pw, y, f"Verze {VERZE}", ha="right", fontsize=5.2, family="Open Sans", color="#333")
     meritko_graficke(axv, px, y + 9, M, km=(0, 5, 10, 20), font="Open Sans", fs=5.6)
+    adresa(axv, px, y + 18)
     uloz(fig, MAPA.KONCEPTY / "koncept_A_podrobna")
 
 
@@ -283,6 +284,7 @@ def koncept_B(D):
     y = 5 + blok(axv, 9, 5, ZDROJE, W - 18, 5.0, family="Open Sans", color="#333", lh=1.2) + 0.7
     axv.text(9, y, POZN, fontsize=5.4, family="Open Sans", color="#222")
     axv.text(W - 9, y, "MAPA B – „atlasová“ s reliéfem", ha="right", fontsize=6.4, family="Open Sans", weight="bold")
+    adresa(axv, W - 9, 18.4, ha="right")
     uloz(fig, MAPA.KONCEPTY / "koncept_B_atlasova_s_reliefem")
 
 
@@ -475,6 +477,7 @@ def koncept_C(D):
     axv.text(okr, okr + 1.8, f"Verze {VERZE}", fontsize=5.2, family=font, color="#222",
              va="center")
     blok(axv, okr + 70, okr + 13, ZDROJE, W - 2 * okr - 70, 5.2, va="top", family=font, color="#333", lh=1.25)
+    adresa(axv, okr + 58, okr + 3.5, ha="right", family=font)
     uloz(fig, MAPA.KONCEPTY / "koncept_C_s_rejstrikem")
 
 
@@ -716,6 +719,7 @@ def usporna(D, k):
     axv.text(Lx + Lw, y - 6.2, f"Verze {VERZE}", ha="right", va="center", fontsize=5.2,
              family=font, color="#333")
     blok(axv, Lx, y - 9, ZDROJE, Lw, 5.1, va="top", family=font, color="#444", lh=1.2)
+    adresa(axv, Lx + Lw, Ly + Lh - 3, ha="right", barva=TUS_D, family=font)
     uloz(fig, MAPA.KONCEPTY / ("koncept_E_usporna_s_reliefem" if relief else "koncept_D_usporna"))
 
 
@@ -870,6 +874,7 @@ def koncept_F(D):
     blok(axv, okr, okr + pata - 0.6, tiraz + ZDROJE, W - 2 * okr, 5.2, va="top", family=font, color=KR, lh=1.2)
     for d, lw in ((okr - 3.4, 1.1), (okr - 2.0, 0.35)):
         axv.add_patch(Rectangle((d, d), W - 2 * d, H - 2 * d, fc="none", ec=KR, lw=lw, zorder=9))
+    adresa(axv, lx + Lw - 5, ly + Lh - 6, ha="right", barva=KR, family=font)
     uloz(fig, MAPA.KONCEPTY / "koncept_F_cernobila")
 
 
@@ -948,6 +953,7 @@ def koncept_G(D):
     axv.text(xt, y + 1.2, f"Mapa G – „jednoduchá“ · verze {VERZE}", ha="left", va="bottom", fontsize=5.2,
              family=font, weight="semibold", color="#333")
     meritko_graficke(axv, xt, y + 5.6, M, km=(0, 10, 20), font=font, fs=6, barva=TUS_G, vyska=1.2, popis_meritka=False)
+    adresa(axv, W - 6, y + 6.2, ha="right", barva=TUS_G, family=font)
     uloz(fig, MAPA.KONCEPTY / "koncept_G_jednoducha", dpi=400)
 
 
@@ -1135,6 +1141,7 @@ def koncept_H(D):
     # rám stránky: dvojitá linka
     for d, lw in ((okr - 3.2, 1.2), (okr - 1.8, 0.4)):
         axv.add_patch(Rectangle((d, d), W - 2 * d, H - 2 * d, fc="none", ec=NIT, lw=lw, zorder=9))
+    adresa(axv, lx + Lw - 4, ly + Lh - 4.6, ha="right", barva=NIT, family=font)
     uloz(fig, MAPA.KONCEPTY / "koncept_H_nastenna")
 
 
@@ -1234,6 +1241,7 @@ def koncept_I(D):
     y = 5.5 + blok(axv, 16, 5.5, ZDROJE, W - 32, 5.0, family=F, color="#444", lh=1.2) + 0.8
     axv.text(16, y, POZN, fontsize=5.0, family=F, color="#333")
     axv.text(W - 16, y, "MAPA I – „moderní plakát“", ha="right", fontsize=6, family=F, weight="bold", color="#1c1c1c")
+    adresa(axv, W - 16, 153.2, ha="right", family=F)
     uloz(fig, MAPA.KONCEPTY / "koncept_I_moderni_plakat")
 
 
@@ -1326,7 +1334,7 @@ def koncept_J(D):
 
     P = Popisovac(ax, pad=0.5)
     axt = osy_volne(fig, zorder=6)
-    kx, ky, kw_, kh = W - okr - 104, okr + 5, 99, 59      # kartuš
+    kx, ky, kw_, kh = W - okr - 104, okr + 5, 99, 65      # kartuš
     P.zaber_mm(axt, kx - 1, ky - 1, kw_ + 2, kh + 2)
     P.zaber_mm(axt, okr + 2, okr + 2, 40, 40)             # růžice
     s = sidla_vyber(D, ax)
@@ -1403,6 +1411,7 @@ def koncept_J(D):
              ha="center", va="center", fontsize=5.4, family="P052", style="italic", color=SEPIE)
     ruzice(axt, okr + 21, okr + 20, 13, barva=SEPIE, svetla="#f6edd6")
     blok(axt, W / 2, 5.2, ZDROJE, W - 2 * okr, 5.2, ha="center", family="P052", color=SEPIE, lh=1.2)
+    adresa(axt, kx + kw_ / 2, ky + kh - 38.6, ha="center", barva=SEPIE, family="P052", fs=8, weight="bold")
     uloz(fig, MAPA.KONCEPTY / "koncept_J_stara_mapa")
 
 
@@ -1832,6 +1841,7 @@ def koncept_K(D):
          "u katastrů bez vlastního sídla název katastru · počty obyvatel: ČSÚ, Sčítání lidu, domů a bytů 2021, "
          "CC BY 4.0, https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu; "
          "sečteno po katastrech (odvozený údaj) · " + ZDROJE, W - 2 * okr, 5.2, va="top", family=font, color="#444", lh=1.2)
+    adresa(axv, lx + Lw, ly + Lh - 4, ha="right", barva=tmava, family=font)
     uloz(fig, MAPA.KONCEPTY / "koncept_K_ze_jmen")
 
 
@@ -2065,6 +2075,7 @@ def koncept_L(D):
     axv.text(okr + 46, okr + pata - 3.2, f"Verze {VERZE} · čárová kresba pro tisk i pro kreslicí "
              "plotr", fontsize=5.4, family=font, color="#b4b9c2", va="center")
     blok(axv, okr, okr + pata - 5.2, ZDROJE, W - 2 * okr, 5.2, va="top", family=font, color="#b4b9c2", lh=1.2, zorder=8)
+    adresa(axv, lx + Lw, ly + Lh - 3, ha="right", barva=svetla, family=font)
     uloz(fig, MAPA.KONCEPTY / "koncept_L_rezy_krajinou")
 
 

@@ -211,6 +211,7 @@ def sidla_vrcholy(mapa, okno, ku, obce, st, uloz):
             ok = False
     if ok:
         s_rows, v_rows = [], []
+        jmena = getattr(mapa, "JMENA_SIDEL", {})      # sídla za hranicí, která mají na mapě jiné jméno než v OSM
         for e in js["elements"]:
             t = e.get("tags", {})
             g = Point(e["lon"], e["lat"])
@@ -219,7 +220,7 @@ def sidla_vrcholy(mapa, okno, ku, obce, st, uloz):
                     pop = int(str(t.get("population", "0")).replace(" ", "").split(".")[0])
                 except ValueError:
                     pop = 0
-                s_rows.append({"nazev": t["name"], "place": t["place"], "obyv": pop, "geometry": g})
+                s_rows.append({"nazev": jmena.get(t["name"], t["name"]), "place": t["place"], "obyv": pop, "geometry": g})
             elif t.get("natural") == "peak":
                 try:
                     ele = float(str(t.get("ele", "0")).replace(",", ".").split()[0])

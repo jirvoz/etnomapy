@@ -18,7 +18,7 @@ STRED_TM = (19.40, 52.00)
 OKRAJ = 35000
 ZJEDNODUSENI = 60              # o kolik metrů se zjednoduší hranice gmin a vsí (0 = plné rozlišení)
 
-# --- kraje (zařazení: seznamy_obci/pravidla_zarazeni.csv); jméno do mapy polsky, v legendě s českým v závorce
+# --- kraje (zařazení: seznamy_obci/pravidla_zarazeni.csv); na mapě polsky, česká jména jsou pro web
 CESKY = {"Pomorze": "Pomoří", "Ziemia chełmińska i dobrzyńska": "Chełmińsko a Dobrzyńsko", "Kujawy": "Kujavy",
          "Wielkopolska": "Velkopolsko", "Sieradzkie i Łęczyckie": "Sieradzko a Łęczycko", "Mazowsze": "Mazovsko",
          "Podlasie i Suwalszczyzna": "Podlasí a Suwalsko", "Lubelszczyzna": "Lublinsko", "Chełmszczyzna": "Chełmsko",
@@ -47,9 +47,9 @@ OKRSKY_BEZ_POPISKU = ()
 # --- okolí mapy
 OKOLI = []
 OKOLI_OBLAST = {}
-STATY_POPIS = [(16.35, 49.82, "Č E S K O"), (19.2, 48.98, "S L O V E N S K O"), (14.45, 51.5, "N Ě -\nM E C K O"),
-               (23.9, 50.15, "U K R A -\nJ I N A"), (24.28, 53.3, "B Ě L O -\nR U S K O"), (23.35, 54.62, "L I T V A"), (21.45, 54.5, "R U S K O"),
-               (16.6, 54.95, "B A L T S K É   M O Ř E")]
+STATY_POPIS = [(16.35, 49.82, "C Z E C H Y"), (19.2, 48.98, "S Ł O W A C J A"), (14.33, 51.5, "N I E M -\nC Y"),
+               (23.9, 50.15, "U K R A -\nI N A"), (24.28, 53.3, "B I A Ł O -\nR U Ś"), (23.35, 54.62, "L I T W A"), (21.45, 54.5, "R O S J A"),
+               (16.6, 54.95, "M O R Z E   B A Ł T Y C K I E")]
 JMENA_SIDEL = {}
 VELKA_MESTA = {"Warszawa", "Kraków", "Łódź", "Wrocław", "Poznań", "Gdańsk", "Szczecin", "Bydgoszcz", "Lublin", "Białystok", "Katowice",
                "Rzeszów", "Olsztyn", "Kielce", "Opole", "Toruń"}

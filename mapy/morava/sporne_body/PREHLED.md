@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Moravy a Slezska
 
-Stav k 25. 12. 2026. Území, na jejichž zařazení se prameny o národopisném členění Moravy a Slezska neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“. Okraje Slovácka popisuje [přehled u jeho mapy](../../slovacko/sporne_body/PREHLED.md).
+Stav k 27. 12. 2026. Území, na jejichž zařazení se prameny o národopisném členění Moravy a Slezska neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“. Okraje Slovácka popisuje [přehled u jeho mapy](../../slovacko/sporne_body/PREHLED.md).
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 

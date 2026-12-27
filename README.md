@@ -11,8 +11,8 @@ kreslicí nástroje, data pro celou ČR a web mají mapy společné.
 | **Morava a Slezsko** | [`mapy/morava/`](mapy/morava/README.md) | https://etnomapy.kosarky.cz/morava/ | 21 regionů včetně oblastí nově osídlených po roce 1945, přehledná mapa na A3, třináct sporných území |
 | **Česko** | [`mapy/cesko/`](mapy/cesko/README.md) | https://etnomapy.kosarky.cz/cesko/ | deset širších oblastí Čech s oblastmi J. Vařeky a česká část Hřebečska, Morava a Slezsko podle vlastní mapy, přehledná mapa na A3, čtrnáct sporných území v Čechách |
 | **Slovensko** | [`mapy/slovensko/`](mapy/slovensko/README.md) | https://etnomapy.kosarky.cz/slovensko/ | dvě členění: 22 tradičních etnografických regionů a 31 dnešních kulturních regionů, přehledné mapy na A3, texty slovensky, sedmnáct sporných území |
-| **Maďarsko** | [`mapy/madarsko/`](mapy/madarsko/README.md) | https://etnomapy.kosarky.cz/madarsko/ | 12 národopisných regionů ve čtyřech velkých oblastech a 23 pojmenovaných skupin, přehledná mapa na A3, texty česky, jména maďarsky, sedmnáct sporných území |
-| **Polsko** | [`mapy/polsko/`](mapy/polsko/README.md) | https://etnomapy.kosarky.cz/polsko/ | 22 národopisných krajů po gminách a uvnitř nich skupiny a malé kraje, přehledná mapa na A3, texty česky, jména polsky, 31 sporných území |
+| **Maďarsko** | [`mapy/madarsko/`](mapy/madarsko/README.md) | https://etnomapy.kosarky.cz/madarsko/ | 12 národopisných regionů ve čtyřech velkých oblastech a 23 pojmenovaných skupin, přehledná mapa na A3, texty maďarsky, sedmnáct sporných území |
+| **Polsko** | [`mapy/polsko/`](mapy/polsko/README.md) | https://etnomapy.kosarky.cz/polsko/ | 22 národopisných krajů po gminách a uvnitř nich skupiny a malé kraje, přehledná mapa na A3, texty polsky, 31 sporných území |
 
 Jak s projektem pracovat, jak si mapu upravit a jak přidat další,
 popisuje **`AGENTS.md`**. Co se o území zjistilo a z jakých pramenů, je v `README.md` ve složce mapy.

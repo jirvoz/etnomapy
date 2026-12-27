@@ -97,7 +97,7 @@ a `sporne_prehled.py` leží v její složce `skripty/`.
 | popisky sídel, okrsků a vrcholů (A–E, H–J) | velikost a barva písma a průměr značky podle druhu sídla: funkce `styl` uvnitř konceptu; polohu popisků najednou hledá `Popisovac.rozmisti` (`skripty/koncepty_spolecne.py`), názvy podregionů od sídel odsouvá `odsun_nazev` |
 | popisky okolních regionů a států | `OKOLI` a `STATY_POPIS` v `mapa.py` (zeměpisné souřadnice, text) |
 | výřez podkladu, které řeky a nádrže se kreslí, rozlišení reliéfu | `OKRAJ`, `REKY_MIN_KM`, `REKY_TRIDY`, `NADRZE_MIN_M2`, `RELIEF_KROK` v `mapa.py`; pak krok 3 |
-| verze a datum v tiráži a na webu | `VERZE` a `DATUM` v `mapa.py` |
+| verze a datum v tiráži a na webu | `VERZE` a `DATUM` v `mapa.py`; u map v jazyce jiného státu je vydání v tiráži napsané přímo ve `skripty/koncepty.py` |
 | texty na webu | `web_obsah.py` (`KONCEPTY`, `PRAMENY`, fakta); texty ke sporným územím jsou v `sporne_prehled.py` (`BODY`); stavba stránek, úvodní stránka a licence podkladových dat ve `skripty/web.py` a `skripty/web_spolecne.py` |
 | vzhled webu, oddíly „Jak mapy číst“ a „Upravte si mapu podle sebe“ | `styl.css`, `web.js`, `cteni.html` a `upravy.html` ve `skripty/web_sablony/` |
 | nový koncept | funkce `koncept_X(D)` v `koncepty.py` a záznam ve slovníku `KONCEPTY`, popis v `KONCEPTY` ve `web_obsah.py` a řádek v `README.md` mapy; písmeno podle místa v pořadí od nejpraktičtějšího po nejvíc umělecký; společné funkce (popisky, reliéf, měřítko, růžice, tiráž) jsou v `skripty/koncepty_spolecne.py` a používají je všechny mapy |
@@ -108,8 +108,11 @@ a `sporne_prehled.py` leží v její složce `skripty/`.
   `STRED_TM` v `mapa.py` (Slovácko 17,45° v. d. a 48,95° s. š.); zobrazení z něj sestaví `skripty/katalog.py` (`MAPA.TM`).
 - Co se u map liší a potřebuje to víc skriptů, patří do `mapa.py`, ne do společných skriptů. Skript mapy ho načte přes
   `katalog.mapa_skriptu(__file__)`; z něj bere i všechny cesty (`MAPA.GIS`, `MAPA.SEZNAMY`, `MAPA.KONCEPTY` …).
+- Každá mapa má v legendě nebo u měřítka, ne v obrázku mapy, adresu projektu: funkce `adresa` v `skripty/koncepty_spolecne.py`.
 - Rozvržení stránky je v milimetrech (`osy_volne`), mapa v metrech TM (`osy_mapy`).
-- Identifikátory a komentáře jsou česky bez diakritiky, texty na mapě a webu česky s diakritikou.
+- Identifikátory a komentáře jsou česky bez diakritiky, texty na webu a na mapách z ČR česky
+  s diakritikou. Mapa jiného státu je celá v jazyce té země (název, legenda, tiráž, okolní státy, sídla a řeky za hranicí);
+  detaily sporných území patří k české stránce a jsou česky.
 - Automatické testy nejsou. Kontrola je vizuální: po každé změně vykreslete dotčený koncept a podívejte
   se na `koncepty/*.png`, u detailů i na výřez ve velkém rozlišení. Po úpravě společných skriptů překreslete všechny
   mapy: které se změnit neměly, musí vyjít na pixel stejně.

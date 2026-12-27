@@ -1,4 +1,4 @@
-"""Obsah webové stránky mapy Polska (https://etnomapy.kosarky.cz/polsko/). Texty mapy jsou česky, jména polsky.
+"""Obsah webové stránky mapy Polska (https://etnomapy.kosarky.cz/polsko/). Mapa je polsky, stránka česky.
 
 Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. Co modul musí obsahovat,
 popisuje záhlaví mapy/slovacko/web_obsah.py.
@@ -21,8 +21,7 @@ PRAVIDLA = f"{W.REPO}/blob/main/mapy/polsko/seznamy_obci/pravidla_zarazeni.csv"
 KONCEPTY = [
     ("A", "koncept_A_prehledna", "Přehledná",
      f"{len(MAPA.REGIONY)} národopisných krajů na stínovaném reliéfu, s městy a řekami; tenkou čárkovanou čarou skupiny a malé kraje "
-     "(Kašuby, Kurpie, Łowicko, Podhalí, Lemkové a další). Mapa je ve formátu A3 na šířku v měřítku 1 : 2 500 000. Texty jsou česky, "
-     "jména krajů, skupin a sídel polsky; legenda přidává česká jména krajů.",
+     "(Kašuby, Kurpie, Łowicko, Podhalí, Lemkové a další). Mapa je ve formátu A3 na šířku v měřítku 1 : 2 500 000. Texty jsou polsky.",
      "Celé Polsko na jednom listu, bez prázdných míst. Šrafa odlišuje kraje, jejichž původní obyvatelé ve 40. letech 20. století "
      "většinou odešli nebo byli vysídleni, a přechodná pásma mezi sousedy.",
      "Hranice velkých krajů jsou přibližné. Skupiny jsou vyznačené jen tam, kde prameny vyjmenovávají nebo vymezují jejich obce, některé "
@@ -35,12 +34,12 @@ POPIS = (f"Mapa {len(MAPA.REGIONY)} národopisných krajů Polska kolem roku 190
          "a další – volně ke stažení a k tisku jako plakát. Přehled krajů, sporná území, prameny a postup.")
 POPIS_KRATCE = f"Mapa {len(MAPA.REGIONY)} národopisných krajů Polska volně ke stažení a k tisku."
 ROZCESTNIK = (f"{len(MAPA.REGIONY)} krajů od Pomoří po Karpaty a uvnitř nich skupiny jako Kašubové, Kurpie nebo goralé z Podhalí. "
-              "Texty česky, jména polsky.")
+              "Texty na mapě jsou polsky.")
 NAHLED = "koncept_A_prehledna"
 OKRAJ = "1 : 2 500 000"
 UVOD = f"""<p class="lead">Mapa národopisných krajů Polska kolem roku 1900 – od Kašub u Baltu přes Velkopolsko, Mazovsko a Malopolsko
 po goraly v Karpatech – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech.
-Texty na mapě jsou česky, jména krajů, skupin a sídel polsky.</p>
+Texty na mapě jsou polsky.</p>
 <p class="uvod">Polsko nemá jedno uznávané národopisné členění. Mapa má proto vlastní velké kraje podle historických správních hranic
 a uvnitř nich skupiny a malé kraje, jejichž obce prameny vyjmenovávají nebo vymezují. Kdo chce Polsko rozdělit jinak, najde
 v <a href="{W.REPO}">repozitáři projektu</a> data, skripty i návod (soubor <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>

@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Maďarska
 
-Stav k 25. 12. 2026. Území, na jejichž zařazení nebo rozsahu se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. První území se týkají velkých krajů, další malých krajů a skupin. Čísla hesel u Maďarského národopisného lexikonu (Magyar Néprajzi Lexikon, 1977–1982) odpovídají adresám jeho elektronického vydání. Maďarsko nemá katastry v českém smyslu, tabulky proto uvádějí obce.
+Stav k 27. 12. 2026. Území, na jejichž zařazení nebo rozsahu se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. První území se týkají velkých krajů, další malých krajů a skupin. Čísla hesel u Maďarského národopisného lexikonu (Magyar Néprajzi Lexikon, 1977–1982) odpovídají adresám jeho elektronického vydání. Maďarsko nemá katastry v českém smyslu, tabulky proto uvádějí obce.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 

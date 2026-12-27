@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Valašska
 
-Stav k 25. 12. 2026. Území, u kterých se prameny neshodnou, zda a kam na Valašsku patří. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“.
+Stav k 27. 12. 2026. Území, u kterých se prameny neshodnou, zda a kam na Valašsku patří. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 

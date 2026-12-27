@@ -7,7 +7,7 @@ import shapely
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import Rectangle
 
-from koncepty_spolecne import (HALO, MIN_PISMO, Popisovac, blok, ctverec, hlas_nepopsana, hrubost, kresli, meritko_graficke, mm, nazev_regionu,
+from koncepty_spolecne import (HALO, MIN_PISMO, Popisovac, adresa, blok, ctverec, hlas_nepopsana, hrubost, kresli, meritko_graficke, mm, nazev_regionu,
                                okno, okoli_popisky, osy_mapy, osy_volne, polozky_sidel, popis_reky, sidla_vyber, stin_rgba,
                                stinovani, stred_regionu, uloz, zesvetli, ztmav)
 from uzemi import NEZARAZENO
@@ -19,13 +19,13 @@ MORE = "moře"      # druh vodní plochy ve vrstvě nadrze
 
 def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroje, legenda, vysvetlivky=(), nazvy=None,
               mesto_od=10000, reky=(), sloupcu=6, popis_meritka="při tisku na A3", km=(0, 10, 20, 40, 60), pata=44, panel=0,
-              okolni_mesto_od=60000, velke=None, posuny=None, legenda_nazvy=None, cislovane=()):
+              okolni_mesto_od=60000, velke=None, posuny=None, cislovane=()):
     """Nakreslí mapu do koncepty/<soubor>. `stred` je v metrech místního TM, `legenda` seznam regionů, `vysvetlivky` dvojice
     (značka, text) se značkou „srafa“, „prechod“, „podoblast“ nebo „prazdne“, `nazvy` jiné podoby názvů do mapy (zalomení),
-    `reky` dvojice (jméno, podíl délky toku), `mesto_od` a `okolni_mesto_od` nejmenší počet obyvatel popsaného sídla na mapě
-    a mimo ni. Legenda je v pásu pod mapou vysokém `pata` mm, nebo v pravém panelu širokém `panel` mm. `velke` = {velký region:
-    [regiony]}: hranice velkých regionů se kreslí výrazněji. `posuny` = {region: (x, y)}: ruční odsunutí názvu v metrech.
-    `legenda_nazvy` = {region: jméno v legendě}, když se liší od jména v mapě; region s prázdným názvem v `nazvy` se v mapě nepopíše.
+    `reky` dvojice (jméno, podíl délky toku; s třetím členem „doma“ se popíše jen úsek uvnitř mapovaného území), `mesto_od`
+    a `okolni_mesto_od` nejmenší počet obyvatel popsaného sídla na mapě a mimo ni. Legenda je v pásu pod mapou vysokém `pata` mm,
+    nebo v pravém panelu širokém `panel` mm. `velke` = {velký region: [regiony]}: hranice velkých regionů se kreslí výrazněji.
+    `posuny` = {region: (x, y)}: ruční odsunutí názvu v metrech. Region s prázdným názvem v `nazvy` se v mapě nepopíše.
     `cislovane` = podoblasti, kterým se jméno do mapy nevejde: v mapě mají pořadové číslo, jméno je ve vysvětlivkách (jen s `panel`)."""
     mapa, nazvy = D["mapa"], nazvy or {}
     W, H = A3
@@ -116,9 +116,9 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
     for q, t in zip(sidla, texty):
         if t is not None:
             ax.plot(*q["bod"], "o", ms=q["znacka"], mfc="white" if q["r"]["rad"] == 3 else "#222", mec="#222", mew=0.5, zorder=9)
-    for jmeno, podil in reky:
-        popis_reky(P, ax, D, jmeno, podil, odsun=1.5e-3 * meritko, fontsize=5.6, family=KURZIVA, style="italic", color="#1f5f9e",
-                   zorder=10, path_effects=HALO("white", 1.0, 0.8))
+    for jmeno, podil, *doma in reky:
+        popis_reky(P, ax, D, jmeno, podil, oblast=D["obrys"] if doma else None, odsun=1.5e-3 * meritko, fontsize=5.6, family=KURZIVA,
+                   style="italic", color="#1f5f9e", zorder=10, path_effects=HALO("white", 1.0, 0.8))
     okoli_popisky(P, ax, D, FONT, barva="#7a7a7a", fs=9, weight="semibold", alpha=0.85, zorder=8, jen_kdyz_volno=True, hledat=60000,
                   mimo=D["obrys"].buffer(3000), cr=D["cz"])
 
@@ -128,7 +128,7 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
         ctverec(axv, x + 1.7, y, 3.4, zesvetli(barvy[r], 0.2), ztmav(barvy[r], 0.5))
         if r in mapa.PO_1945:
             axv.add_patch(Rectangle((x, y - 1.7), 3.4, 3.4, fc="none", ec="#8b8378", hatch="//////", lw=0, zorder=8.1))
-        axv.text(x + 4.8, y, (legenda_nazvy or {}).get(r, r), fontsize=5.8, family=FONT, va="center", color="#111")
+        axv.text(x + 4.8, y, r, fontsize=5.8, family=FONT, va="center", color="#111")
 
     def vysvetlivka(znacka, text, x, y):
         if znacka == "podoblast":
@@ -164,7 +164,8 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
             y -= 3.6
         meritko_s_popisem(x, y - 8)
         v = blok(axv, x, 8, zdroje, panel, MIN_PISMO, family=FONT, color="#333", lh=1.25)
-        blok(axv, x, 8 + v + 2.5, poznamka, panel, 5.2, family=FONT, color="#222", lh=1.25)
+        v += 2.5 + blok(axv, x, 8 + v + 2.5, poznamka, panel, 5.2, family=FONT, color="#222", lh=1.25)
+        adresa(axv, x, 8 + v + 4, family=FONT)
     else:
         vrch = pata - 8
         axv.text(8, vrch, titul, va="center", **nadpis)
@@ -177,4 +178,5 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
         v = blok(axv, 8, 4, zdroje, W - 16, MIN_PISMO, family=FONT, color="#333", lh=1.2)
         axv.text(8, 4 + v + 0.8, poznamka, fontsize=5.2, family=FONT, color="#222")
         meritko_s_popisem(x, 4 + v + 5.5)
+        adresa(axv, 8, 4 + v + 6.5, family=FONT)
     uloz(fig, mapa.KONCEPTY / soubor)

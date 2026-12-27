@@ -8,7 +8,7 @@ PORADI = 5
 NA_WEB = True
 
 VERZE = "prosinec 2026"
-DATUM = "25. 12. 2026"
+DATUM = "27. 12. 2026"
 
 # --- zobrazení a výřez
 STRED_TM = (19.70, 48.70)
@@ -51,6 +51,7 @@ OKOLI = []
 OKOLI_OBLAST = {}
 STATY_POPIS = [(17.90, 49.45, "Č E S K O"), (20.30, 49.60, "P O Ľ S K O"), (22.75, 48.60, "U K R A J I N A"),
                (19.30, 47.75, "M A Ď A R S K O"), (16.65, 48.20, "R A K Ú S K O")]
+JMENA_SIDEL = {"Ужгород": "Užhorod", "Мукачево": "Mukačevo", "Берегове": "Berehovo"}      # v OSM jsou v cyrilici
 VELKA_MESTA = {"Bratislava", "Košice", "Prešov", "Žilina", "Banská Bystrica", "Nitra", "Trnava", "Trenčín"}
 
 # --- podklad

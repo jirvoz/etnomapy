@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Podoba mapy Polska (A3, PNG + PDF + SVG): národopisné kraje, uvnitř nich skupiny a malé kraje s výčtem obcí.
-Texty jsou česky, jména krajů, skupin a sídel polsky; legenda přidává česká jména krajů v závorce.
+Texty jsou polsky.
 
 Spuštění z kořene projektu:  .venv/bin/python -I mapy/polsko/skripty/koncepty.py
 """
@@ -12,16 +12,18 @@ from koncept_prehledny import prehledna
 from koncepty_spolecne import WEB, nacti
 
 MAPA = katalog.mapa_skriptu(__file__)
-ZDROJE = ("Podkladová data: hranice gmin a obrębů – Państwowy Rejestr Granic, řeky, jezera, moře a sídla s počty obyvatel – Baza Danych "
-          "Obiektów Ogólnogeograficznych, GUGiK, 2026 (upraveno: výběr, spojení, zjednodušení) · okolí Polska: mapová data z OpenStreetMap, "
-          "licence ODbL, openstreetmap.org/copyright · historické správní hranice: Atlas Fontium, Instytut Historii PAN (CC BY 4.0, "
-          "upraveno) · reliéf: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 "
-          "provided under COPERNICUS by the European Union and ESA; all rights reserved. Organizace odpovědné za program Copernicus "
-          "nenesou odpovědnost za jakékoli užití Copernicus WorldDEM-30. · Mapa © 2026 Etnomapy Kosárky.cz, licence CC BY 4.0. Odkazy "
-          f"na licence a odvozená data z OpenStreetMap: {WEB}/#licence")
-POZN = (f"Verze {MAPA.VERZE} · vlastní členění podle národopisné literatury. Hranice velkých krajů jsou přibližné: vedou po dnešních gminách "
-        "podle historických správních hranic. Skupiny uvnitř krajů jsou vyznačené jen tam, kde pramen vyjmenovává nebo vymezuje jejich obce. "
-        "Stav kolem roku 1900, u šrafovaných krajů před výměnou obyvatel ve 40. letech 20. století.")
+ZDROJE = ("Dane źródłowe: granice gmin i obrębów – Państwowy Rejestr Granic, rzeki, jeziora, morze i miejscowości z liczbą mieszkańców – "
+          "Baza Danych Obiektów Ogólnogeograficznych, GUGiK, 2026 (zmiany: wybór, scalenie, uproszczenie) · otoczenie Polski: dane mapowe "
+          "z OpenStreetMap, licencja ODbL, openstreetmap.org/copyright · historyczne granice administracyjne: Atlas Fontium, Instytut "
+          "Historii PAN (CC BY 4.0, ze zmianami) · rzeźba terenu: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus "
+          "Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Organizacje "
+          "odpowiedzialne za program Copernicus nie ponoszą odpowiedzialności za jakiekolwiek wykorzystanie Copernicus WorldDEM-30. · "
+          "Mapa © 2026 Etnomapy Kosárky.cz, licencja CC BY 4.0. Odnośniki do licencji i dane pochodne z OpenStreetMap: "
+          f"{WEB}/#licence")
+POZN = ("Wydanie z grudnia 2026 · podział własny na podstawie literatury etnograficznej. Granice dużych regionów są przybliżone: biegną "
+        "po granicach dzisiejszych gmin, według historycznych granic administracyjnych. Grupy wewnątrz regionów zaznaczono tylko tam, gdzie "
+        "źródło wymienia ich miejscowości lub wyznacza ich zasięg. Stan z około 1900 roku, a w regionach zakreskowanych – sprzed wymiany "
+        "ludności w latach 40. XX wieku.")
 NAZVY = {"Ziemia chełmińska i dobrzyńska": "Ziemia\nchełmińska\ni dobrzyńska", "Sieradzkie i Łęczyckie": "Sieradzkie\ni Łęczyckie",
          "Podlasie i Suwalszczyzna": "Podlasie i\nSuwalszczyzna", "Ziemia przemyska i sanocka": "Ziemia\nprzemyska\ni sanocka",
          "Górny Śląsk i Opolszczyzna": "Górny Śląsk\ni Opolszczyzna", "Śląsk Cieszyński": "Śląsk\nCieszyński",
@@ -33,14 +35,14 @@ REKY = [("Wisła", 0.25), ("Wisła", 0.62), ("Odra", 0.35), ("Odra", 0.75), ("Wa
 
 
 def main():
-    prehledna(nacti(MAPA, 300), "koncept_A_prehledna", (-12000, 0), 2500000, MAPA.BARVY, "POLSKO",
-              "národopisné kraje a skupiny kolem roku 1900", POZN, ZDROJE, MAPA.LEGENDA, sloupcu=1, mesto_od=60000, panel=108,
-              vysvetlivky=[("podoblast", "skupiny a malé kraje s vyjmenovanými\nnebo vymezenými obcemi"),
-                           ("prechod", "přechodné pásmo nebo obce, které prameny\nřadí ke dvěma sousedům"),
-                           ("srafa", "stav před rokem 1945, v Karpatech do roku 1947: původní\nobyvatelé pak většinou odešli nebo byli vysídleni")],
-              cislovane=["Lachy Sądeckie", "Górale od Łącka", "Górale nadpopradzcy", "Górale pienińscy", "Rusini od Szlachtowej"],
+    prehledna(nacti(MAPA, 300), "koncept_A_prehledna", (-12000, 0), 2500000, MAPA.BARVY, "POLSKA",
+              "regiony i grupy etnograficzne około 1900 roku", POZN, ZDROJE, MAPA.LEGENDA, sloupcu=1, mesto_od=60000, panel=108,
+              vysvetlivky=[("podoblast", "grupy i mniejsze regiony, których miejscowości\nlub zasięg podają źródła"),
+                           ("prechod", "obszar przejściowy lub miejscowości, które źródła\nzaliczają do dwóch sąsiednich regionów"),
+                           ("srafa", "stan sprzed 1945 r., w Karpatach sprzed 1947 r.: dawna ludność\nw większości wyjechała lub została wysiedlona")],
+              cislovane=["Lachy Sądeckie", "Górale łąccy", "Górale nadpopradzcy", "Górale pienińscy", "Rusini Szlachtowscy"],
               nazvy=NAZVY, posuny={"Ziemia przemyska i sanocka": (1000, -2500)}, reky=REKY, km=(0, 25, 50, 100), okolni_mesto_od=100000,
-              legenda_nazvy={r: r if r == cz else f"{r} ({cz})" for r, cz in MAPA.CESKY.items()})
+              popis_meritka="przy wydruku w formacie A3")
 
 
 if __name__ == "__main__":

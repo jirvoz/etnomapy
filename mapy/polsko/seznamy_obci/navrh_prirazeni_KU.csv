@@ -306,12 +306,12 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 0810021,Żagań,Żagań,żagański,,Dolny Śląsk,,,,,správní hranice (převážná část powiatu),lubuskie,3,21761
 0810092,Żagań (gmina wiejska),Żagań (gmina wiejska),żagański,,Dolny Śląsk,,,,,správní hranice (převážná část powiatu),lubuskie,2,5820
 2402011,Szczyrk,Szczyrk,bielski (śląskie),,Góralszczyzna,,,,,"R. Reinfuss 1946, s. 250: hraniční goralská ves; tak i W. Pol 1851 a S. Udziela",śląskie,3,5182
-1207052,Kamienica,Kamienica,limanowski,,Góralszczyzna,Górale od Łącka,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy),małopolskie,2,6020
+1207052,Kamienica,Kamienica,limanowski,,Góralszczyzna,Górale łąccy,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy),małopolskie,2,6020
 1207021,Mszana Dolna,Mszana Dolna,limanowski,,Góralszczyzna,Zagórzanie,,,,"Ł. P. Zapała 2017, s. 201; S. Flizak 1956, s. 12–14",małopolskie,3,7758
 1207092,Mszana Dolna (gmina wiejska),Mszana Dolna (gmina wiejska),limanowski,,Góralszczyzna,Zagórzanie,,,,"Ł. P. Zapała 2017, s. 201; S. Flizak 1956, s. 12–14",małopolskie,2,17505
 1207102,Niedźwiedź,Niedźwiedź,limanowski,,Góralszczyzna,Zagórzanie,,,,"Ł. P. Zapała 2017, s. 201; S. Flizak 1956, s. 12–14",małopolskie,2,7404
-1207132,Szczawa,Szczawa,limanowski,,Góralszczyzna,Górale od Łącka,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy),małopolskie,2,1937
-120708_2.0004,Młyńczyska,Łukowica,limanowski,,Góralszczyzna,Górale od Łącka,,Lachy Sądeckie,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy); mez Lachů Sądeckých,małopolskie,2,1031
+1207132,Szczawa,Szczawa,limanowski,,Góralszczyzna,Górale łąccy,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy),małopolskie,2,1937
+120708_2.0004,Młyńczyska,Łukowica,limanowski,,Góralszczyzna,Górale łąccy,,Lachy Sądeckie,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy); mez Lachů Sądeckých,małopolskie,2,1031
 120902_2.0003,Krzeczów,Lubień,myślenicki,,Góralszczyzna,Kliszczacy,,,,"M. Rak 2022, s. 84 (podle J. Masłowiec 2015)",małopolskie,2,977
 120902_2.0001,Lubień,Lubień,myślenicki,,Góralszczyzna,Kliszczacy,,,,"M. Rak 2022, s. 84 (podle J. Masłowiec 2015)",małopolskie,2,3759
 120902_2.0004,Skomielna Biała,Lubień,myślenicki,,Góralszczyzna,,,Kliszczacy,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Kliszczaky, Zagórzany a Podhalím",małopolskie,2,2829
@@ -324,9 +324,9 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 121013_4.0001,Piwniczna-Zdrój,Piwniczna-Zdrój,nowosądecki,,Góralszczyzna,Górale nadpopradzcy,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy,małopolskie,3,5749
 121013_5.0003,Łomnica Zdrój,Piwniczna-Zdrój,nowosądecki,,Góralszczyzna,Górale nadpopradzcy,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy,małopolskie,2,1940
 1210152,Rytro,Rytro,nowosądecki,,Góralszczyzna,Górale nadpopradzcy,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy,małopolskie,2,3492
-121016_5.0003,Gaboń,Stary Sącz,nowosądecki,,Góralszczyzna,Górale od Łącka,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy),małopolskie,2,1436
+121016_5.0003,Gaboń,Stary Sącz,nowosądecki,,Góralszczyzna,Górale łąccy,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy),małopolskie,2,1436
 121016_5.0012,Przysietnica,Stary Sącz,nowosądecki,,Góralszczyzna,Górale nadpopradzcy,,Lachy Sądeckie,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy; ves sporná podle Cholewy,małopolskie,2,2119
-1210092,Łącko,Łącko,nowosądecki,,Góralszczyzna,Górale od Łącka,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy),małopolskie,2,16766
+1210092,Łącko,Łącko,nowosądecki,,Góralszczyzna,Górale łąccy,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy),małopolskie,2,16766
 121103_5.0001,Chochołów,Czarny Dunajec,nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,1210
 121103_5.0002,Ciche,Czarny Dunajec,nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,3075
 121103_4.0001,Czarny Dunajec,Czarny Dunajec,nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,3,3698
@@ -363,7 +363,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 121109_2.0004,Gronków,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,1771
 121109_2.0005,Harklowa,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,Spiszacy,,"W. Pol 1851, s. 115–116; E. Starek 1954, s. 10: smíšený kroj se spišským",małopolskie,2,677
 121109_2.0006,Klikuszowa,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,1547
-121109_2.0007,Knurów,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,Górale od Łącka,,Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím,małopolskie,2,501
+121109_2.0007,Knurów,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,Górale łąccy,,Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím,małopolskie,2,501
 121109_2.0008,Krauszów,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,736
 121109_2.0009,Krempachy,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Spiszacy,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11",małopolskie,2,1359
 121109_2.0010,Lasek,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,1167
@@ -374,10 +374,10 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 121109_2.0016,Ostrowsko,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,1321
 121109_2.0017,Pyzówka,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,1016
 121109_2.0018,Rogoźnik,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,966
-121109_2.0019,Szlembark,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,Górale od Łącka,,Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím,małopolskie,2,627
+121109_2.0019,Szlembark,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,Górale łąccy,,Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím,małopolskie,2,627
 121109_2.0020,Waksmund,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,2415
 121109_2.0012,Łopuszna,Nowy Targ (gmina wiejska),nowotarski,,Góralszczyzna,Podhale,,,,"W. Pol 1851, s. 115–116",małopolskie,2,1669
-1211102,Ochotnica Dolna,Ochotnica Dolna,nowotarski,,Góralszczyzna,Górale od Łącka,,,,"W. Pol 1851, s. 117; J. Kamocki 2021, s. 64",małopolskie,2,8551
+1211102,Ochotnica Dolna,Ochotnica Dolna,nowotarski,,Góralszczyzna,Górale łąccy,,,,"W. Pol 1851, s. 117; J. Kamocki 2021, s. 64",małopolskie,2,8551
 121111_2.0001,Bielanka,Raba Wyżna,nowotarski,,Góralszczyzna,,,Podhale,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): širší pojetí Podhalí; W. Pol 1851, s. 122",małopolskie,2,441
 121111_2.0002,Bukowina-Osiedle,Raba Wyżna,nowotarski,,Góralszczyzna,Orawiacy,,,,Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy,małopolskie,2,0
 121111_2.0003,Harkabuz,Raba Wyżna,nowotarski,,Góralszczyzna,Orawiacy,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; E. Starek 1966, s. 16",małopolskie,2,582
@@ -1804,7 +1804,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 121016_5.0009,Moszczenica Wyżna,Stary Sącz,nowosądecki,,Małopolska,Lachy Sądeckie,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely",małopolskie,2,709
 121016_5.0010,Myślec,Stary Sącz,nowosądecki,,Małopolska,Lachy Sądeckie,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely",małopolskie,2,400
 121016_5.0011,Popowice,Stary Sącz,nowosądecki,,Małopolska,Lachy Sądeckie,,Góralszczyzna,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): přechodná ves",małopolskie,2,672
-121016_5.0013,Skrudzina,Stary Sącz,nowosądecki,,Małopolska,Lachy Sądeckie,,Górale od Łącka,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): goralská ves",małopolskie,2,495
+121016_5.0013,Skrudzina,Stary Sącz,nowosądecki,,Małopolska,Lachy Sądeckie,,Górale łąccy,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): goralská ves",małopolskie,2,495
 121016_4.0015,Stary Sącz,Stary Sącz,nowosądecki,,Małopolska,Lachy Sądeckie,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely",małopolskie,3,8817
 121016_5.0014,Wola Krogulecka,Stary Sącz,nowosądecki,,Małopolska,Lachy Sądeckie,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely",małopolskie,2,398
 121016_5.0006,Łazy Biegonickie,Stary Sącz,nowosądecki,,Małopolska,Lachy Sądeckie,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely",małopolskie,2,988
@@ -3559,10 +3559,10 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 121013_5.0011,Wierchomla Wielka,Piwniczna-Zdrój,nowosądecki,,"Łemkowie, Bojkowie, Rusini",Łemkowie,,,,A. Wilk 2020: lemkovské obce powiatu Nowy Sącz,małopolskie,2,684
 121013_5.0012,Zubrzyk,Piwniczna-Zdrój,nowosądecki,,"Łemkowie, Bojkowie, Rusini",Łemkowie,,,,A. Wilk 2020: lemkovské obce powiatu Nowy Sącz,małopolskie,2,384
 1210082,Łabowa,Łabowa,nowosądecki,,"Łemkowie, Bojkowie, Rusini",Łemkowie,,,,A. Wilk 2020: lemkovské obce powiatu Nowy Sącz,małopolskie,2,4423
-121102_5.0001,Biała Woda,Szczawnica,nowotarski,,"Łemkowie, Bojkowie, Rusini",Rusini od Szlachtowej,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163",małopolskie,2,0
-121102_5.0002,Czarna Woda,Szczawnica,nowotarski,,"Łemkowie, Bojkowie, Rusini",Rusini od Szlachtowej,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163",małopolskie,2,0
-121102_5.0003,Jaworki,Szczawnica,nowotarski,,"Łemkowie, Bojkowie, Rusini",Rusini od Szlachtowej,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163",małopolskie,2,556
-121102_5.0004,Szlachtowa,Szczawnica,nowotarski,,"Łemkowie, Bojkowie, Rusini",Rusini od Szlachtowej,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163",małopolskie,2,909
+121102_5.0001,Biała Woda,Szczawnica,nowotarski,,"Łemkowie, Bojkowie, Rusini",Rusini Szlachtowscy,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163",małopolskie,2,0
+121102_5.0002,Czarna Woda,Szczawnica,nowotarski,,"Łemkowie, Bojkowie, Rusini",Rusini Szlachtowscy,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163",małopolskie,2,0
+121102_5.0003,Jaworki,Szczawnica,nowotarski,,"Łemkowie, Bojkowie, Rusini",Rusini Szlachtowscy,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163",małopolskie,2,556
+121102_5.0004,Szlachtowa,Szczawnica,nowotarski,,"Łemkowie, Bojkowie, Rusini",Rusini Szlachtowscy,,,,"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163",małopolskie,2,909
 1817042,Komańcza,Komańcza,sanocki,,"Łemkowie, Bojkowie, Rusini",Łemkowie,,,,"M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi",podkarpackie,2,2466
 181707_5.0004,Kalnica,Zagórz,sanocki,,"Łemkowie, Bojkowie, Rusini",Bojkowie,,,,J. Wolski 2016: seznam sídel západní Bojkovštiny,podkarpackie,2,0
 181707_5.0005,Kamionki,Zagórz,sanocki,,"Łemkowie, Bojkowie, Rusini",Bojkowie,,,,J. Wolski 2016: seznam sídel západní Bojkovštiny,podkarpackie,2,0

@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Slovenska
 
-Stav k 25. 12. 2026. Území, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. Slovensko má dvě mapy, A s tradičními regiony první poloviny 20. století a B s dnešními kulturními regiony; tabulky uvádějí obě. Z publikace *Kultúrne regióny Slovenska* (Štatistický úrad SR, 2025) je tu zařazení jen u jmenovaných katastrů. Katastr je slovensky *katastrálne územie*.
+Stav k 27. 12. 2026. Území, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. Slovensko má dvě mapy, A s tradičními regiony první poloviny 20. století a B s dnešními kulturními regiony; tabulky uvádějí obě. Z publikace *Kultúrne regióny Slovenska* (Štatistický úrad SR, 2025) je tu zařazení jen u jmenovaných katastrů. Katastr je slovensky *katastrálne územie*.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 

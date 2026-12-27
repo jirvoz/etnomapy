@@ -1,7 +1,7 @@
 # Maďarsko – podklady
 
 Mapa národopisných regionů Maďarska (kód `madarsko`): 12 středních regionů ve čtyřech velkých oblastech a uvnitř nich
-23 pojmenovaných skupin a malých krajů. Texty na mapě jsou česky, jména regionů, skupin a sídel maďarsky.
+23 pojmenovaných skupin a malých krajů. Texty na mapě jsou maďarsky.
 Je na stránce https://etnomapy.kosarky.cz/madarsko/.
 
 Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
@@ -68,8 +68,7 @@ Podrobný přehled pojmů, úrovní a pramenů je v [cleneni.md](cleneni.md).
 
 ## 4. Rozhodnutí
 
-- **Jazyk mapy**: česky, jména regionů, skupin a sídel maďarsky (u Slovenska je mapa celá slovensky). Maďarská verze by
-  potřebovala korekturu rodilého mluvčího.
+- **Jazyk mapy**: celá maďarsky (názvy, legenda, tiráž); i sídla a řeky za hranicí mají maďarská jména (sídla `JMENA_SIDEL` v `mapa.py`, řeky z OpenStreetMap).
 - **Členění**: střední regiony podle Borsose (2024), ne Kósy; jména středních regionů jsou vlastní, složená z Kósových středních
   krajů a Borsosových malých regionů.
 - **Budapešť** k okraji Alföldu pod Mátrou.

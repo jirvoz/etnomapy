@@ -1491,7 +1491,7 @@ Mezi goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzan
 | Targanice | Małopolska, přechod: Góralszczyzna | přechodný pás (Reinfuss 1946) |
 | Wilkowice | Małopolska, přechod: Góralszczyzna | přechodný pás (Reinfuss 1946) |
 | Podegrodzie | Małopolska (Lachy Sądeckie) | středisko Lachů sądeckých |
-| Ochotnica Dolna | Góralszczyzna (Górale od Łącka) | goralé od Łącka, nebo zvláštní skupina |
+| Ochotnica Dolna | Góralszczyzna (Górale łąccy) | goralé od Łącka, nebo zvláštní skupina |
 
 ## 27. Spiš, Orava a goralské obce na Kysucích
 
@@ -1628,10 +1628,10 @@ Severní hranice Lemků proti Polákům byla poměrně ostrá, proti Bojkům na 
 
 | obec | v mapě | co uvádějí prameny |
 |---|---|---|
-| Biała Woda | Łemkowie, Bojkowie, Rusini (Rusini od Szlachtowej) | Lemkové, nebo samostatná rusínská skupina |
-| Czarna Woda | Łemkowie, Bojkowie, Rusini (Rusini od Szlachtowej) | Lemkové, nebo samostatná rusínská skupina |
-| Jaworki | Łemkowie, Bojkowie, Rusini (Rusini od Szlachtowej) | Lemkové, nebo samostatná rusínská skupina |
-| Szlachtowa | Łemkowie, Bojkowie, Rusini (Rusini od Szlachtowej) | Lemkové, nebo samostatná rusínská skupina |
+| Biała Woda | Łemkowie, Bojkowie, Rusini (Rusini Szlachtowscy) | Lemkové, nebo samostatná rusínská skupina |
+| Czarna Woda | Łemkowie, Bojkowie, Rusini (Rusini Szlachtowscy) | Lemkové, nebo samostatná rusínská skupina |
+| Jaworki | Łemkowie, Bojkowie, Rusini (Rusini Szlachtowscy) | Lemkové, nebo samostatná rusínská skupina |
+| Szlachtowa | Łemkowie, Bojkowie, Rusini (Rusini Szlachtowscy) | Lemkové, nebo samostatná rusínská skupina |
 | Cisna | Łemkowie, Bojkowie, Rusini (Bojkowie) | přechod Lemků a Bojků |
 | Komańcza | Łemkowie, Bojkowie, Rusini (Łemkowie) | přechod Lemků a Bojků |
 | Bednarka | Łemkowie, Bojkowie, Rusini (Łemkowie) | krajní lemkovské vesnice na severu |

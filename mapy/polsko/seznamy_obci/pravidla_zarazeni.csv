@@ -523,11 +523,11 @@ obec;Rychtal;kępiński;Wielkopolska;;;správní hranice: podle sousedních gmin
 obec;Lipie;kłobucki;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
 obec;Popów;kłobucki;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
 obec;Cisna;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
-obec;Kamienica;limanowski;Góralszczyzna;Górale od Łącka;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
+obec;Kamienica;limanowski;Góralszczyzna;Górale łąccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
 obec;Mszana Dolna;limanowski;Góralszczyzna;Zagórzanie;;"Ł. P. Zapała 2017, s. 201; S. Flizak 1956, s. 12–14"
 obec;Mszana Dolna (gmina wiejska);limanowski;Góralszczyzna;Zagórzanie;;"Ł. P. Zapała 2017, s. 201; S. Flizak 1956, s. 12–14"
 obec;Niedźwiedź;limanowski;Góralszczyzna;Zagórzanie;;"Ł. P. Zapała 2017, s. 201; S. Flizak 1956, s. 12–14"
-obec;Szczawa;limanowski;Góralszczyzna;Górale od Łącka;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
+obec;Szczawa;limanowski;Góralszczyzna;Górale łąccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
 obec;Tymbark;limanowski;Małopolska;;Góralszczyzna;"W. Pol 1851, s. 122: Zagórzanie; novější soupisy obec nejmenují; R. Reinfuss 1946, s. 250: Podłopień v přechodném pásmu"
 obec;Mogilno;mogileński;Wielkopolska;;Pałuki;Opis ziem 1904, s. 155–157: Mogilensko patří k Pałukám jen zčásti
 obec;Strzelno;mogileński;Kujawy;;;správní hranice: brzeskie vojvodství v 16. století
@@ -552,11 +552,11 @@ obec;Podegrodzie;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopol
 obec;Rytro;nowosądecki;Góralszczyzna;Górale nadpopradzcy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy
 obec;Łabowa;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
 obec;Łososina Dolna;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
-obec;Łącko;nowosądecki;Góralszczyzna;Górale od Łącka;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
+obec;Łącko;nowosądecki;Góralszczyzna;Górale łąccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
 obec;Jabłonka;nowotarski;Góralszczyzna;Orawiacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; J. Dudášová-Kriššáková 2016; E. Starek 1966, s. 16"
 obec;Lipnica Wielka;nowotarski;Góralszczyzna;Orawiacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; J. Dudášová-Kriššáková 2016; E. Starek 1966, s. 16"
 obec;Nowy Targ;nowotarski;Góralszczyzna;Podhale;;"W. Pol 1851, s. 115–116; Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Podhalańscy"
-obec;Ochotnica Dolna;nowotarski;Góralszczyzna;Górale od Łącka;;"W. Pol 1851, s. 117; J. Kamocki 2021, s. 64"
+obec;Ochotnica Dolna;nowotarski;Góralszczyzna;Górale łąccy;;"W. Pol 1851, s. 117; J. Kamocki 2021, s. 64"
 obec;Spytkowice;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): širší pojetí Podhalí; W. Pol 1851, s. 122: Babiogórcy"
 obec;Szaflary;nowotarski;Góralszczyzna;Podhale;;"W. Pol 1851, s. 115–116; Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Podhalańscy"
 obec;Łapsze Niżne;nowotarski;Góralszczyzna;Spiszacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11"
@@ -1026,7 +1026,7 @@ katastr;Długopole;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
 katastr;Gronków;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
 katastr;Harklowa;nowotarski;Góralszczyzna;Podhale;Spiszacy;"W. Pol 1851, s. 115–116; E. Starek 1954, s. 10: smíšený kroj se spišským"
 katastr;Klikuszowa;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
-katastr;Knurów;nowotarski;Góralszczyzna;Podhale;Górale od Łącka;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím
+katastr;Knurów;nowotarski;Góralszczyzna;Podhale;Górale łąccy;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím
 katastr;Krauszów;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
 katastr;Krempachy;nowotarski;Góralszczyzna;Spiszacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11"
 katastr;Lasek;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
@@ -1037,7 +1037,7 @@ katastr;Obidowa;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
 katastr;Ostrowsko;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
 katastr;Pyzówka;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
 katastr;Rogoźnik;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
-katastr;Szlembark;nowotarski;Góralszczyzna;Podhale;Górale od Łącka;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím
+katastr;Szlembark;nowotarski;Góralszczyzna;Podhale;Górale łąccy;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím
 katastr;Waksmund;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
 katastr;Łopuszna;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
 katastr;Czorsztyn;nowotarski;Góralszczyzna;Podhale;Górale pienińscy;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Podhalím a Pieninami
@@ -1052,11 +1052,11 @@ katastr;Hałuszowa;nowotarski;Góralszczyzna;Górale pienińscy;;"Etnozagroda (M
 katastr;Krościenko nad Dunajcem;nowotarski;Góralszczyzna;Górale pienińscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Szczawniccy; W. Pol 1851, s. 117; R. Reinfuss 1949, s. 5–7"
 katastr;Krośnica;nowotarski;Góralszczyzna;Górale pienińscy;Podhale;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Podhalím a Pieninami
 katastr;Tylka;nowotarski;Góralszczyzna;Górale pienińscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Szczawniccy; W. Pol 1851, s. 117; R. Reinfuss 1949, s. 5–7"
-katastr;Biała Woda;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini od Szlachtowej;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
-katastr;Czarna Woda;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini od Szlachtowej;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
-katastr;Jaworki;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini od Szlachtowej;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
+katastr;Biała Woda;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini Szlachtowscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
+katastr;Czarna Woda;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini Szlachtowscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
+katastr;Jaworki;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini Szlachtowscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
 katastr;Szczawnica;nowotarski;Góralszczyzna;Górale pienińscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Szczawniccy; W. Pol 1851, s. 117; R. Reinfuss 1949, s. 5–7"
-katastr;Szlachtowa;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini od Szlachtowej;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
+katastr;Szlachtowa;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini Szlachtowscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
 katastr;Bielanka;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): širší pojetí Podhalí; W. Pol 1851, s. 122"
 katastr;Bukowina-Osiedle;nowotarski;Góralszczyzna;Orawiacy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy
 katastr;Harkabuz;nowotarski;Góralszczyzna;Orawiacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; E. Starek 1966, s. 16"
@@ -1106,7 +1106,7 @@ katastr;Wilczyce;limanowski;Małopolska;Lachy od Dobrej;;"stránka powiatu Liman
 katastr;Wola Skrzydlańska;limanowski;Małopolska;Lachy od Dobrej;;stránka powiatu Limanowa: Lachy od Dobrej
 katastr;Jadamwola;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
 katastr;Jastrzębie;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
-katastr;Młyńczyska;limanowski;Góralszczyzna;Górale od Łącka;Lachy Sądeckie;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy); mez Lachů Sądeckých"
+katastr;Młyńczyska;limanowski;Góralszczyzna;Górale łąccy;Lachy Sądeckie;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy); mez Lachů Sądeckých"
 katastr;Owieczka;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
 katastr;Przyszowa;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
 katastr;Roztoka;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
@@ -1115,7 +1115,7 @@ katastr;Łukowica;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopols
 katastr;Świdnik;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
 katastr;Barcice;nowosądecki;Małopolska;Lachy Sądeckie;Góralszczyzna;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): přechodná ves"
 katastr;Barcice Dolne;nowosądecki;Małopolska;Lachy Sądeckie;Góralszczyzna;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; jako sousední Barcice, výčet je nejmenuje"
-katastr;Gaboń;nowosądecki;Góralszczyzna;Górale od Łącka;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
+katastr;Gaboń;nowosądecki;Góralszczyzna;Górale łąccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
 katastr;Gołkowice Dolne;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
 katastr;Gołkowice Górne;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
 katastr;Mostki;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
@@ -1124,7 +1124,7 @@ katastr;Moszczenica Wyżna;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda
 katastr;Myślec;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
 katastr;Popowice;nowosądecki;Małopolska;Lachy Sądeckie;Góralszczyzna;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): přechodná ves"
 katastr;Przysietnica;nowosądecki;Góralszczyzna;Górale nadpopradzcy;Lachy Sądeckie;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy; ves sporná podle Cholewy"
-katastr;Skrudzina;nowosądecki;Małopolska;Lachy Sądeckie;Górale od Łącka;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): goralská ves"
+katastr;Skrudzina;nowosądecki;Małopolska;Lachy Sądeckie;Górale łąccy;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): goralská ves"
 katastr;Stary Sącz;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
 katastr;Wola Krogulecka;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
 katastr;Łazy Biegonickie;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely

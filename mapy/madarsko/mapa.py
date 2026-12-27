@@ -11,7 +11,7 @@ PORADI = 6
 NA_WEB = True
 
 VERZE = "prosinec 2026"
-DATUM = "25. 12. 2026"
+DATUM = "27. 12. 2026"
 
 # --- zobrazení a výřez
 STRED_TM = (19.50, 47.15)
@@ -40,12 +40,12 @@ OKRSKY_BEZ_POPISKU = ()
 # --- okolí mapy
 OKOLI = []
 OKOLI_OBLAST = {}
-STATY_POPIS = [(18.35, 48.40, "S L O V E N S K O"), (16.30, 47.95, "R A K O U S K O"), (16.05, 46.75, "S L O V I N S K O"),
-               (17.10, 45.72, "C H O R V A T S K O"), (19.90, 45.62, "S R B S K O"), (22.55, 46.55, "R U M U N S K O"),
-               (22.90, 48.50, "U K R A J I N A")]
-# jména sídel za hranicí, která mají běžné české jméno nebo jsou v OSM v cyrilici
-JMENA_SIDEL = {"Wien": "Vídeň", "Ужгород": "Užhorod", "Мукачево": "Mukačevo", "Берегове": "Berehove", "Zagreb": "Záhřeb",
-               "Timișoara": "Temešvár"}
+STATY_POPIS = [(18.35, 48.40, "S Z L O V Á K I A"), (16.30, 47.95, "A U S Z T R I A"), (16.05, 46.75, "S Z L O V É N I A"),
+               (17.10, 45.72, "H O R V Á T O R S Z Á G"), (19.90, 45.62, "S Z E R B I A"), (22.55, 46.55, "R O M Á N I A"),
+               (22.90, 48.50, "U K R A J N A")]
+# maďarská jména sídel za hranicí (jméno v OSM: jméno v mapě)
+JMENA_SIDEL = {"Wien": "Bécs", "Bratislava": "Pozsony", "Košice": "Kassa", "Ужгород": "Ungvár", "Мукачево": "Munkács",
+               "Берегове": "Beregszász", "Satu Mare": "Szatmárnémeti", "Oradea": "Nagyvárad", "Timișoara": "Temesvár", "Zagreb": "Zágráb"}
 VELKA_MESTA = {"Budapest", "Debrecen", "Szeged", "Miskolc", "Pécs", "Győr", "Nyíregyháza", "Kecskemét", "Székesfehérvár"}
 
 # --- podklad
@@ -54,10 +54,8 @@ SOUSEDI = {"SK": ("Slovensko", (18.50, 48.30)), "AT": ("Rakousko", (16.40, 47.60
            "UA": ("Ukrajina", (22.80, 48.40)), "CZ": ("Česko", (16.95, 48.78))}
 OSM_STAZENO = "18. 12. 2026"
 REKY_MIN_KM = 45                # kratší toky (délka ve výřezu) se vynechají
-REKY_TRIDY = {"Dunaj": 5, "Tisa": 5, "Dráva": 4, "Rába": 4, "Mura": 3, "Körös": 3, "Hármas-Körös": 3, "Sebes-Körös": 3,
+REKY_TRIDY = {"Duna": 5, "Tisza": 5, "Dráva": 4, "Rába": 4, "Mura": 3, "Körös": 3, "Hármas-Körös": 3, "Sebes-Körös": 3,
               "Fehér-Körös": 3, "Fekete-Körös": 3, "Maros": 4, "Zagyva": 3, "Sajó": 3, "Hernád": 3, "Ipoly": 3, "Bodrog": 3,
               "Szamos": 3, "Berettyó": 3, "Zala": 3, "Sió": 3, "Kapos": 3, "Marcal": 3, "Kraszna": 2, "Túr": 2}
-# jména z OSM (česká, jinak maďarská) → jména do mapy
-JMENA_REK = {"Duna": "Dunaj", "Tisza": "Tisa", "Dráva": "Dráva", "Mura": "Mura"}
 NADRZE_MIN_M2 = 1500000
 RELIEF_KROK = 160.0             # rozlišení výškového modelu v metrech

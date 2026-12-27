@@ -93,13 +93,13 @@ def cary(trida, sloupec, preved, okno, vrstva, uloz):
 
 
 def sidla_okoli(st, okno):
-    """Města za hranicí z OSM, česky, pokud mají české jméno."""
+    """Města za hranicí z OSM, polsky, pokud mají polské jméno."""
     radky = []
     for e in osm("osm_sidla", "osm_sidla_vrcholy"):
         t = e["tags"]
         obyv = "".join(z for z in t["population"].split(".")[0] if z.isdigit())
         latinkou = t["name"] if t["name"].isascii() or max(t["name"]) < "\u0250" else t.get("name:en")
-        if obyv and (jmeno := t.get("name:cs") or latinkou):
+        if obyv and (jmeno := t.get("name:pl") or latinkou):
             radky.append({"nazev": MAPA.JMENA_SIDEL.get(jmeno, jmeno), "place": t["place"], "obyv": int(obyv), "geometry": Point(e["lon"], e["lat"])})
     s = gpd.GeoDataFrame(radky, crs=4326).to_crs(MAPA.TM)
     s = gpd.sjoin(s[s.within(okno)], st[["kod", "geometry"]], predicate="within").rename(columns={"kod": "stat"})

@@ -16,7 +16,7 @@ import shapely
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import Rectangle
 import katalog
-from koncepty_spolecne import (HALO, LICENCE_MAPY, ZDROJE, ZDROJE_BEZ_RELIEFU, Popisovac, blok, ctverec, hladka_reka,
+from koncepty_spolecne import (HALO, LICENCE_MAPY, ZDROJE, ZDROJE_BEZ_RELIEFU, Popisovac, adresa, blok, ctverec, hladka_reka,
                                hladke_regiony, hlas_nepopsana, kresli, meritko_graficke, mm, nacti, nazev_regionu, okno,
                                okoli_popisky, osy_mapy, osy_volne, polozky_okrsku, polozky_sidel, polozky_vrcholu, popis_reky,
                                sidla_vyber, stin_rgba, stinovani, uloz, vyber_vrcholy, zaobli, zesvetli, ztmav)
@@ -123,6 +123,7 @@ def koncept_A(D):
     axv.text(x, y, "MAPA A – „podrobná“", fontsize=6.4, family=FONT, weight="bold")
     axv.text(x + pw, y, f"Verze {VERZE}", ha="right", fontsize=5.2, family=FONT, color="#333")
     meritko_graficke(axv, x, y + 9, M, km=(0, 5, 10, 15), font=FONT, fs=5.6)
+    adresa(axv, x, y + 18, family=FONT)
     uloz(fig, MAPA.KONCEPTY / "koncept_A_podrobna")
 
 
@@ -207,6 +208,7 @@ def koncept_B(D):
     y = 5 + blok(axv, 9, 5, ZDROJE, W - 18, 5.0, family=FONT, color="#333", lh=1.2) + 0.9
     v = blok(axv, 9, y, POZN, W - 80, 5.2, family=FONT, color="#222", lh=1.2)
     axv.text(W - 9, y + v / 2, "MAPA B – „atlasová“ s reliéfem", ha="right", va="center", fontsize=6.4, family=FONT, weight="bold")
+    adresa(axv, W - 9, y + v / 2 + 5, ha="right", family=FONT)
     uloz(fig, MAPA.KONCEPTY / "koncept_B_atlasova_s_reliefem")
 
 
@@ -269,6 +271,7 @@ def koncept_C(D):
     y = 5 + blok(axv, 7, 5, ZDROJE_BEZ_RELIEFU + " · " + LICENCE_MAPY, 62, 5.0, family=FONT_C, color="#444", lh=1.2)
     axv.text(7, y + 1.2, f"Mapa C – „jednoduchá“ · verze {VERZE}", va="bottom", fontsize=5.2, family=FONT_C, weight="semibold", color="#333")
     meritko_graficke(axv, 7, y + 5.6, M, km=(0, 5, 10), font=FONT_C, fs=6, barva=TUS_C, vyska=1.2, popis_meritka=False)
+    adresa(axv, 7 + 62, y + 6.2, ha="right", barva=TUS_C, family=FONT_C)
     uloz(fig, MAPA.KONCEPTY / "koncept_C_jednoducha", dpi=400)
 
 

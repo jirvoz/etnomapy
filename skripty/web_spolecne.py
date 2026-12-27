@@ -154,7 +154,7 @@ def data_osm_okoli(mapa, d):
 
 {gpkg} (GeoPackage, WGS84, EPSG:4326), vrstvy tak, jak vstupují do mapy. Z OpenStreetMap je jen okolí {mapa.NAZEV_2P}; hranice obcí,
 vodstvo a sídla uvnitř jsou z dat {mapa.STATUS_ZDROJ[0]} a BDOO {mapa.STATUS_ZDROJ[1]} a tento balík je neobsahuje.
-  sidla     – sídla za hranicí (OSM place=*) s názvem (česky, pokud ho OSM má) a počtem obyvatel; stat = kód státu podle vrstvy staty
+  sidla     – sídla za hranicí (OSM place=*) s názvem (v jazyce mapy, pokud ho OSM má) a počtem obyvatel; stat = kód státu podle vrstvy staty
   reky      – vybrané řeky za hranicí (OSM waterway=*) sloučené podle jména
   more      – moře a zálivy podle pobřežních čar OSM (natural=coastline), spojené s mořskými plochami z BDOO {mapa.STATUS_ZDROJ[1]}
   staty     – {mapa.NAZEV_DOMACI} a sousední státy ({sousede}) ve výřezu mapy: hranice {mapa.NAZEV_2P} z {mapa.STATUS_ZDROJ[0]}

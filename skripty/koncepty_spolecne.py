@@ -518,12 +518,14 @@ def sidla_vyber(D, ax, jen_cz=False):
     return s.sort_values("vaha", ascending=False)
 
 
-def popis_reky(P, ax, D, nazev, frac, odsun=650, **kw):
-    """Jméno řeky podél toku v podílu délky `frac`; když tam není volno, posouvá se po toku až o 0,16 délky."""
+def popis_reky(P, ax, D, nazev, frac, odsun=650, oblast=None, **kw):
+    """Jméno řeky podél toku v podílu délky `frac`; když tam není volno, posouvá se po toku až o 0,16 délky. S `oblast`
+    se popisuje jen úsek uvnitř této plochy."""
     r = D["reky"][D["reky"]["nazev"] == nazev]
     if not len(r):
         return
-    casti = [g.intersection(okno(ax)) for g in r.geometry.explode(index_parts=False)]
+    kde = okno(ax) if oblast is None else okno(ax).intersection(oblast)
+    casti = [g.intersection(kde) for g in r.geometry.explode(index_parts=False)]
     casti = [c for g in casti for c in (g.geoms if g.geom_type.startswith("Multi") else [g]) if c.length > 0]
     if not casti:
         return
@@ -632,6 +634,11 @@ ZDROJE_DAT = (ZDROJE_BEZ_RELIEFU + " · reliéf: produced using Copernicus "
 LICENCE_MAPY = (f"Mapa © 2026 Etnomapy Kosárky.cz, licence CC BY 4.0. Odkazy na licence a podmínky ČÚZK, odvozená data "
                 f"z OpenStreetMap a postup jejich vzniku: {WEB}/#licence")
 ZDROJE = ZDROJE_DAT + " · " + LICENCE_MAPY
+
+
+def adresa(axv, x, y, ha="left", barva="#333", family="Open Sans", fs=7.6, weight="semibold", **kw):
+    """Adresa projektu v legendě nebo u měřítka, mimo obrázek mapy; `x` a `y` jsou v mm na listu."""
+    return axv.text(x, y, WEB, ha=ha, va="center", fontsize=fs, family=family, weight=weight, color=barva, zorder=9, **kw)
 
 
 def zalom(ax, text, sirka, fs, **kw):

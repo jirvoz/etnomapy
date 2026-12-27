@@ -2,8 +2,8 @@
 
 Stránka: https://etnomapy.kosarky.cz/polsko/
 
-Mapa národopisných krajů Polska (kód `polsko`): 22 krajů a uvnitř nich skupiny a malé kraje. Texty na mapě jsou česky, jména krajů,
-skupin a sídel polsky; legenda přidává česká jména krajů v závorce.
+Mapa národopisných krajů Polska (kód `polsko`): 22 krajů a uvnitř nich skupiny a malé kraje. Texty na mapě jsou polsky
+(názvy, legenda, tiráž i sídla za hranicí).
 
 Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 
@@ -11,7 +11,7 @@ Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 
 | co | kde |
 |---|---|
-| nastavení mapy | `mapa.py` (česká jména `CESKY`, barvy `BARVY`, šrafované kraje `PO_1945`) |
+| nastavení mapy | `mapa.py` (česká jména pro web `CESKY`, barvy `BARVY`, šrafované kraje `PO_1945`) |
 | hranice gmin a vesnic, voda, silnice, sídla | `gis/gugik_prg/`, `gis/gugik_bdoo/`; čte je `skripty/gugik.py` |
 | okolí Polska z OpenStreetMap | `gis/osm_hranice_statu/`, `gis/osm_pobrezi/`, `gis/osm_vodstvo/`, `gis/osm_sidla/` |
 | území: 2 479 gmin, z nich 87 rozdělených na vesnice (seznam `seznamy_obci/delene_gminy.csv`) | `skripty/navrh_regionu.py` → `gis/regiony_navrh.gpkg` |

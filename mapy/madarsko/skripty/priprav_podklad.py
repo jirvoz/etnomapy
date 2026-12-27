@@ -43,12 +43,9 @@ def main():
          "okresy")
     st = P.staty(MAPA, okno.buffer(20000), obrys.geometry.union_all(), "HU", MAPA.NAZEV_DOMACI)
     uloz(st, "staty")
-    P.vodstvo_osm(MAPA, okno, uloz, MAPA.JMENA_REK, jazyk="cs")
+    P.vodstvo_osm(MAPA, okno, uloz, jazyk="hu")
     P.silnice_zeleznice(MAPA, okno, uloz)
     P.sidla_vrcholy(MAPA, okno, ku, obce, st, uloz)
-    sidla = gpd.read_file(MAPA.PODKLAD, layer="sidla")
-    sidla["nazev"] = sidla["nazev"].replace(MAPA.JMENA_SIDEL)
-    sidla.to_file(MAPA.PODKLAD, layer="sidla", driver="GPKG")
     P.relief(MAPA, okno)
 
 

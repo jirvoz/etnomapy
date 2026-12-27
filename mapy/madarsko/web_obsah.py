@@ -1,4 +1,4 @@
-"""Obsah webové stránky mapy Maďarska (https://etnomapy.kosarky.cz/madarsko/). Texty mapy jsou česky, jména maďarsky.
+"""Obsah webové stránky mapy Maďarska (https://etnomapy.kosarky.cz/madarsko/). Mapa je maďarsky, stránka česky.
 
 Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. Co modul musí obsahovat,
 popisuje záhlaví mapy/slovacko/web_obsah.py.
@@ -21,7 +21,7 @@ KONCEPTY = [
     ("A", "koncept_A_prehledna", "Přehledná",
      f"{len(MAPA.REGIONY)} národopisných regionů ve čtyřech velkých oblastech na stínovaném reliéfu, s městy a řekami; tenkou čarou "
      "pojmenované skupiny a malé kraje (Őrség, Göcsej, Ormánság, Jászság, Matyóföld a další). Mapa je ve formátu A3 na šířku "
-     "v měřítku 1 : 1 400 000. Texty jsou česky, jména regionů, skupin a sídel maďarsky.",
+     "v měřítku 1 : 1 400 000. Texty jsou maďarsky.",
      "Celé Maďarsko na jednom listu, bez prázdných míst. Barvy řadí regiony do čtyř velkých oblastí: Zadunají, Horní země, Alföld "
      "a severovýchod Alföldu.",
      "Popsaná jsou jen města. Hranice regionů jsou na pomezí přibližné a skupiny jsou vyznačené jen tam, kde existuje soupis obcí."),
@@ -33,12 +33,12 @@ POPIS = (f"Mapa {len(MAPA.REGIONY)} národopisných regionů Maďarska kolem rok
          "Jászság, Hajdúság a další – volně ke stažení a k tisku jako plakát. Přehled regionů, prameny a postup.")
 POPIS_KRATCE = f"Mapa {len(MAPA.REGIONY)} národopisných regionů Maďarska volně ke stažení a k tisku."
 ROZCESTNIK = (f"{len(MAPA.REGIONY)} regionů ve čtyřech velkých oblastech, od Kisalföldu po Nyírség, a uvnitř nich pojmenované skupiny "
-              "jako Őrség, Matyóföld nebo Jászság. Texty česky, jména maďarsky.")
+              "jako Őrség, Matyóföld nebo Jászság. Texty na mapě jsou maďarsky.")
 NAHLED = "koncept_A_prehledna"
 OKRAJ = "1 : 1 400 000"
 UVOD = f"""<p class="lead">Mapa národopisných regionů Maďarska kolem roku 1900 – od Kisalföldu a Zadunají přes Horní zemi pod
 Mátrou a Bükkem po Alföld a Nyírség – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších
-materiálech. Texty na mapě jsou česky, jména regionů, skupin a sídel maďarsky.</p>
+materiálech. Texty na mapě jsou maďarsky.</p>
 <p class="uvod">Regiony vycházejí z členění maďarské lidové kultury, které sestavil B. Borsos pro Národní atlas Maďarska (2024)
 na základě prací L. Kósy a dat Maďarského národopisného atlasu. Uvnitř regionů jsou vyznačené známé skupiny a malé kraje, ke kterým
 existuje soupis obcí. Kdo chce Maďarsko rozdělit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> data, skripty i návod
