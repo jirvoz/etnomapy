@@ -67,7 +67,7 @@ Ke kroku 5:
 - `sporne_mapy.py` kreslí detailní mapy a překryvy do `sporne_body/mapy/`;
 - `sporne_prehled.py` vytvoří `sporne_body/PREHLED.md`, `index.html` a zúženou `seznamy_obci/cteni_map_KU.csv` (jen
   katastry, které ukazuje web);
-- u map `valassko`, `morava`, `cesko`, `slovensko` a `madarsko` je krok 5 jen `mapy/<mapa>/skripty/sporne_prehled.py [kód území …]`: nakreslí detaily
+- u map `valassko`, `morava`, `cesko`, `slovensko`, `madarsko` a `polsko` je krok 5 jen `mapy/<mapa>/skripty/sporne_prehled.py [kód území …]`: nakreslí detaily
   a zapíše `PREHLED.md` (u Valašska, Moravy a Česka i `cteni_map_KU.csv`). Formát textů, výběr katastrů a kresbu má společný modul
   `skripty/sporna_uzemi.py` (popis v jeho záhlaví), stránky na webu `skripty/web_sporna.py`;
 - `cti_mapy.py` strojově čte georeferencované mapy podle `gis/georeference_zdrojovych_map.json` do
@@ -136,7 +136,7 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
    pravidla zařazení po okresech, správních obvodech, obcích a katastrech (`seznamy_obci/pravidla_zarazeni.csv`; platí
    nejpodrobnější řádek), výjimky po katastrech `seznamy_obci/zarazeni_KU.csv` a zápis všech tří vrstev; o kolik metrů se zjednoduší hranice, říká
    `ZJEDNODUSENI` v `mapa.py`. Katastry, které region zatím nemají, dostanou region „nezařazeno“.
-   Používají ho mapy `valassko`, `morava`, `cesko`, `slovensko` a `madarsko`. Mapa může mít i víc členění téhož území (Slovensko: sloupce `region`
+   Používají ho mapy `valassko`, `morava`, `cesko`, `slovensko`, `madarsko` a `polsko`. Mapa může mít i víc členění téhož území (Slovensko: sloupce `region`
    a `region_2025`); které se kreslí, říkají parametry `sloupec` a `regiony` funkce `nacti`.
 
    Pravidla a tabulky Slovácka (`sparuj_obce.py`, `navrh_regionu.py`, `seznamy_obci/`) jsou psané pro jeho prameny a dají
@@ -171,6 +171,10 @@ předem (oddíl 5, bod 1).
 vybere hranice obcí z výřezu Geofabrik) a páruje je s helységnévtárem KSH (`gis/ksh_helysegnevtar_hu/`). Obec tu zastupuje katastr,
 župa okres a okres (járás) obvod. Podklad dělá vlastní `priprav_podklad.py`; vodstvo z OSM sdílí se Slovenskem
 (`vodstvo_osm()` ve `skripty/priprav_podklad.py`) a balík odvozených dat z OSM na webu obsahuje i hranice obcí.
+
+**Polsko** má hranice gmin a obrębů, vodstvo i sídla od GUGiK (`gis/gugik_prg/`, `gis/gugik_bdoo/`, čte je `mapy/polsko/skripty/gugik.py`).
+Jednotkou je gmina, vyjmenované gminy se dělí na vesnice (`seznamy_obci/delene_gminy.csv`). Z OpenStreetMap je jen okolí, proto má v `mapa.py`
+`OSM_JEN_OKOLI = True`: balík odvozených dat a licence na webu pak popisují jen sousední státy, moře, řeky a sídla za hranicí.
 
 **Morava, Česko a Slovensko** jsou na webu s přehlednou podobou; Slovensko se dvěma, pro tradiční a pro dnešní regiony.
 Co říkají prameny a jak přesné jsou hranice, popisuje `README.md`

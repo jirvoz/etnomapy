@@ -1,0 +1,7 @@
+[out:json][timeout:300];
+(
+  way["natural"="coastline"](53.2,12.4,55.9,21.8);
+  relation["natural"="water"]["name"~"Haff|Bodden|Zalew|залив|marios|Peenestrom|Achterwasser"](53.2,12.4,55.9,21.8);
+  way["natural"="water"]["name"~"Haff|Bodden|Zalew|залив|marios|Peenestrom|Achterwasser"](53.2,12.4,55.9,21.8);
+);
+out geom;

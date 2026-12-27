@@ -112,6 +112,8 @@ def kresli(gdf, ax, **kw):
     gdf = gdf[~gdf.geometry.is_empty] if isinstance(gdf, gpd.GeoDataFrame) else gdf[~gdf.is_empty]
     if len(gdf) == 0:
         return
+    platno = ax.figure.canvas
+    platno.draw_idle = lambda *a, **k: None      # geopandas by po každé vrstvě překreslil celý obrázek
     gdf.plot(ax=ax, aspect=None, **kw)
 
 
@@ -701,6 +703,11 @@ def meritko_graficke(axv, x, y, meritko, km=(0, 10, 20, 30), vyska=1.6, barva="k
                  ha="left", va="top", fontsize=max(MIN_PISMO, fs * 0.9), family=font, color=barva, zorder=zorder)
 
 
+def hrubost(meritko):
+    """Kolikrát řidší mřížka stačí při hledání místa pro popisek; 1 do měřítka 1 : 2 000 000, u menších měřítek víc."""
+    return max(1, int(meritko // 1000000))
+
+
 def odsun_nazev(P, t, geom, uhel, sidla, meritko, zmensit=False):
     """Posune a pootočí název podregionu `t` uvnitř plochy `geom` tak, aby zakryl co nejméně sídel (města váží víc)
     a zůstal co nejblíž svému místu; vrací nový úhel. Se `zmensit` název zmenší až na 70 %, pokud jinak nějaké
@@ -710,28 +717,38 @@ def odsun_nazev(P, t, geom, uhel, sidla, meritko, zmensit=False):
     bb = t.get_window_extent(P.r)
     px = abs(ax.transData.transform((1, 0))[0] - ax.transData.transform((0, 0))[0])      # obrazovkových bodů na metr
     b = geom.bounds
-    X, Y, U = (q.ravel() for q in np.meshgrid(np.append(np.arange(b[0], b[2], 600), x),
-                                              np.append(np.arange(b[1], b[3], 600), y),
+    krok = 600 * hrubost(meritko)
+    X, Y, U = (q.ravel() for q in np.meshgrid(np.append(np.arange(b[0], b[2], krok), x),
+                                              np.append(np.arange(b[1], b[3], krok), y),
                                               np.unique(np.clip(uhel + np.arange(-16, 17, 8), -48, 48))))
     c, q = np.cos(np.radians(U)), np.sin(np.radians(U))
     cena_odsunu = np.hypot(X - x, Y - y) / 5000 + np.abs(U - uhel) / 25
     strom, vaha = shapely.STRtree(sidla.geometry.values), sidla["rad"].to_numpy() ** 1.5
 
-    def obdelnik(w, h):
-        """Obdélník w × h kolem každého středu (X, Y) natočený o U."""
-        return shapely.polygons(np.stack([np.stack([X + (i * w * c - j * h * q) / 2, Y + (i * w * q + j * h * c) / 2], axis=-1)
+    stred_v = np.flatnonzero(shapely.contains_xy(geom, X, Y))      # obdélník se středem mimo plochu se do ní nevejde
+    shapely.prepare(geom)
+
+    def obdelnik(w, h, k):
+        """Obdélník w × h kolem středů (X, Y) s pořadovými čísly `k`, natočený o U."""
+        x, y, cc, qq = X[k], Y[k], c[k], q[k]
+        return shapely.polygons(np.stack([np.stack([x + (i * w * cc - j * h * qq) / 2, y + (i * w * qq + j * h * cc) / 2], axis=-1)
                                           for i, j in ((-1, -1), (1, -1), (1, 1), (-1, 1))], axis=1))
 
     nej = None
     for k in (1.0, 0.9, 0.8, 0.7) if zmensit else (1.0,):
         w, h = k * bb.width / px, k * bb.height / px
-        uvnitr = shapely.contains(geom, obdelnik(w, h * (0.9 if zmensit else 0.75)))
-        if not uvnitr.any():
+        obd = obdelnik(w, h * (0.9 if zmensit else 0.75), stred_v)
+        rohy = shapely.get_coordinates(obd).reshape(-1, 5, 2)[:, :4]
+        v = shapely.contains_xy(geom, rohy[..., 0], rohy[..., 1]).all(axis=1)      # nejdřív levně vyřadit, co ční ven rohem
+        vejde = stred_v[v][shapely.contains(geom, obd[v])]
+        if not len(vejde):
             continue
         # kolem názvu zbude proužek na značku a popisek
-        i, j = strom.query(obdelnik(w + 1.2e-3 * meritko, h + 1.6e-3 * meritko), predicate="contains")
-        zakryto = np.bincount(i, weights=vaha[j], minlength=len(X))
-        cena = np.where(uvnitr, (3 if zmensit else 1) * zakryto + cena_odsunu, np.inf)
+        i, j = strom.query(obdelnik(w + 1.2e-3 * meritko, h + 1.6e-3 * meritko, vejde), predicate="contains")
+        zakryto = np.zeros(len(X))
+        zakryto[vejde] = np.bincount(i, weights=vaha[j], minlength=len(vejde))
+        cena = np.full(len(X), np.inf)
+        cena[vejde] = (3 if zmensit else 1) * zakryto[vejde] + cena_odsunu[vejde]
         n = int(np.argmin(cena))
         if nej is None or cena[n] + 10 * (1 - k) < nej[0]:
             nej = (cena[n] + 10 * (1 - k), k, n)

@@ -1,0 +1,6 @@
+Zdroj: OpenStreetMap přes Overpass API, instance https://overpass-api.de/api/interpreter (jednorázový dotaz), staženo 2026-12-27.
+Obsah: úseky vybraných větších řek za hranicí Polska (jména v dotazu); výřez 48,4–55,4° s. š., 12,9–25,6° v. d. Řeky v Polsku
+jsou z BDOO (GUGiK).
+Dotaz: dotaz_overpass.txt
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).

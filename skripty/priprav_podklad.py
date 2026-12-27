@@ -44,10 +44,12 @@ def rozsah_dem(mapa):
 
 
 def dlazdice_dem(mapa):
-    """Dlaždice Copernicus DEM (1° × 1°), které výřez mapy s rezervou 3 km potřebuje: [("N48", "E016"), …]."""
+    """Dlaždice Copernicus DEM (1° × 1°), které výřez mapy s rezervou 3 km potřebuje: [("N48", "E016"), …].
+    Dlaždice jen s mořem model nemá; mapa je vypočítá v DEM_MORE („N55E016“)."""
     x0, y0, x1, y1 = rozsah_dem(mapa)
-    return [(f"N{n:02d}", f"E{e:03d}") for n in range(math.floor(y0), math.floor(y1) + 1)
-            for e in range(math.floor(x0), math.floor(x1) + 1)]
+    vse = [(f"N{n:02d}", f"E{e:03d}") for n in range(math.floor(y0), math.floor(y1) + 1)
+           for e in range(math.floor(x0), math.floor(x1) + 1)]
+    return [(n, e) for n, e in vse if n + e not in getattr(mapa, "DEM_MORE", ())]
 
 
 def soubor_dem(n, e):
@@ -57,6 +59,15 @@ def soubor_dem(n, e):
 def spoj(g):
     """Spojí navazující části čáry."""
     return linemerge(g) if g.geom_type == "MultiLineString" else g
+
+
+def nejblizsi_stat(hlavni, g):
+    """Stát (klíč slovníku ploch `hlavni`), ke kterému patří díl `g`: ten, jehož je hlavní plochou, jinak první, kterého se dotýká,
+    jinak nejbližší. Vzdálenost se počítá až nakonec, u podrobných ploch je pomalá."""
+    for shoda in (lambda c: hlavni[c].equals(g), lambda c: hlavni[c].intersects(g)):
+        if kod := next(filter(shoda, hlavni), None):
+            return kod
+    return min(hlavni, key=lambda c: hlavni[c].distance(g))
 
 
 def staty(mapa, ram, domaci=None, kod_domaci="CZ", nazev_domaci="Česko"):
@@ -96,8 +107,7 @@ def staty(mapa, ram, domaci=None, kod_domaci="CZ", nazev_domaci="Česko"):
                              "(výřez v osm_hranice_statu/dotaz_overpass.txt musí mapu přesahovat aspoň o 1°)")
     casti = {kod: [] for kod in mapa.SOUSEDI}
     for g in plochy:
-        kod = min(hlavni, key=lambda c: hlavni[c].distance(g) if not hlavni[c].equals(g) else -1)
-        casti[kod].append(g)
+        casti[nejblizsi_stat(hlavni, g)].append(g)
     nazvy = {kod_domaci: nazev_domaci, **{kod: nazev for kod, (nazev, _) in mapa.SOUSEDI.items()}}
     radky = [(kod_domaci, cz)] + [(kod, unary_union(gg)) for kod, gg in casti.items()]
     return gpd.GeoDataFrame([{"kod": kod, "nazev": nazvy[kod], "geometry": g} for kod, g in radky], crs=TM)
@@ -163,7 +173,14 @@ def vodstvo_osm(mapa, okno, uloz, jmena_rek=None, jazyk="sk"):
         if cary["inner"]:
             g = g.difference(unary_union(list(polygonize(unary_union(cary["inner"])))))
         plochy.append({"nazev": nazev, "typ_vp_p": t.get("water", ""), "geometry": g})
-    r = gpd.GeoDataFrame(toky, crs=4326).to_crs(mapa.TM)
+    uloz(reky_podle_jmen(mapa, gpd.GeoDataFrame(toky, crs=4326).to_crs(mapa.TM), okno, "osm"), "reky")
+    n = gpd.GeoDataFrame(plochy, crs=4326).to_crs(mapa.TM)
+    uloz(n[(n.area > mapa.NADRZE_MIN_M2) & n.intersects(okno)], "nadrze")
+
+
+def reky_podle_jmen(mapa, r, okno, zdroj):
+    """Vrstva reky z úseků toků (nazev, geometry v TM), které nemají společné číslo toku: úseky se spojí podle jména,
+    vynechají se toky kratší než REKY_MIN_KM. `zdroj` je předpona čísla toku."""
     r["geometry"] = r.geometry.intersection(okno)
     r = r[~r.geometry.is_empty].dissolve("nazev", as_index=False)
     # dvě různé řeky stejného jména se rozdělí podle souvislých částí (mezera v toku do 3 km nevadí)
@@ -175,12 +192,10 @@ def vodstvo_osm(mapa, okno, uloz, jmena_rek=None, jazyk="sk"):
     r = gpd.GeoDataFrame(casti, crs=mapa.TM)
     r["delka_km"] = r.length / 1000
     r = r[r["delka_km"] >= mapa.REKY_MIN_KM].reset_index(drop=True)
-    r["idvt"] = [f"osm{i}" for i in r.index]
+    r["idvt"] = [f"{zdroj}{i}" for i in r.index]
     r["nazev_cely"] = r["nazev"]
     r["trida"] = [mapa.REKY_TRIDY.get(n, 2 if d > 2 * mapa.REKY_MIN_KM else 1) for n, d in zip(r["nazev"], r["delka_km"])]
-    uloz(r[["idvt", "nazev", "nazev_cely", "delka_km", "trida", "geometry"]], "reky")
-    n = gpd.GeoDataFrame(plochy, crs=4326).to_crs(mapa.TM)
-    uloz(n[(n.area > mapa.NADRZE_MIN_M2) & n.intersects(okno)], "nadrze")
+    return r[["idvt", "nazev", "nazev_cely", "delka_km", "trida", "geometry"]]
 
 
 def sidla_vrcholy(mapa, okno, ku, obce, st, uloz):
@@ -239,13 +254,15 @@ def sidla_vrcholy(mapa, okno, ku, obce, st, uloz):
 
 
 def relief(mapa, okno):
-    """Výšky z Copernicus DEM ve výřezu mapy."""
+    """Výšky z Copernicus DEM ve výřezu mapy. Velká mapa čte dlaždice v hrubším kroku DEM_KROK (stupně), jinak by se složený
+    model nevešel do paměti."""
     import rasterio
     from rasterio.merge import merge
     from rasterio.warp import reproject, Resampling
     from rasterio.transform import from_origin
     srcs = [rasterio.open(soubor_dem(*d)) for d in dlazdice_dem(mapa)]
-    mos, tr = merge(srcs, bounds=rozsah_dem(mapa))
+    hrube = {"res": mapa.DEM_KROK, "resampling": Resampling.average} if hasattr(mapa, "DEM_KROK") else {}
+    mos, tr = merge(srcs, bounds=rozsah_dem(mapa), **hrube)
     krok = mapa.RELIEF_KROK
     x0, y0, x1, y1 = okno.bounds
     w, h = int((x1 - x0) / krok), int((y1 - y0) / krok)

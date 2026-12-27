@@ -12,6 +12,7 @@ kreslicí nástroje, data pro celou ČR a web mají mapy společné.
 | **Česko** | [`mapy/cesko/`](mapy/cesko/README.md) | https://etnomapy.kosarky.cz/cesko/ | deset širších oblastí Čech s oblastmi J. Vařeky a česká část Hřebečska, Morava a Slezsko podle vlastní mapy, přehledná mapa na A3, čtrnáct sporných území v Čechách |
 | **Slovensko** | [`mapy/slovensko/`](mapy/slovensko/README.md) | https://etnomapy.kosarky.cz/slovensko/ | dvě členění: 22 tradičních etnografických regionů a 31 dnešních kulturních regionů, přehledné mapy na A3, texty slovensky, sedmnáct sporných území |
 | **Maďarsko** | [`mapy/madarsko/`](mapy/madarsko/README.md) | https://etnomapy.kosarky.cz/madarsko/ | 12 národopisných regionů ve čtyřech velkých oblastech a 23 pojmenovaných skupin, přehledná mapa na A3, texty česky, jména maďarsky, sedmnáct sporných území |
+| **Polsko** | [`mapy/polsko/`](mapy/polsko/README.md) | https://etnomapy.kosarky.cz/polsko/ | 22 národopisných krajů po gminách a uvnitř nich skupiny a malé kraje, přehledná mapa na A3, texty česky, jména polsky, 31 sporných území |
 
 Jak s projektem pracovat, jak si mapu upravit a jak přidat další,
 popisuje **`AGENTS.md`**. Co se o území zjistilo a z jakých pramenů, je v `README.md` ve složce mapy.
@@ -116,8 +117,8 @@ a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
 Licence repozitáře je v `LICENSE`: programový kód MIT, mapy, texty a tabulky CC BY 4.0.
 Odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „ČÚZK, 2026“ (RÚIAN a ZABAGED®,
 CC BY 4.0, s popisem úprav), Copernicus (doslovná věta a vyloučení odpovědnosti) a OpenStreetMap (ODbL s vypsanou
-adresou openstreetmap.org/copyright), u mapy K i ČSÚ (CC BY 4.0), u Slovenska ZBGIS® (GKÚ Bratislava, CC BY 4.0) a u Maďarska
-KSH („Forrás: KSH“, CC BY 4.0). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
+adresou openstreetmap.org/copyright), u mapy K i ČSÚ (CC BY 4.0), u Slovenska ZBGIS® (GKÚ Bratislava, CC BY 4.0), u Maďarska
+KSH („Forrás: KSH“, CC BY 4.0) a u Polska GUGiK (PRG a BDOO, volné užití s uvedením zdroje) a Atlas Fontium (Instytut Historii PAN, CC BY 4.0). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
 a DIBAVOD byly nahrazeny). Jednotný
 text pro mapy z těchto dat je `ZDROJE` v `skripty/koncepty_spolecne.py`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
 jen zařazení Strání a Březové (sporné území 2 na mapě Slovácka).

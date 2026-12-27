@@ -134,7 +134,7 @@ def rozcestnik(mapy, obsahy):
                 f'<a href="{m.KOD}/#mapa-{p}">{p}&nbsp;{e(nazev[0].lower() + nazev[1:])}</a>' for p, _, nazev, *_ in o.KONCEPTY) + ".</p>"
         # první mapa je velká, druhá má na počítači třetinu a ostatní čtvrtinu šířky; na telefonu mají všechny kromě první půlku
         nahled = W.obrazek(f"{m.KOD}/img/{o.NAHLED}_nahled.jpg", f"Náhled mapy {m.NAZEV_2P}",
-                           **({"lazy": True, "maly": f"{m.KOD}/img/{o.NAHLED}_maly.jpg", "sizes": f"(max-width:900px) 47vw, {360 if poradi == 1 else 270}px"} if poradi else {}))
+                           **({"lazy": True, "maly": f"{m.KOD}/img/{o.NAHLED}_maly.jpg", "sizes": f"(max-width:900px) 47vw, {(360, 360, 360, 360, 360, 560, 560)[poradi] if len(mapy) == 7 else 360 if poradi == 1 else 270}px"} if poradi else {}))
         listy.append(f"""<article class="list{'' if poradi else ' hlavni'}" id="{m.KOD}">
 <a class="ram" href="{m.KOD}/">{nahled}</a>
 <div class="okraj"><h2><a href="{m.KOD}/">{e(m.NAZEV)}</a></h2><span>{e(o.OKRAJ)}</span></div>

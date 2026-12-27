@@ -1,0 +1,1353 @@
+# Pravidla zařazení gmin a vsí Polska do krajů. Platí nejpodrobnější řádek: katastr (= ves v dělené gmině), obec (= gmina),
+# okres (= powiat). Velké kraje vycházejí ze správních hranic (vojvodství 16. století, záborové celky k roku 1900, předválečná
+# státní hranice; Atlas Fontium, IH PAN, CC BY 4.0), skupiny (podoblast) z výčtů obcí v pramenech uvedených ve sloupci opora; viz README.md.
+uroven;jmeno;okres;region;podoblast;prechod;opora
+okres;Biała Podlaska;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;Białystok;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;Bielsko-Biała;;Śląsk Cieszyński;;;správní hranice (převážná část powiatu)
+okres;Bydgoszcz;;Kujawy;;;správní hranice (převážná část powiatu)
+okres;Bytom;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Chełm;;Chełmszczyzna;;;správní hranice (převážná část powiatu)
+okres;Chorzów;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Częstochowa;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Dąbrowa Górnicza;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Elbląg;;Żuławy i Gdańsk;;;správní hranice (převážná část powiatu)
+okres;Gdańsk;;Żuławy i Gdańsk;;;správní hranice (převážná část powiatu)
+okres;Gdynia;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;Gliwice;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Gorzów Wielkopolski;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;Grudziądz;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;Jastrzębie-Zdrój;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Jaworzno;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Jelenia Góra;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;Kalisz;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;Katowice;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Kielce;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Konin;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;Koszalin;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;Kraków;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Krosno;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;Legnica;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;Leszno;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;Lublin;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;Mysłowice;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Nowy Sącz;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Olsztyn;;Warmia;;;správní hranice (převážná část powiatu)
+okres;Opole;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Ostrołęka;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;Piekary Śląskie;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Piotrków Trybunalski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;Poznań;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;Przemyśl;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;Płock;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;Radom;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Ruda Śląska;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Rybnik;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Rzeszów;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;Siedlce;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;Siemianowice Śląskie;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Skierniewice;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;Sopot;;Żuławy i Gdańsk;;;správní hranice (převážná část powiatu)
+okres;Sosnowiec;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Suwałki;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;Szczecin;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;Słupsk;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;Tarnobrzeg;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Tarnów;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;Toruń;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;Tychy;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Warszawa;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;Wałbrzych;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;Wrocław;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;Włocławek;;Kujawy;;;správní hranice (převážná část powiatu)
+okres;Zabrze;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;Zamość;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;Zielona Góra;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;aleksandrowski;;Kujawy;;;správní hranice (převážná část powiatu)
+okres;augustowski;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;bartoszycki;;Dawne Prusy Wschodnie;;;správní hranice (převážná část powiatu)
+okres;bełchatowski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;bialski;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;białobrzeski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;białogardzki;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;białostocki;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;bielski (podlaskie);;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;bielski (śląskie);;Małopolska;;;správní hranice (převážná část powiatu)
+okres;bieruńsko-lędziński;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;bieszczadzki;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;biłgorajski;;Chełmszczyzna;;;správní hranice (převážná část powiatu)
+okres;bocheński;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;bolesławiecki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;braniewski;;Dawne Prusy Wschodnie;;;správní hranice (převážná část powiatu)
+okres;brodnicki;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;brzeski (małopolskie);;Małopolska;;;správní hranice (převážná část powiatu)
+okres;brzeski (opolskie);;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;brzeziński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;brzozowski;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;buski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;bydgoski;;Kujawy;;;správní hranice (převážná část powiatu)
+okres;bytowski;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;będziński;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;chełmiński;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;chełmski;;Chełmszczyzna;;;správní hranice (převážná část powiatu)
+okres;chodzieski;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;chojnicki;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;choszczeński;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;chrzanowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;ciechanowski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;cieszyński;;Śląsk Cieszyński;;;správní hranice (převážná část powiatu)
+okres;czarnkowsko-trzcianecki;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;częstochowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;człuchowski;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;drawski;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;działdowski;;Mazury;;;správní hranice (převážná část powiatu)
+okres;dzierżoniowski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;dąbrowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;dębicki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;elbląski;;Żuławy i Gdańsk;;;správní hranice (převážná část powiatu)
+okres;ełcki;;Mazury;;;správní hranice (převážná část powiatu)
+okres;garwoliński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;gdański;;Żuławy i Gdańsk;;;správní hranice (převážná část powiatu)
+okres;giżycki;;Mazury;;;správní hranice (převážná část powiatu)
+okres;gliwicki;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;gnieźnieński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;goleniowski;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;golubsko-dobrzyński;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;gorlicki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;gorzowski;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;gostyniński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;gostyński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;gołdapski;;Dawne Prusy Wschodnie;;;správní hranice (převážná část powiatu)
+okres;grajewski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;grodziski (mazowieckie);;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;grodziski (wielkopolskie);;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;grudziądzki;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;gryficki;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;gryfiński;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;grójecki;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;górowski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;głogowski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;głubczycki;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;hajnowski;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;hrubieszowski;;Chełmszczyzna;;;správní hranice (převážná část powiatu)
+okres;inowrocławski;;Kujawy;;;správní hranice (převážná část powiatu)
+okres;iławski;;Dawne Prusy Wschodnie;;;správní hranice (převážná část powiatu)
+okres;janowski;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;jarociński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;jarosławski;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;jasielski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;jaworski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;jędrzejowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;kaliski;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;kamiennogórski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;kamieński;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;karkonoski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;kartuski;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;kazimierski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;kielecki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;kluczborski;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;kolbuszowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;kolneński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;kolski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;konecki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;koniński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;koszaliński;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;kozienicki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;kołobrzeski;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;kościański;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;kościerski;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;krakowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;krapkowicki;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;krasnostawski;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;kraśnicki;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;krotoszyński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;krośnieński (lubuskie);;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;krośnieński (podkarpackie);;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;kutnowski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;kwidzyński;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;kędzierzyńsko-kozielski;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;kępiński;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;kętrzyński;;Dawne Prusy Wschodnie;;;správní hranice (převážná část powiatu)
+okres;kłobucki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;kłodzki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;legionowski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;legnicki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;leski;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;leszczyński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;leżajski;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;lidzbarski;;Dawne Prusy Wschodnie;;;správní hranice (převážná část powiatu)
+okres;limanowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;lipnowski;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;lipski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;lubaczowski;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;lubartowski;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;lubański;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;lubelski;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;lubiński;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;lubliniecki;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;lwówecki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;lęborski;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;makowski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;malborski;;Żuławy i Gdańsk;;;správní hranice (převážná část powiatu)
+okres;miechowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;mielecki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;mikołowski;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;milicki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;międzychodzki;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;międzyrzecki;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;miński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;mogileński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;moniecki;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;mrągowski;;Mazury;;;správní hranice (převážná část powiatu)
+okres;myszkowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;myślenicki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;myśliborski;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;mławski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;nakielski;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;namysłowski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;nidzicki;;Mazury;;;správní hranice (převážná část powiatu)
+okres;niżański;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;nowodworski (mazowieckie);;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;nowodworski (pomorskie);;Żuławy i Gdańsk;;;správní hranice (převážná část powiatu)
+okres;nowomiejski;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;nowosolski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;nowosądecki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;nowotarski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;nowotomyski;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;nyski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;obornicki;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;olecki;;Mazury;;;správní hranice (převážná část powiatu)
+okres;oleski;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;oleśnicki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;olkuski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;olsztyński;;Warmia;;;správní hranice (převážná část powiatu)
+okres;opatowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;opoczyński;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;opolski (lubelskie);;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;opolski (opolskie);;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;ostrowiecki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;ostrowski (mazowieckie);;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;ostrowski (wielkopolskie);;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;ostrołęcki;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;ostrzeszowski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;ostródzki;;Mazury;;;správní hranice (převážná část powiatu)
+okres;otwocki;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;oławski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;oświęcimski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;pabianicki;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;pajęczański;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;parczewski;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;piaseczyński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;pilski;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;piotrkowski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;piski;;Mazury;;;správní hranice (převážná část powiatu)
+okres;pińczowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;pleszewski;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;poddębicki;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;policki;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;polkowicki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;poznański;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;proszowicki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;prudnicki;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;pruszkowski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;przasnyski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;przemyski;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;przeworski;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;przysuski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;pszczyński;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;pucki;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;puławski;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;pułtuski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;pyrzycki;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;płocki;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;płoński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;raciborski;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;radomski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;radomszczański;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;radziejowski;;Kujawy;;;správní hranice (převážná část powiatu)
+okres;radzyński;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;rawicki;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;rawski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;ropczycko-sędziszowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;rybnicki;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;rycki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;rypiński;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;rzeszowski;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;sandomierski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;sanocki;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;sejneński;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;siedlecki;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;siemiatycki;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;sieradzki;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;sierpecki;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;skarżyski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;skierniewicki;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;sochaczewski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;sokołowski;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;sokólski;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;stalowowolski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;starachowicki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;stargardzki;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;starogardzki;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;staszowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;strzelecki;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;strzelecko-drezdenecki;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;strzeliński;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;strzyżowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;sulęciński;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;suski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;suwalski;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;szamotulski;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;szczecinecki;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;szczycieński;;Mazury;;;správní hranice (převážná část powiatu)
+okres;sztumski;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;szydłowiecki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;sępoleński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;sławieński;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;słubicki;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;słupecki;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;słupski;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;tarnobrzeski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;tarnogórski;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;tarnowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;tatrzański;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;tczewski;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;tomaszowski (lubelskie);;Chełmszczyzna;;;správní hranice (převážná část powiatu)
+okres;tomaszowski (łódzkie);;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;toruński;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;trzebnicki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;tucholski;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;turecki;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;wadowicki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;warszawski zachodni;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;wałbrzyski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;wałecki;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;wejherowski;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;wielicki;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;wieluński;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;wieruszowski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;wodzisławski;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;wolsztyński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;wołomiński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;wołowski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;wrocławski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;wrzesiński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;wschowski;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;wysokomazowiecki;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;wyszkowski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;wąbrzeski;;Ziemia chełmińska i dobrzyńska;;;správní hranice (převážná část powiatu)
+okres;wągrowiecki;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;węgorzewski;;Mazury;;;správní hranice (převážná část powiatu)
+okres;węgrowski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;włocławski;;Kujawy;;;správní hranice (převážná část powiatu)
+okres;włodawski;;Chełmszczyzna;;;správní hranice (převážná část powiatu)
+okres;włoszczowski;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;zambrowski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;zamojski;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;zawierciański;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;zduńskowolski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;zgierski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;zgorzelecki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;zielonogórski;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;zwoleński;;Małopolska;;;správní hranice (převážná část powiatu)
+okres;ząbkowicki;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;złotoryjski;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;złotowski;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;Łomża;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;Łódź;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;łaski;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;łańcucki;;Ziemia przemyska i sanocka;;;správní hranice (převážná část powiatu)
+okres;łobeski;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;łomżyński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;łosicki;;Podlasie i Suwalszczyzna;;;správní hranice (převážná část powiatu)
+okres;łowicki;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;łukowski;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;łódzki wschodni;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;łęczycki;;Sieradzkie i Łęczyckie;;;správní hranice (převážná část powiatu)
+okres;łęczyński;;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;Świnoujście;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;Świętochłowice;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;średzki (dolnośląskie);;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;średzki (wielkopolskie);;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;śremski;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;świdnicki (dolnośląskie);;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;świdnicki (lubelskie);;Lubelszczyzna;;;správní hranice (převážná část powiatu)
+okres;świdwiński;;Pomorze Zachodnie;;;správní hranice (převážná část powiatu)
+okres;świebodziński;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;świecki;;Pomorze;;;správní hranice (převážná část powiatu)
+okres;Żory;;Górny Śląsk i Opolszczyzna;;;správní hranice (převážná část powiatu)
+okres;żagański;;Dolny Śląsk;;;správní hranice (převážná část powiatu)
+okres;żarski;;Ziemia Lubuska;;;správní hranice (převážná část powiatu)
+okres;żniński;;Wielkopolska;;;správní hranice (převážná část powiatu)
+okres;żuromiński;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;żyrardowski;;Mazowsze;;;správní hranice (převážná část powiatu)
+okres;żywiecki;;Małopolska;;;správní hranice (převážná část powiatu)
+obec;Dąbrowa Górnicza;Dąbrowa Górnicza;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Gdynia;Gdynia;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Nowy Sącz;Nowy Sącz;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+obec;Skierniewice;Skierniewice;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Sosnowiec;Sosnowiec;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Janów Podlaski;bialski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Kodeń;bialski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Piszczac;bialski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Sosnówka;bialski;Chełmszczyzna;;;správní hranice: powiat 1931 włodawski
+obec;Sławatycze;bialski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Terespol;bialski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Terespol (gmina wiejska);bialski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Tuczna;bialski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Wisznice;bialski;Chełmszczyzna;;;správní hranice: powiat 1931 włodawski
+obec;Zalesie;bialski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Białobrzegi;białobrzeski;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Promna;białobrzeski;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Stromiec;białobrzeski;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Grabówka;białostocki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Gródek;białostocki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Juchnowiec Kościelny;białostocki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Michałowo;białostocki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Supraśl;białostocki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Wasilków;białostocki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Zabłudów;białostocki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Zawady;białostocki;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Bielsk Podlaski;bielski (podlaskie);Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Bielsk Podlaski (gmina wiejska);bielski (podlaskie);Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Boćki;bielski (podlaskie);Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Orla;bielski (podlaskie);Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Czechowice-Dziedzice;bielski (śląskie);Śląsk Cieszyński;;;správní hranice: rakouské Slezsko
+obec;Jasienica;bielski (śląskie);Śląsk Cieszyński;;;správní hranice: rakouské Slezsko
+obec;Jaworze;bielski (śląskie);Śląsk Cieszyński;;;správní hranice: rakouské Slezsko
+obec;Czarna;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+obec;Lutowiska;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+obec;Frampol;biłgorajski;Lubelszczyzna;;;správní hranice: lubelskie vojvodství v 16. století
+obec;Goraj;biłgorajski;Lubelszczyzna;;;správní hranice: lubelskie vojvodství v 16. století
+obec;Tereszpol;biłgorajski;Lubelszczyzna;;;správní hranice: gubernie Lublin k roku 1900
+obec;Turobin;biłgorajski;Lubelszczyzna;;;správní hranice: gubernie Lublin k roku 1900
+obec;Grodków;brzeski (opolskie);Dolny Śląsk;;;správní hranice: území připojené po roce 1945, powiat 1950 grodkowski
+obec;Brzeziny;brzeziński;Sieradzkie i Łęczyckie;;;správní hranice: łęczyckie vojvodství v 16. století
+obec;Brzeziny (gmina wiejska);brzeziński;Sieradzkie i Łęczyckie;;;správní hranice: łęczyckie vojvodství v 16. století
+obec;Dąbrowa Chełmińska;bydgoski;Ziemia chełmińska i dobrzyńska;;;správní hranice: chełmińskie vojvodství v 16. století
+obec;Lipnica;bytowski;Pomorze;Kaszuby;;H. Myszka, s. 4: vsi skupiny Gochy
+obec;Parchowo;bytowski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Studzienice;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968): osm vsí gminy
+obec;Bobrowniki;będziński;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Będzin;będziński;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Czeladź;będziński;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Mierzęcice;będziński;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Psary;będziński;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Siewierz;będziński;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Sławków;będziński;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Wojkowice;będziński;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Margonin;chodzieski;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Szamocin;chodzieski;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Brusy;chojnicki;Pomorze;Kaszuby;Bory Tucholskie;A. Łosiński 2008, s. 121–122: Zabory
+obec;Czersk;chojnicki;Pomorze;Bory Tucholskie;;T. Karasiewicz a B. Szyda 2017, s. 109–111: borowiacké obce
+obec;Konarzyny;chojnicki;Pomorze;Kaszuby;;H. Myszka, s. 4: vsi skupiny Gochy
+obec;Istebna;cieszyński;Śląsk Cieszyński;Górale śląscy;;J. Kamocki 2021, s. 49–50
+obec;Wisła;cieszyński;Śląsk Cieszyński;Górale śląscy;;J. Kamocki 2021, s. 49–50
+obec;Krzyż Wielkopolski;czarnkowsko-trzcianecki;Pomorze Zachodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 pilski
+obec;Trzcianka;czarnkowsko-trzcianecki;Pomorze Zachodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 pilski
+obec;Dąbrowa Zielona;częstochowski;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Koniecpol;częstochowski;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Kruszyna;częstochowski;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Kłomnice;częstochowski;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Mykanów;częstochowski;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Lidzbark;działdowski;Ziemia chełmińska i dobrzyńska;;;správní hranice: chełmińskie vojvodství v 16. století
+obec;Rybno;działdowski;Ziemia chełmińska i dobrzyńska;;;správní hranice: chełmińskie vojvodství v 16. století
+obec;Godkowo;elbląski;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 pasłęcki
+obec;Młynary;elbląski;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 pasłęcki
+obec;Pasłęk;elbląski;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 pasłęcki
+obec;Rychliki;elbląski;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 pasłęcki
+obec;Uście Gorlickie;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+obec;Banie Mazurskie;gołdapski;Mazury;;;správní hranice: území připojené po roce 1945, powiat 1950 węgorzewski
+obec;Rajgród;grajewski;Podlasie i Suwalszczyzna;;;správní hranice: podlaskie vojvodství v 16. století
+obec;Baborów;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce, území připojené po roce 1945
+obec;Branice;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce, území připojené po roce 1945
+obec;Głubczyce;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce, území připojené po roce 1945
+obec;Kietrz;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce, území připojené po roce 1945
+obec;Białowieża;hajnowski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Czeremcha;hajnowski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Czyże;hajnowski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Dubicze Cerkiewne;hajnowski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Hajnówka;hajnowski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Hajnówka (gmina wiejska);hajnowski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Kleszczele;hajnowski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Narew;hajnowski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Narewka;hajnowski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Janikowo;inowrocławski;Wielkopolska;;;správní hranice: kaliskie vojvodství v 16. století
+obec;Lubawa;iławski;Ziemia chełmińska i dobrzyńska;;;správní hranice: chełmińskie vojvodství v 16. století
+obec;Lubawa (gmina wiejska);iławski;Ziemia chełmińska i dobrzyńska;;;správní hranice: chełmińskie vojvodství v 16. století
+obec;Krempna;jasielski;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+obec;Chmielno;kartuski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Kartuzy;kartuski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Przodkowo;kartuski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Sierakowice;kartuski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Somonino;kartuski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Stężyca;kartuski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Sulęczyno;kartuski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Żukowo;kartuski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Turośl;kolneński;Mazowsze;Kurpie Zielone;;W. Rakowski 1998, s. 137–143: vsi devíti gmin
+obec;Babiak;kolski;Kujawy;;;správní hranice: brzeskie vojvodství v 16. století
+obec;Koło;kolski;Wielkopolska;;;správní hranice: kaliskie vojvodství v 16. století
+obec;Koło (gmina wiejska);kolski;Wielkopolska;;;správní hranice: kaliskie vojvodství v 16. století
+obec;Kościelec;kolski;Wielkopolska;;;správní hranice: kaliskie vojvodství v 16. století
+obec;Osiek Mały;kolski;Wielkopolska;;;správní hranice: kaliskie vojvodství v 16. století
+obec;Przedecz;kolski;Kujawy;;;správní hranice: brzeskie vojvodství v 16. století
+obec;Skulsk;koniński;Kujawy;;;správní hranice: brzeskie vojvodství v 16. století
+obec;Wierzbinek;koniński;Kujawy;;;správní hranice: brzeskie vojvodství v 16. století
+obec;Grabów nad Pilicą;kozienicki;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Głowaczów;kozienicki;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Magnuszew;kozienicki;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Dziemiany;kościerski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Karsin;kościerski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Kościerzyna;kościerski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Kościerzyna (gmina wiejska);kościerski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Liniewo;kościerski;Pomorze;Kociewie;Kaszuby;"B. Ocieczek a Z. Gierczyk, s. 33: západní okraj Kociewí; Nadmorski 1892, s. 25"
+obec;Lipusz;kościerski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Nowa Karczma;kościerski;Pomorze;Kaszuby;Kociewie;Nadmorski 1892, s. 25: mez Kašub a Kociewí
+obec;Stara Kiszewa;kościerski;Pomorze;Kociewie;Kaszuby;"B. Ocieczek a Z. Gierczyk, s. 33: západní okraj Kociewí; Nadmorski 1892, s. 25"
+obec;Chorkówka;krośnieński (podkarpackie);Małopolska;;;správní hranice: krakowskie vojvodství v 16. století
+obec;Dukla;krośnieński (podkarpackie);Małopolska;;;správní hranice: krakowskie vojvodství v 16. století
+obec;Jaśliska;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+obec;Jedlicze;krośnieński (podkarpackie);Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Wojaszówka;krośnieński (podkarpackie);Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Strzelce;kutnowski;Mazowsze;;;správní hranice: rawskie vojvodství v 16. století
+obec;Łanięta;kutnowski;Mazowsze;;;správní hranice: rawskie vojvodství v 16. století
+obec;Gardeja;kwidzyński;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Kwidzyn;kwidzyński;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Kwidzyn (gmina wiejska);kwidzyński;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Prabuty;kwidzyński;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 suski
+obec;Ryjewo;kwidzyński;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Sadlinki;kwidzyński;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Bralin;kępiński;Wielkopolska;;;správní hranice: podle sousedních gmin
+obec;Perzów;kępiński;Wielkopolska;;;správní hranice: podle sousedních gmin
+obec;Rychtal;kępiński;Wielkopolska;;;správní hranice: podle sousedních gmin
+obec;Lipie;kłobucki;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Popów;kłobucki;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Cisna;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+obec;Kamienica;limanowski;Góralszczyzna;Górale od Łącka;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
+obec;Mszana Dolna;limanowski;Góralszczyzna;Zagórzanie;;"Ł. P. Zapała 2017, s. 201; S. Flizak 1956, s. 12–14"
+obec;Mszana Dolna (gmina wiejska);limanowski;Góralszczyzna;Zagórzanie;;"Ł. P. Zapała 2017, s. 201; S. Flizak 1956, s. 12–14"
+obec;Niedźwiedź;limanowski;Góralszczyzna;Zagórzanie;;"Ł. P. Zapała 2017, s. 201; S. Flizak 1956, s. 12–14"
+obec;Szczawa;limanowski;Góralszczyzna;Górale od Łącka;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
+obec;Tymbark;limanowski;Małopolska;;Góralszczyzna;"W. Pol 1851, s. 122: Zagórzanie; novější soupisy obec nejmenují; R. Reinfuss 1946, s. 250: Podłopień v přechodném pásmu"
+obec;Mogilno;mogileński;Wielkopolska;;Pałuki;Opis ziem 1904, s. 155–157: Mogilensko patří k Pałukám jen zčásti
+obec;Strzelno;mogileński;Kujawy;;;správní hranice: brzeskie vojvodství v 16. století
+obec;Pcim;myślenicki;Góralszczyzna;Kliszczacy;;M. Rak 2022, s. 84 (podle J. Masłowiec 2015)
+obec;Tokarnia;myślenicki;Góralszczyzna;Kliszczacy;;M. Rak 2022, s. 84 (podle J. Masłowiec 2015)
+obec;Kcynia;nakielski;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Mrocza;nakielski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Nakło nad Notecią;nakielski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Sadki;nakielski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Szubin;nakielski;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Pokój;namysłowski;Górny Śląsk i Opolszczyzna;;;správní hranice: území připojené po roce 1945, powiat 1950 opolski
+obec;Janowiec Kościelny;nidzicki;Mazowsze;;;správní hranice: płockie vojvodství v 16. století
+obec;Harasiuki;niżański;Chełmszczyzna;;;správní hranice: powiat 1931 biłgorajski
+obec;Krzeszów;niżański;Chełmszczyzna;;;správní hranice: powiat 1931 biłgorajski
+obec;Kolsko;nowosolski;Ziemia Lubuska;;;správní hranice: území připojené po roce 1945, powiat 1950 zielonogórski
+obec;Otyń;nowosolski;Ziemia Lubuska;;;správní hranice: území připojené po roce 1945, powiat 1950 zielonogórski
+obec;Chełmiec;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+obec;Krynica-Zdrój;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+obec;Muszyna;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+obec;Nawojowa;nowosądecki;Małopolska;Lachy Sądeckie;Góralszczyzna;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): goralská ves"
+obec;Podegrodzie;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
+obec;Rytro;nowosądecki;Góralszczyzna;Górale nadpopradzcy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy
+obec;Łabowa;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+obec;Łososina Dolna;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+obec;Łącko;nowosądecki;Góralszczyzna;Górale od Łącka;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
+obec;Jabłonka;nowotarski;Góralszczyzna;Orawiacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; J. Dudášová-Kriššáková 2016; E. Starek 1966, s. 16"
+obec;Lipnica Wielka;nowotarski;Góralszczyzna;Orawiacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; J. Dudášová-Kriššáková 2016; E. Starek 1966, s. 16"
+obec;Nowy Targ;nowotarski;Góralszczyzna;Podhale;;"W. Pol 1851, s. 115–116; Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Podhalańscy"
+obec;Ochotnica Dolna;nowotarski;Góralszczyzna;Górale od Łącka;;"W. Pol 1851, s. 117; J. Kamocki 2021, s. 64"
+obec;Spytkowice;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): širší pojetí Podhalí; W. Pol 1851, s. 122: Babiogórcy"
+obec;Szaflary;nowotarski;Góralszczyzna;Podhale;;"W. Pol 1851, s. 115–116; Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Podhalańscy"
+obec;Łapsze Niżne;nowotarski;Góralszczyzna;Spiszacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11"
+obec;Korfantów;nyski;Górny Śląsk i Opolszczyzna;;;správní hranice: území připojené po roce 1945, powiat 1950 niemodliński
+obec;Łambinowice;nyski;Górny Śląsk i Opolszczyzna;;;správní hranice: území připojené po roce 1945, powiat 1950 niemodliński
+obec;Praszka;oleski;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Rudniki;oleski;Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Dobre Miasto;olsztyński;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 lidzbarski
+obec;Jeziorany;olsztyński;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 reszelski
+obec;Kolno;olsztyński;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 reszelski
+obec;Olsztynek;olsztyński;Mazury;;;správní hranice: území připojené po roce 1945, powiat 1950 ostródzki
+obec;Świątki;olsztyński;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 lidzbarski
+obec;Białaczów;opoczyński;Małopolska;Opoczyńskie;;"strojeludowe.net, Strój opoczyński; Kolberg 1887, s. 54"
+obec;Drzewica;opoczyński;Małopolska;Opoczyńskie;;"strojeludowe.net, Strój opoczyński; Kolberg 1887, s. 54"
+obec;Mniszków;opoczyński;Małopolska;Opoczyńskie;;"strojeludowe.net, Strój opoczyński; Kolberg 1887, s. 54"
+obec;Opoczno;opoczyński;Małopolska;Opoczyńskie;;"strojeludowe.net, Strój opoczyński; Kolberg 1887, s. 54"
+obec;Paradyż;opoczyński;Małopolska;Opoczyńskie;;"strojeludowe.net, Strój opoczyński; Kolberg 1887, s. 54"
+obec;Poświętne;opoczyński;Małopolska;Opoczyńskie;;"strojeludowe.net, Strój opoczyński; Kolberg 1887, s. 54"
+obec;Sławno;opoczyński;Małopolska;Opoczyńskie;;"strojeludowe.net, Strój opoczyński; Kolberg 1887, s. 54"
+obec;Żarnów;opoczyński;Małopolska;Opoczyńskie;;"strojeludowe.net, Strój opoczyński; Kolberg 1887, s. 54"
+obec;Brok;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999: vsi mezi Bugem a Narwí"
+obec;Przygodzice;ostrowski (wielkopolskie);Sieradzkie i Łęczyckie;;;správní hranice: sieradzkie vojvodství v 16. století
+obec;Baranowo;ostrołęcki;Mazowsze;Kurpie Zielone;;W. Rakowski 1998, s. 137–143: vsi devíti gmin
+obec;Czarnia;ostrołęcki;Mazowsze;Kurpie Zielone;;W. Rakowski 1998, s. 137–143: vsi devíti gmin
+obec;Kadzidło;ostrołęcki;Mazowsze;Kurpie Zielone;;W. Rakowski 1998, s. 137–143: vsi devíti gmin
+obec;Lelis;ostrołęcki;Mazowsze;Kurpie Zielone;;W. Rakowski 1998, s. 137–143: vsi devíti gmin
+obec;Myszyniec;ostrołęcki;Mazowsze;Kurpie Zielone;;W. Rakowski 1998, s. 137–143: vsi devíti gmin
+obec;Olszewo-Borki;ostrołęcki;Mazowsze;Kurpie Zielone;;W. Rakowski 1998, s. 137–143: vsi devíti gmin
+obec;Łyse;ostrołęcki;Mazowsze;Kurpie Zielone;;W. Rakowski 1998, s. 137–143: vsi devíti gmin
+obec;Małdyty;ostródzki;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 morąski
+obec;Miłakowo;ostródzki;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 morąski
+obec;Morąg;ostródzki;Dawne Prusy Wschodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 morąski
+obec;Kołbiel;otwocki;Mazowsze;Kołbielskie;;A. Błachowski 1973, s. 19–20
+obec;Jabłoń;parczewski;Podlasie i Suwalszczyzna;;;správní hranice: gubernie siedlecka k roku 1900
+obec;Milanów;parczewski;Podlasie i Suwalszczyzna;;;správní hranice: gubernie siedlecka k roku 1900
+obec;Podedwórze;parczewski;Chełmszczyzna;;;správní hranice: powiat 1931 włodawski
+obec;Sosnowica;parczewski;Chełmszczyzna;;;správní hranice: powiat 1931 włodawski
+obec;Białośliwie;pilski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Kaczory;pilski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Miasteczko Krajeńskie;pilski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Piła;pilski;Pomorze Zachodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 pilski
+obec;Szydłowo;pilski;Pomorze Zachodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 wałecki
+obec;Wyrzysk;pilski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Wysoka;pilski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Łobżenica;pilski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Aleksandrów;piotrkowski;Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Odrzywół;przysuski;Małopolska;Opoczyńskie;;"strojeludowe.net, Strój opoczyński; Kolberg 1887, s. 54"
+obec;Hel;pucki;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Jastarnia;pucki;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Kosakowo;pucki;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Krokowa;pucki;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Puck;pucki;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Puck (gmina wiejska);pucki;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Władysławowo;pucki;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Janowiec;puławski;Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Obryte;pułtuski;Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999: vsi mezi Bugem a Narwí"
+obec;Zatory;pułtuski;Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999: vsi mezi Bugem a Narwí"
+obec;Brudzeń Duży;płocki;Ziemia chełmińska i dobrzyńska;;;správní hranice: ziemia dobrzyńska v 16. století
+obec;Nowy Duninów;płocki;Kujawy;;;správní hranice: brzeskie vojvodství v 16. století
+obec;Przedbórz;radomszczański;Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Komarówka Podlaska;radzyński;Podlasie i Suwalszczyzna;;;správní hranice: gubernie siedlecka k roku 1900
+obec;Wohyń;radzyński;Podlasie i Suwalszczyzna;;;správní hranice: gubernie siedlecka k roku 1900
+obec;Biała Rawska;rawski;Mazowsze;Rawskie;;J. Kamocki 2021, s. 103–104: Mazurzy Rawscy
+obec;Cielądz;rawski;Mazowsze;Rawskie;Opoczyńskie;"stránka powiatu Tomaszów: Rawsko, hranicí je Pilica; strojeludowe.net, Strój opoczyński: opočinský kroj i na levém břehu"
+obec;Rawa Mazowiecka;rawski;Mazowsze;Rawskie;;J. Kamocki 2021, s. 103–104: Mazurzy Rawscy
+obec;Rawa Mazowiecka (gmina wiejska);rawski;Mazowsze;Rawskie;;J. Kamocki 2021, s. 103–104: Mazurzy Rawscy
+obec;Regnów;rawski;Mazowsze;Rawskie;;J. Kamocki 2021, s. 103–104: Mazurzy Rawscy
+obec;Sadkowice;rawski;Mazowsze;Rawskie;;J. Kamocki 2021, s. 103–104: Mazurzy Rawscy
+obec;Boguchwała;rzeszowski;Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Głogów Małopolski;rzeszowski;Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Kamień;rzeszowski;Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Świlcza;rzeszowski;Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Komańcza;sanocki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+obec;Domanice;siedlecki;Lubelszczyzna;;;správní hranice: lubelskie vojvodství v 16. století
+obec;Kotuń;siedlecki;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Siedlce;siedlecki;Lubelszczyzna;;;správní hranice: lubelskie vojvodství v 16. století
+obec;Skórzec;siedlecki;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Wiśniew;siedlecki;Lubelszczyzna;;;správní hranice: lubelskie vojvodství v 16. století
+obec;Wodynie;siedlecki;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Zbuczyn;siedlecki;Lubelszczyzna;;;správní hranice: lubelskie vojvodství v 16. století
+obec;Dziadkowice;siemiatycki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Mielnik;siemiatycki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Milejczyce;siemiatycki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Nurzec-Stacja;siemiatycki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Siemiatycze;siemiatycki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Siemiatycze (gmina wiejska);siemiatycki;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;J. Kamocki 2021, s. 178: na východ od čáry Białystok – Brańsk – Siemiatycze – Drohiczyn
+obec;Szczutowo;sierpecki;Ziemia chełmińska i dobrzyńska;;;správní hranice: ziemia dobrzyńska v 16. století
+obec;Godzianów;skierniewicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Głuchów;skierniewicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Lipce Reymontowskie;skierniewicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Maków;skierniewicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Skierniewice;skierniewicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Słupia;skierniewicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Krynki;sokólski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Kuźnica;sokólski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Nowy Dwór;sokólski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Szudziałowo;sokólski;Podlasie i Suwalszczyzna;;smíšené polské a východoslovanské pásmo;sčítání 1921 po obcích: převaha pravoslavných ve vypsaných obcích
+obec;Radomyśl nad Sanem;stalowowolski;Lubelszczyzna;;;správní hranice: lubelskie vojvodství v 16. století
+obec;Zaklików;stalowowolski;Lubelszczyzna;;;správní hranice: lubelskie vojvodství v 16. století
+obec;Bobowo;starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Czarna Woda;starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Kaliska;starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Lubichowo;starogardzki;Pomorze;Kociewie;Bory Tucholskie;"obce uváděné v Kociewí i v Borech Tucholských: B. Ocieczek a Z. Gierczyk, s. 33; T. Karasiewicz a B. Szyda 2017, s. 109–111"
+obec;Osieczna;starogardzki;Pomorze;Bory Tucholskie;Kociewie;T. Karasiewicz a B. Szyda 2017, s. 109–111: borowiacké obce
+obec;Osiek;starogardzki;Pomorze;Kociewie;Bory Tucholskie;"obce uváděné v Kociewí i v Borech Tucholských: B. Ocieczek a Z. Gierczyk, s. 33; T. Karasiewicz a B. Szyda 2017, s. 109–111"
+obec;Skarszewy;starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Skórcz;starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Skórcz (gmina wiejska);starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Smętowo Graniczne;starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Starogard Gdański;starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Starogard Gdański (gmina wiejska);starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Zblewo;starogardzki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Jordanów;suski;Góralszczyzna;;Górale babiogórscy;"Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod; starší autoři: Babiogórcy"
+obec;Stryszawa;suski;Góralszczyzna;Górale żywieccy;Górale babiogórscy;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy; starší autoři: Babiogórcy"
+obec;Sucha Beskidzka;suski;Góralszczyzna;;Górale babiogórscy;"W. Pol 1851, s. 122: Babiogórcy; novější soupisy obec nejmenují"
+obec;Zawoja;suski;Góralszczyzna;Górale babiogórscy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Babiogórscy (podle U. Janické-Krzywdy)
+obec;Zembrzyce;suski;Małopolska;;Góralszczyzna;"W. Pol 1851, s. 122: Babiogórcy; novější soupisy obec nejmenují; R. Reinfuss 1946, s. 250: přechodné pásmo"
+obec;Dzierzgoń;sztumski;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Mikołajki Pomorskie;sztumski;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Stary Dzierzgoń;sztumski;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Stary Targ;sztumski;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Sztum;sztumski;Pomorze;Powiśle;;H. Chałupczak 1995, s. 367: polské vsi v powiatu sztumském a v pruhu kwidzyńského
+obec;Kamień Krajeński;sępoleński;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Sośno;sępoleński;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Sępólno Krajeńskie;sępoleński;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Więcbork;sępoleński;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Smołdzino;słupski;Pomorze;Słowińcy (do 1945);;"A. Hilferding 1856; F. Tetzner 1902, s. 390: 14 vsí gminy"
+obec;Ożarowice;tarnogórski;Małopolska;Zagłębie Dąbrowskie;;M. Walancik: obce Dąbrowské pánve
+obec;Biały Dunajec;tatrzański;Góralszczyzna;Podhale;;"W. Pol 1851, s. 115–116; Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Podhalańscy"
+obec;Kościelisko;tatrzański;Góralszczyzna;Podhale;;"W. Pol 1851, s. 115–116; Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Podhalańscy"
+obec;Poronin;tatrzański;Góralszczyzna;Podhale;;"W. Pol 1851, s. 115–116; Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Podhalańscy"
+obec;Zakopane;tatrzański;Góralszczyzna;Podhale;;"W. Pol 1851, s. 115–116; Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Podhalańscy"
+obec;Gniew;tczewski;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Morzeszczyn;tczewski;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Pelplin;tczewski;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Subkowy;tczewski;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Tczew;tczewski;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Tczew (gmina wiejska);tczewski;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Budziszewice;tomaszowski (łódzkie);Mazowsze;;;správní hranice: rawskie vojvodství v 16. století
+obec;Czerniewice;tomaszowski (łódzkie);Mazowsze;Rawskie;;J. Kamocki 2021, s. 103–104: Mazurzy Rawscy
+obec;Lubochnia;tomaszowski (łódzkie);Mazowsze;Rawskie;Opoczyńskie;"stránka powiatu Tomaszów: Rawsko, hranicí je Pilica; strojeludowe.net, Strój opoczyński: opočinský kroj i na levém břehu"
+obec;Rzeczyca;tomaszowski (łódzkie);Mazowsze;Rawskie;Opoczyńskie;"stránka powiatu Tomaszów: Rawsko, hranicí je Pilica; strojeludowe.net, Strój opoczyński: opočinský kroj i na levém břehu"
+obec;Tomaszów Mazowiecki (gmina wiejska);tomaszowski (łódzkie);Małopolska;;;správní hranice: sandomierskie vojvodství v 16. století
+obec;Żelechlinek;tomaszowski (łódzkie);Mazowsze;Rawskie;;J. Kamocki 2021, s. 103–104: Mazurzy Rawscy
+obec;Wielka Nieszawka;toruński;Kujawy;;;správní hranice: inowrocławskie vojvodství v 16. století
+obec;Cekcyn;tucholski;Pomorze;Bory Tucholskie;;T. Karasiewicz a B. Szyda 2017, s. 109–111: borowiacké obce
+obec;Gostycyn;tucholski;Wielkopolska;Krajna;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Lubiewo;tucholski;Pomorze;Bory Tucholskie;;T. Karasiewicz a B. Szyda 2017, s. 109–111: borowiacké obce
+obec;Tuchola;tucholski;Pomorze;Bory Tucholskie;;T. Karasiewicz a B. Szyda 2017, s. 109–111: borowiacké obce
+obec;Śliwice;tucholski;Pomorze;Bory Tucholskie;;T. Karasiewicz a B. Szyda 2017, s. 109–111: borowiacké obce
+obec;Brudzew;turecki;Wielkopolska;;;správní hranice: kaliskie vojvodství v 16. století
+obec;Malanów;turecki;Wielkopolska;;;správní hranice: kaliskie vojvodství v 16. století
+obec;Tuliszków;turecki;Wielkopolska;;;správní hranice: kaliskie vojvodství v 16. století
+obec;Władysławów;turecki;Wielkopolska;;;správní hranice: kaliskie vojvodství v 16. století
+obec;Choczewo;wejherowski;Pomorze Zachodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 lęborski
+obec;Gniewino;wejherowski;Pomorze Zachodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 lęborski
+obec;Linia;wejherowski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Luzino;wejherowski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Reda;wejherowski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Rumia;wejherowski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Szemud;wejherowski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Wejherowo;wejherowski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Wejherowo (gmina wiejska);wejherowski;Pomorze;Kaszuby;;Nadmorski 1892, s. 22–25: sever, střed a jih Kašub
+obec;Łęczyce;wejherowski;Pomorze Zachodnie;;;správní hranice: území připojené po roce 1945, powiat 1950 lęborski
+obec;Sława;wschowski;Dolny Śląsk;;;správní hranice: území připojené po roce 1945, powiat 1950 głogowski
+obec;Czyżew;wysokomazowiecki;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Brańszczyk;wyszkowski;Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999: vsi mezi Bugem a Narwí"
+obec;Rząśnik;wyszkowski;Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999: vsi mezi Bugem a Narwí"
+obec;Damasławek;wągrowiecki;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Gołańcz;wągrowiecki;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Wapno;wągrowiecki;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Wągrowiec;wągrowiecki;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Wągrowiec (gmina wiejska);wągrowiecki;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Liw;węgrowski;Podlasie i Suwalszczyzna;;;správní hranice: podlaskie vojvodství v 16. století
+obec;Miedzna;węgrowski;Podlasie i Suwalszczyzna;;;správní hranice: podlaskie vojvodství v 16. století
+obec;Węgrów;węgrowski;Podlasie i Suwalszczyzna;;;správní hranice: podlaskie vojvodství v 16. století
+obec;Fabianki;włocławski;Ziemia chełmińska i dobrzyńska;;;správní hranice: ziemia dobrzyńska v 16. století
+obec;Grabowiec;zamojski;Chełmszczyzna;;;správní hranice: powiat 1931 hrubieszowski
+obec;Komarów-Osada;zamojski;Chełmszczyzna;;;správní hranice: powiat 1931 tomaszowski
+obec;Miączyn;zamojski;Chełmszczyzna;;;správní hranice: powiat 1931 hrubieszowski
+obec;Głowno;zgierski;Mazowsze;;;správní hranice: rawskie vojvodství v 16. století
+obec;Nowogród Bobrzański;zielonogórski;Dolny Śląsk;;;správní hranice: území připojené po roce 1945, powiat 1950 kożuchowski
+obec;Jastrowie;złotowski;Pomorze Zachodnie;;;správní hranice: území připojené po roce 1945
+obec;Krajenka;złotowski;Wielkopolska;Krajna złotowska;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Lipka;złotowski;Wielkopolska;Krajna złotowska;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Okonek;złotowski;Pomorze Zachodnie;;;správní hranice: území připojené po roce 1945
+obec;Tarnówka;złotowski;Wielkopolska;Krajna złotowska;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Zakrzewo;złotowski;Wielkopolska;Krajna złotowska;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Złotów;złotowski;Wielkopolska;Krajna złotowska;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Złotów (gmina wiejska);złotowski;Wielkopolska;Krajna złotowska;;Dialekty i gwary polskie, odd. 452: Krajna mezi Gwdou, Notecí a Brdou
+obec;Zbójna;łomżyński;Mazowsze;Kurpie Zielone;;W. Rakowski 1998, s. 137–143: vsi devíti gmin
+obec;Bielawy;łowicki;Sieradzkie i Łęczyckie;;Łowickie;"správní hranice: łęczyckie vojvodství v 16. století; do Łowicka patří jen ves Chruślin (strojeludowe.net, Strój łowicki: výčet farností)"
+obec;Chąśno;łowicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Domaniewice;łowicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Kiernozia;łowicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Kocierzew Południowy;łowicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Nieborów;łowicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Zduny;łowicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Łowicz;łowicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Łowicz (gmina wiejska);łowicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Łyszkowice;łowicki;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+obec;Stoczek Łukowski;łukowski;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Stoczek Łukowski (gmina wiejska);łukowski;Mazowsze;;;správní hranice: mazowieckie vojvodství v 16. století
+obec;Cyców;łęczyński;Chełmszczyzna;;;správní hranice: powiat 1931 chełmski
+obec;Drzycim;świecki;Pomorze;Kociewie;Bory Tucholskie;"obce uváděné v Kociewí i v Borech Tucholských: B. Ocieczek a Z. Gierczyk, s. 33; T. Karasiewicz a B. Szyda 2017, s. 109–111"
+obec;Jeżewo;świecki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Nowe;świecki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Osie;świecki;Pomorze;Bory Tucholskie;Kociewie;T. Karasiewicz a B. Szyda 2017, s. 109–111: borowiacké obce
+obec;Warlubie;świecki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Świecie;świecki;Pomorze;Kociewie;;B. Ocieczek a Z. Gierczyk, s. 33: regionální rozsah Kociewí
+obec;Gąsawa;żniński;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Janowiec Wielkopolski;żniński;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Łabiszyn;żniński;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Żnin;żniński;Wielkopolska;Pałuki;;K. Dziczek a B. Kołsut 2025, s. 126–128: Pałuki mezi Wełnou a Notecí
+obec;Czernichów;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Gilowice;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Jeleśnia;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Koszarawa;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Lipowa;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Milówka;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Radziechowy-Wieprz;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Rajcza;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Ujsoły;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Węgierska Górka;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Łodygowice;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Łękawica;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Ślemień;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Świnna;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+obec;Żywiec;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+katastr;Binduga;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Budki;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Krukowo;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Kwiatkowo K/Z;przasnyski;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Nowa Wieś Zarębska;przasnyski;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Poścień;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Pruskołęka;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Raszujka;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Rawki I Wierzchowizna;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Rzodkiewnica;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Skuze;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Zagaty;przasnyski;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Zaręby;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Łaz;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Budy Przysieki Rz.;przasnyski;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Drążdżewo Nowe;przasnyski;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Dynak;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Dąbrówka Osiedcz.;przasnyski;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Jednorożec;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Kobylaki Wólka;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Lipa;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Lipa Obórki;przasnyski;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Małowidz;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Nakieł;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Olszewka;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Parciaki;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Połoń;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Ulatowo Pogorzel;przasnyski;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Ulatowo Słabogóra;przasnyski;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Żelazna Prywatna;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Żelazna Rządowa;przasnyski;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Borkowo;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Czerwone;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Gietki;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Górszczyzna;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Janowo;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Kolimagi;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Kozioł;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Niksowizna;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Waszki;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Wincenta;kolneński;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Zabiele gm. Kolno;kolneński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Baliki;łomżyński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Morgowniki;łomżyński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Ptaki;łomżyński;Mazowsze;Kurpie Zielone;;leží mezi vesnicemi z výčtu
+katastr;Serwatki;łomżyński;Mazowsze;Kurpie Zielone;;"W. Rakowski 1998, s. 137–143; O. Kolberg 1888, s. 50 (k roku 1830)"
+katastr;Błędnica;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Małkinia Dolna;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Małkinia Górna;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Orło;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;leží mezi vesnicemi z výčtu
+katastr;Sumiężne;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Kuskowizna;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Nagoszewka Druga;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;leží mezi vesnicemi z výčtu
+katastr;Nagoszewo;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Nowa Grabownica;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;leží mezi vesnicemi z výčtu
+katastr;Nowa Osuchowa;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;leží mezi vesnicemi z výčtu
+katastr;Przyjmy;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Stara Grabownica;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Stara Osuchowa;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Wiśniewo;ostrowski (mazowieckie);Mazowsze;Kurpie Białe;;"K. Braun 1999, s. 49; W. Szydlik 1999"
+katastr;Siennica;miński;Mazowsze;Kołbielskie;;A. Błachowski 1973, s. 19–20
+katastr;Glinianka;otwocki;Mazowsze;Kołbielskie;;A. Błachowski 1973, s. 19–20
+katastr;Wola Ducka;otwocki;Mazowsze;Kołbielskie;;A. Błachowski 1973, s. 19–20
+katastr;Mąkolice;zgierski;Mazowsze;Łowickie;;strojeludowe.net, Strój łowicki: výčet farností
+katastr;Brzustów;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;pravý břeh Pilice
+katastr;Dąbrowa;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;pravý břeh Pilice
+katastr;Inowłódz;tomaszowski (łódzkie);Małopolska;Opoczyńskie;Rawskie;"město přímo u Pilice; Kolberg 1887, s. 54: společný kroj s okolím Opočna"
+katastr;Królowa Wola;tomaszowski (łódzkie);Mazowsze;Rawskie;Opoczyńskie;stránka powiatu Tomaszów: Rawsko, hranicí je Pilica
+katastr;Liciążna;tomaszowski (łódzkie);Mazowsze;Rawskie;Opoczyńskie;levý břeh Pilice
+katastr;Poświętne;tomaszowski (łódzkie);Mazowsze;Rawskie;Opoczyńskie;levý břeh Pilice
+katastr;Spała;tomaszowski (łódzkie);Mazowsze;Rawskie;Opoczyńskie;levý břeh Pilice
+katastr;Zakościele;tomaszowski (łódzkie);Mazowsze;Rawskie;Opoczyńskie;stránka powiatu Tomaszów: Rawsko, hranicí je Pilica
+katastr;Żądłowice;tomaszowski (łódzkie);Mazowsze;Rawskie;Opoczyńskie;stránka powiatu Tomaszów: Rawsko, hranicí je Pilica
+katastr;Cekanów;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Chorzęcin;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Ciebłowice Duże;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;"stránka powiatu Tomaszów; strojeludowe.net, Strój opoczyński"
+katastr;Ciebłowice Małe;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;pravý břeh Pilice
+katastr;Godaszewice;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Jadwigów;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Karolinów;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;pravý břeh Pilice
+katastr;Kolonia Zawada-Dąbrowa;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Komorów;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Kwiatkówka;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Smardzewice;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;"stránka powiatu Tomaszów; strojeludowe.net, Strój opoczyński"
+katastr;Swolszewice Małe;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Sługocice;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;pravý břeh Pilice
+katastr;Tresta;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;pravý břeh Pilice
+katastr;Twarda;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;"stránka powiatu Tomaszów; strojeludowe.net, Strój opoczyński"
+katastr;Wiaderno;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Wąwał;tomaszowski (łódzkie);Małopolska;Opoczyńskie;;pravý břeh Pilice
+katastr;Zaborów;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Zawada;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Łazisko;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Świńsko-Łagiewniki;tomaszowski (łódzkie);Sieradzkie i Łęczyckie;;;levý břeh Pilice, podle sousedních gmin
+katastr;Sikorzyn;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Ziółkowo;gostyński;Wielkopolska;Biskupizna;;leží mezi vesnicemi z výčtu
+katastr;Bukownica;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Chumiętki;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Domachowo;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Krobia;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Posadowo;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Potarzyca;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Stara Krobia;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Sułkowice;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Wymysłowo;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Żychlewo;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Piaski;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Rębowo;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Żytowiecko;gostyński;Wielkopolska;Biskupizna;;K. Dziubata 2018, s. 560
+katastr;Ostoje;rawicki;Wielkopolska;Chazy;;"M. Hamielec a A. Miara 2022, s. 4; Z. Majerowicz 2025, s. 166"
+katastr;Szkaradowo;rawicki;Wielkopolska;Chazy;;"M. Hamielec a A. Miara 2022, s. 4; Z. Majerowicz 2025, s. 166"
+katastr;Chojno;rawicki;Wielkopolska;Chazy;;"M. Hamielec a A. Miara 2022, s. 4; Z. Majerowicz 2025, s. 166"
+katastr;Golejewko;rawicki;Wielkopolska;Chazy;;Z. Majerowicz 2025, s. 166
+katastr;Golejewo;rawicki;Wielkopolska;Chazy;;Z. Majerowicz 2025, s. 166
+katastr;Kubeczki;rawicki;Wielkopolska;Chazy;;"O. Kolberg 1876, s. 154–155; M. Hamielec a A. Miara; Z. Majerowicz 2025, s. 166"
+katastr;Niedźwiadki;rawicki;Wielkopolska;Chazy;;"O. Kolberg 1876, s. 154–155; M. Hamielec a A. Miara; Z. Majerowicz 2025, s. 166"
+katastr;Sowy;rawicki;Wielkopolska;Chazy;;O. Kolberg 1876, s. 154–155
+katastr;Sworowo;rawicki;Wielkopolska;Chazy;;"O. Kolberg 1876, s. 154–155; M. Hamielec a A. Miara; Z. Majerowicz 2025, s. 166"
+katastr;Sikorzyn;rawicki;Wielkopolska;Chazy;;leží mezi vesnicemi z výčtu
+katastr;Stwolno;rawicki;Wielkopolska;Chazy;;"O. Kolberg 1876, s. 154–155; M. Hamielec a A. Miara; Z. Majerowicz 2025, s. 166"
+katastr;Słupia Kapitulna;rawicki;Wielkopolska;Chazy;;Z. Majerowicz 2025, s. 166
+katastr;Ugoda;rawicki;Wielkopolska;Chazy;;"O. Kolberg 1876, s. 154–155; M. Hamielec a A. Miara; Z. Majerowicz 2025, s. 166"
+katastr;Wydawy;rawicki;Wielkopolska;Chazy;;"O. Kolberg 1876, s. 154–155; M. Hamielec a A. Miara; Z. Majerowicz 2025, s. 166"
+katastr;Zawady;rawicki;Wielkopolska;Chazy;;"O. Kolberg 1876, s. 154–155; M. Hamielec a A. Miara; Z. Majerowicz 2025, s. 166"
+katastr;Zielona Wieś;rawicki;Wielkopolska;Chazy;;"O. Kolberg 1876, s. 154–155; M. Hamielec a A. Miara; Z. Majerowicz 2025, s. 166"
+katastr;Łąkta;rawicki;Wielkopolska;Chazy;;"M. Hamielec a A. Miara 2022, s. 4; Z. Majerowicz 2025, s. 166"
+katastr;Drawsko;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;O. Kolberg 1877, s. 114
+katastr;Marylin;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;leží mezi vesnicemi z výčtu
+katastr;Piłka;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;O. Kolberg 1877, s. 114
+katastr;Pęckowo;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;O. Kolberg 1877, s. 114
+katastr;Gulcz;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;O. Kolberg 1877, s. 114
+katastr;Jaryń;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;leží mezi vesnicemi z výčtu
+katastr;Marianowo;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;O. Kolberg 1877, s. 114
+katastr;Miały;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;O. Kolberg 1877, s. 114
+katastr;Mężyk;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;O. Kolberg 1877, s. 114
+katastr;Potrzebowice;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;leží mezi vesnicemi z výčtu
+katastr;Rosko;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;O. Kolberg 1877, s. 114
+katastr;Wrzeszczyna;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;O. Kolberg 1877, s. 114
+katastr;Zawada;czarnkowsko-trzcianecki;Wielkopolska;Mazurzy wieleńscy;;leží mezi vesnicemi z výčtu
+katastr;Babimost;zielonogórski;Ziemia Lubuska;Babimojszczyzna;;A. Słabig 2023, s. 174: polské vsi
+katastr;Nowe Kramsko;zielonogórski;Ziemia Lubuska;Babimojszczyzna;;A. Słabig 2023, s. 174: polské vsi
+katastr;Podmokle Małe;zielonogórski;Ziemia Lubuska;Babimojszczyzna;;A. Słabig 2023, s. 174: polské vsi
+katastr;Podmokle Wielkie;zielonogórski;Ziemia Lubuska;Babimojszczyzna;;A. Słabig 2023, s. 174: polské vsi
+katastr;Stare Kramsko;zielonogórski;Ziemia Lubuska;Babimojszczyzna;;A. Słabig 2023, s. 174: polské vsi
+katastr;Dąbrówka Wielkopolska;świebodziński;Ziemia Lubuska;Babimojszczyzna;;strojeludowe.net, Strój dąbrowiecki
+katastr;Dąbrówka;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968)
+katastr;Niezabyszewo;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968)
+katastr;Płotowo;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968)
+katastr;Rekowo;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968)
+katastr;Sierzno;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968)
+katastr;Ciemno;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968)
+katastr;Piaszno;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968)
+katastr;Trzebiatkowa;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968)
+katastr;Tuchomie;bytowski;Pomorze;Kaszuby bytowskie;;A. Łosiński 2008, s. 118 (podle R. Kukiera 1968)
+katastr;Tuchomko;bytowski;Pomorze;Kaszuby bytowskie;;leží mezi vesnicemi z výčtu
+katastr;Tągowie;bytowski;Pomorze;Kaszuby bytowskie;;leží mezi vesnicemi z výčtu
+katastr;Babice;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Baborów;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Boguchwałów;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Czerwonków;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Dzielów;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Dziećmarów;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Księże Pole;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Raków;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Sucha Psina;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Sułków;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Szczyty;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Tłustomosty;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Bliszczyce;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Boboluszki;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Branice;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Dzbańce;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Dzierżkowice;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Gródczany;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Jabłonka;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Jakubowice;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Jędrychowice;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Lewice;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Michałkowice;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Niekazanice;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Posucice;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Turków;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Uciechowice;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Wiechowice;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Wysoka;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Wódka;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Włodzienin;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Chróścielów;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Dzierżysław;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Kietrz;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Kozłówki;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Lubotyń;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Ludmierzyce;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Nasiedle;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Nowa Cerekwia;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Pilszcz;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Rogożany;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Rozumice;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Wojnowice;głubczycki;Górny Śląsk i Opolszczyzna;Głubczyckie;;správní hranice: powiat Głubczyce
+katastr;Ściborzyce Wielkie;głubczycki;Górny Śląsk i Opolszczyzna;Morawcy (do 1945);;M. Kowalski 2016, s. 121
+katastr;Borucin;raciborski;Górny Śląsk i Opolszczyzna;Morawcy;;M. Kowalski 2016, s. 121
+katastr;Krzanowice;raciborski;Górny Śląsk i Opolszczyzna;Morawcy;;M. Kowalski 2016, s. 121
+katastr;Pietraszyn;raciborski;Górny Śląsk i Opolszczyzna;Morawcy;;M. Kowalski 2016, s. 121
+katastr;Gródczanki;raciborski;Górny Śląsk i Opolszczyzna;Morawcy;;M. Kowalski 2016, s. 121
+katastr;Pietrowice Wielkie;raciborski;Górny Śląsk i Opolszczyzna;Morawcy;;M. Kowalski 2016, s. 121
+katastr;Samborowice;raciborski;Górny Śląsk i Opolszczyzna;Morawcy;;M. Kowalski 2016, s. 121
+katastr;Bieńkowice;raciborski;Górny Śląsk i Opolszczyzna;;Morawcy;M. Kowalski 2016, s. 118 (podle K. Dejny 1949): laské nářečí, obyvatelé se za Moravce nepokládali
+katastr;Bolesław;raciborski;Górny Śląsk i Opolszczyzna;Morawcy;;M. Kowalski 2016, s. 121
+katastr;Nowa Wioska;raciborski;Górny Śląsk i Opolszczyzna;Morawcy;;M. Kowalski 2016, s. 121
+katastr;Owsiszcze;raciborski;Górny Śląsk i Opolszczyzna;Morawcy;;M. Kowalski 2016, s. 121
+katastr;Tworków;raciborski;Górny Śląsk i Opolszczyzna;;Morawcy;M. Kowalski 2016, s. 118 (podle K. Dejny 1949): laské nářečí, obyvatelé se za Moravce nepokládali
+katastr;Białka Tatrzańska;tatrzański;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Brzegi;tatrzański;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Bukowina Tatrzańska;tatrzański;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Czarna Góra;tatrzański;Góralszczyzna;Spiszacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11"
+katastr;Groń;tatrzański;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Jurgów;tatrzański;Góralszczyzna;Spiszacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11"
+katastr;Leśnica;tatrzański;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Rzepiska;tatrzański;Góralszczyzna;Spiszacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11"
+katastr;Chochołów;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Ciche;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Czarny Dunajec;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Czerwienne;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Dział;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Koniówka;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Odrowąż;nowotarski;Góralszczyzna;Podhale;Orawiacy;"W. Pol 1851, s. 115–116; E. Starek 1966, mapa 2: oravský kroj"
+katastr;Piekielnik;nowotarski;Góralszczyzna;Orawiacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; E. Starek 1966, s. 16"
+katastr;Pieniążkowice;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Podczerwone;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Podszkle;nowotarski;Góralszczyzna;Orawiacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; E. Starek 1966, s. 16"
+katastr;Ratułów;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Stare Bystre;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Wróblówka;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Załuczne;nowotarski;Góralszczyzna;Podhale;Orawiacy;"W. Pol 1851, s. 115–116; E. Starek 1966, mapa 2: oravský kroj"
+katastr;Dursztyn;nowotarski;Góralszczyzna;Spiszacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11"
+katastr;Dębno;nowotarski;Góralszczyzna;Podhale;Spiszacy;"W. Pol 1851, s. 115–116; E. Starek 1954, s. 10: smíšený kroj se spišským"
+katastr;Długopole;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Gronków;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Harklowa;nowotarski;Góralszczyzna;Podhale;Spiszacy;"W. Pol 1851, s. 115–116; E. Starek 1954, s. 10: smíšený kroj se spišským"
+katastr;Klikuszowa;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Knurów;nowotarski;Góralszczyzna;Podhale;Górale od Łącka;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím
+katastr;Krauszów;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Krempachy;nowotarski;Góralszczyzna;Spiszacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11"
+katastr;Lasek;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Ludźmierz;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Morawczyna;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Nowa Biała;nowotarski;Góralszczyzna;Spiszacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Spiscy; I. Kulak 2025; E. Starek 1954, s. 10–11"
+katastr;Obidowa;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Ostrowsko;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Pyzówka;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Rogoźnik;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Szlembark;nowotarski;Góralszczyzna;Podhale;Górale od Łącka;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Ochotnicí a Podhalím
+katastr;Waksmund;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Łopuszna;nowotarski;Góralszczyzna;Podhale;;W. Pol 1851, s. 115–116
+katastr;Czorsztyn;nowotarski;Góralszczyzna;Podhale;Górale pienińscy;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Podhalím a Pieninami
+katastr;Huba;nowotarski;Góralszczyzna;Podhale;Górale pienińscy;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Podhalím a Pieninami
+katastr;Kluszkowce;nowotarski;Góralszczyzna;Podhale;Górale pienińscy;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Podhalím a Pieninami
+katastr;Maniowy;nowotarski;Góralszczyzna;Podhale;Górale pienińscy;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Podhalím a Pieninami
+katastr;Mizerna;nowotarski;Góralszczyzna;Podhale;Górale pienińscy;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Podhalím a Pieninami
+katastr;Sromowce Niżne;nowotarski;Góralszczyzna;Górale pienińscy;Spiszacy;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Pienińscy; W. Pol 1851, s. 116; E. Starek 1954, s. 10: kroj spišský"
+katastr;Sromowce Wyżne;nowotarski;Góralszczyzna;Górale pienińscy;Spiszacy;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Pienińscy; W. Pol 1851, s. 116; E. Starek 1954, s. 10: kroj spišský"
+katastr;Grywałd;nowotarski;Góralszczyzna;Górale pienińscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Szczawniccy; W. Pol 1851, s. 117; R. Reinfuss 1949, s. 5–7"
+katastr;Hałuszowa;nowotarski;Góralszczyzna;Górale pienińscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Szczawniccy; W. Pol 1851, s. 117; R. Reinfuss 1949, s. 5–7"
+katastr;Krościenko nad Dunajcem;nowotarski;Góralszczyzna;Górale pienińscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Szczawniccy; W. Pol 1851, s. 117; R. Reinfuss 1949, s. 5–7"
+katastr;Krośnica;nowotarski;Góralszczyzna;Górale pienińscy;Podhale;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Podhalím a Pieninami
+katastr;Tylka;nowotarski;Góralszczyzna;Górale pienińscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Szczawniccy; W. Pol 1851, s. 117; R. Reinfuss 1949, s. 5–7"
+katastr;Biała Woda;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini od Szlachtowej;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
+katastr;Czarna Woda;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini od Szlachtowej;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
+katastr;Jaworki;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini od Szlachtowej;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
+katastr;Szczawnica;nowotarski;Góralszczyzna;Górale pienińscy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Szczawniccy; W. Pol 1851, s. 117; R. Reinfuss 1949, s. 5–7"
+katastr;Szlachtowa;nowotarski;Łemkowie, Bojkowie, Rusini;Rusini od Szlachtowej;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Ruś Szlachtowska; R. Reinfuss 1947, s. 160–163"
+katastr;Bielanka;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): širší pojetí Podhalí; W. Pol 1851, s. 122"
+katastr;Bukowina-Osiedle;nowotarski;Góralszczyzna;Orawiacy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy
+katastr;Harkabuz;nowotarski;Góralszczyzna;Orawiacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; E. Starek 1966, s. 16"
+katastr;Podsarnie;nowotarski;Góralszczyzna;Orawiacy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Orawscy; E. Starek 1966, s. 16"
+katastr;Raba Wyżna;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): širší pojetí Podhalí; W. Pol 1851, s. 122"
+katastr;Rokiciny Podhalańskie;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): širší pojetí Podhalí; W. Pol 1851, s. 122"
+katastr;Sieniawa;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): širší pojetí Podhalí; W. Pol 1851, s. 122"
+katastr;Skawa;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): širší pojetí Podhalí; W. Pol 1851, s. 122"
+katastr;Chabówka;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Rabka jako přechod; W. Pol 1851, s. 122: Zagórzanie"
+katastr;Ponice;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Rabka jako přechod; W. Pol 1851, s. 122: Zagórzanie"
+katastr;Rabka-Zdrój;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Rabka jako přechod; W. Pol 1851, s. 122: Zagórzanie"
+katastr;Rdzawka;nowotarski;Góralszczyzna;;Podhale;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Rabka jako přechod; W. Pol 1851, s. 122: Zagórzanie"
+katastr;Baczyn;suski;Góralszczyzna;Kliszczacy;Górale babiogórscy;"M. Rak 2022, s. 84 (podle J. Masłowiec 2015); W. Pol 1851, s. 122: Babiogórcy"
+katastr;Bieńkówka;suski;Góralszczyzna;Kliszczacy;Górale babiogórscy;"M. Rak 2022, s. 84 (podle J. Masłowiec 2015); W. Pol 1851, s. 122: Babiogórcy"
+katastr;Budzów;suski;Góralszczyzna;;Kliszczacy;"Etnozagroda (Małopolskie Centrum Kultury Sokół): severní mez Kliszczaků podle F. Bujaka; R. Reinfuss 1946, s. 250: přechodné pásmo"
+katastr;Jachówka;suski;Góralszczyzna;Kliszczacy;Górale babiogórscy;"M. Rak 2022, s. 84 (podle J. Masłowiec 2015); W. Pol 1851, s. 122: Babiogórcy"
+katastr;Palcza;suski;Góralszczyzna;;Kliszczacy;"Etnozagroda (Małopolskie Centrum Kultury Sokół): severní mez Kliszczaků podle F. Bujaka; R. Reinfuss 1946, s. 250: přechodné pásmo"
+katastr;Zachełmna;suski;Góralszczyzna;Kliszczacy;Górale babiogórscy;"M. Rak 2022, s. 84 (podle J. Masłowiec 2015); W. Pol 1851, s. 122: Babiogórcy"
+katastr;Bystra Podhalańska;suski;Góralszczyzna;;Górale babiogórscy;"W. Pol 1851, s. 122: Babiogórcy; novější soupisy obec nejmenují"
+katastr;Sidzina;suski;Góralszczyzna;Górale babiogórscy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Babiogórscy (podle U. Janické-Krzywdy)
+katastr;Naprawa;suski;Góralszczyzna;;Górale babiogórscy;"W. Pol 1851, s. 122: Babiogórcy; novější soupisy obec nejmenují"
+katastr;Osielec;suski;Góralszczyzna;Kliszczacy;Górale babiogórscy;"M. Rak 2022, s. 84 (podle J. Masłowiec 2015); W. Pol 1851, s. 122: Babiogórcy"
+katastr;Toporzysko;suski;Góralszczyzna;;Górale babiogórscy;"W. Pol 1851, s. 122: Babiogórcy; novější soupisy obec nejmenují"
+katastr;Wysoka;suski;Góralszczyzna;;Górale babiogórscy;"W. Pol 1851, s. 122: Babiogórcy; novější soupisy obec nejmenují"
+katastr;Łętownia;suski;Góralszczyzna;Kliszczacy;;M. Rak 2022, s. 84 (podle J. Masłowiec 2015)
+katastr;Białka;suski;Góralszczyzna;Górale babiogórscy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Babiogórscy (podle U. Janické-Krzywdy)
+katastr;Grzechynia;suski;Góralszczyzna;Górale babiogórscy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Babiogórscy (podle U. Janické-Krzywdy)
+katastr;Juszczyn;suski;Góralszczyzna;Górale babiogórscy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Babiogórscy (podle U. Janické-Krzywdy)
+katastr;Kojszówka;suski;Góralszczyzna;Kliszczacy;Górale babiogórscy;"M. Rak 2022, s. 84 (podle J. Masłowiec 2015); W. Pol 1851, s. 122: Babiogórcy"
+katastr;Maków Podhalański;suski;Góralszczyzna;;Górale babiogórscy;"W. Pol 1851, s. 122: Babiogórcy; novější soupisy obec nejmenují"
+katastr;Wieprzec;suski;Góralszczyzna;Kliszczacy;Górale babiogórscy;"M. Rak 2022, s. 84 (podle J. Masłowiec 2015); W. Pol 1851, s. 122: Babiogórcy"
+katastr;Żarnówka;suski;Góralszczyzna;Kliszczacy;Górale babiogórscy;"M. Rak 2022, s. 84 (podle J. Masłowiec 2015); W. Pol 1851, s. 122: Babiogórcy"
+katastr;Krzeczów;myślenicki;Góralszczyzna;Kliszczacy;;M. Rak 2022, s. 84 (podle J. Masłowiec 2015)
+katastr;Lubień;myślenicki;Góralszczyzna;Kliszczacy;;M. Rak 2022, s. 84 (podle J. Masłowiec 2015)
+katastr;Skomielna Biała;myślenicki;Góralszczyzna;;Kliszczacy;Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod mezi Kliszczaky, Zagórzany a Podhalím
+katastr;Tenczyn;myślenicki;Góralszczyzna;Kliszczacy;;M. Rak 2022, s. 84 (podle J. Masłowiec 2015)
+katastr;Chyszówki;limanowski;Małopolska;Lachy od Dobrej;Zagórzanie;"stránka powiatu Limanowa: Lachy od Dobrej; Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod; W. Pol 1851, s. 122: Zagórzanie; S. Flizak 1956, s. 12–14: Lachové; R. Reinfuss 1946, s. 250: hraniční goralská ves"
+katastr;Dobra;limanowski;Małopolska;Lachy od Dobrej;Góralszczyzna;"stránka powiatu Limanowa: Lachy od Dobrej; S. Flizak 1956, s. 12–14; R. Reinfuss 1946, s. 250: přechodné pásmo"
+katastr;Gruszowiec;limanowski;Małopolska;Lachy od Dobrej;Góralszczyzna;"stránka powiatu Limanowa: Lachy od Dobrej; S. Flizak 1956, s. 12–14; R. Reinfuss 1946, s. 250: hraniční goralská ves"
+katastr;Jurków;limanowski;Małopolska;Lachy od Dobrej;Zagórzanie;"stránka powiatu Limanowa: Lachy od Dobrej; Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod; W. Pol 1851, s. 122: Zagórzanie; S. Flizak 1956, s. 12–14: Lachové; R. Reinfuss 1946, s. 250: hraniční goralská ves"
+katastr;Porąbka;limanowski;Małopolska;Lachy od Dobrej;;stránka powiatu Limanowa: Lachy od Dobrej
+katastr;Przenosza;limanowski;Małopolska;Lachy od Dobrej;;stránka powiatu Limanowa: Lachy od Dobrej
+katastr;Półrzeczki;limanowski;Małopolska;Lachy od Dobrej;Zagórzanie;"stránka powiatu Limanowa: Lachy od Dobrej; Etnozagroda (Małopolskie Centrum Kultury Sokół): přechod; W. Pol 1851, s. 122: Zagórzanie; S. Flizak 1956, s. 12–14: Lachové; R. Reinfuss 1946, s. 250: hraniční goralská ves"
+katastr;Skrzydlna;limanowski;Małopolska;Lachy od Dobrej;;stránka powiatu Limanowa: Lachy od Dobrej
+katastr;Stróża;limanowski;Małopolska;Lachy od Dobrej;;stránka powiatu Limanowa: Lachy od Dobrej
+katastr;Wilczyce;limanowski;Małopolska;Lachy od Dobrej;;"stránka powiatu Limanowa: Lachy od Dobrej; S. Flizak 1956, s. 12–14"
+katastr;Wola Skrzydlańska;limanowski;Małopolska;Lachy od Dobrej;;stránka powiatu Limanowa: Lachy od Dobrej
+katastr;Jadamwola;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
+katastr;Jastrzębie;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
+katastr;Młyńczyska;limanowski;Góralszczyzna;Górale od Łącka;Lachy Sądeckie;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy); mez Lachů Sądeckých"
+katastr;Owieczka;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
+katastr;Przyszowa;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
+katastr;Roztoka;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
+katastr;Stronie;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
+katastr;Łukowica;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
+katastr;Świdnik;limanowski;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie
+katastr;Barcice;nowosądecki;Małopolska;Lachy Sądeckie;Góralszczyzna;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): přechodná ves"
+katastr;Barcice Dolne;nowosądecki;Małopolska;Lachy Sądeckie;Góralszczyzna;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; jako sousední Barcice, výčet je nejmenuje"
+katastr;Gaboń;nowosądecki;Góralszczyzna;Górale od Łącka;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Sądeccy (Łąccy)
+katastr;Gołkowice Dolne;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Gołkowice Górne;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Mostki;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Moszczenica Niżna;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Moszczenica Wyżna;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Myślec;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Popowice;nowosądecki;Małopolska;Lachy Sądeckie;Góralszczyzna;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): přechodná ves"
+katastr;Przysietnica;nowosądecki;Góralszczyzna;Górale nadpopradzcy;Lachy Sądeckie;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy; ves sporná podle Cholewy"
+katastr;Skrudzina;nowosądecki;Małopolska;Lachy Sądeckie;Górale od Łącka;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely; M. Cholewa (podle R. Reinfusse 1946, s. 225): goralská ves"
+katastr;Stary Sącz;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Wola Krogulecka;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Łazy Biegonickie;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Głębokie;nowosądecki;Góralszczyzna;Górale nadpopradzcy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy
+katastr;Kokuszka;nowosądecki;Góralszczyzna;Górale nadpopradzcy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy
+katastr;Młodów;nowosądecki;Góralszczyzna;Górale nadpopradzcy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy
+katastr;Piwniczna-Zdrój;nowosądecki;Góralszczyzna;Górale nadpopradzcy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy
+katastr;Wierchomla Mała;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+katastr;Wierchomla Wielka;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+katastr;Zubrzyk;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+katastr;Łomnica Zdrój;nowosądecki;Góralszczyzna;Górale nadpopradzcy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Nadpopradzcy
+katastr;Binczarowa;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+katastr;Florynka;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+katastr;Wawrzka;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+katastr;Bogusza;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+katastr;Jamnica;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Kamionka Mała;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Kamionka Wielka;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Królowa Górna;nowosądecki;Łemkowie, Bojkowie, Rusini;Łemkowie;;A. Wilk 2020: lemkovské obce powiatu Nowy Sącz
+katastr;Królowa Polska;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Mszalnica;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Mystków;nowosądecki;Małopolska;Lachy Sądeckie;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Lachy Sądeckie, meze podle S. Udziely
+katastr;Bielanka;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Bednarka;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Rozdziele;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Klimkówka;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Łosie;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Bartne;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Bodaki;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Czarne;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Krzywa;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Małastów;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Męcina Wielka;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Nieznajowa;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Owczary;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Radocyna;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Ropica Górna;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Wapienne;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Wołowiec;gorlicki;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Folusz;jasielski;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Wola Cieklińska;jasielski;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Desznica;jasielski;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Hałbów;jasielski;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Jaworze;jasielski;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Pielgrzymka;jasielski;Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Barwinek;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Chyrowa;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Kamionka;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Mszana;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Olchowiec;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Ropianka;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Smereczne;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Trzciana;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Tylawa;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Wilsznia;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Zawadka Rymanowska;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Zyndranowa;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55: území za krajními lemkovskými vesnicemi
+katastr;Bałucianka;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Deszno;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Królik Wołoski;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Puławy;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Rudawka Rymanowska;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Tarnawka;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Wisłoczek;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Wołtuszowa;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Wólka;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Zawoje;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Łemkowie;;M. Barwiński 1999, s. 55
+katastr;Baligród;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Bystre;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Huczwice;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Jabłonki;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Kielczawa;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Kołonice;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Rabe;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Roztoki Dolne;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Stężnica;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Łubne;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Żerdenka;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Żernica Niżna;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Żernica Wyżna;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Bandrów Narodowy;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Daszówka;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Hoszowczyk;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Hoszów;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Jałowe;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Moczary;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Równia;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Sokole;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Teleśnica Oszwarowa;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Teleśnica Sanna;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Zadwórze;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Łobozew Dolny;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Łobozew Górny;bieszczadzki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Berezka;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Bereżnica Niżna;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Bereżnica Wyżna;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Bukowiec;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Górzanka;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Horodek;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Myczków;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Polanki;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Polańczyk;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Radziejowa;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Rajskie;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Rybne;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Sakowczyk;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Solina;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Studenne;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Terka;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Tyskowa;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Werlas;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;leží mezi vesnicemi z výčtu
+katastr;Wola Górzańska;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Wola Matiaszowa;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Wołkowyja;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Zawóz;leski;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Kalnica;sanocki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Kamionki;sanocki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Sukowate;sanocki;Łemkowie, Bojkowie, Rusini;Bojkowie;;J. Wolski 2016: seznam sídel západní Bojkovštiny
+katastr;Blizianka;strzyżowski;Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+katastr;Gwoździanka;strzyżowski;Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+katastr;Bonarówka;strzyżowski;Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+katastr;Oparówka;strzyżowski;Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+katastr;Czarnorzeki;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+katastr;Krasna;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+katastr;Węglówka;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+katastr;Pietrusza Wola;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+katastr;Rzepnik;krośnieński (podkarpackie);Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+katastr;Jabłonica Polska;brzozowski;Łemkowie, Bojkowie, Rusini;Rusini od Krosna;;S. Dubiel-Dmytryszyn (red.) 2013, s. 29 a 69
+obec;Rzeszów;;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+obec;Krasne;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+obec;Chmielnik;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;"F. Kotula 1951, s. 9–11, mapa; F. Kotula 1955, s. 11–12, mapa"
+katastr;Świlcza;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+katastr;Mrowla;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+katastr;Rudna Wielka;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Woliczka;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Bratkowice;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Trzciana;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Dąbrowa;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Błędowa Zgłobieńska;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Zaczernie;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+katastr;Terliczka;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+katastr;Łukawiec;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+katastr;Jasionka;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Nowa Wieś;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Trzebownisko;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Łąka;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Stobierna;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Tajęcina;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Wólka Podleśna;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Boguchwała;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Kielanówka;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Lutoryż;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Mogielnica;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Niechobrz;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Nosówka;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Racławówka;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Zarzecze;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Rudna Mała;rzeszowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Zgłobień;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Wola Zgłobieńska;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Głogów Małopolski;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Budy Głogowskie;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Lipie;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Wysoka Głogowska;rzeszowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Tyczyn;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+katastr;Kielnarowa;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+katastr;Hermanowa;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Siedliska;rzeszowski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Borek Stary;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Lubenia;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Straszydle;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Sołonka;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Lecka;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Białka;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Nowy Borek;rzeszowski;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Babica;strzyżowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+katastr;Nowa Wieś;strzyżowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11
+katastr;Czudec;strzyżowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Przedmieście Czudeckie;strzyżowski;Małopolska;Rzeszowiacy;;F. Kotula 1951, s. 9–11, mapa
+katastr;Pstrągowa;strzyżowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Wyżne;strzyżowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Zaborów;strzyżowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Połomia;strzyżowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Glinik Charzewski;strzyżowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+katastr;Glinik Zaborowski;strzyżowski;Małopolska;;Rzeszowiacy;F. Kotula 1951, s. 9–11, mapa: přechodné pásmo
+obec;Łańcut;łańcucki;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12: łańcucký kroj Rzeszowiaků
+obec;Łańcut (gmina wiejska);łańcucki;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12: łańcucký kroj Rzeszowiaků
+katastr;Markowa;łańcucki;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12: łańcucký kroj Rzeszowiaků
+katastr;Husów;łańcucki;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12: łańcucký kroj Rzeszowiaků
+katastr;Czarna;łańcucki;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12: łańcucký kroj Rzeszowiaků
+katastr;Krzemienica;łańcucki;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12: łańcucký kroj Rzeszowiaků
+katastr;Wola Mała;łańcucki;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12, mapa: okraj łańcuckého kroje
+katastr;Dębina;łańcucki;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12, mapa: okraj łańcuckého kroje
+katastr;Wola Dalsza;łańcucki;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12, mapa: okraj łańcuckého kroje
+katastr;Dąbrówki;łańcucki;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1955, s. 11–12: Lasowiaci pod vlivem łańcuckého kroje
+katastr;Białobrzegi;łańcucki;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1955, s. 11–12: Lasowiaci pod vlivem łańcuckého kroje
+katastr;Budy Łańcuckie;łańcucki;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1955, s. 11–12: Lasowiaci pod vlivem łańcuckého kroje
+katastr;Korniatków Południowy;łańcucki;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1955, s. 11–12: Lasowiaci pod vlivem łańcuckého kroje
+katastr;Korniatków Północny;łańcucki;Ziemia przemyska i sanocka;;Rzeszowiacy;F. Kotula 1955, s. 11–12: Lasowiaci pod vlivem łańcuckého kroje
+obec;Gać;przeworski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1955, s. 11–12: łańcucký a przeworský kroj Rzeszowiaků
+obec;Przeworsk;przeworski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 11: przeworský kroj Rzeszowiaků, hranice mezi Przeworskem a Jarosławí
+obec;Przeworsk (gmina wiejska);przeworski;Ziemia przemyska i sanocka;Rzeszowiacy;;F. Kotula 1951, s. 11: przeworský kroj Rzeszowiaků, hranice mezi Przeworskem a Jarosławí
+obec;Szczyrk;bielski (śląskie);Góralszczyzna;;;"R. Reinfuss 1946, s. 250: hraniční goralská ves; tak i W. Pol 1851 a S. Udziela"
+obec;Buczkowice;bielski (śląskie);Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+obec;Wilkowice;bielski (śląskie);Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+obec;Brenna;cieszyński;Śląsk Cieszyński;Górale śląscy;;"R. Reinfuss 1946, s. 250: hraniční goralská ves; tak i W. Pol 1851 a S. Udziela"
+katastr;Łodygowice;żywiecki;Góralszczyzna;Górale żywieccy;Małopolska;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení; R. Reinfuss 1946, s. 250: přechodné pásmo"
+katastr;Bierna;żywiecki;Góralszczyzna;Górale żywieccy;Małopolska;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení; R. Reinfuss 1946, s. 250: přechodné pásmo"
+katastr;Pietrzykowice;żywiecki;Góralszczyzna;Górale żywieccy;;"Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení; R. Reinfuss 1946, s. 250"
+katastr;Zarzecze;żywiecki;Góralszczyzna;Górale żywieccy;;Etnozagroda (Małopolskie Centrum Kultury Sokół): Górale Żywieccy, slovní vymezení
+katastr;Brzezinka;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Targanice;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Sułkowice;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Zagórnik;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Kaczyna;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Kaczyna-Pankówka;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Ponikiew;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Skawinki;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Rzyki;wadowicki;Małopolska;;Góralszczyzna;"R. Reinfuss 1946, s. 244: obyvatelé se hlásí ke goralům; S. Udziela: goralé"
+obec;Mucharz;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+obec;Stryszów;wadowicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Harbutowice;myślenicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Jasienica;myślenicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+katastr;Bysina;myślenicki;Małopolska;;Góralszczyzna;R. Reinfuss 1946, s. 250: přechodné pásmo
+obec;Słopnice;limanowski;Małopolska;;Góralszczyzna;"R. Reinfuss 1946, s. 250: přechodné pásmo; F. Bujak (podle Reinfusse, s. 225): smíšená ves"
+katastr;Ostrobudki;rawicki;Wielkopolska;Chazy;;Z. Majerowicz 2025, s. 166

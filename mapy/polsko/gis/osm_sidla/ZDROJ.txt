@@ -1,0 +1,6 @@
+Zdroj: OpenStreetMap přes Overpass API, instance https://overpass-api.de/api/interpreter (jednorázový dotaz), staženo 2026-12-27.
+Obsah: města a městečka s udaným počtem obyvatel; výřez 48,4–55,4° s. š., 12,9–25,6° v. d. Na mapě jsou jen sídla mimo Polsko
+(sídla v Polsku jsou z BDOO, GUGiK), česky, pokud mají v OSM české jméno.
+Dotaz: dotaz_overpass.txt
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).

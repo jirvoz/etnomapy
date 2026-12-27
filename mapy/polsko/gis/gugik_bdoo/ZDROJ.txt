@@ -1,0 +1,6 @@
+Zdroj: Baza Danych Obiektów Ogólnogeograficznych (BDOO) 1 : 250 000, vydání 2026, Główny Urząd Geodezji i Kartografii,
+staženo 2026-12-25 z https://opendata.geoportal.gov.pl/bdoo/2026/Polska_BDOO.zip.
+Obsah: Polska_BDOO_2026.zip – vody, moře, silnice, železnice a sídla s počty obyvatel, GML po vojvodstvích, EPSG:2180.
+Čte je mapy/polsko/skripty/gugik.py. Chyba v datech: vesnice Smogorzów má 517 504 obyvatel; skripty takové hodnoty u vesnic vynechávají.
+Podmínky: bezplatně k libovolnému užití s uvedením zdroje (Prawo geodezyjne i kartograficzne, čl. 40c; https://www.geoportal.gov.pl).
+Na mapách uvádět „GUGiK“, rok a úpravy.

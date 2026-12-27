@@ -19,6 +19,7 @@ Spuštění z kořene projektu:
     .venv/bin/python -I skripty/stahni_podklady.py slovacko [--suchy] [zabaged] [overpass] [dem] [csu]
 (`--suchy` jen vypíše, co by se stáhlo a kam; bez názvu části se stáhne vše.) RÚIAN se stahuje ručně (README.md).
 """
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import json
 import sys
@@ -40,6 +41,7 @@ OVERPASS_DOTAZY = [
     ("osm_silnice_zeleznice", "osm_silnice_zeleznice.json"),
     ("osm_sidla", "osm_sidla_vrcholy.json"),
     ("osm_vodstvo", "osm_vodstvo.json"),      # jen mapy mimo ČR, kde není ZABAGED
+    ("osm_pobrezi", "osm_pobrezi.json"),      # jen mapy s mořem
 ]
 DEM_URL = "https://copernicus-dem-30m.s3.amazonaws.com/{s}/{s}.tif"
 # SLDB 2021, počet obyvatel a obydlených bytů za části obcí a ZSJ (soubor a jeho schéma), ze stránky
@@ -109,7 +111,7 @@ def overpass(mapa):
         if ven.exists():
             print(f"  existuje, přeskakuji: {ven.relative_to(ROOT)}")
         elif not dotaz.exists():
-            if slozka == "osm_vodstvo":
+            if slozka in ("osm_vodstvo", "osm_pobrezi"):
                 continue
             print(f"  ! chybí dotaz {dotaz.relative_to(ROOT)} – přeskakuji")
         elif SUCHY:
@@ -121,21 +123,24 @@ def overpass(mapa):
             print(f"  → {ven.relative_to(ROOT)} ({len(raw) // 1024} kB)")
 
 
+def dlazdice(ven):
+    url = DEM_URL.format(s=ven.stem)
+    if ven.exists():
+        print(f"  existuje, přeskakuji: {ven.relative_to(ROOT)}")
+    elif SUCHY:
+        print(f"  stáhl bych: {url} → {ven.relative_to(ROOT)}")
+    else:
+        ven.parent.mkdir(exist_ok=True)
+        raw = stahni(url)
+        tmp = ven.with_suffix(".tmp")
+        tmp.write_bytes(raw)
+        tmp.rename(ven)
+        print(f"  → {ven.relative_to(ROOT)} ({len(raw) // 1024 // 1024} MB)", flush=True)
+
+
 def dem(mapa):
-    for n, e in dlazdice_dem(mapa):
-        ven = soubor_dem(n, e)
-        url = DEM_URL.format(s=ven.stem)
-        if ven.exists():
-            print(f"  existuje, přeskakuji: {ven.relative_to(ROOT)}")
-        elif SUCHY:
-            print(f"  stáhl bych: {url} → {ven.relative_to(ROOT)}")
-        else:
-            ven.parent.mkdir(exist_ok=True)
-            raw = stahni(url)
-            tmp = ven.with_suffix(".tmp")
-            tmp.write_bytes(raw)
-            tmp.rename(ven)
-            print(f"  → {ven.relative_to(ROOT)} ({len(raw) // 1024 // 1024} MB)")
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(dlazdice, [soubor_dem(*d) for d in dlazdice_dem(mapa)]))
 
 
 def csu(_mapa):

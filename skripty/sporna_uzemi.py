@@ -70,17 +70,19 @@ class Sporna:
     jednotka    (jeden, více, „po katastrech“) – Maďarsko má místo katastrů obce
     tiraz       řádek o původu podkladových dat
     nadpis_v_mape   nadpis sloupce se zařazením v mapě
+    popis_1945  vysvětlivka tečkované šrafy krajů z PO_1945
     """
 
     def __init__(self, mapa, body, cteni=(), cteni_hlavicka=(), cteni_opravy=None, cteni_pozn="", barvy=None, druhe=None,
                  jednotka=("katastr", "katastry", "po katastrech"), tiraz=TIRAZ_CUZK, nadpis_v_mape="v mapě", okresy="okresy", uvod="",
-                 matice=(), matice_pozn=""):
+                 matice=(), matice_pozn="", popis_1945="do roku 1945 většinou německé obyvatelstvo"):
         self.mapa, self.body, self.cteni, self.cteni_hlavicka = mapa, body, list(cteni), cteni_hlavicka
         self.cteni_opravy = cteni_opravy or {}      # {jméno katastru: údaj}, kde strojové čtení nestačí (šrafa); jen první mapa
         self.barvy, self.druhe, self.jednotka, self.tiraz = barvy or mapa.BARVY, druhe, jednotka, tiraz
         self.cteni_pozn = cteni_pozn                # vysvětlivka podílu pod tabulku (Morava: šrafa přechodných pásem)
         self.nadpis_v_mape, self.okresy, self.uvod = nadpis_v_mape, okresy, uvod
         self.matice, self.matice_pozn = list(matice), matice_pozn
+        self.popis_1945 = popis_1945
         self.obrazky = mapa.SPORNE / "mapy"
         self._vrstvy = {}
 
@@ -246,7 +248,7 @@ class Sporna:
         if legenda_pevna:
             hnd += [Patch(facecolor="white", edgecolor="#2b2b2b", hatch="..", label="tradice po roce 1945")]
         elif len(n45):
-            hnd += [Patch(facecolor="white", edgecolor="#2b2b2b", hatch="..", label="do roku 1945 většinou německé obyvatelstvo")]
+            hnd += [Patch(facecolor="white", edgecolor="#2b2b2b", hatch="..", label=self.popis_1945)]
         if legenda_pevna or ku["region"].isin(["", "nezařazeno"]).any():
             hnd.append(Patch(facecolor="#f1efe9", edgecolor="#b9b4a8", label="mimo vymezení v mapě"))
         fig.text(0.006, 1 - 0.07 / VY, f"{titul} – zařazení v mapě {self.jednotka[2]}", fontsize=11, fontweight="bold", va="top")
@@ -263,6 +265,18 @@ class Sporna:
             if leg.get_window_extent(fig.canvas.get_renderer()).x1 <= fig.bbox.x1:
                 break
             leg.remove()
+        else:      # dlouhá legenda dostane vyšší záhlaví
+            nova = VY + 0.32
+            fig.set_size_inches(S, nova)
+            ax.set_position([0, 0, 1, (S * h / w) / nova])
+            for t in fig.texts:
+                t.set_y(1 - (1 - t.get_position()[1]) * VY / nova)
+            for radku in (4, 5, 6):
+                leg = fig.legend(handles=hnd, loc="upper left", ncol=-(-len(hnd) // radku), fontsize=6.2, frameon=False,
+                                 columnspacing=1.0, handlelength=1.4, bbox_to_anchor=(0.0, 1 - 0.48 / nova))
+                if leg.get_window_extent(fig.canvas.get_renderer()).x1 <= fig.bbox.x1 or radku == 6:
+                    break
+                leg.remove()
         self.obrazky.mkdir(parents=True, exist_ok=True)
         fig.savefig(self.obrazky / f"{kod}_0_navrh.png", dpi=150)
         plt.close(fig)

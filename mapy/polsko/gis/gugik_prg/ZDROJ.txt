@@ -1,0 +1,6 @@
+Zdroj: Państwowy Rejestr Granic (PRG), Główny Urząd Geodezji i Kartografii, staženo 2026-12-25 z
+https://opendata.geoportal.gov.pl/prg/granice/00_jednostki_administracyjne.zip (vrstvy z 3. a 18. 12. 2026).
+Obsah: 00_jednostki_administracyjne.zip – hranice státu, vojvodství, powiatů, gmin a katastrálních obvodů (obrębů), SHP, EPSG:4258.
+Čte je mapy/polsko/skripty/gugik.py.
+Podmínky: bezplatně k libovolnému užití s uvedením zdroje (Prawo geodezyjne i kartograficzne, čl. 40c; https://www.geoportal.gov.pl).
+Na mapách uvádět „GUGiK“, rok a úpravy.

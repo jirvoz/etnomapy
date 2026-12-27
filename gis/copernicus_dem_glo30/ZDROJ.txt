@@ -1,8 +1,8 @@
 Copernicus DEM GLO-30 (digitální model povrchu 30 m), dlaždice 1° × 1° (Cloud Optimized GeoTIFF), jen ty, které mapy
-potřebují: pro Slovácko 6 dlaždic N48–49 / E016–018.
+potřebují: pro Slovácko 6 dlaždic N48–49 / E016–018, pro Polsko 100 dlaždic N48–55 / E013–025 (bez čistě mořských).
 URL: https://copernicus-dem-30m.s3.amazonaws.com/ (readme: https://copernicus-dem-30m.s3.amazonaws.com/readme.html),
      soubory Copernicus_DSM_COG_10_N4x_00_E01x_00_DEM/Copernicus_DSM_COG_10_N4x_00_E01x_00_DEM.tif
-Staženo: 2026-12-11.
+Staženo: 2026-12-11, pro Polsko doplněno 2026-12-27.
 Licence: licence Copernicus DEM (bezplatná, dovoluje šíření i úpravy). Povinné:
   čl. 6(b) u upravených dat (stínovaný reliéf, převod souřadnic) doslova:
   „produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided

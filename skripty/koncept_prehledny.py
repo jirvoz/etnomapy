@@ -1,28 +1,32 @@
 """Podoba mapy společná pro velká území (Morava, Česko, Slovensko): přehledná mapa regionů na A3 na šířku, s reliéfem,
 městy a řekami. Co se u map liší, dostane `prehledna` od skriptu mapy (mapy/<kód>/skripty/koncepty.py)."""
+import geopandas as gpd
 import matplotlib.pyplot as plt
 import numpy as np
 import shapely
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import Rectangle
 
-from koncepty_spolecne import (HALO, MIN_PISMO, Popisovac, blok, ctverec, hlas_nepopsana, kresli, meritko_graficke, mm, nazev_regionu,
+from koncepty_spolecne import (HALO, MIN_PISMO, Popisovac, blok, ctverec, hlas_nepopsana, hrubost, kresli, meritko_graficke, mm, nazev_regionu,
                                okno, okoli_popisky, osy_mapy, osy_volne, polozky_sidel, popis_reky, sidla_vyber, stin_rgba,
                                stinovani, stred_regionu, uloz, zesvetli, ztmav)
 from uzemi import NEZARAZENO
 
 A3 = (420, 297)
 FONT, KURZIVA = "Open Sans", "Noto Serif"
+MORE = "moře"      # druh vodní plochy ve vrstvě nadrze
 
 
 def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroje, legenda, vysvetlivky=(), nazvy=None,
               mesto_od=10000, reky=(), sloupcu=6, popis_meritka="při tisku na A3", km=(0, 10, 20, 40, 60), pata=44, panel=0,
-              okolni_mesto_od=60000, velke=None, posuny=None):
+              okolni_mesto_od=60000, velke=None, posuny=None, legenda_nazvy=None, cislovane=()):
     """Nakreslí mapu do koncepty/<soubor>. `stred` je v metrech místního TM, `legenda` seznam regionů, `vysvetlivky` dvojice
     (značka, text) se značkou „srafa“, „prechod“, „podoblast“ nebo „prazdne“, `nazvy` jiné podoby názvů do mapy (zalomení),
     `reky` dvojice (jméno, podíl délky toku), `mesto_od` a `okolni_mesto_od` nejmenší počet obyvatel popsaného sídla na mapě
     a mimo ni. Legenda je v pásu pod mapou vysokém `pata` mm, nebo v pravém panelu širokém `panel` mm. `velke` = {velký region:
-    [regiony]}: hranice velkých regionů se kreslí výrazněji. `posuny` = {region: (x, y)}: ruční odsunutí názvu v metrech."""
+    [regiony]}: hranice velkých regionů se kreslí výrazněji. `posuny` = {region: (x, y)}: ruční odsunutí názvu v metrech.
+    `legenda_nazvy` = {region: jméno v legendě}, když se liší od jména v mapě; region s prázdným názvem v `nazvy` se v mapě nepopíše.
+    `cislovane` = podoblasti, kterým se jméno do mapy nevejde: v mapě mají pořadové číslo, jméno je ve vysvětlivkách (jen s `panel`)."""
     mapa, nazvy = D["mapa"], nazvy or {}
     W, H = A3
     fig = plt.figure(figsize=(mm(W), mm(H)))
@@ -59,7 +63,10 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
     for r, g in reg.items():
         if r != NEZARAZENO:
             kresli(g.boundary, ax, color=ztmav(barvy[r], 0.42), lw=0.7, zorder=6)
-    kresli(D["staty"].boundary.intersection(ok.buffer(-10)), ax, color="#5b2a68", lw=0.6, ls=(0, (7, 2, 1.2, 2)), zorder=6.1)
+    hranice = D["staty"].boundary.intersection(ok.buffer(-10))
+    if len(more := D["nadrze"][D["nadrze"]["typ_vp_p"] == MORE]):      # po pobřeží se státní hranice nekreslí
+        hranice = hranice.difference(more.union_all().buffer(0.4e-3 * meritko))
+    kresli(hranice, ax, color="#5b2a68", lw=0.6, ls=(0, (7, 2, 1.2, 2)), zorder=6.1)
     for regiony in (velke or {}).values():
         kresli(reg[[r for r in regiony if r in reg.index]].union_all().boundary, ax, color="#3a2a22", lw=1.3, alpha=0.75, zorder=6.05)
     kresli(D["obrys"].boundary, ax, color="white", lw=2.4, zorder=6.2, alpha=0.9)
@@ -70,7 +77,7 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
     s = s[s["obyv"] >= mesto_od]
     s["rad"] = [3 if n in mapa.VELKA_MESTA else 2 for n in s["nazev"]]
     for r, g in reg.items():
-        if r != NEZARAZENO:
+        if r != NEZARAZENO and nazvy.get(r, r):
             nazev_regionu(P, ax, g, nazvy.get(r, r).upper(), meritko, font=FONT, barva=ztmav(barvy[r], 0.34), max_fs=15,
                           min_fs=5.6, zabrat=False, weight="extra bold", alpha=0.85, zorder=7, sidla=s, posun=(posuny or {}).get(r, (0, 0)),
                           path_effects=HALO("white", 1.8, 0.6))
@@ -79,10 +86,12 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
         """Kurzivní jméno podoblasti co nejblíž středu její plochy, kde je volno."""
         cx, cy, polomer = stred_regionu(r.geometry)
         x0, y0, x1, y1 = r.geometry.bounds
-        X, Y = (a.ravel() for a in np.meshgrid(np.arange(x0, x1, 1500), np.arange(y0, y1, 1500)))
+        krok = 1500 * hrubost(meritko)
+        X, Y = (a.ravel() for a in np.meshgrid(np.arange(x0, x1, krok), np.arange(y0, y1, krok)))
         v = shapely.contains_xy(r.geometry.buffer(-polomer * 0.35), X, Y)
         stredy = [(cx, cy, 0.0)] + [(x, y, 0.15 + np.hypot(x - cx, y - cy) / 3e4) for x, y in zip(X[v], Y[v])]
-        return dict(stredy=stredy, texty=[(r.podoblast, 0.0)], vaha=40,
+        text = str(cislovane.index(r.podoblast) + 1) if r.podoblast in cislovane else r.podoblast
+        return dict(stredy=stredy, texty=[(text, 0.0)], vaha=40,
                     kw=dict(style="italic", family=KURZIVA, fontsize=5.6, color="#3a2c22", zorder=8,
                             path_effects=HALO("white", 1.3, 0.7)))
 
@@ -97,7 +106,12 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
     for q in sidla:
         if q["r"]["rad"] == 3 and q["stala"]:
             q["vaha"] = 150
-    texty = P.rozmisti(sidla + [polozka_podoblasti(r) for r in pod.itertuples()])
+    # podoblast ve dvou regionech má jedno jméno, umístěné podle celé její plochy
+    jmenovane = pod.assign(v=pod.area).sort_values("v").drop_duplicates("podoblast", keep="last").sort_index()
+    for i, jmeno in jmenovane["podoblast"].items():
+        if (pod["podoblast"] == jmeno).sum() > 1:
+            jmenovane.loc[[i], "geometry"] = gpd.GeoSeries([pod[pod["podoblast"] == jmeno].buffer(1).union_all()], index=[i], crs=pod.crs)
+    texty = P.rozmisti(sidla + [polozka_podoblasti(r) for r in jmenovane.itertuples()])
     hlas_nepopsana(sidla, texty)
     for q, t in zip(sidla, texty):
         if t is not None:
@@ -114,7 +128,7 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
         ctverec(axv, x + 1.7, y, 3.4, zesvetli(barvy[r], 0.2), ztmav(barvy[r], 0.5))
         if r in mapa.PO_1945:
             axv.add_patch(Rectangle((x, y - 1.7), 3.4, 3.4, fc="none", ec="#8b8378", hatch="//////", lw=0, zorder=8.1))
-        axv.text(x + 4.8, y, r, fontsize=5.8, family=FONT, va="center", color="#111")
+        axv.text(x + 4.8, y, (legenda_nazvy or {}).get(r, r), fontsize=5.8, family=FONT, va="center", color="#111")
 
     def vysvetlivka(znacka, text, x, y):
         if znacka == "podoblast":
@@ -144,6 +158,10 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
         for znacka, text in vysvetlivky:
             vysvetlivka(znacka, text, x, y)
             y -= 6.6
+        for i, jmeno in enumerate(cislovane, 1):
+            axv.text(x + 3, y, str(i), fontsize=5.6, family=KURZIVA, style="italic", ha="center", va="center", color="#3a2c22")
+            axv.text(x + 7.6, y, jmeno, fontsize=5.2, family=FONT, va="center", color="#111")
+            y -= 3.6
         meritko_s_popisem(x, y - 8)
         v = blok(axv, x, 8, zdroje, panel, MIN_PISMO, family=FONT, color="#333", lh=1.25)
         blok(axv, x, 8 + v + 2.5, poznamka, panel, 5.2, family=FONT, color="#222", lh=1.25)

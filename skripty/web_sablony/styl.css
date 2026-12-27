@@ -229,6 +229,12 @@ dialog::backdrop{background:rgba(43,33,28,.62)}
 main>section>.zpet{margin:0 0 1em;font-size:.93rem}
 .zavrit:hover{background:var(--ink);color:#fff}
 
+/* sedm map: pod první řadou tři listy a dva, aby poslední nezůstal sám */
+@media (min-width:901px){
+  .list:nth-child(3):nth-last-child(5),.list:nth-child(3):nth-last-child(5)~.list{grid-column:span 4}
+  .list:nth-child(3):nth-last-child(5)~.list:nth-child(n+6){grid-column:span 6}
+}
+
 @media (max-width:900px){
   .listy{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 18px}
   .list,.hlavni+.list{grid-column:auto}

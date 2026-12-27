@@ -110,6 +110,7 @@ OSM_DOTAZY = {"osm_silnice_zeleznice": "dotaz_overpass_silnice_zeleznice.txt",
               "osm_sidla": "dotaz_overpass_sidla_vrcholy.txt",
               "osm_hranice_statu": "dotaz_overpass_hranice_statu.txt",
               "osm_vodstvo": "dotaz_overpass_vodstvo.txt",
+              "osm_pobrezi": "dotaz_overpass_pobrezi.txt",
               "osm_historicke_zeme": "dotaz_overpass_historicke_zeme.txt"}
 OSM_ZEME = ROOT / "gis/osm_historicke_zeme"      # společné mapám, které mají v mapa.py ZEMSKE_HRANICE = True
 
@@ -133,12 +134,50 @@ def vlastni_priprava(mapa):
     return f if f.exists() else None
 
 
+def data_osm_okoli(mapa, d):
+    """Totéž co data_osm() pro mapu, která má v mapa.py OSM_JEN_OKOLI = True: z OpenStreetMap je jen okolí domácího státu."""
+    from koncept_prehledny import MORE
+    gpkg = f"{mapa.KOD}_osm_odvozena_data.gpkg"
+    vrstvy = {v: gpd.read_file(mapa.PODKLAD, layer=v).to_crs(4326) for v in ("sidla", "reky", "nadrze", "staty")}
+    domaci = vrstvy["staty"].set_index("nazev").at[mapa.NAZEV_DOMACI, "kod"]
+    sidla, reky, nadrze = vrstvy["sidla"], vrstvy["reky"], vrstvy["nadrze"]
+    for jmeno, v in (("sidla", sidla.loc[sidla["stat"] != domaci, ["nazev", "place", "obyv", "stat", "geometry"]]),
+                     ("reky", reky.loc[reky["idvt"].str.startswith("osm"), ["nazev_cely", "trida", "geometry"]].rename(columns={"nazev_cely": "nazev"})),
+                     ("more", nadrze.loc[nadrze["typ_vp_p"] == MORE, ["geometry"]]), ("staty", vrstvy["staty"])):
+        v.to_file(d / gpkg, layer=jmeno, driver="GPKG")
+    dotazy = [(mapa.GIS / s / "dotaz_overpass.txt", jmeno) for s, jmeno in OSM_DOTAZY.items() if (mapa.GIS / s).is_dir()]
+    for src, jmeno in dotazy + [(vlastni_priprava(mapa), f"priprav_podklad_{mapa.KOD}.py"), (ROOT / "skripty/priprav_podklad.py", "priprav_podklad.py"),
+                                (mapa.SLOZKA / "mapa.py", "mapa.py")]:
+        shutil.copyfile(src, d / jmeno)
+    sousede = ", ".join(nazev for nazev, _ in mapa.SOUSEDI.values())
+    (d / "README.txt").write_text(f"""Etnografická mapa {mapa.NAZEV_2P} – data odvozená z OpenStreetMap (stav {mapa.DATUM})
+
+{gpkg} (GeoPackage, WGS84, EPSG:4326), vrstvy tak, jak vstupují do mapy. Z OpenStreetMap je jen okolí {mapa.NAZEV_2P}; hranice obcí,
+vodstvo a sídla uvnitř jsou z dat {mapa.STATUS_ZDROJ[0]} a BDOO {mapa.STATUS_ZDROJ[1]} a tento balík je neobsahuje.
+  sidla     – sídla za hranicí (OSM place=*) s názvem (česky, pokud ho OSM má) a počtem obyvatel; stat = kód státu podle vrstvy staty
+  reky      – vybrané řeky za hranicí (OSM waterway=*) sloučené podle jména
+  more      – moře a zálivy podle pobřežních čar OSM (natural=coastline), spojené s mořskými plochami z BDOO {mapa.STATUS_ZDROJ[1]}
+  staty     – {mapa.NAZEV_DOMACI} a sousední státy ({sousede}) ve výřezu mapy: hranice {mapa.NAZEV_2P} z {mapa.STATUS_ZDROJ[0]}
+              {mapa.STATUS_ZDROJ[1]}, zbytek výřezu rozdělený hranicemi mezi sousedními státy z OSM
+
+Licence: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Obsahuje data © přispěvatelé OpenStreetMap, https://www.openstreetmap.org/copyright
+
+Postup vzniku: dotazy Overpass API (instance overpass-api.de) v souborech {", ".join(j for _, j in dotazy)}
+(staženo: {mapa.OSM_STAZENO}), zpracování ve skriptech priprav_podklad_{mapa.KOD}.py a priprav_podklad.py s nastavením mapa.py.
+Data vstupují do mapy na {URL}/{mapa.KOD}/ (JPG a PDF).
+Kontakt: {KONTAKT}
+""", encoding="utf-8")
+
+
 def data_osm(mapa, koncepty):
     """ODbL 4.6: odvozená data z OpenStreetMap (sídla, silnice, železnice, vrcholy, jak vstupují do map),
     dotazy Overpass a skript, který je zpracovává, ke stažení na webu."""
     d = WEB / mapa.KOD / "data"
     shutil.rmtree(d, ignore_errors=True)
     d.mkdir(parents=True)
+    if getattr(mapa, "OSM_JEN_OKOLI", False):
+        return data_osm_okoli(mapa, d)
     gpkg = f"{mapa.KOD}_osm_odvozena_data.gpkg"
     for vrstva in ("sidla", "silnice", "zeleznice", "vrcholy", "staty"):
         v = gpd.read_file(mapa.PODKLAD, layer=vrstva).to_crs(4326)
@@ -365,6 +404,13 @@ LIC_KSH = """<li><strong>Názvy obcí, župy, okresy a počty obyvatel Maďarska
 (Központi Statisztikai Hivatal), <a href="https://www.ksh.hu/apps/hntr.egyeb?p_lang=HU&amp;p_sablon=LETOLTES">Magyarország
 helységnévtára</a>, stav k 1. 1. 2026, licence <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, podmínky:
 <a href="https://www.ksh.hu/copyright">ksh.hu/copyright</a>. Upraveno: spárováno s hranicemi obcí z OpenStreetMap.</li>"""
+LIC_GUGIK = """<li><strong>GUGiK, 2026</strong> (Główny Urząd Geodezji i Kartografii) – hranice gmin, vesnic a Polska z
+<a href="https://www.geoportal.gov.pl/pl/dane/panstwowy-rejestr-granic-prg/">Państwowého Rejestru Granic</a>, řeky, jezera, moře a sídla s počty
+obyvatel z Bazy Danych Obiektów Ogólnogeograficznych. Data jsou bezplatná k libovolnému užití s uvedením zdroje. Upraveno: výběr, zjednodušení,
+převod do lokálního příčného Mercatoru, spojení gmin do krajů.</li>"""
+LIC_FONTIUM = """<li><strong>Historické správní hranice:</strong> <a href="https://data.atlasfontium.pl/">Atlas Fontium</a>, Instytut Historii PAN –
+vojvodství 16. století (Atlas historyczny Polski), správní členění 19. století (T. Panecki), meziválečné powiaty a powiaty roku 1950, licence
+<a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>. Upraveno: převedeno na dnešní gminy.</li>"""
 LOGO_PUVOD = 'kohout z loga projektu <a href="https://kosarky.cz/">Kosárky.cz</a> v cihlovém mapovém špendlíku.'
 LIC_IKONA = f"<li><strong>Logo a ikona webu:</strong> {LOGO_PUVOD}</li>"
 
@@ -394,6 +440,19 @@ a postup jejich vzniku jsou ke stažení pod ODbL: <a href="data/{mapa.KOD}_osm_
 <a href="data/README.txt">popis</a>, dotazy Overpass (<a href="data/{OSM_DOTAZY['osm_silnice_zeleznice']}">silnice
 a železnice</a>, <a href="data/{OSM_DOTAZY['osm_sidla']}">sídla a vrcholy</a>{odkaz_hranice}) a
 {skript} s <a href="data/mapa.py">nastavením mapy</a>.</li>"""
+
+
+def lic_osm_okoli(mapa):
+    """Totéž co lic_osm() pro mapu s OSM_JEN_OKOLI = True v mapa.py."""
+    dotazy = ", ".join(f'<a href="data/{OSM_DOTAZY[s]}">{jmeno}</a>' for s, jmeno in
+                       (("osm_hranice_statu", "hranice států"), ("osm_pobrezi", "pobřeží"), ("osm_vodstvo", "řeky"), ("osm_sidla", "sídla")))
+    return f"""<li><strong>Okolí {mapa.NAZEV_2P}</strong> (hranice mezi sousedními státy, pobřeží, větší řeky a města za hranicí): mapová data z
+<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, licence
+<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Data odvozená z OSM, jak vstupují do mapy,
+a postup jejich vzniku jsou ke stažení pod ODbL: <a href="data/{mapa.KOD}_osm_odvozena_data.gpkg">GeoPackage</a>,
+<a href="data/README.txt">popis</a>, dotazy Overpass ({dotazy}) a
+<a href="data/priprav_podklad_{mapa.KOD}.py">skripty</a> <a href="data/priprav_podklad.py">zpracování</a>
+s <a href="data/mapa.py">nastavením mapy</a>.</li>"""
 
 
 def lic_csu(ktere):

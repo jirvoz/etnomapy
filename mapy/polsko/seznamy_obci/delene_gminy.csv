@@ -1,0 +1,89 @@
+# Gminy, které se na mapě dělí na jednotlivé vsi (obręby), protože výčet vsí v prameni bere jen jejich část.
+KOD;gmina;powiat;duvod
+0808063;Zbąszynek;świebodziński;Babimojszczyzna
+0809013;Babimost;zielonogórski;Babimojszczyzna
+1016053;Inowłódz;tomaszowski (łódzkie);Rawskie, Opoczyńskie
+1016092;Tomaszów Mazowiecki;tomaszowski (łódzkie);Opoczyńskie
+1020052;Głowno;zgierski;Łowickie
+1205042;Gorlice;gorlicki;Łemkowie
+1205052;Lipinki;gorlicki;Łemkowie
+1205082;Ropa;gorlicki;Łemkowie
+1205092;Sękowa;gorlicki;Łemkowie
+1207032;Dobra;limanowski;Lachy od Dobrej
+1207082;Łukowica;limanowski;Górale od Łącka, Lachy Sądeckie
+1209022;Lubień;myślenicki;Kliszczacy
+1210042;Grybów;nowosądecki;Łemkowie
+1210052;Kamionka Wielka;nowosądecki;Łemkowie, Lachy Sądeckie
+1210133;Piwniczna-Zdrój;nowosądecki;Łemkowie, Górale nadpopradzcy
+1210163;Stary Sącz;nowosądecki;Górale od Łącka, Górale nadpopradzcy, Lachy Sądeckie
+1211023;Szczawnica;nowotarski;Rusini od Szlachtowej, Górale pienińscy
+1211033;Czarny Dunajec;nowotarski;Orawiacy, Podhale
+1211042;Czorsztyn;nowotarski;Górale pienińscy, Podhale
+1211062;Krościenko nad Dunajcem;nowotarski;Górale pienińscy
+1211092;Nowy Targ;nowotarski;Spiszacy, Podhale
+1211112;Raba Wyżna;nowotarski;Orawiacy, Podhale
+1211123;Rabka-Zdrój;nowotarski;Podhale
+1215032;Budzów;suski;Kliszczacy
+1215042;Bystra-Sidzina;suski;Górale babiogórscy
+1215052;Jordanów;suski;Kliszczacy, Górale babiogórscy
+1215063;Maków Podhalański;suski;Kliszczacy, Górale babiogórscy
+1217032;Bukowina Tatrzańska;tatrzański;Spiszacy, Podhale
+1412133;Siennica;miński;Kołbielskie
+1416053;Małkinia Górna;ostrowski (mazowieckie);Kurpie Białe
+1416072;Ostrów Mazowiecka;ostrowski (mazowieckie);Kurpie Białe
+1417082;Wiązowna;otwocki;Kołbielskie
+1422023;Chorzele;przasnyski;Kurpie Zielone
+1422042;Jednorożec;przasnyski;Kurpie Zielone
+1602013;Baborów;głubczycki;Morawcy (do 1945), Głubczyckie
+1602023;Branice;głubczycki;Morawcy (do 1945), Głubczyckie
+1602043;Kietrz;głubczycki;Morawcy (do 1945), Głubczyckie
+1801083;Ustrzyki Dolne;bieszczadzki;Bojkowie
+1802042;Haczów;brzozowski;Rusini od Krosna
+1805032;Dębowiec;jasielski;Łemkowie
+1805072;Nowy Żmigród;jasielski;Łemkowie
+1805082;Osiek Jasielski;jasielski;Łemkowie
+1807023;Dukla;krośnieński (podkarpackie);Łemkowie
+1807052;Korczyna;krośnieński (podkarpackie);Rusini od Krosna
+1807083;Rymanów;krośnieński (podkarpackie);Łemkowie
+1807092;Wojaszówka;krośnieński (podkarpackie);Rusini od Krosna
+1817073;Zagórz;sanocki;Bojkowie
+1819032;Niebylec;strzyżowski;Rusini od Krosna
+1819043;Strzyżów;strzyżowski;Rusini od Krosna
+1819052;Wiśniowa;strzyżowski;Rusini od Krosna
+1821012;Baligród;leski;Bojkowie
+1821052;Solina;leski;Bojkowie
+2006032;Kolno;kolneński;Kurpie Zielone
+2007043;Nowogród;łomżyński;Kurpie Zielone
+2201012;Borzytuchom;bytowski;Kaszuby bytowskie
+2201023;Bytów;bytowski;Kaszuby bytowskie
+2201102;Tuchomie;bytowski;Kaszuby bytowskie
+2411033;Krzanowice;raciborski;Morawcy
+2411042;Krzyżanowice;raciborski;Morawcy
+2411072;Pietrowice Wielkie;raciborski;Morawcy
+3002032;Drawsko;czarnkowsko-trzcianecki;Mazurzy wieleńscy
+3002083;Wieleń;czarnkowsko-trzcianecki;Mazurzy wieleńscy
+3004023;Gostyń;gostyński;Biskupizna
+3004033;Krobia;gostyński;Biskupizna
+3004052;Piaski;gostyński;Biskupizna
+3004073;Poniec;gostyński;Biskupizna
+3022023;Jutrosin;rawicki;Chazy
+3022042;Pakosław;rawicki;Chazy
+3022053;Rawicz;rawicki;Chazy
+3024083;Wronki;szamotulski;Mazurzy wieleńscy
+1816122;Świlcza;rzeszowski;Rzeszowiacy
+1816132;Trzebownisko;rzeszowski;Rzeszowiacy
+1816033;Boguchwała;rzeszowski;Rzeszowiacy
+1816063;Głogów Małopolski;rzeszowski;Rzeszowiacy
+1816143;Tyczyn;rzeszowski;Rzeszowiacy
+1816102;Lubenia;rzeszowski;Rzeszowiacy
+1816023;Błażowa;rzeszowski;Rzeszowiacy
+1819012;Czudec;strzyżowski;Rzeszowiacy
+1810032;Czarna;łańcucki;Rzeszowiacy
+1810022;Białobrzegi;łańcucki;Rzeszowiacy
+1810052;Markowa;łańcucki;Rzeszowiacy
+2417082;Łodygowice;żywiecki;hranice goralů
+1218013;Andrychów;wadowicki;hranice goralů
+1218093;Wadowice;wadowicki;hranice goralů
+1218042;Lanckorona;wadowicki;hranice goralů
+1209073;Sułkowice;myślenicki;hranice goralů
+1209033;Myślenice;myślenicki;hranice goralů
