@@ -153,9 +153,12 @@ BODY = [
               "i Starý Poddvorov a Čejkovice. Podivín tam počítá i Klvaňa a Jeřábek v práci z roku 1996.",
               "Živá praxe: v Bílovicích se tančí zavádka, tanečníci z Bílovic a Rakvic soutěží ve verbuňku za Hanácké Slovácko. "
               "Chasa v Moravském Žižkově nosí kroj Hanáckého Slovácka a tančí zavádku; dětský soubor Žižkovjánek se učí tance "
-              "„z velké části z Hanáckého Slovácka“ (program festivalu Kraj beze stínu 2023)."]),
+              "„z velké části z Hanáckého Slovácka“ (program festivalu Kraj beze stínu 2023).",
+              "B. Žáček (sborník Hodonín, 1935, s. 88–90) řadí Starý Poddvorov a Moravský Žižkov ke kroji hanácko-slovenskému.",
+              "J. Kružík (Kroje na Podluží, asi 1982, mapa) nechává Moravský Žižkov, Velké Bílovice a Čejkovice mimo Podluží."]),
             ("Moravský Žižkov, Nový Poddvorov a Podivín k Podluží",
              ["Nový Poddvorov: podlužácký kroj od poloviny 20. století (NÚLK, J. Matuszková 2014), člen Regionu Podluží.",
+              "J. Kružík (asi 1982) kreslí Starý i Nový Poddvorov uvnitř Podluží.",
               "Moravský Žižkov: dvojí kroj už u Klvani (1899), protože obec osadili zčásti hanáčtí Slováci, zčásti Podlužáci; "
               "dnes je členem Regionu Podluží a obyvatelé se k Podluží hlásí.",
               "Podivín: dnešní kroj, hody od roku 1976 a atlas JMK. K. Zigáčková (diplomová práce MU): v Podivíně dnes "
@@ -226,7 +229,9 @@ BODY = [
                   "rekonstruovaného kroje."]),
                 ("K Moravskému Slovensku",
                  ["Klvaňa (1899 i 1918) řadí Vlachovice a Vrbětice ke slavičínskému kroji, A. Boháč (1922) celé Vlachovsko "
-                  "k Moravskému Slovensku."])]),
+                  "k Moravskému Slovensku.",
+                  "F. Kretz (Slovácko, 1924, mapa) má uvnitř národnostní hranice Slovácka Vlachovice, Vrbětice, Vlachovu Lhotu, "
+                  "Křekov, Haluzice i Bohuslavice nad Vláří; Mirošov už ne."])]),
         ],
         mapy=["**Plocek 2002:** Bojkovice, Krhov, Hostětín, Komňa, Pitín, Nezdenice a Záhorovice v barvě "
               "Uherskobrodska (Bzová na rozhraní s Kopanicemi); celé Slavičínsko a Vlachovsko v barvě Valašska; Šanov a Rudimov "
@@ -358,7 +363,9 @@ BODY = [
              ["Jeřábkova mapa i mapa Malach–Válka tu Charváty vyznačují; Atlas krajiny ČR (2009) píše „Moravští Charváti“ "
               "kurzívou jako region vymezený jen vlastivědným výzkumem.",
               "Jiné texty uvádějí, že Charváti u Břeclavi splynuli s Podlužím už v 18.–19. století a že charvátské obce v užším "
-              "smyslu ležely u Mikulova."]),
+              "smyslu ležely u Mikulova.",
+              "J. Kružík (asi 1982) nazývá západní část Podluží Charvátským Podlužím; Úvaly nechává mimo ně a zvlášť píše "
+              "o původních charvátských obcích Jevišovka, Nový Přerov a Dobré Pole."]),
         ])],
         mapy=["**Plocek 2002:** Valtice, Lednice, Hlohovec, Poštorná a Charvátská Nová Ves v barvě Podluží; "
               "Úvaly, Nejdek, Bulhary a Přítluky bíle.",
@@ -419,6 +426,7 @@ BODY = [
         nazory=[("", [
             ("Krajní obce Slovácka, u Kyjovska",
              ["J. Klvaňa (1918) a A. Boháč (1922) je jmenují jako krajní obce Moravského Slovenska.",
+              "F. Kretz (1924) vede na své mapě hranici Slovácka po hřebeni Chřibů, Koryčany a jejich dnešní části jsou uvnitř.",
               "F. Bartoš (1886) dokládá slovenský kroj a kyjovské nářečí.",
               "Do roku 1960 patřily k okresu Kyjov.",
               "Mapa Malach–Válka je má ve Slovácku."]),
@@ -440,7 +448,9 @@ BODY = [
              ["J. Klvaňa (1899), Vlastivěda moravská (1909) i A. Boháč (1922) se shodnou: na Kloboucku jsou slovácké jen "
               "Brumovice, Krumvíř a Morkůvky; od Klobouk po Ždánice se mluví hanácky.",
               "Klvaňa (1899) vede hranici Podivín – Rakvice – Němčičky – Brumovice – Morkůvky – Krumvíř – Stavěšice – "
-              "Strážovice – Sobůlky. Boháč nechává mimo i Starovičky a Bořetice."]),
+              "Strážovice – Sobůlky. Boháč nechává mimo i Starovičky a Bořetice.",
+              "F. Kretz (1924, mapa) má uvnitř Slovácka Krumvíř, Morkůvky, Brumovice, Němčičky, Želetice, Nenkovice a Ostrovánky; Klobouky, "
+              "Boleradice, Dambořice, Žarošice, Ždánice, Archlebov, Hustopeče i Starovičky jsou vně. Věteřov a Násedlovice leží na čáře."]),
             ("Široká hranice: celé Kloboucko a Ždánicko",
              ["R. Jeřábek (1996), NÚLK (2001) a Seifertová (2009); kreslí ji tak i mapa Malach–Válka a atlas JMK.",
               "Jeřábek (2000): severozápadní hranice proti Brněnsku je nezřetelná; počítá s Boleradicemi, Diváky, Borkovany "
@@ -481,12 +491,15 @@ BODY = [
                  ["Nářečí (F. Bartoš 1886), kroj (J. Klvaňa 1899, Žlutava jen částečně), hranice u Klvani i u A. Boháče (1922) "
                   "a Z. Jelínková.",
                   "Halenkovice uvádí i výčet NÚLK (2002) a seznam z nominace verbuňku (2004); Žlutava v obou chybí.",
+                  "F. Kretz (1924, mapa) má obě obce uvnitř hranice Slovácka.",
                   "Podle Jelínkové byly obě obce osídleny z Valašska a tanečně se přizpůsobily okolí."]),
                 ("K Hané",
                  ["Tak je kreslí jen Plockova mapa."])]),
             ("Pohořelice a Oldřichovice", [
+                ("Mimo Slovácko",
+                 ["F. Kretz (1924, mapa) vede hranici Slovácka mezi Napajedly a oběma obcemi; Komárov a Šarovy jsou uvnitř."]),
                 ("Bez výslovného zařazení",
-                 ["Starší prameny ani seznamy NÚLK je nejmenují. Leží mezi Napajedly a Komárovem; mapa Malach–Válka má "
+                 ["Ostatní starší prameny ani seznamy NÚLK je nejmenují. Leží mezi Napajedly a Komárovem; mapa Malach–Válka má "
                   "Oldřichovice ve Slovácku."])]),
             ("Otrokovice, Kvasice a Tlumačov", [
                 ("Mimo Slovácko",

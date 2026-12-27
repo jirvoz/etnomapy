@@ -16,7 +16,7 @@
 | 8 | Hodonín, Rohatec a Mutěnsko-Hovoransko | **Hodonín:** K Podluží · Mimo Podluží, jako Hodonínsko<br>**Rohatec:** Ke Strážnicku · K Podluží · Samostatně<br>**Mutěnsko-Hovoransko:** Ke Kyjovsku · K Podluží, nebo jako přechod k němu · Čejč, Terezín a Karlín k Hanáckému Slovácku |
 | 9 | Koryčansko | Krajní obce Slovácka, u Kyjovska · Mimo Slovácko, k jižní Hané |
 | 10 | Západní okraj: Hustopečsko, Kloboucko a Ždánicko | Úzká hranice: jen obce slováckého nářečí · Široká hranice: celé Kloboucko a Ždánicko · Nejširší hranice: i obce dosídlené po roce 1945 · Dosídlené obce mimo národopisné oblasti |
-| 11 | Severní okraj: Napajedelsko | **Halenkovice a Žlutava:** Ke Slovácku · K Hané<br>**Pohořelice a Oldřichovice:** Bez výslovného zařazení<br>**Otrokovice, Kvasice a Tlumačov:** Mimo Slovácko |
+| 11 | Severní okraj: Napajedelsko | **Halenkovice a Žlutava:** Ke Slovácku · K Hané<br>**Pohořelice a Oldřichovice:** Mimo Slovácko · Bez výslovného zařazení<br>**Otrokovice, Kvasice a Tlumačov:** Mimo Slovácko |
 | 12 | Vnitřní členění Dolňácka | Čtyři velké oblasti · Pět a více oblastí · Krojové okrsky |
 
 ## 1. Veselsko a Ostrožsko
@@ -160,10 +160,13 @@ Mezi Podivínem a Čejkovicemi leží pás obcí (Velké Bílovice, Moravský Ž
 - Z. Jelínková (1984, s. 7) vede hranici Hanáckého Slovácka po silnici „Velké Němčice – Šakvice – Starovičky – Rakvice – Podivín“ a dál „na Velké Bílovice, Moravský Žižkov, Nový Podvorov, Čejkovice“; zavádky z Velkých Bílovic, Moravského Žižkova a Čejkovic má ve sbírce.
 - R. Jeřábek (2000) jmenuje jako hraniční obce Hanáckého Slovácka Podivín, Žižkov, Velké Bílovice, Nový i Starý Poddvorov a Čejkovice. Podivín tam počítá i Klvaňa a Jeřábek v práci z roku 1996.
 - Živá praxe: v Bílovicích se tančí zavádka, tanečníci z Bílovic a Rakvic soutěží ve verbuňku za Hanácké Slovácko. Chasa v Moravském Žižkově nosí kroj Hanáckého Slovácka a tančí zavádku; dětský soubor Žižkovjánek se učí tance „z velké části z Hanáckého Slovácka“ (program festivalu Kraj beze stínu 2023).
+- B. Žáček (sborník Hodonín, 1935, s. 88–90) řadí Starý Poddvorov a Moravský Žižkov ke kroji hanácko-slovenskému.
+- J. Kružík (Kroje na Podluží, asi 1982, mapa) nechává Moravský Žižkov, Velké Bílovice a Čejkovice mimo Podluží.
 
 **Moravský Žižkov, Nový Poddvorov a Podivín k Podluží**
 
 - Nový Poddvorov: podlužácký kroj od poloviny 20. století (NÚLK, J. Matuszková 2014), člen Regionu Podluží.
+- J. Kružík (asi 1982) kreslí Starý i Nový Poddvorov uvnitř Podluží.
 - Moravský Žižkov: dvojí kroj už u Klvani (1899), protože obec osadili zčásti hanáčtí Slováci, zčásti Podlužáci; dnes je členem Regionu Podluží a obyvatelé se k Podluží hlásí.
 - Podivín: dnešní kroj, hody od roku 1976 a atlas JMK. K. Zigáčková (diplomová práce MU): v Podivíně dnes převažují podlužácké kroje, historicky ale do Podluží nespadá.
 
@@ -260,6 +263,7 @@ Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobro
 **K Moravskému Slovensku**
 
 - Klvaňa (1899 i 1918) řadí Vlachovice a Vrbětice ke slavičínskému kroji, A. Boháč (1922) celé Vlachovsko k Moravskému Slovensku.
+- F. Kretz (Slovácko, 1924, mapa) má uvnitř národnostní hranice Slovácka Vlachovice, Vrbětice, Vlachovu Lhotu, Křekov, Haluzice i Bohuslavice nad Vláří; Mirošov už ne.
 
 ### Co ukazují mapy
 
@@ -484,6 +488,7 @@ Valticko patřilo do roku 1920 k Dolním Rakousům. Hlohovec, Poštorná a Charv
 
 - Jeřábkova mapa i mapa Malach–Válka tu Charváty vyznačují; Atlas krajiny ČR (2009) píše „Moravští Charváti“ kurzívou jako region vymezený jen vlastivědným výzkumem.
 - Jiné texty uvádějí, že Charváti u Břeclavi splynuli s Podlužím už v 18.–19. století a že charvátské obce v užším smyslu ležely u Mikulova.
+- J. Kružík (asi 1982) nazývá západní část Podluží Charvátským Podlužím; Úvaly nechává mimo ně a zvlášť píše o původních charvátských obcích Jevišovka, Nový Přerov a Dobré Pole.
 
 ### Co ukazují mapy
 
@@ -604,6 +609,7 @@ Koryčany s dnešními částmi Blišice, Lískovec a Jestřabice leží v okres
 **Krajní obce Slovácka, u Kyjovska**
 
 - J. Klvaňa (1918) a A. Boháč (1922) je jmenují jako krajní obce Moravského Slovenska.
+- F. Kretz (1924) vede na své mapě hranici Slovácka po hřebeni Chřibů, Koryčany a jejich dnešní části jsou uvnitř.
 - F. Bartoš (1886) dokládá slovenský kroj a kyjovské nářečí.
 - Do roku 1960 patřily k okresu Kyjov.
 - Mapa Malach–Válka je má ve Slovácku.
@@ -643,6 +649,7 @@ Západní hranice Slovácka vychází jinak podle nářečí, jinak podle kroje 
 
 - J. Klvaňa (1899), Vlastivěda moravská (1909) i A. Boháč (1922) se shodnou: na Kloboucku jsou slovácké jen Brumovice, Krumvíř a Morkůvky; od Klobouk po Ždánice se mluví hanácky.
 - Klvaňa (1899) vede hranici Podivín – Rakvice – Němčičky – Brumovice – Morkůvky – Krumvíř – Stavěšice – Strážovice – Sobůlky. Boháč nechává mimo i Starovičky a Bořetice.
+- F. Kretz (1924, mapa) má uvnitř Slovácka Krumvíř, Morkůvky, Brumovice, Němčičky, Želetice, Nenkovice a Ostrovánky; Klobouky, Boleradice, Dambořice, Žarošice, Ždánice, Archlebov, Hustopeče i Starovičky jsou vně. Věteřov a Násedlovice leží na čáře.
 
 **Široká hranice: celé Kloboucko a Ždánicko**
 
@@ -708,6 +715,7 @@ Napajedla, Spytihněv, Komárov a Šarovy počítají ke Slovácku všechny pram
 
 - Nářečí (F. Bartoš 1886), kroj (J. Klvaňa 1899, Žlutava jen částečně), hranice u Klvani i u A. Boháče (1922) a Z. Jelínková.
 - Halenkovice uvádí i výčet NÚLK (2002) a seznam z nominace verbuňku (2004); Žlutava v obou chybí.
+- F. Kretz (1924, mapa) má obě obce uvnitř hranice Slovácka.
 - Podle Jelínkové byly obě obce osídleny z Valašska a tanečně se přizpůsobily okolí.
 
 **K Hané**
@@ -716,9 +724,13 @@ Napajedla, Spytihněv, Komárov a Šarovy počítají ke Slovácku všechny pram
 
 ### Pohořelice a Oldřichovice
 
+**Mimo Slovácko**
+
+- F. Kretz (1924, mapa) vede hranici Slovácka mezi Napajedly a oběma obcemi; Komárov a Šarovy jsou uvnitř.
+
 **Bez výslovného zařazení**
 
-- Starší prameny ani seznamy NÚLK je nejmenují. Leží mezi Napajedly a Komárovem; mapa Malach–Válka má Oldřichovice ve Slovácku.
+- Ostatní starší prameny ani seznamy NÚLK je nejmenují. Leží mezi Napajedly a Komárovem; mapa Malach–Válka má Oldřichovice ve Slovácku.
 
 ### Otrokovice, Kvasice a Tlumačov
 
