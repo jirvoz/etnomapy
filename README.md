@@ -38,6 +38,7 @@ skripty/                 společné skripty
   koncepty_spolecne.py   kreslicí nástroje: popisky, reliéf, měřítko, tiráž
   sporna_uzemi.py        sporná území: výběr katastrů, detailní mapy, tabulky a PREHLED.md (web_sporna.py = jejich stránky)
   web.py                 sestaví celý web (web_spolecne.py = společné části stránek, licence)
+  web_preklad.py         jazykové verze webu; slovníky překladů jsou ve web_preklady/<jazyk>/
   web_sablony/           styl, skript stránky, písma a oddíly úvodní stránky „Jak mapy číst“ a „Upravte si mapu podle sebe“
 gis/                     stažená data společná všem mapám (RÚIAN, výškový model, sčítání)
 literatura/              prameny; mapy_hranic/ = cizí mapy k porovnání hranic (většinou pokrývají celou Moravu)
@@ -81,6 +82,9 @@ někdejší úvodní stránky (`/#sporne`) vedou na stránku Slovácka. Kdyby by
 
 - Texty stránky mapy jsou v `mapy/<mapa>/web_obsah.py`, stavba stránek ve `skripty/web.py`, společné části (listy map, legenda
   regionů, záhlaví, patička) a texty licencí podkladových dat ve `skripty/web_spolecne.py`.
+- Anglická verze je ve `web/en/` se stejnými adresami (`/en/slovacko/sporna/`). Texty se píšou jen česky, `skripty/web_preklad.py`
+  z hotových českých stránek udělá překlad podle slovníků `skripty/web_preklady/en/*.po`. Obrázky, PDF a data mají obě verze společné.
+  Postup po změně textů a přidání dalšího jazyka popisuje záhlaví `web_preklad.py`.
 - Styl `styl.css`, skript `web.js` (zvětšení mapy, hledání obce, lišta sporných území), oddíly úvodní stránky „Jak mapy číst“
   (`cteni.html`) a „Upravte si mapu podle sebe“ (`upravy.html`) a písma jsou ve `skripty/web_sablony/`. Bez JavaScriptu je na stránkách všechno kromě hledání obce.
 - Písma Libre Franklin a Yrsa (SIL Open Font License 1.1) se načítají z webu samotného, ne z cizích serverů.

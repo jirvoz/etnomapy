@@ -1,0 +1,485 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+msgid "Přeskočit na obsah"
+msgstr "Skip to content"
+
+msgid "Etnomapy – všechny mapy"
+msgstr "Etnomapy – all maps"
+
+msgid "Mapy"
+msgstr "Maps"
+
+msgid "Slovácko"
+msgstr "Slovácko"
+
+msgid "Valašsko"
+msgstr "Valašsko"
+
+msgid "Morava a Slezsko"
+msgstr "Moravia and Silesia"
+
+msgid "Česko"
+msgstr "Czech Republic"
+
+msgid "Slovensko"
+msgstr "Slovakia"
+
+msgid "Maďarsko"
+msgstr "Hungary"
+
+msgid "Polsko"
+msgstr "Poland"
+
+msgid "Na stránce"
+msgstr "On this page"
+
+msgid "Mapa ke stažení"
+msgstr "Download the map"
+
+msgid "Přehledná"
+msgstr "General map"
+
+msgid "PDF pro tisk <1>{1} MB</1>"
+msgstr "PDF for printing <1>{1} MB</1>"
+
+msgid "velký náhled"
+msgstr "large preview"
+
+msgid "Mapa je kreslená z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Smíte ji šířit a upravovat, i komerčně, pod licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <1>Licence a podkladová data</1>."
+msgstr "The map is drawn from open data by ČÚZK, OpenStreetMap and Copernicus. You may share and adapt it, even commercially, under the CC BY 4.0 licence (please credit the source); see the section <1>Licence and base data</1> for details."
+
+msgid "Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0. Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte."
+msgstr "The vector PDF is ready for printing at A3. For a larger poster you can choose any size from A1 to B0. Only the terrain shading is embedded as a raster image. Click the preview to enlarge the map."
+
+msgid "{1} obcí, {2} katastrů, {3} km²."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km²."
+
+msgid "Hřebečsko"
+msgstr "Hřebečsko"
+
+msgid "Tabulka, dá se posouvat do stran"
+msgstr "Table, can be scrolled sideways"
+
+msgid "Pramen"
+msgstr "Source"
+
+msgid "Dělení"
+msgstr "Division"
+
+msgid "Lidové tance z Čech, Moravy a Slezska (NÚLK, 1994–1997)"
+msgstr "Lidové tance z Čech, Moravy a Slezska (NÚLK, 1994–1997)"
+
+msgid "Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí? Napište mi na <1>etnomapy@kosarky.cz</1>."
+msgstr "Do you know more about a particular municipality – which region it belongs to by costume, dialect or customs? Write to me at <1>etnomapy@kosarky.cz</1>."
+
+msgid "Sporná území: různé názory na rozdělení"
+msgstr "Disputed areas: differing views on the division"
+
+msgid "Č."
+msgstr "No."
+
+msgid "Území"
+msgstr "Area"
+
+msgid "Názory v pramenech"
+msgstr "Views in the sources"
+
+msgid "Všech čtrnáct území podrobně: názory, doklady a detailní mapy"
+msgstr "All fourteen areas in detail: views, evidence and detail maps"
+
+msgid "Jak mapa vznikla"
+msgstr "How the map was made"
+
+msgid "Prameny"
+msgstr "Sources"
+
+msgid "R. Jeřábek, J. Vařeka, J. Woitsch: Národopisné regiony 1 : 1 500 000, in Atlas krajiny České republiky (MŽP a VÚKOZ 2009), mapa 122"
+msgstr "R. Jeřábek, J. Vařeka, J. Woitsch: Národopisné regiony 1 : 1 500 000, in Atlas krajiny České republiky (MŽP and VÚKOZ 2009), map 122"
+
+msgid "Podrobné doklady k jednotlivým sporným územím: <1>přehled v repozitáři projektu</1>"
+msgstr "Detailed evidence for the individual disputed areas (in Czech): <1>overview in the project repository</1>"
+
+msgid "Licence a podkladová data"
+msgstr "Licence and base data"
+
+msgid "<1>Vlastní mapy, texty a tabulky:</1> © 2026 Etnomapy Kosárky.cz, licence <2>CC BY 4.0</2> (uveďte zdroj; užít je smíte i komerčně)."
+msgstr "<1>Original maps, texts and tables:</1> © 2026 Etnomapy Kosárky.cz, <2>CC BY 4.0</2> licence (please credit the source; commercial use is allowed)."
+
+msgid "Jak mapu citovat"
+msgstr "How to cite the map"
+
+msgid "Pokud jste mapu upravili, připište to. Úplné údaje o zdrojích jsou v tiráži mapy; u výřezu bez tiráže uveďte i povinná znění ze seznamu podkladových dat."
+msgstr "If you have modified the map, say so. Full details of the data sources are in the credits on the map; if you use a detail without the credits, include the mandatory wording from the list of base data as well."
+
+msgid "Podkladová data"
+msgstr "Base data"
+
+msgid "Podkladová data mají vlastní licence a jejich podmínky platí dál:"
+msgstr "The base data have their own licences, whose terms continue to apply:"
+
+msgid "<1>ČÚZK, 2026</1> – RÚIAN (hranice obcí, katastrů a České republiky) a ZABAGED® (vodní toky a plochy), licence <2>CC BY 4.0</2>, podmínky: <3>Podmínky poskytování prostorových dat ČÚZK</3>. Upraveno: výběr území, generalizace, převod do lokálního příčného Mercatoru, spojení katastrů do regionů."
+msgstr "<1>ČÚZK, 2026</1> – RÚIAN (boundaries of municipalities, cadastral areas and the Czech Republic) and ZABAGED® (watercourses and water bodies), <2>CC BY 4.0</2> licence, terms: <3>Conditions for the provision of ČÚZK spatial data (in Czech)</3>. Modified: selection of the area, generalisation, conversion to a local transverse Mercator projection, merging of cadastral areas into regions."
+
+msgid "<1>Reliéf:</1> produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Organizace odpovědné za program Copernicus nenesou odpovědnost za jakékoli užití Copernicus WorldDEM-30."
+msgstr "<1>Relief:</1> produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme do not incur any liability for any use of the Copernicus WorldDEM-30."
+
+msgid "<1>Silnice, železnice, sídla, vrcholy, hranice sousedních států a hranice historických zemí:</1> mapová data z <2>OpenStreetMap</2>, licence <3>ODbL 1.0</3>. Data odvozená z OSM, jak vstupují do map, a postup jejich vzniku jsou ke stažení pod ODbL: <4>GeoPackage</4>, <5>popis</5>, dotazy Overpass (<6>silnice a železnice</6>, <7>sídla a vrcholy</7>, <8>hranice států</8>, <9>hranice zemí</9>) a <10>skript zpracování</10> s <11>nastavením mapy</11>."
+msgstr "<1>Roads, railways, settlements, peaks, boundaries of neighbouring countries and of the historical lands:</1> map data from <2>OpenStreetMap</2>, <3>ODbL 1.0</3> licence. The data derived from OSM, as used in the maps, and the process by which they were created can be downloaded under the ODbL: <4>GeoPackage</4>, <5>description (in Czech)</5>, Overpass queries (<6>roads and railways</6>, <7>settlements and peaks</7>, <8>country boundaries</8>, <9>boundaries of the lands</9>) and the <10>processing script</10> with the <11>map settings</11>."
+
+msgid "<1>Logo a ikona webu:</1> kohout z loga projektu <2>Kosárky.cz</2> v cihlovém mapovém špendlíku."
+msgstr "<1>Website logo and icon:</1> the rooster from the logo of the <2>Kosárky.cz</2> project in a brick-red map pin."
+
+msgid "Kontakt"
+msgstr "Contact"
+
+msgid "Na stejnou adresu pište, pokud chcete hotový tištěný plakát: tisk za úplatu zprostředkuji. Kdo si chce mapu upravit sám, najde data, skripty a návod v <1>repozitáři projektu</1>."
+msgstr "Write to the same address if you would like a finished printed poster: I can arrange printing for a fee. If you want to modify the map yourself, you will find the data, scripts and instructions in the <1>project repository</1>."
+
+msgid "Zvětšená mapa"
+msgstr "Enlarged map"
+
+msgid "Zavřít"
+msgstr "Close"
+
+msgid "sporné zařazení"
+msgstr "disputed classification"
+
+msgid "Sporné zařazení:"
+msgstr "Disputed classification:"
+
+msgid "obec"
+msgstr "municipality"
+
+msgid "krojový okrsek"
+msgstr "costume district"
+
+msgid "přechodné pásmo"
+msgstr "transition zone"
+
+msgid "Zobrazeno 12 z {n}; upřesněte hledání."
+msgstr "Showing 12 of {n}; please refine your search."
+
+msgid "Sporná území"
+msgstr "Disputed areas"
+
+msgid "Co ukazují mapy"
+msgstr "What the maps show"
+
+msgid "Zařazení v mapě po katastrech (kliknutím zvětšit)"
+msgstr "Classification on the map by cadastral area (click to enlarge; labels in Czech)"
+
+msgid "Po katastrech: zařazení v mapě a co uvádějí prameny"
+msgstr "By cadastral area: classification on the map and what the sources say"
+
+msgid "katastr"
+msgstr "cadastral area"
+
+msgid "v mapě"
+msgstr "on the map"
+
+msgid "co uvádějí prameny"
+msgstr "what the sources say"
+
+msgid "mimo vybarvení"
+msgstr "outside the coloured areas"
+
+msgid "Další sporná území"
+msgstr "Other disputed areas"
+
+msgid "přehled území"
+msgstr "overview of areas"
+
+msgid "K Horácku"
+msgstr "Part of Horácko"
+
+msgid "Mapy národopisných regionů volně ke stažení a k tisku jako plakát: Slovácko, Valašsko, Morava a Slezsko, Česko, Slovensko, Maďarsko a Polsko."
+msgstr "Maps of ethnographic regions, free to download and print as posters: Slovácko, Valašsko, Moravia and Silesia, the Czech Republic, Slovakia, Hungary and Poland."
+
+msgid "Etnomapy – etnografické mapy národopisných regionů ke stažení"
+msgstr "Etnomapy – maps of ethnographic regions, free to download"
+
+msgid "Etnomapy"
+msgstr "Etnomapy"
+
+msgid "etnografické mapy volně ke stažení a k tisku"
+msgstr "ethnographic maps, free to download and print"
+
+msgid "Jak mapy číst"
+msgstr "How to read the maps"
+
+msgid "Vlastní úpravy"
+msgstr "Make your own"
+
+msgid "Licence"
+msgstr "Licence"
+
+msgid "Repozitář na GitHubu"
+msgstr "GitHub repository"
+
+msgid "Náhled mapy Slovácka"
+msgstr "Preview of the map of Slovácko"
+
+msgid "9 podregionů, 12 podob mapy, formát A3 a A5"
+msgstr "9 subregions, 12 versions of the map, A3 and A5"
+
+msgid "Devět podregionů od Podluží po Luhačovské Zálesí v podrobnosti jednotlivých obcí a katastrů. Dvanáct podob mapy od podrobné po uměleckou, zajímavosti a sporná území s přehledem různých názorů."
+msgstr "Nine subregions of Moravian Slovakia, from Podluží to Luhačovské Zálesí, down to individual municipalities and cadastral areas. Twelve versions of the map, from detailed to artistic, points of interest, and disputed areas with an overview of the differing views."
+
+msgid "Podoby mapy: <1>A podrobná</1>, <2>B atlasová s reliéfem</2>, <3>C s rejstříkem</3>, <4>D úsporná</4>, <5>E úsporná s reliéfem</5>, <6>F černobílá</6>, <7>G jednoduchá</7>, <8>H nástěnná</8>, <9>I moderní plakát</9>, <10>J stará mapa</10>, <11>K ze jmen</11>, <12>L řezy krajinou</12>."
+msgstr "Versions of the map: <1>A detailed</1>, <2>B atlas style with relief</2>, <3>C with index</3>, <4>D economical</4>, <5>E economical with relief</5>, <6>F black and white</6>, <7>G simple</7>, <8>H wall map</8>, <9>I modern poster</9>, <10>J old map</10>, <11>K made of names</11>, <12>L landscape sections</12>."
+
+msgid "Náhled mapy Valašska"
+msgstr "Preview of the map of Valašsko"
+
+msgid "13 podoblastí, 3 podoby mapy, formát A3 a A5"
+msgstr "13 sub-areas, 3 versions of the map, A3 and A5"
+
+msgid "Třináct podoblastí od Rožnovska po Brumovsko v podrobnosti jednotlivých obcí a katastrů, s přechodnými pásmy k Lašsku, Hané a Slovácku. Tři podoby mapy a sporná území s přehledem různých názorů."
+msgstr "Thirteen sub-areas of Moravian Wallachia, from Rožnovsko to Brumovsko, down to individual municipalities and cadastral areas, with transition zones towards Lašsko, Haná and Slovácko. Three versions of the map, and disputed areas with an overview of the differing views."
+
+msgid "Podoby mapy: <1>A podrobná</1>, <2>B atlasová s reliéfem</2>, <3>C jednoduchá</3>."
+msgstr "Versions of the map: <1>A detailed</1>, <2>B atlas style with relief</2>, <3>C simple</3>."
+
+msgid "Náhled mapy Moravy a Slezska"
+msgstr "Preview of the map of Moravia and Silesia"
+
+msgid "21 regionů od Horácka po Těšínské Slezsko, včetně oblastí nově osídlených po roce 1945. Přehledná mapa na A3 s reliéfem, městy a řekami."
+msgstr "21 regions from Horácko to Cieszyn Silesia, including the areas resettled after 1945. A general map at A3 with relief, towns and rivers."
+
+msgid "Náhled mapy Česka"
+msgstr "Preview of the map of the Czech Republic"
+
+msgid "Celá republika na jednom listu: 10 širších oblastí Čech, v nich Chodsko, Plzeňsko, Blata a další, a 21 regionů Moravy a Slezska."
+msgstr "The whole country on a single sheet: 10 broader regions of Bohemia, among them Chodsko, Plzeňsko, Blata and others, and 21 regions of Moravia and Silesia."
+
+msgid "Náhled mapy Slovenska"
+msgstr "Preview of the map of Slovakia"
+
+msgid "Dvě členění: 22 tradičních etnografických regionů první poloviny 20. století a 31 dnešních kulturních regionů podle soupisu obcí z roku 2025. Texty na mapách jsou slovensky."
+msgstr "Two divisions: 22 traditional ethnographic regions of the first half of the 20th century and 31 present-day cultural regions based on a 2025 list of municipalities. The maps are labelled in Slovak."
+
+msgid "Náhled mapy Maďarska"
+msgstr "Preview of the map of Hungary"
+
+msgid "12 regionů ve čtyřech velkých oblastech, od Kisalföldu po Nyírség, a uvnitř nich pojmenované skupiny jako Őrség, Matyóföld nebo Jászság. Texty na mapě jsou maďarsky."
+msgstr "12 regions in four large areas, from Kisalföld to Nyírség, and within them named groups such as Őrség, Matyóföld and Jászság. The map is labelled in Hungarian."
+
+msgid "Náhled mapy Polska"
+msgstr "Preview of the map of Poland"
+
+msgid "22 krajů od Pomoří po Karpaty a uvnitř nich skupiny jako Kašubové, Kurpie nebo goralé z Podhalí. Texty na mapě jsou polsky."
+msgstr "22 regions from Pomerania to the Carpathians, and within them groups such as the Kashubians, Kurpie and the Gorals of Podhale. The map is labelled in Polish."
+
+msgid "Hranice jsou pásma"
+msgstr "Boundaries are zones"
+
+msgid "Národopisné oblasti nikdy nebyly správními jednotkami. Čára na mapě je jedno z možných řešení; šrafa ukazuje přechodná pásma a místa, kde se tradice po roce 1945 přerušila nebo přenesla odjinud."
+msgstr "Ethnographic regions were never administrative units. The line on the map is one of several possible solutions; hatching marks transition zones and places where tradition was interrupted after 1945 or brought in from elsewhere."
+
+msgid "Skládané z katastrů"
+msgstr "Built from cadastral areas"
+
+msgid "Regiony se skládají z katastrálních území, ne z dnešních obcí: staré prameny jmenují vesnice, které jsou dnes sloučené. Mapa Maďarska je sestavená z obcí a mapa Polska z gmin."
+msgstr "The regions are built from cadastral areas, not from present-day municipalities: old sources name villages that have since been merged. The map of Hungary is built from municipalities and the map of Poland from gminas."
+
+msgid "Mapové podklady"
+msgstr "Base data for the maps"
+
+msgid "Mapy vycházejí z otevřených dat. Hranice obcí a katastrů jsou z dat ČÚZK a ZBGIS®, v Maďarsku z OpenStreetMap a názvy obcí z KSH, v Polsku jsou hranice i sídla z GUGiK. Reliéf je z dat Copernicus, silnice a ostatní sídla z OpenStreetMap."
+msgstr "The maps are based on open data. The boundaries of municipalities and cadastral areas come from ČÚZK and ZBGIS® data; in Hungary they come from OpenStreetMap and the names of municipalities from KSH; in Poland both boundaries and settlements come from GUGiK. The relief comes from Copernicus data, roads and other settlements from OpenStreetMap."
+
+msgid "O mapách"
+msgstr "About the maps"
+
+msgid "Mapy národopisných regionů volně ke stažení pro každého, kdo si je chce vytisknout jako plakát nebo je použít v dalších materiálech: Slovácko, Valašsko, Morava a Slezsko, Česko, Slovensko, Maďarsko a Polsko. U každé mapy najdete PDF pro tisk, prameny a postup, jak vznikla."
+msgstr "Maps of ethnographic regions, free to download for anyone who wants to print them as posters or use them in other materials: Slovácko, Valašsko, Moravia and Silesia, the Czech Republic, Slovakia, Hungary and Poland. Each map comes with a PDF for printing, its sources and an account of how it was made. The maps are labelled in the language of the country they show."
+
+msgid "Tisk a kontakt"
+msgstr "Printing and contact"
+
+msgid "Podněty ke zlepšení map nebo celého projektu, opravy a dotazy posílejte na <1>etnomapy@kosarky.cz</1>."
+msgstr "Please send suggestions for improving the maps or the project as a whole, corrections and questions to <1>etnomapy@kosarky.cz</1>."
+
+msgid "Na stejnou adresu pište, pokud chcete hotový tištěný plakát: tisk za úplatu zprostředkuji."
+msgstr "Write to the same address if you would like a finished printed poster: I can arrange printing for a fee."
+
+msgid "Upravte si mapu podle sebe"
+msgstr "Adapt a map to your needs"
+
+msgid "Nehodí se vám některá mapa přesně tak, jak je? Můžete si ji upravit podle vlastní potřeby: změnit členění regionů nebo vzhled."
+msgstr "Is one of the maps not quite what you need? You can adapt it: change the division into regions or the look of the map."
+
+msgid "Mapy kreslí vlastní kód, který je veřejný. V <1>repozitáři projektu na GitHubu</1> najdete data, skripty i návod a mapu si můžete upravit sami, třeba s pomocí AI agenta (návod pro lidi i agenty je v souboru <2>AGENTS.md</2>). Upravenou mapu smíte šířit dál, i komerčně, když uvedete zdroje a připíšete, že je upravená; podmínky jsou u každé mapy v oddílu Licence."
+msgstr "The maps are drawn by custom code, which is public. The <1>project repository on GitHub</1> contains the data, scripts and instructions (in Czech), so you can modify a map yourself, for example with the help of an AI agent (the guide for people and agents alike is in the file <2>AGENTS.md</2>). You may distribute a modified map, even commercially, as long as you credit the sources and state that it has been modified; the terms are given for each map in its Licence section."
+
+msgid "Vlastní mapy, texty a tabulky"
+msgstr "Original maps, texts and tables"
+
+msgid "© 2026 Etnomapy Kosárky.cz, licence <1>CC BY 4.0</1> (uveďte zdroj; užít je smíte i komerčně)."
+msgstr "© 2026 Etnomapy Kosárky.cz, <1>CC BY 4.0</1> licence (please credit the source; commercial use is allowed)."
+
+msgid "Podkladová data mají vlastní licence a jejich podmínky platí dál. Každá mapa má jejich seznam, povinná uvedení zdrojů a data odvozená z OpenStreetMap na své stránce: <1>Slovácko</1>, <2>Valašsko</2>, <3>Morava a Slezsko</3>, <4>Česko</4>, <5>Slovensko</5>, <6>Maďarsko</6> a <7>Polsko</7>."
+msgstr "The base data have their own licences, whose terms continue to apply. The page of each map lists them, together with the mandatory credits and the data derived from OpenStreetMap: <1>Slovácko</1>, <2>Valašsko</2>, <3>Moravia and Silesia</3>, <4>Czech Republic</4>, <5>Slovakia</5>, <6>Hungary</6> and <7>Poland</7>."
+
+msgid "Logo a ikona webu"
+msgstr "Website logo and icon"
+
+msgid "Kohout z loga projektu <1>Kosárky.cz</1> v cihlovém mapovém špendlíku."
+msgstr "The rooster from the logo of the <1>Kosárky.cz</1> project in a brick-red map pin."
+
+msgid "Etnomapy. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Etnomapy. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+
+msgid "Na stránce: <1>mapa</1>, <2>regiony</2>, <3>různá dělení</3>, <4>sporná území</4>, <5>jak mapa vznikla</5>, <6>prameny</6>, <7>licence</7>, <8>kontakt</8>, <9>repozitář na GitHubu</9>."
+msgstr "On this page: <1>map</1>, <2>regions</2>, <3>different divisions</3>, <4>disputed areas</4>, <5>how the map was made</5>, <6>sources</6>, <7>licence</7>, <8>contact</8>, <9>GitHub repository</9>."
+
+msgid "Regiony na mapě"
+msgstr "Regions on the map"
+
+msgid "regionů"
+msgstr "regions"
+
+msgid "{1} km²"
+msgstr "{1} km²"
+
+msgid "{1} obcí, {2} km²."
+msgstr "{1} municipalities, {2} km²."
+
+msgid "Všech sedmnáct území podrobně: názory, doklady a detailní mapy"
+msgstr "All seventeen areas in detail: views, evidence and detail maps"
+
+msgid "Zařazení v mapě po obcích (kliknutím zvětšit)"
+msgstr "Classification on the map by municipality (click to enlarge; labels in Czech)"
+
+msgid "Po obcích: zařazení v mapě a co uvádějí prameny"
+msgstr "By municipality: classification on the map and what the sources say"
+
+msgid "obcí ({1} katastrálních území)"
+msgstr "municipalities ({1} cadastral areas)"
+
+msgid "Haná"
+msgstr "Haná"
+
+msgid "Lašsko"
+msgstr "Lašsko"
+
+msgid "Těšínské Slezsko"
+msgstr "Cieszyn Silesia"
+
+msgid "Brněnsko"
+msgstr "Brněnsko"
+
+msgid "Kravařsko"
+msgstr "Kravařsko"
+
+msgid "R. Malach, M. Válka: <1>Etnografická a kulturně-geografická diferenciace a rajonizace Moravy a Slezska</1> (MU Brno 2015)"
+msgstr "R. Malach, M. Válka: <1>Etnografická a kulturně-geografická diferenciace a rajonizace Moravy a Slezska</1> (MU Brno 2015)"
+
+msgid "R. Jeřábek: mapa <1>Národopisné oblasti Moravy a Slezska</1> (NÚLK)"
+msgstr "R. Jeřábek: map <1>Národopisné oblasti Moravy a Slezska</1> (NÚLK)"
+
+msgid "F. Bartoš: <1>Dialektologie moravská I</1> (1886)"
+msgstr "F. Bartoš: <1>Dialektologie moravská I</1> (1886)"
+
+msgid "B. Dudík: <1>Catalog der nationalen Hausindustrie und der Volkstrachten in Mähren</1> (1873)"
+msgstr "B. Dudík: <1>Catalog der nationalen Hausindustrie und der Volkstrachten in Mähren</1> (1873)"
+
+msgid "Na sloupec „Malach–Válka“ v tabulkách po katastrech u sporných území (orientační strojové čtení této mapy) se licence CC BY 4.0 nevztahuje."
+msgstr "The CC BY 4.0 licence does not apply to the column “Malach–Válka” in the tables by cadastral area for the disputed areas (an approximate machine reading of that map)."
+
+msgid "Malach–Válka"
+msgstr "Malach–Válka"
+
+msgid "Rozsah"
+msgstr "Extent"
+
+msgid "Zařazení"
+msgstr "Classification"
+
+msgid "Samostatný region"
+msgstr "A region in its own right"
+
+msgid "Kelečsko, Pobečví a Záhoří"
+msgstr "Kelečsko, Pobečví and Záhoří"
+
+msgid "K Valašsku"
+msgstr "Part of Valašsko"
+
+msgid "K Lašsku"
+msgstr "Part of Lašsko"
+
+msgid "valašsko-lašské pomezí (Jelínková)"
+msgstr "Valašsko–Lašsko borderland (Jelínková)"
+
+msgid "Ke Kravařsku"
+msgstr "Part of Kravařsko"
+
+msgid "Přechod"
+msgstr "Transition"
+
+msgid "Přechodné území"
+msgstr "Transitional area"
+
+msgid "Kam patří obec nebo katastr:"
+msgstr "Find a municipality or cadastral area:"
+
+msgid "Přehled podob mapy"
+msgstr "Overview of the versions of the map"
+
+msgid "A Podrobná"
+msgstr "A Detailed"
+
+msgid "A"
+msgstr "A"
+
+msgid "B Atlasová s reliéfem"
+msgstr "B Atlas style with relief"
+
+msgid "B"
+msgstr "B"
+
+msgid "C"
+msgstr "C"
+
+msgid "A3 na šířku, {1} : {2}"
+msgstr "A3 landscape, {1}:{2}"
+
+msgid "PDF pro tisk {1} MB, podoba A"
+msgstr "PDF for printing {1} MB, version A"
+
+msgid "PDF pro tisk {1} MB, podoba B"
+msgstr "PDF for printing {1} MB, version B"
+
+msgid "PDF pro tisk {1} MB, podoba C"
+msgstr "PDF for printing {1} MB, version C"
+
+msgid "A5 na šířku"
+msgstr "A5 landscape"
+
+msgid "O mapě"
+msgstr "About the map"
+
+msgid "Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Mapy a texty smíte šířit a upravovat, i komerčně, pod licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <1>Licence a podkladová data</1>."
+msgstr "The maps are drawn from open data by ČÚZK, OpenStreetMap and Copernicus. You may share and adapt the maps and texts, even commercially, under the CC BY 4.0 licence (please credit the source); see the section <1>Licence and base data</1> for details."
+
+msgid "{1}–{2} m"
+msgstr "{1}–{2} m"
+
+msgid "Rozloha a počty obcí jsou spočítané z hranic na mapě; při jiném vymezení by vyšly jinak."
+msgstr "The area and the numbers of municipalities are calculated from the boundaries on the map; a different definition would give different figures."
+
+msgid "Hledat obec nebo katastr"
+msgstr "Find a municipality or cadastral area"
+
+msgid "Kopanice"
+msgstr "Kopanice"
+
+msgid "K Hané"
+msgstr "Part of Haná"
+
+msgid "Podle kroje"
+msgstr "By costume"

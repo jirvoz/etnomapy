@@ -301,7 +301,7 @@ def podstranky():
     dku = mat.merge(nav[["KOD", "region", "podoblast", "sporne"]], on="KOD", how="left").merge(
         cm[["KOD", "Plocek2002", "Plocek2002_podil", "MalachValka2015", "Jerabek"]], on="KOD", how="left").fillna("")
     sp_html = "".join(
-        f"<tr><td>{e(r.NAZEV)}</td><td>{e(r.OBEC)}</td><td>{W.chip(MAPA.BARVY[r.region])}"
+        f"<tr><td translate=\"no\">{e(r.NAZEV)}</td><td translate=\"no\">{e(r.OBEC)}</td><td>{W.chip(MAPA.BARVY[r.region])}"
         f"{e(r.region)}</td><td>{e(r.sporne)}</td><td class=\"c\">{uzemi_ku(r.KOD, r.sporne)}</td></tr>" for r in sp.itertuples())
     konec = f"""<details><summary>Všech {len(sp)} katastrů, u kterých se prameny rozcházejí nebo zařazení neuvádějí</summary>
 <div {W.POSUVNA}><table>

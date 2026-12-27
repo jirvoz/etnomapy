@@ -78,7 +78,10 @@ Ke kroku 5:
 
 - Po změně přiřazení katastrů projděte kroky **2 → 3 → 4 (→ 5 → 6)**. Krok 3 je nutný, protože podklad
   obsahuje i plochy regionů.
-- Po změně jen vzhledu (barvy, písmo, rozvržení) stačí krok **4 (→ 6)**, po změně textů na webu krok **6**.
+- Po změně jen vzhledu (barvy, písmo, rozvržení) stačí krok **4 (→ 6)**, po změně textů na webu krok **6**
+  (`skripty/web.py stranky` vynechá obrázky a data).
+- Po změně textů na webu doplňte i překlady: `skripty/web_preklad.py en` přidá do slovníků `skripty/web_preklady/en/*.po` nové úseky
+  s prázdným `msgstr`; po jejich přeložení znovu krok **6**. Nepřeložené úseky zůstanou na anglických stránkách česky a `web.py` je spočítá.
 
 ## 3. Úpravy mapy podle sebe – kde co je
 
@@ -99,6 +102,7 @@ a `sporne_prehled.py` leží v její složce `skripty/`.
 | výřez podkladu, které řeky a nádrže se kreslí, rozlišení reliéfu | `OKRAJ`, `REKY_MIN_KM`, `REKY_TRIDY`, `NADRZE_MIN_M2`, `RELIEF_KROK` v `mapa.py`; pak krok 3 |
 | verze a datum v tiráži a na webu | `VERZE` a `DATUM` v `mapa.py`; u map v jazyce jiného státu je vydání v tiráži napsané přímo ve `skripty/koncepty.py` |
 | texty na webu | `web_obsah.py` (`KONCEPTY`, `PRAMENY`, fakta); texty ke sporným územím jsou v `sporne_prehled.py` (`BODY`); stavba stránek, úvodní stránka a licence podkladových dat ve `skripty/web.py` a `skripty/web_spolecne.py` |
+| překlad webu | slovníky `skripty/web_preklady/<jazyk>/*.po`; nový jazyk se přidá v `JAZYKY` ve `skripty/web_preklad.py`; `skripty/web_preklad.py en --kontrola` vypíše chybějící překlady a nesedící značky |
 | vzhled webu, oddíly „Jak mapy číst“ a „Upravte si mapu podle sebe“ | `styl.css`, `web.js`, `cteni.html` a `upravy.html` ve `skripty/web_sablony/` |
 | nový koncept | funkce `koncept_X(D)` v `koncepty.py` a záznam ve slovníku `KONCEPTY`, popis v `KONCEPTY` ve `web_obsah.py` a řádek v `README.md` mapy; písmeno podle místa v pořadí od nejpraktičtějšího po nejvíc umělecký; společné funkce (popisky, reliéf, měřítko, růžice, tiráž) jsou v `skripty/koncepty_spolecne.py` a používají je všechny mapy |
 
@@ -160,7 +164,7 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
    s počty obcí a rozlohou udělá `legenda_regionu()`, licence podkladových dat se skládají z `LIC_…`
    a `lic_…()` ve `skripty/web_spolecne.py`.
 7. **Zveřejnění.** `NA_WEB = True` a `skripty/web.py`. Od druhé mapy je na úvodní stránce výběr map; adresy dosavadních map
-   se nezmění. Novou mapu doplňte do tabulky v `README.md`. Rozpracovaná mapa na web nepatří ani jako zmínka.
+   se nezmění. Novou mapu doplňte do tabulky v `README.md` a její texty přeložte (`skripty/web_preklad.py`). Rozpracovaná mapa na web nepatří ani jako zmínka.
 
 **Morava a celá ČR** vystačí se společnými skripty: RÚIAN, ZABAGED® i sčítání pokrývají celou republiku.
 

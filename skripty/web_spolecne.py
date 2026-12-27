@@ -14,6 +14,7 @@ import subprocess
 import geopandas as gpd
 from PIL import Image
 
+import web_preklad
 from katalog import ROOT
 
 WEB = ROOT / "web"
@@ -339,7 +340,7 @@ def legenda(polozky, trida, uroven=3, jazyk=None):
         if p["ku"] is not None:
             pocty.append(pocet(p["ku"], "katastr", "katastry", "katastrů"))
         udaje = ", ".join(pocty + [f"{cislo(p['plocha'])} km²"]).replace(" ", "\u00a0").replace(",\u00a0", ", ") + "."
-        h.append(f"""<li><span class="vzorek" style="background:{p['barva']}"></span><div><h{uroven}{lang}>{e(p['nazev'])}</h{uroven}><p class="mesta"{lang}>{e(p['mesta'] or '–')}</p></div>
+        h.append(f"""<li><span class="vzorek" style="background:{p['barva']}"></span><div><h{uroven}{lang}>{e(p['nazev'])}</h{uroven}><p class="mesta" translate="no"{lang}>{e(p['mesta'] or '–')}</p></div>
 <div>{f"<p>{p['strucne']}</p>" if p['strucne'] else ""}<p class="udaje">{udaje}{f" {e(p['navic'])}." if p['navic'] else ""}</p></div></li>""")
     return f'<ul class="legenda {trida}">' + "\n".join(h) + "</ul>"
 
@@ -505,7 +506,7 @@ def hlavicka(titul, popis, popis_kratce, adresa, obrazek):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titul)}</title>
 <meta name="description" content="{e(popis)}">
-<link rel="canonical" href="{URL}/{adresa}">
+<link rel="canonical" href="{URL}/{adresa}">{web_preklad.alternativy(adresa)}
 <link rel="icon" href="{koren}favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="{koren}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{koren}apple-touch-icon.png">
@@ -528,15 +529,17 @@ def logo(koren, alt):
     return f'<img src="{koren}logo.svg" width="1047" height="252" alt="{alt}">'
 
 
-def zahlavi(mapy, zde, titul, podtitul, koren, vedle=""):
-    """Záhlaví stránky mapy: logo vede na úvodní stránku, odkazy na všechny mapy, titul a podtitul; `vedle` = hledání obce."""
+def zahlavi(mapy, zde, titul, podtitul, adresa, vedle=""):
+    """Záhlaví stránky mapy: logo vede na úvodní stránku, odkazy na všechny mapy a na jazykové verze,
+    titul a podtitul; `vedle` = hledání obce."""
+    koren = cesta_ke_koreni(adresa)
     nav, nadpis = "", f"<h1>{e(titul)}</h1><p>{e(podtitul)}</p>"
     if len(mapy) > 1:
         nav = '<nav aria-label="Mapy">' + "".join(
             f'<a href="{koren}{m.KOD}/"{" aria-current=" + chr(34) + "page" + chr(34) if m is zde else ""}>{e(m.NAZEV)}</a>' for m in mapy) + "</nav>\n"
     return f"""<header class="hlava">
 <a class="domu" href="{koren}">{logo(koren, "Etnomapy – všechny mapy")}</a>
-{nav}<div class="titul">{f"<div>{nadpis}</div>{chr(10)}{vedle}" if vedle else nadpis}</div>
+{nav}{web_preklad.prepinac(adresa)}<div class="titul">{f"<div>{nadpis}</div>{chr(10)}{vedle}" if vedle else nadpis}</div>
 </header>"""
 
 

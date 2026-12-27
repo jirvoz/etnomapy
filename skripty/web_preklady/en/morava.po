@@ -1,0 +1,1568 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+msgid "Mapa 21 národopisných a kulturních regionů Moravy a Českého Slezska kolem roku 1900, volně ke stažení a k tisku jako plakát: Haná, Valašsko, Slovácko, Lašsko, Horácko a další. Přehled regionů, prameny a postup."
+msgstr "A map of 21 ethnographic and cultural regions of Moravia and Czech Silesia around 1900, free to download and to print as a poster: Haná, Valašsko, Slovácko, Lašsko, Horácko and others. Overview of the regions, sources and method."
+
+msgid "Morava a Slezsko – etnografická mapa národopisných regionů | Etnomapy"
+msgstr "Moravia and Silesia – map of ethnographic regions | Etnomapy"
+
+msgid "Mapa 21 národopisných regionů Moravy a Českého Slezska volně ke stažení a k tisku."
+msgstr "A map of 21 ethnographic regions of Moravia and Czech Silesia, free to download and print."
+
+msgid "etnografická mapa Moravy a Slezska"
+msgstr "ethnographic map of Moravia and Silesia"
+
+msgid "Mapa A – Přehledná: náhled mapy Moravy a Slezska"
+msgstr "Map A – Overview: preview of the map of Moravia and Silesia"
+
+msgid "21 regionů na stínovaném reliéfu, s městy a řekami; tenkou čarou podregiony Slovácka. Mapa je ve formátu A3 na šířku v měřítku 1 : 880 000."
+msgstr "21 regions on shaded relief, with towns and rivers; the subregions of Slovácko are marked with a thin line. The map is in A3 landscape format at a scale of 1:880,000."
+
+msgid "Celá Morava i České Slezsko na jednom listu, bez prázdných míst. Oblasti, které se po roce 1945 nově osídlily, mají tlumenou barvu a šrafu, takže se od ostatních na první pohled liší."
+msgstr "All of Moravia and Czech Silesia on a single sheet, with no empty spaces. Areas that were resettled after 1945 have a muted colour and hatching, so they differ from the others at first glance."
+
+msgid "Popsaná jsou jen města; hranice jsou na okrajích regionů přibližné, takže se mapa nehodí k určení, kam patří konkrétní obec na pomezí."
+msgstr "Only towns are labelled; the boundaries at the edges of the regions are approximate, so the map is not suitable for determining where a particular municipality in a borderland belongs."
+
+msgid "Mapa národopisných a kulturních regionů Moravy a Českého Slezska kolem roku 1900 – Hané, Valašska, Slovácka, Lašska, Horácka, Brněnska, Těšínska a dalších – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech."
+msgstr "A map of the ethnographic and cultural regions of Moravia and Czech Silesia around 1900 – Haná, Valašsko, Slovácko, Lašsko, Horácko, Brněnsko, the Těšín area and others – free to download for anyone who wants to print it as a poster or use it in other materials."
+
+msgid "Prameny dělí Moravu různě a jen málokterý uvádí jednotlivé obce. Hranice na mapě proto vycházejí z několika pramenů a na pomezí regionů jsou přibližné. Kdo chce oblasti vymezit jinak, najde v <1>repozitáři projektu</1> data, skripty i návod (soubor <2>AGENTS.md</2>)."
+msgstr "The sources divide Moravia in different ways and only a few of them list individual municipalities. The boundaries on the map are therefore based on several sources and are approximate in the borderlands between regions. Anyone who wants to define the areas differently will find the data, scripts and instructions (the file <2>AGENTS.md</2>) in the <1>project repository</1>."
+
+msgid "Morava a České Slezsko v hranicích do roku 1928"
+msgstr "Moravia and Czech Silesia within their boundaries until 1928"
+
+msgid "území se po roce 1945 nově osídlilo (na mapě šrafou)"
+msgstr "area resettled after 1945 (hatched on the map)"
+
+msgid "Devět podregionů od Podluží po Luhačovské Zálesí; podrobně je ukazuje <1>mapa Slovácka</1>."
+msgstr "Nine subregions from Podluží to Luhačovské Zálesí; the <1>map of Slovácko</1> shows them in detail."
+
+msgid "Nížina kolem Olomouce, Prostějova, Přerova a Kroměříže. Za Hanou se podle pramenů od 16. století považovalo stále větší území, od povodí řeky Hané až k Olomouci, Litovli a Zábřehu."
+msgstr "The lowland around Olomouc, Prostějov, Přerov and Kroměříž. According to the sources, from the 16th century an ever larger territory was regarded as Haná, from the basin of the river Haná as far as Olomouc, Litovel and Zábřeh."
+
+msgid "Horní Haná"
+msgstr "Horní Haná"
+
+msgid "Severní část Hané kolem Zábřehu, Loštic a Úsova."
+msgstr "The northern part of Haná around Zábřeh, Loštice and Úsov."
+
+msgid "Malá Haná"
+msgstr "Malá Haná"
+
+msgid "Rovina pod západními svahy Drahanské vrchoviny od Boskovic a Letovic k Jevíčku."
+msgstr "The plain below the western slopes of the Drahanská vrchovina highlands from Boskovice and Letovice to Jevíčko."
+
+msgid "Záhoří"
+msgstr "Záhoří"
+
+msgid "Po obou stranách Bečvy mezi Hranicemi, Lipníkem a Bystřicí pod Hostýnem; okraj je přechodný k Hané."
+msgstr "On both sides of the Bečva between Hranice, Lipník and Bystřice pod Hostýnem; the edge is transitional to Haná."
+
+msgid "Kolem Vsetína, Valašského Meziříčí, Rožnova, Frenštátu, Zlína a Valašských Klobouk; třináct podoblastí ukazuje <1>mapa Valašska</1>."
+msgstr "Around Vsetín, Valašské Meziříčí, Rožnov, Frenštát, Zlín and Valašské Klobouky; the <1>map of Valašsko</1> shows its thirteen sub-areas."
+
+msgid "Mezi Ostravou a Frenštátem, na východě přes řeku Ostravici k Frýdku a Morávce."
+msgstr "Between Ostrava and Frenštát, in the east across the river Ostravice to Frýdek and Morávka."
+
+msgid "Od Bohumína a Karviné přes Těšín a Třinec k Jablunkovu."
+msgstr "From Bohumín and Karviná through Těšín and Třinec to Jablunkov."
+
+msgid "Opavské Slezsko"
+msgstr "Opava Silesia"
+
+msgid "Okolí Opavy a výběžky Nízkého Jeseníku ke Klimkovicím a Bílovci."
+msgstr "The surroundings of Opava and the spurs of the Nízký Jeseník towards Klimkovice and Bílovec."
+
+msgid "Hlučínsko"
+msgstr "Hlučínsko"
+
+msgid "Levý břeh řeky Opavy kolem Hlučína a Kravař."
+msgstr "The left bank of the river Opava around Hlučín and Kravaře."
+
+msgid "Území mezi Hanou, Horáckem a Slováckem s vlastním krojem, písněmi a tanci."
+msgstr "The territory between Haná, Horácko and Slovácko, with its own folk costume, songs and dances."
+
+msgid "Drahansko"
+msgstr "Drahansko"
+
+msgid "Drahanská vrchovina mezi Blanskem a Konicí."
+msgstr "The Drahanská vrchovina highlands between Blansko and Konice."
+
+msgid "Horácko"
+msgstr "Horácko"
+
+msgid "Podél česko-moravské hranice kolem Jihlavy, Žďáru nad Sázavou a Dačic."
+msgstr "Along the Bohemian-Moravian border around Jihlava, Žďár nad Sázavou and Dačice."
+
+msgid "Podhorácko"
+msgstr "Podhorácko"
+
+msgid "Třebíčsko, Moravskobudějovicko, Hrotovicko a Náměšťsko, na severu až k Tišnovu; část pramenů je počítá k Horácku."
+msgstr "Třebíčsko, Moravskobudějovicko, Hrotovicko and Náměšťsko, reaching as far as Tišnov in the north; some of the sources count them as part of Horácko."
+
+msgid "Jesenicko"
+msgstr "Jesenicko"
+
+msgid "Jeseníky a Nízký Jeseník kolem Jeseníku, Bruntálu a Šternberka."
+msgstr "The Jeseníky and Nízký Jeseník mountains around Jeseník, Bruntál and Šternberk."
+
+msgid "Podyjí"
+msgstr "Podyjí"
+
+msgid "Podél rakouské hranice od Slavonic přes Znojmo k Mikulovu."
+msgstr "Along the Austrian border from Slavonice through Znojmo to Mikulov."
+
+msgid "Šumpersko"
+msgstr "Šumpersko"
+
+msgid "Kolem Šumperku, Hanušovic a Starého Města."
+msgstr "Around Šumperk, Hanušovice and Staré Město."
+
+msgid "Kolem Moravské Třebové a Svitav; na mapě je jen jeho moravská část."
+msgstr "Around Moravská Třebová and Svitavy; only its Moravian part is on the map."
+
+msgid "Kolem Nového Jičína, Fulneku a Studénky. V širším vymezení zasahuje na západě až k Odrám a Heřmánkům."
+msgstr "Around Nový Jičín, Fulnek and Studénka. In a broader definition it extends in the west as far as Odry and Heřmánky."
+
+msgid "Krnovsko – Osoblažsko"
+msgstr "Krnovsko – Osoblažsko"
+
+msgid "Krnov, Město Albrechtice a Osoblažský výběžek."
+msgstr "Krnov, Město Albrechtice and the Osoblaha salient."
+
+msgid "Javornicko"
+msgstr "Javornicko"
+
+msgid "Javorník, Vidnava a Žulová na severním okraji Slezska."
+msgstr "Javorník, Vidnava and Žulová on the northern edge of Silesia."
+
+msgid "Šrafa označuje tyto regiony: Jesenicko, Podyjí, Šumpersko, Hřebečsko, Kravařsko, Krnovsko – Osoblažsko, Javornicko. Žilo zde převážně německé obyvatelstvo. Jeho odsun po roce 1945 přerušil místní tradici. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů."
+msgstr "Hatching marks these regions: Jesenicko, Podyjí, Šumpersko, Hřebečsko, Kravařsko, Krnovsko – Osoblažsko, Javornicko. The population here was predominantly German. Its transfer after 1945 interrupted the local tradition. The figures apply to the boundaries on the map; a municipality is counted in the region in which the largest part of its cadastral areas lies."
+
+msgid "Jak Moravu dělí prameny"
+msgstr "How the sources divide Moravia"
+
+msgid "Národopisné oblasti nemají ostré hranice a prameny se liší v tom, kolik jich je i kam sahají. Pořadí nevyjadřuje jejich váhu."
+msgstr "Ethnographic regions do not have sharp boundaries, and the sources differ both in how many there are and in how far they extend. The order does not express their weight."
+
+msgid "R. Malach, M. Válka (2015)"
+msgstr "R. Malach, M. Válka (2015)"
+
+msgid "22 regionů, které pokrývají celé území včetně dřívějších německých oblastí; navíc mají Posvitaví kolem Letovic a Záhoří spojují s Kelečskem a Pobečvím."
+msgstr "22 regions covering the whole territory, including the formerly German areas; they additionally have Posvitaví around Letovice, and they combine Záhoří with Kelečsko and Pobečví."
+
+msgid "R. Jeřábek (Národopisná encyklopedie, 2007)"
+msgstr "R. Jeřábek (Národopisná encyklopedie, 2007)"
+
+msgid "Plochou Horácko, Haná s Horní Hanou, Valašsko, Lašsko, Slovácko, Hřebečsko, Kravařsko a Goralé na Jablunkovsku; jen jménem Podhorácko, Malá Haná, Záhoří, luhačovické Zálesí, Brněnsko a opavské a těšínské Slezsko. Zbytek zůstává bez barvy."
+msgstr "Shown as areas: Horácko, Haná with Horní Haná, Valašsko, Lašsko, Slovácko, Hřebečsko, Kravařsko and the Gorals in Jablunkovsko; by name only: Podhorácko, Malá Haná, Záhoří, Luhačovské Zálesí, Brněnsko, and Opava and Cieszyn Silesia. The rest remains uncoloured."
+
+msgid "Horácko a Podhorácko společně, Malá Haná, Záhoří, Haná, Brněnsko, Valašsko, Lašsko a Slezsko, vymezené slovně a obcemi, kde se tance zapsaly. Drahanská vrchovina patří k Malé Hané, Frenštátsko leží na pomezí Valašska a Lašska."
+msgstr "Horácko and Podhorácko together, Malá Haná, Záhoří, Haná, Brněnsko, Valašsko, Lašsko and Silesia, defined in words and by the municipalities where the dances were recorded. The Drahanská vrchovina highlands belong to Malá Haná; Frenštátsko lies in the borderland of Valašsko and Lašsko."
+
+msgid "F. Bartoš (Dialektologie moravská, 1886)"
+msgstr "F. Bartoš (Dialektologie moravská, 1886)"
+
+msgid "Podle nářečí: slovenské, dolské, valašské a lašské, s výčty obcí."
+msgstr "By dialect: Slovak, “dolské” (lowland), Wallachian and Lach, with lists of municipalities."
+
+msgid "Hranice národopisných oblastí nejsou čáry, ale přechodná pásma, a badatelé je vedou různě podle toho, zda vycházejí z kroje, nářečí, tance, hospodaření nebo ze správy. Tady je 13 území Moravy a Slezska, na jejichž zařazení nebo rozsahu se prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Území uvnitř Slovácka a na jeho okraji popisuje <1>mapa Slovácka</1>, okraje Valašska podrobněji <2>mapa Valašska</2>."
+msgstr "The boundaries of ethnographic regions are not lines but transition zones, and scholars draw them differently depending on whether they start from folk costume, dialect, dance, farming or administration. Here are 13 areas of Moravia and Silesia on whose classification or extent the sources disagree, and for each of them the individual views: who holds them and what they are based on. Areas within Slovácko and on its edge are described with the <1>map of Slovácko</1>, the edges of Valašsko in more detail with the <2>map of Valašsko</2>."
+
+msgid "Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jednomu regionu; kam ho řadí, ukazuje u každého území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká."
+msgstr "The order of the views does not express their weight. The map has to assign each cadastral area to a single region; where it places it is shown for each area by the detail map and the “on the map” column. This says nothing about whether the other views are correct."
+
+msgid "Horácko a Podhorácko"
+msgstr "Horácko and Podhorácko"
+
+msgid "<1>Samostatnost Podhorácka:</1> Podhorácko zvlášť, s hranicí vůči Horácku · Horácko s Podhoráckem dohromady · Podhorácko jako přechod k Hané"
+msgstr "<1>The status of Podhorácko:</1> Podhorácko separate, with a boundary towards Horácko · Horácko and Podhorácko together · Podhorácko as a transition to Haná"
+
+msgid "<1>Vnitřní členění:</1> Třebíčsko, Náměšťsko a Velkobítešsko jako jeden celek, jih jako druhý · Jihlavsko jako zvláštní část Horácka"
+msgstr "<1>Internal division:</1> Třebíčsko, Náměšťsko and Velkobítešsko as one unit, the south as another · Jihlavsko as a distinct part of Horácko"
+
+msgid "<1>Ráz Brněnska:</1> Osobitá oblast, „kraj brněnských Hanáků“ · Umělé jméno pro přechodné pásmo"
+msgstr "<1>The character of Brněnsko:</1> A distinctive area, “the region of the Brno Hanaks” · An artificial name for a transition zone"
+
+msgid "<1>Rozsah:</1> Užší: Brno a nejbližší okolí · Širší: až k Vyškovu, Slavkovu, Kloboukám a Ivančicím · Nejširší: i se Svitavskem a Moravskotřebovskem · Okolí Brna jako okraj velké Hané"
+msgstr "<1>Extent:</1> Narrower: Brno and its immediate surroundings · Wider: as far as Vyškov, Slavkov, Klobouky and Ivančice · Widest: including Svitavsko and Moravskotřebovsko · The surroundings of Brno as the edge of a greater Haná"
+
+msgid "Malá Haná a Drahanská vrchovina"
+msgstr "Malá Haná and the Drahanská vrchovina highlands"
+
+msgid "<1>Malá Haná a vrchovina:</1> Jedna oblast s rovinnou a horskou částí · Drahanská vrchovina zvlášť · Malá Haná k Podhorácku nebo k Hané"
+msgstr "<1>Malá Haná and the highlands:</1> One area with a lowland and an upland part · The Drahanská vrchovina highlands separate · Malá Haná as part of Podhorácko or of Haná"
+
+msgid "<1>Okraje:</1> Letovicko a Blanensko jako Posvitaví · Letovicko k Malé Hané, Adamov a Křtiny k Brněnsku · Plumlovsko k Drahanské vrchovině · Plumlovsko k Hané"
+msgstr "<1>The edges:</1> Letovicko and Blanensko as Posvitaví · Letovicko as part of Malá Haná, Adamov and Křtiny as part of Brněnsko · Plumlovsko as part of the Drahanská vrchovina highlands · Plumlovsko as part of Haná"
+
+msgid "Rozsah Hané a její sever"
+msgstr "The extent of Haná and its north"
+
+msgid "<1>Celá Haná:</1> Úzké jádro · Střední Haná s pevnými hranicemi · Velká Haná"
+msgstr "<1>Haná as a whole:</1> A narrow core · A medium-sized Haná with fixed boundaries · A greater Haná"
+
+msgid "<1>Sever: Zábřežsko, Mohelnicko a Šumpersko:</1> Součást Hané · Horní Haná zvlášť, Šumpersko mimo ni"
+msgstr "<1>The north: Zábřežsko, Mohelnicko and Šumpersko:</1> Part of Haná · Horní Haná separate, Šumpersko outside it"
+
+msgid "<1>Uničov a Šternberk:</1> Na okraji Hané · Mimo Hanou"
+msgstr "<1>Uničov and Šternberk:</1> On the edge of Haná · Outside Haná"
+
+msgid "<1>Vyškovsko:</1> K Hané, nebo mimo ni"
+msgstr "<1>Vyškovsko:</1> Part of Haná, or outside it"
+
+msgid "Okraje Hřebečska: Mohelnicko, Jevíčsko a brodecký ostrov u Konice"
+msgstr "The edges of Hřebečsko: Mohelnicko, Jevíčsko and the Brodek language island near Konice"
+
+msgid "<1>Vsi u Mohelnice:</1> K Hřebečsku · K Horní Hané"
+msgstr "<1>Villages near Mohelnice:</1> Part of Hřebečsko · Part of Horní Haná"
+
+msgid "<1>Vsi mezi Jevíčkem a Moravskou Třebovou:</1> K Hřebečsku · K Malé Hané"
+msgstr "<1>Villages between Jevíčko and Moravská Třebová:</1> Part of Hřebečsko · Part of Malá Haná"
+
+msgid "<1>Brodecko u Konice:</1> Samostatný ostrov mezi Hanou a Hřebečskem · Část Hřebečska"
+msgstr "<1>Brodecko near Konice:</1> A separate island between Haná and Hřebečsko · Part of Hřebečsko"
+
+msgid "<1>Zařazení:</1> Část Hané · Přechod mezi Hanou a Valašskem · Východní okraj k Valašsku · Samostatný region"
+msgstr "<1>Classification:</1> Part of Haná · A transition between Haná and Valašsko · The eastern edge as part of Valašsko · A region in its own right"
+
+msgid "<1>Rozsah:</1> Jen levý břeh Bečvy · Záhoráci a vedle nich Bečváři · Oba břehy"
+msgstr "<1>Extent:</1> Only the left bank of the Bečva · The Záhoráci and, next to them, the Bečváři · Both banks"
+
+msgid "Zlínsko (Podřevnicko)"
+msgstr "Zlínsko (Podřevnicko)"
+
+msgid "Součást Valašska · Přechodná oblast Podřevnicko · Nářečím ke Slovácku · Západ údolí k Hané"
+msgstr "Part of Valašsko · The transitional area of Podřevnicko · Part of Slovácko by dialect · The west of the valley as part of Haná"
+
+msgid "Frenštátsko a pomezí Valašska s Lašskem"
+msgstr "Frenštátsko and the borderland of Valašsko and Lašsko"
+
+msgid "<1>Frenštát a Trojanovice:</1> K Valašsku · K Lašsku · Valašsko-lašské pomezí"
+msgstr "<1>Frenštát and Trojanovice:</1> Part of Valašsko · Part of Lašsko · The Valašsko–Lašsko borderland"
+
+msgid "<1>Štramberk, Kopřivnice a okolí:</1> K Lašsku · K Valašsku"
+msgstr "<1>Štramberk, Kopřivnice and surroundings:</1> Part of Lašsko · Part of Valašsko"
+
+msgid "<1>Hodslavice, Mořkov a Veřovice:</1> Valašské nářečí s lašskými rysy · K Valašsku"
+msgstr "<1>Hodslavice, Mořkov and Veřovice:</1> A Wallachian dialect with Lach features · Part of Valašsko"
+
+msgid "Rozsah Kravařska"
+msgstr "The extent of Kravařsko"
+
+msgid "<1>Kolik obcí:</1> 26 obcí a 18 sporných · Až 70 obcí, nebo jen 18"
+msgstr "<1>How many municipalities:</1> 26 municipalities and 18 disputed ones · As many as 70 municipalities, or only 18"
+
+msgid "<1>Západ: Odry a okolí:</1> Odersko patří ke Kravařsku · Odersko je sporné, nebo patří k Jeseníkům"
+msgstr "<1>The west: Odry and surroundings:</1> Odersko belongs to Kravařsko · Odersko is disputed, or belongs to the Jeseníky"
+
+msgid "<1>Východ: Příbor, Štramberk a Ženklava:</1> Ke Kravařsku · K Lašsku"
+msgstr "<1>The east: Příbor, Štramberk and Ženklava:</1> Part of Kravařsko · Part of Lašsko"
+
+msgid "Lašsko a Těšínsko: Frýdecko"
+msgstr "Lašsko and the Těšín area: Frýdecko"
+
+msgid "<1>Frýdek, Dobrá, Morávka a okolí:</1> K Lašsku · K Těšínskému Slezsku"
+msgstr "<1>Frýdek, Dobrá, Morávka and surroundings:</1> Part of Lašsko · Part of Cieszyn Silesia"
+
+msgid "<1>Co je Lašsko:</1> Menší oblast mezi Ostravou a Frenštátem · Umělé jméno z literatury · Rozsáhlé Lachy až k horní Visle · Území lašského nářečí"
+msgstr "<1>What Lašsko is:</1> A smaller area between Ostrava and Frenštát · An artificial name from the literature · An extensive Lachy as far as the upper Vistula · The territory of the Lach dialect"
+
+msgid "<1>Vasrpoláci na severu:</1> Smíšené obyvatelstvo na česko-polsko-německém pomezí"
+msgstr "<1>Vasrpoláci (“Water Poles”) in the north:</1> A mixed population in the Czech-Polish-German borderland"
+
+msgid "Opavsko, Hlučínsko a Klimkovsko"
+msgstr "Opavsko, Hlučínsko and Klimkovsko"
+
+msgid "<1>Vnitřní dělení:</1> Jedna oblast se třemi částmi · Hlučínsko zvlášť"
+msgstr "<1>Internal division:</1> One area with three parts · Hlučínsko separate"
+
+msgid "<1>Okraje:</1> Studénka a Pustějov k Opavsku · Spálovsko k severní Hané · Krnovsko a Vítkovsko bez zařazení"
+msgstr "<1>The edges:</1> Studénka and Pustějov as part of Opavsko · Spálovsko as part of northern Haná · Krnovsko and Vítkovsko unclassified"
+
+msgid "Jablunkovsko a Goralé"
+msgstr "Jablunkovsko and the Gorals"
+
+msgid "Samostatná goralská oblast · Část Těšínského Slezska"
+msgstr "A separate Goral area · Part of Cieszyn Silesia"
+
+msgid "Podyjí a Dačicko"
+msgstr "Podyjí and Dačicko"
+
+msgid "<1>Celé Podyjí:</1> Samostatný region · Území bez vlastního jména"
+msgstr "<1>Podyjí as a whole:</1> A region in its own right · A territory without a name of its own"
+
+msgid "<1>Dačicko a Jemnicko:</1> K Horácku · Pohraniční obce k německému pásu"
+msgstr "<1>Dačicko and Jemnicko:</1> Part of Horácko · The border municipalities as part of the German belt"
+
+msgid "<1>České obce u Znojma:</1> Ke skupině s Moravskokrumlovskem a Moravskobudějovickem"
+msgstr "<1>Czech municipalities near Znojmo:</1> Grouped with Moravskokrumlovsko and Moravskobudějovicko"
+
+msgid "Všech třináct území podrobně: názory, doklady a detailní mapy"
+msgstr "All thirteen areas in detail: views, evidence and detail maps"
+
+msgid "Regiony se skládají z <1>katastrálních území</1>. Zařazené jsou po správních obvodech obcí s pověřeným úřadem a tam, kde hranice vede jinudy, po jednotlivých obcích nebo katastrech. Tabulka s pramenem u každého řádku je <2>v repozitáři</2>."
+msgstr "The regions are made up of <1>cadastral areas</1>. These are assigned by the administrative districts of municipalities with an authorised municipal office and, where the boundary runs elsewhere, by individual municipalities or cadastral areas. A table with the source for each row is <2>in the repository</2>."
+
+msgid "Přednost mají slovní vymezení regionů v Lidových tancích (NÚLK) a místa, kde byly tance zapsané. Kde chybí, vede hranice podle přehledných map v měřítku 1 : 900 000 a menším a je proto jen orientační: hlavně u Podyjí, Jesenicka, Šumperska, Kravařska, Drahanska a mezi Horáckem a Podhoráckem."
+msgstr "Precedence is given to the verbal definitions of the regions in Lidové tance (NÚLK) and to the places where the dances were recorded. Where these are lacking, the boundary follows overview maps at a scale of 1:900,000 and smaller and is therefore only approximate: mainly for Podyjí, Jesenicko, Šumpersko, Kravařsko, Drahansko and between Horácko and Podhorácko."
+
+msgid "Na Mohelnicku uvádějí oba místopisy Hřebečska Líšnici, Vyšehorky, Svinov, Vacetín a Zavadilku. Chornice, Březina, Pacov, Přední a Zadní Arnoštov jsou v Hřebečsku podle M. Gehreho (1886) a F. Helda (1888), kteří je popisují jako německé obce jazykového ostrova."
+msgstr "In Mohelnicko, both gazetteers of Hřebečsko list Líšnice, Vyšehorky, Svinov, Vacetín and Zavadilka. Chornice, Březina, Pacov, Přední Arnoštov and Zadní Arnoštov are in Hřebečsko according to M. Gehre (1886) and F. Held (1888), who describe them as German municipalities of the language island."
+
+msgid "<1>Bílá šrafa</1> vyznačuje přechodná pásma mezi Záhořím a Hanou, mezi Valašskem a Lašskem, u Uničova a Šternberka, u Vyšních Lhot, ve Studénce a Pustějově a na obou okrajích Kravařska. Odry k němu řadí K. J. Jurende (1809) i R. Jeřábek, Příbor kniha Moravské Kravařsko (1898). Z. Jelínková zahrnuje Příbor a Štramberk do Lašska. Na Odersku se bílá šrafa kříží s tmavou šrafou nového osídlení."
+msgstr "<1>White hatching</1> marks the transition zones between Záhoří and Haná, between Valašsko and Lašsko, near Uničov and Šternberk, near Vyšní Lhoty, in Studénka and Pustějov and on both edges of Kravařsko. Odry is assigned to it by both K. J. Jurende (1809) and R. Jeřábek, Příbor by the book Moravské Kravařsko (1898). Z. Jelínková includes Příbor and Štramberk in Lašsko. In Odersko the white hatching crosses the dark hatching of resettlement."
+
+msgid "Slovácko je převzaté z <1>podrobné mapy</1>, kde jsou prameny zpracované po jednotlivých obcích."
+msgstr "Slovácko is taken from the <1>detailed map</1>, where the sources are processed municipality by municipality."
+
+msgid "Rozsah Moravy a Českého Slezska odpovídá zemským hranicím do roku 1928."
+msgstr "The extent of Moravia and Czech Silesia corresponds to the boundaries of the historical lands until 1928."
+
+msgid "NÚLK: <1>Lidové tance z Čech, Moravy a Slezska</1> – svazky Horácko a Podhorácko, Malá Haná a Záhoří, Haná, Brno a Brněnsko, Valašsko, Lašsko a Slezsko (1994–1997)"
+msgstr "NÚLK: <1>Lidové tance z Čech, Moravy a Slezska</1> – volumes Horácko a Podhorácko, Malá Haná a Záhoří, Haná, Brno a Brněnsko, Valašsko, Lašsko a Slezsko (1994–1997)"
+
+msgid "Místopis Hřebečska, Mohelnicko"
+msgstr "Gazetteer of Hřebečsko, Mohelnicko"
+
+msgid "Der Schönhengstgau, okres Hohenstadt"
+msgstr "Der Schönhengstgau, Hohenstadt district"
+
+msgid "R. Jeřábek o Kravařsku, <1>Národopisná revue 1/2002</1>, s. 8–11"
+msgstr "R. Jeřábek on Kravařsko, <1>Národopisná revue 1/2002</1>, pp. 8–11"
+
+msgid "<1>Národopisný profil Novojičínska</1>, vymezení podle J. Mňuka"
+msgstr "<1>Národopisný profil Novojičínska</1>, definition according to J. Mňuk"
+
+msgid "M. Gehre: <1>Die deutschen Sprachinseln in Oesterreich</1> (1886, přetisk 1915), s. 35–38 – rozsah hřebečského jazykového ostrova"
+msgstr "M. Gehre: <1>Die deutschen Sprachinseln in Oesterreich</1> (1886, reprint 1915), pp. 35–38 – extent of the Hřebečsko language island"
+
+msgid "F. Held: <1>Das deutsche Sprachgebiet von Mähren und Schlesien</1> (1888) – obce podle sčítání roku 1880"
+msgstr "F. Held: <1>Das deutsche Sprachgebiet von Mähren und Schlesien</1> (1888) – municipalities according to the 1880 census"
+
+msgid "K. J. Jurende (1809) a H. Schulig (1908) o rozsahu Kravařska"
+msgstr "K. J. Jurende (1809) and H. Schulig (1908) on the extent of Kravařsko"
+
+msgid "Verein heimattreuer Kuhländler, <1>místopis Oderska</1>"
+msgstr "Verein heimattreuer Kuhländler, <1>gazetteer of Odersko</1>"
+
+msgid "L. Kučerová, <1>Odersko po 2. světové válce v životních příbězích jeho obyvatel</1>, s. 26–27"
+msgstr "L. Kučerová, <1>Odersko po 2. světové válce v životních příbězích jeho obyvatel</1>, pp. 26–27"
+
+msgid "R. Jeřábek: Etnografické a etnické skupiny a národopisné oblasti Moravy a Slezska, in Vlastivěda moravská, Lidová kultura na Moravě (Brno 2000), s. 9–29"
+msgstr "R. Jeřábek: Etnografické a etnické skupiny a národopisné oblasti Moravy a Slezska, in Vlastivěda moravská, Lidová kultura na Moravě (Brno 2000), pp. 9–29"
+
+msgid "<1>Národopisná encyklopedie Čech, Moravy a Slezska</1> (2007), hesla Haná, Horácko a Podhorácko, Hřebečsko, Kravařsko, Lašsko, Záhoří a další"
+msgstr "<1>Národopisná encyklopedie Čech, Moravy a Slezska</1> (2007), entries Haná, Horácko a Podhorácko, Hřebečsko, Kravařsko, Lašsko, Záhoří and others"
+
+msgid "J. Pešta: <1>Plošný průzkum lidové architektury a venkovských sídel</1> (NPÚ, 2014)"
+msgstr "J. Pešta: <1>Plošný průzkum lidové architektury a venkovských sídel</1> (NPÚ, 2014)"
+
+msgid "D. Drápala, M. Pavlicová: Etnografická rajonizace: úvahy nad jejím historickým vývojem a smyslem současné existence, Národopisná revue 3/2014"
+msgstr "D. Drápala, M. Pavlicová: Etnografická rajonizace: úvahy nad jejím historickým vývojem a smyslem současné existence, Národopisná revue 3/2014"
+
+msgid "Databáze <1>Cimiterium, Kravařsko</1>, popis jazykové hranice"
+msgstr "Database <1>Cimiterium, Kravařsko</1>, description of the language boundary"
+
+msgid "K. Wiltsch, <1>Poodří 1/2011</1>"
+msgstr "K. Wiltsch, <1>Poodří 1/2011</1>"
+
+msgid "Slovácko podle pramenů uvedených na stránce <1>mapy Slovácka</1>"
+msgstr "Slovácko according to the sources listed on the page of the <1>map of Slovácko</1>"
+
+msgid "Mapa: Etnomapy Kosárky.cz, etnomapy.kosarky.cz/morava/, CC BY 4.0; podkladová data ČÚZK, OpenStreetMap, Copernicus"
+msgstr "Map: Etnomapy Kosárky.cz, etnomapy.kosarky.cz/morava/, CC BY 4.0; base data ČÚZK, OpenStreetMap, Copernicus"
+
+msgid "Podněty, opravy a dotazy posílejte na <1>etnomapy@kosarky.cz</1>. Zvlášť mě zajímají soupisy obcí jednotlivých regionů a doklady k jejich okrajům."
+msgstr "Please send suggestions, corrections and questions to <1>etnomapy@kosarky.cz</1>. I am particularly interested in lists of municipalities of the individual regions and evidence on their edges."
+
+msgid "Etnografická mapa Moravy a Slezska, verze z {1}. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Ethnographic map of Moravia and Silesia, version of {1}. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+
+msgid "13 území Moravy a Slezska, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."
+msgstr "13 areas of Moravia and Silesia on whose classification the sources disagree: the individual views, evidence and detail maps."
+
+msgid "Sporná území Moravy a Slezska – různé názory na rozdělení | Etnomapy"
+msgstr "Disputed areas of Moravia and Silesia – differing views on the division | Etnomapy"
+
+msgid "různé názory na rozdělení Moravy a Slezska na regiony"
+msgstr "differing views on the division of Moravia and Silesia into regions"
+
+msgid "Zpět na mapu Moravy a Slezska"
+msgstr "Back to the map of Moravia and Silesia"
+
+msgid "Jihozápad Moravy od Kunštátu a Tišnova přes Velké Meziříčí a Třebíč po Moravské Budějovice. Prameny se liší v tom, zda je Podhorácko samostatná oblast, východní část Horácka, nebo přechod k Hané, a kudy mezi nimi vést hranici."
+msgstr "The south-west of Moravia from Kunštát and Tišnov through Velké Meziříčí and Třebíč to Moravské Budějovice. The sources differ on whether Podhorácko is a separate area, the eastern part of Horácko, or a transition to Haná, and on where to draw the boundary between them."
+
+msgid "Samostatnost Podhorácka"
+msgstr "The status of Podhorácko"
+
+msgid "Podhorácko zvlášť, s hranicí vůči Horácku"
+msgstr "Podhorácko separate, with a boundary towards Horácko"
+
+msgid "J. F. Svoboda (mapka V. Urbánka v knize Moravské Horácko, 1940, podle R. Jeřábka) vede hranici od Olešnice přes Křižanov, Velké Meziříčí a Moravské Budějovice k Novému Bítovu. Lid na východ od Náměště, Velké Bíteše, Tišnova a Kunštátu se podle něj nepovažoval za Horáky, ale za Podhoráky."
+msgstr "J. F. Svoboda (a small map by V. Urbánek in the book Moravské Horácko, 1940, as cited by R. Jeřábek) draws the boundary from Olešnice through Křižanov, Velké Meziříčí and Moravské Budějovice to Nový Bítov. According to him, the people east of Náměšť, Velká Bíteš, Tišnov and Kunštát did not consider themselves Horáks but Podhoráks."
+
+msgid "R. Jeřábek (Vlastivěda moravská 2000, s. 14) mezi nimi uvádí nářeční rozdíl: Horácko mluví moravskočeským dialektem, Podhorácko spíš hanácky."
+msgstr "R. Jeřábek (Vlastivěda moravská 2000, p. 14) gives a dialect difference between them: Horácko speaks a Moravian-Bohemian dialect, Podhorácko rather a Hanak one."
+
+msgid "R. Malach a M. Válka (2015) mají na mapě obě oblasti."
+msgstr "R. Malach and M. Válka (2015) have both areas on their map."
+
+msgid "Horácko s Podhoráckem dohromady"
+msgstr "Horácko and Podhorácko together"
+
+msgid "Z. Jelínková (NÚLK, Horácko, s. 3) popisuje moravské Horácko jako jednu velkou oblast, která však není jednotná. Poslední jmenované části, Velkomeziříčsko s Velkobítešskem, Nedvědicko s Tišnovskem a Třebíčsko s Moravskobudějovickem, Hrotovickem a Náměšťskem, se podle ní v literatuře označují i jako Podhorácko."
+msgstr "Z. Jelínková (NÚLK, Horácko, p. 3) describes Moravian Horácko as one large area which is, however, not uniform. According to her, the last parts she names, Velkomeziříčsko with Velkobítešsko, Nedvědicko with Tišnovsko, and Třebíčsko with Moravskobudějovicko, Hrotovicko and Náměšťsko, are also referred to in the literature as Podhorácko."
+
+msgid "R. Jeřábek popisuje Horácko s Podhoráckem společně a Svobodovu hranici označuje za umělou; upozorňuje, že sám Svoboda v monografii o Horácku zpracoval i doklady z Podhorácka."
+msgstr "R. Jeřábek describes Horácko and Podhorácko together and calls Svoboda’s boundary artificial; he points out that Svoboda himself also used evidence from Podhorácko in his monograph on Horácko."
+
+msgid "K. J. Jurende (1815) uvádí Horáky a Podhoráky společně a připisuje jim víc než třetinu země."
+msgstr "K. J. Jurende (1815) lists the Horáks and Podhoráks together and attributes more than a third of the land to them."
+
+msgid "Podhorácko jako přechod k Hané"
+msgstr "Podhorácko as a transition to Haná"
+
+msgid "A. Maniak (1838) popisuje Podhoráky jako přechod od Horáků k Hanákům."
+msgstr "A. Maniak (1838) describes the Podhoráks as a transition from the Horáks to the Hanaks."
+
+msgid "R. Jeřábek připomíná, že vliv hanáckého nářečí i kultury sahal v 17. a 18. století dál na západ."
+msgstr "R. Jeřábek recalls that the influence of the Hanak dialect and culture reached further west in the 17th and 18th centuries."
+
+msgid "Vnitřní členění"
+msgstr "Internal division"
+
+msgid "Třebíčsko, Náměšťsko a Velkobítešsko jako jeden celek, jih jako druhý"
+msgstr "Třebíčsko, Náměšťsko and Velkobítešsko as one unit, the south as another"
+
+msgid "Z. Jelínková podle tanců, písní a kroje spojuje Třebíčsko s Velkobítešskem a Náměšťskem. Rosicko s Oslavanskem a Ivančickem, Moravskokrumlovsko a Moravskobudějovicko jsou podle ní druhý celek, spřízněný s českými obcemi na Znojemsku."
+msgstr "On the basis of dances, songs and folk costume, Z. Jelínková links Třebíčsko with Velkobítešsko and Náměšťsko. Rosicko with Oslavansko and Ivančicko, Moravskokrumlovsko and Moravskobudějovicko are, according to her, a second unit, related to the Czech municipalities in Znojemsko."
+
+msgid "Na jihu tato čára probíhá jinudy než Svobodova hranice, která Moravské Budějovice klade na rozhraní Horácka."
+msgstr "In the south this line runs elsewhere than Svoboda’s boundary, which places Moravské Budějovice on the boundary of Horácko."
+
+msgid "Jihlavsko jako zvláštní část Horácka"
+msgstr "Jihlavsko as a distinct part of Horácko"
+
+msgid "Z. Jelínková ho popisuje jako „kraj skřipáků“, který přesahuje do Čech ke Štokům a Havlíčkovu Brodu."
+msgstr "Z. Jelínková describes it as “the region of the skřipáci” (players of skřipky, folk fiddles), which extends into Bohemia to Štoky and Havlíčkův Brod."
+
+msgid "Na mapce z roku 1940 je Jihlavsko z Horácka vyčleněné jako německý jazykový ostrov."
+msgstr "On the small map from 1940, Jihlavsko is set apart from Horácko as a German language island."
+
+msgid "<1>Malach–Válka 2015:</1> hranice vede východněji než na této mapě. 70 katastrů západně od Třebíče a Moravských Budějovic, které jsou tady v Podhorácku, má v Horácku."
+msgstr "<1>Malach–Válka 2015:</1> the boundary runs further east than on this map. 70 cadastral areas west of Třebíč and Moravské Budějovice, which are in Podhorácko here, are placed in Horácko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> plochu má jen Horácko a sahá v ní na východ přes Třebíč a Velkou Bíteš; Podhorácko je napsané jménem bez vymezení."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> only Horácko is shown as an area, and it extends east past Třebíč and Velká Bíteš; Podhorácko is given by name without being delimited."
+
+msgid "Zařazení v mapě po katastrech: Horácko a Podhorácko"
+msgstr "Classification on the map by cadastral area: Horácko and Podhorácko"
+
+msgid "bod Svobodovy hranice Horácka a Podhorácka"
+msgstr "a point on Svoboda’s boundary between Horácko and Podhorácko"
+
+msgid "podle Svobody začátek pásma Podhoráků"
+msgstr "according to Svoboda, the beginning of the zone of the Podhoráks"
+
+msgid "u Jelínkové část moravského Horácka zvaná i Podhorácko"
+msgstr "in Jelínková, a part of Moravian Horácko also called Podhorácko"
+
+msgid "u Jelínkové celek s Moravskobudějovickem; Rosice, Oslavany a Ivančice i v širším Brněnsku"
+msgstr "in Jelínková, one unit with Moravskobudějovicko; Rosice, Oslavany and Ivančice also in the wider Brněnsko"
+
+msgid "„kraj skřipáků“; na mapce z roku 1940 německý jazykový ostrov"
+msgstr "“the region of the skřipáci”; on the small map from 1940 a German language island"
+
+msgid "Sloupec „Malach–Válka“ je strojově přečtený z georeferencované mapy a je orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6; malý podíl často znamená přechodný pás, který mapa kreslí šrafou."
+msgstr "The “Malach–Válka” column is machine-read from the georeferenced map and is only indicative; the number in brackets is the share of the predominant colour where it is below 0.6; a small share often means a transition belt, which the map draws with hatching."
+
+msgid "Okolí Brna leží mezi Hanou, Podhoráckem a Slováckem. Prameny se neshodnou, zda jde o svébytnou oblast, ani na jejím rozsahu: někdy je to jen město s předměstími, jindy celý kruh od Rosic po Vyškov a Klobouky."
+msgstr "The surroundings of Brno lie between Haná, Podhorácko and Slovácko. The sources disagree on whether this is a distinctive area and on its extent: sometimes it is only the city with its suburbs, at other times the whole circle from Rosice to Vyškov and Klobouky."
+
+msgid "Ráz Brněnska"
+msgstr "The character of Brněnsko"
+
+msgid "Osobitá oblast, „kraj brněnských Hanáků“"
+msgstr "A distinctive area, “the region of the Brno Hanaks”"
+
+msgid "Z. Jelínková (NÚLK, Brno a Brněnsko) píše, že užší i širší Brněnsko je podle kroje, písní, tanců, hudby a zvyků zcela osobité a pro množství „hanakismů“ se mu říká i kraj brněnských Hanáků."
+msgstr "Z. Jelínková (NÚLK, Brno a Brněnsko) writes that both the narrower and the wider Brněnsko are entirely distinctive in folk costume, songs, dances, music and customs, and that because of the large number of “Hanakisms” it is also called the region of the Brno Hanaks."
+
+msgid "R. Malach a M. Válka (2015) mají Brněnsko na mapě jako samostatný region."
+msgstr "R. Malach and M. Válka (2015) have Brněnsko on their map as a region in its own right."
+
+msgid "Umělé jméno pro přechodné pásmo"
+msgstr "An artificial name for a transition zone"
+
+msgid "R. Jeřábek (Vlastivěda moravská 2000, s. 14–15): název je nelidový, v literatuře od začátku 20. století. Obyvatelé neměli společné pojmenování; zčásti se počítali k Podhorákům, Horákům nebo Hanákům, zčásti k nikomu."
+msgstr "R. Jeřábek (Vlastivěda moravská 2000, pp. 14–15): the name is not of folk origin; it has been in the literature since the beginning of the 20th century. The inhabitants had no common name; some counted themselves among the Podhoráks, Horáks or Hanaks, some among none of these."
+
+msgid "Severozápad podle něj tíhne k Horácku, jihovýchod k Hané a Hanáckému Slovácku. Z okolí Brna vyniká Líšeň."
+msgstr "According to him, the north-west inclines towards Horácko, the south-east towards Haná and Hanácké Slovácko. Líšeň stands out among the places around Brno."
+
+msgid "Užší: Brno a nejbližší okolí"
+msgstr "Narrower: Brno and its immediate surroundings"
+
+msgid "U Jelínkové je to základní význam slova, u Jeřábka jeden ze dvou."
+msgstr "In Jelínková this is the basic meaning of the word, in Jeřábek one of two."
+
+msgid "Širší: až k Vyškovu, Slavkovu, Kloboukám a Ivančicím"
+msgstr "Wider: as far as Vyškov, Slavkov, Klobouky and Ivančice"
+
+msgid "Z. Jelínková k němu počítá okraj Drahanské vrchoviny, okolí Vyškova, Slavkova a Klobouk a na západě Rosice, Oslavany a Ivančice."
+msgstr "Z. Jelínková includes in it the edge of the Drahanská vrchovina highlands, the surroundings of Vyškov, Slavkov and Klobouky, and in the west Rosice, Oslavany and Ivančice."
+
+msgid "R. Jeřábek uvádí jih Drahanské vrchoviny, části Vyškovska, Slavkovska, Kloboucka a Židlochovicka. Rosicko a Oslavansko bere jako zvláštní okrsek, který se vyčlenil těžbou uhlí."
+msgstr "R. Jeřábek lists the south of the Drahanská vrchovina highlands and parts of Vyškovsko, Slavkovsko, Kloboucko and Židlochovicko. He treats Rosicko and Oslavansko as a separate district that was set apart by coal mining."
+
+msgid "Nejširší: i se Svitavskem a Moravskotřebovskem"
+msgstr "Widest: including Svitavsko and Moravskotřebovsko"
+
+msgid "K. Chotek (Program soupisu národopisného) pojal do širšího Brněnska i Svitavsko a Moravskotřebovsko. R. Jeřábek to odmítá, protože šlo o německé Hřebečsko."
+msgstr "K. Chotek (Program soupisu národopisného) also included Svitavsko and Moravskotřebovsko in the wider Brněnsko. R. Jeřábek rejects this because it was the German Hřebečsko."
+
+msgid "Okolí Brna jako okraj velké Hané"
+msgstr "The surroundings of Brno as the edge of a greater Haná"
+
+msgid "Mapa Hané z počátku 19. století (Muzeum Komenského, Přerov) má kolem Ivančic Hrnčíře a od Židlochovic po Bučovice Kopáče. R. Jeřábek je čte jako součást velké Hané, podle Z. Jelínkové jsou to okolní obyvatelé mimo vlastní Hanou."
+msgstr "A map of Haná from the beginning of the 19th century (Muzeum Komenského, Přerov) has the Hrnčíři (“Potters”) around Ivančice and the Kopáči (“Diggers”) from Židlochovice to Bučovice. R. Jeřábek reads them as part of a greater Haná; according to Z. Jelínková they are neighbouring inhabitants outside Haná proper."
+
+msgid "<1>Malach–Válka 2015:</1> okolí Židlochovic a jih Slavkovska (11 katastrů z Brněnska na této mapě) leží převážně ve Slovácku, u Židlochovic v přechodném pásu mezi Slováckem a Podhoráckem; Kuřim, Čebín a Moravské Knínice jsou v Podhorácku, Adamov, Babice a Vranov v Posvitaví."
+msgstr "<1>Malach–Válka 2015:</1> the surroundings of Židlochovice and the south of Slavkovsko (11 cadastral areas from Brněnsko on this map) lie mostly in Slovácko, near Židlochovice in the transition belt between Slovácko and Podhorácko; Kuřim, Čebín and Moravské Knínice are in Podhorácko, Adamov, Babice and Vranov in Posvitaví."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Brněnsko je na mapě jen jménem, bez plochy."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Brněnsko is on the map by name only, not as an area."
+
+msgid "Zařazení v mapě po katastrech: Brněnsko"
+msgstr "Classification on the map by cadastral area: Brněnsko"
+
+msgid "výrazná obec v okolí Brna (Jeřábek 2000)"
+msgstr "a distinctive municipality near Brno (Jeřábek 2000)"
+
+msgid "širší Brněnsko (Jelínková, zčásti Jeřábek)"
+msgstr "the wider Brněnsko (Jelínková, in part Jeřábek)"
+
+msgid "Slovácko (Hanácké Slovácko)"
+msgstr "Slovácko (Hanácké Slovácko)"
+
+msgid "širší Brněnsko (Jelínková); hornický okrsek (Jeřábek)"
+msgstr "the wider Brněnsko (Jelínková); a mining district (Jeřábek)"
+
+msgid "širší Brněnsko (Jelínková); Hrnčíři na mapě Hané z počátku 19. století"
+msgstr "the wider Brněnsko (Jelínková); Hrnčíři on the map of Haná from the beginning of the 19th century"
+
+msgid "širší Brněnsko (Jeřábek); Kopáči na mapě Hané z počátku 19. století"
+msgstr "the wider Brněnsko (Jeřábek); Kopáči on the map of Haná from the beginning of the 19th century"
+
+msgid "Kopáči na mapě Hané z počátku 19. století"
+msgstr "Kopáči on the map of Haná from the beginning of the 19th century"
+
+msgid "Slaměnkáři na mapě Hané z počátku 19. století; jižní okraj Drahanské vrchoviny"
+msgstr "Slaměnkáři on the map of Haná from the beginning of the 19th century; the southern edge of the Drahanská vrchovina highlands"
+
+msgid "Mezi Svitavou a hanáckou rovinou leží nížina od Boskovic k Jevíčku a nad ní Drahanská vrchovina s Konickem a Bouzovskem. Prameny obě části berou buď jako jeden celek, nebo jako dvě až tři oblasti a jednotlivé okraje přidávají k sousedům."
+msgstr "Between the Svitava and the Haná plain lies the lowland from Boskovice to Jevíčko and, above it, the Drahanská vrchovina highlands with Konicko and Bouzovsko. The sources treat the two parts either as one unit or as two to three areas, and add the individual edges to their neighbours."
+
+msgid "Malá Haná a vrchovina"
+msgstr "Malá Haná and the highlands"
+
+msgid "Jedna oblast s rovinnou a horskou částí"
+msgstr "One area with a lowland and an upland part"
+
+msgid "Z. Jelínková (NÚLK, Malá Haná a Záhoří) popisuje rovinu mezi Boskovicemi, Letovicemi, Jevíčkem a Trnávkou a k ní jako horskou oblast Drahanskou vrchovinu s Bouzovskem a Konickem."
+msgstr "Z. Jelínková (NÚLK, Malá Haná a Záhoří) describes the plain between Boskovice, Letovice, Jevíčko and Trnávka and, together with it as an upland area, the Drahanská vrchovina highlands with Bouzovsko and Konicko."
+
+msgid "Společný je tanec zvaný štéc, protějšek hanácké cófavé, doložený v rovině i na vrchovině."
+msgstr "They share a dance called štéc, the counterpart of the Hanak cófavá, recorded both on the plain and in the highlands."
+
+msgid "Drahanská vrchovina zvlášť"
+msgstr "The Drahanská vrchovina highlands separate"
+
+msgid "R. Malach a M. Válka (2015) mají na mapě Malou Hanou a Drahansko jako dva regiony."
+msgstr "R. Malach and M. Válka (2015) have Malá Haná and Drahansko on their map as two regions."
+
+msgid "Obyvatelé vrchoviny si říkají Horáci nebo Horáce, a to podle polohy; k českomoravskému Horácku se tím nehlásí (R. Jeřábek, Vlastivěda moravská 2000, s. 14)."
+msgstr "The inhabitants of the highlands call themselves Horáci or Horáce, after the location; they do not thereby identify with the Bohemian-Moravian Horácko (R. Jeřábek, Vlastivěda moravská 2000, p. 14)."
+
+msgid "Z. Jelínková píše o vlastním tanečním stylu vrchoviny a na jejím západě o příbuznosti s horáckými tanci."
+msgstr "Z. Jelínková writes of the highlands’ own dance style and, in their west, of an affinity with the dances of Horácko."
+
+msgid "Malá Haná k Podhorácku nebo k Hané"
+msgstr "Malá Haná as part of Podhorácko or of Haná"
+
+msgid "R. Jeřábek (s. 16): kolem Konice a Jevíčka se mluví hanácky, ale kulturou (typem sídel, domu a kroje) se Malá Haná blíží spíš Podhorácku."
+msgstr "R. Jeřábek (p. 16): around Konice and Jevíčko people speak a Hanak dialect, but in its culture (type of settlements, house and folk costume) Malá Haná is rather closer to Podhorácko."
+
+msgid "Týž autor ji přitom počítá k Hané v širokém pojetí (Národopisná encyklopedie 2007, s. 238)."
+msgstr "The same author, however, counts it as part of Haná in the broad conception (Národopisná encyklopedie 2007, p. 238)."
+
+msgid "Okraje"
+msgstr "The edges"
+
+msgid "Letovicko a Blanensko jako Posvitaví"
+msgstr "Letovicko and Blanensko as Posvitaví"
+
+msgid "R. Malach a M. Válka mají podél Svitavy samostatný region Posvitaví."
+msgstr "R. Malach and M. Válka have a separate region, Posvitaví, along the Svitava."
+
+msgid "Letovicko k Malé Hané, Adamov a Křtiny k Brněnsku"
+msgstr "Letovicko as part of Malá Haná, Adamov and Křtiny as part of Brněnsko"
+
+msgid "Z. Jelínková počítá Letovice k rovinné Malé Hané a jih vrchoviny u Adamova a Křtin k Brněnsku."
+msgstr "Z. Jelínková counts Letovice as part of the lowland Malá Haná and the south of the highlands near Adamov and Křtiny as part of Brněnsko."
+
+msgid "Plumlovsko k Drahanské vrchovině"
+msgstr "Plumlovsko as part of the Drahanská vrchovina highlands"
+
+msgid "Podle R. Jeřábka ho tam řadí někteří badatelé; úzké pojetí Hané ho vynechává."
+msgstr "According to R. Jeřábek, some scholars place it there; the narrow conception of Haná leaves it out."
+
+msgid "Plumlovsko k Hané"
+msgstr "Plumlovsko as part of Haná"
+
+msgid "K. J. Jurende (1815) vede Plumlovem severní hranici Hané."
+msgstr "K. J. Jurende (1815) draws the northern boundary of Haná through Plumlov."
+
+msgid "<1>Malach–Válka 2015:</1> 31 katastrů Letovicka a okolí Boskovic, které jsou tady v Malé Hané, a 15 katastrů Blanenska má v Posvitaví."
+msgstr "<1>Malach–Válka 2015:</1> 31 cadastral areas of Letovicko and the surroundings of Boskovice, which are in Malá Haná here, and 15 cadastral areas of Blanensko are placed in Posvitaví."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Malá Haná je na mapě jen jménem, Jevíčko a Konice leží v ploše Hané. Drahanská vrchovina vybarvená není, je na ní nápis Horáci."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Malá Haná is on the map by name only; Jevíčko and Konice lie within the area of Haná. The Drahanská vrchovina highlands are not coloured; they bear the label Horáci."
+
+msgid "<1>Mapa Hané z počátku 19. století:</1> na vrchovině rozlišuje Lopatáře u Protivanova a Kolomazníky u Plumlova, k západu až po Svitavu Slaměnkáře."
+msgstr "<1>Map of Haná from the beginning of the 19th century:</1> in the highlands it distinguishes the Lopatáři (“Shovel-makers”) near Protivanov and the Kolomazníci (“Cart-grease makers”) near Plumlov, and to the west, as far as the Svitava, the Slaměnkáři (“Straw-basket makers”)."
+
+msgid "Zařazení v mapě po katastrech: Malá Haná a Drahanská vrchovina"
+msgstr "Classification on the map by cadastral area: Malá Haná and the Drahanská vrchovina highlands"
+
+msgid "rovinná Malá Haná (Jelínková)"
+msgstr "the lowland Malá Haná (Jelínková)"
+
+msgid "Posvitaví"
+msgstr "Posvitaví"
+
+msgid "horská část Malé Hané (Jelínková); kulturou spíš k Podhorácku (Jeřábek)"
+msgstr "the upland part of Malá Haná (Jelínková); in culture rather closer to Podhorácko (Jeřábek)"
+
+msgid "k horské části Malé Hané (Jelínková)"
+msgstr "assigned to the upland part of Malá Haná (Jelínková)"
+
+msgid "horská část, Drahanská vrchovina (Jelínková)"
+msgstr "the upland part, the Drahanská vrchovina highlands (Jelínková)"
+
+msgid "Drahanská vrchovina; Lopatáři na mapě Hané z počátku 19. století"
+msgstr "the Drahanská vrchovina highlands; Lopatáři on the map of Haná from the beginning of the 19th century"
+
+msgid "Haná, nebo Drahanská vrchovina (Jeřábek o jiných badatelích)"
+msgstr "Haná, or the Drahanská vrchovina highlands (Jeřábek on other scholars)"
+
+msgid "jih vrchoviny, u Jelínkové k Brněnsku"
+msgstr "the south of the highlands, in Jelínková part of Brněnsko"
+
+msgid "Posvitaví na mapě Malacha a Války"
+msgstr "Posvitaví on the map by Malach and Válka"
+
+msgid "Jméno Haná v pramenech znamená území velmi různé velikosti: od okrsku jižně od Prostějova po celou střední Moravu. Nejvíc se rozcházejí na severu, v okolí Zábřehu, Mohelnice a Šumperka."
+msgstr "In the sources the name Haná denotes territories of very different sizes: from a district south of Prostějov to the whole of central Moravia. They diverge most in the north, around Zábřeh, Mohelnice and Šumperk."
+
+msgid "Celá Haná"
+msgstr "Haná as a whole"
+
+msgid "Úzké jádro"
+msgstr "A narrow core"
+
+msgid "J. A. Komenský (mapa Moravy 1627) píše jméno k okrsku jižně od Prostějova, zhruba mezi Tovačovem a Vyškovem."
+msgstr "J. A. Komenský (map of Moravia, 1627) writes the name by a district south of Prostějov, roughly between Tovačov and Vyškov."
+
+msgid "R. Jeřábek popisuje pojetí zúžené na Olomoucko s Litovelskem, Přerovsko, západ Kroměřížska, Kojetínsko a Prostějovsko, bez Plumlovska a Vyškovska (Vlastivěda moravská 2000, s. 16). Vzniklo podle něj z několika málo znaků, hlavně z mladší podoby kroje."
+msgstr "R. Jeřábek describes a conception narrowed to Olomoucko with Litovelsko, Přerovsko, the west of Kroměřížsko, Kojetínsko and Prostějovsko, without Plumlovsko and Vyškovsko (Vlastivěda moravská 2000, p. 16). According to him, it arose from a very few features, mainly from the more recent form of the folk costume."
+
+msgid "Střední Haná s pevnými hranicemi"
+msgstr "A medium-sized Haná with fixed boundaries"
+
+msgid "K. J. Jurende (1815): na východě Velká Bystřice, Lipník, Bystřice pod Hostýnem a Holešov, na jihu Napajedla, Střílky a Bučovice, na západě Slavkov, Pozořice a Vyškov, na severu Plumlov, Litovel, Uničov a Šternberk."
+msgstr "K. J. Jurende (1815): in the east Velká Bystřice, Lipník, Bystřice pod Hostýnem and Holešov, in the south Napajedla, Střílky and Bučovice, in the west Slavkov, Pozořice and Vyškov, in the north Plumlov, Litovel, Uničov and Šternberk."
+
+msgid "M. Václavek (Ottův slovník, 1896, podle Z. Jelínkové) uvádí v užším smyslu rovinu mezi Vyškovem, Prostějovem, Litovlí, Šternberkem, Lipníkem, Holešovem, Napajedly a Zdounkami."
+msgstr "M. Václavek (Ottův slovník, 1896, as cited by Z. Jelínková) gives, in the narrower sense, the plain between Vyškov, Prostějov, Litovel, Šternberk, Lipník, Holešov, Napajedla and Zdounky."
+
+msgid "Velká Haná"
+msgstr "A greater Haná"
+
+msgid "Mapu Hané z počátku 19. století čte R. Jeřábek jako velkou Hanou až po Svitavu, Ivančice a Otrokovice. Podle Z. Jelínkové má vlastní Hanou jen v povodí říčky Hané, kolem jsou další skupiny a okolní obyvatelé."
+msgstr "R. Jeřábek reads the map of Haná from the beginning of the 19th century as a greater Haná reaching as far as the Svitava, Ivančice and Otrokovice. According to Z. Jelínková, it has Haná proper only in the basin of the small river Haná, with other groups and neighbouring inhabitants around it."
+
+msgid "Národopisná encyklopedie (2007, s. 238) k Hané počítá i Malou Hanou, Horní Hanou a Záhoří. Hanácké nářečí podle ní sahá do velké části západní Moravy a na severu až po Šumperk."
+msgstr "The Ethnographic Encyclopaedia (Národopisná encyklopedie, 2007, p. 238) also counts Malá Haná, Horní Haná and Záhoří as part of Haná. According to it, the Hanak dialect extends into a large part of western Moravia and in the north as far as Šumperk."
+
+msgid "Sever: Zábřežsko, Mohelnicko a Šumpersko"
+msgstr "The north: Zábřežsko, Mohelnicko and Šumpersko"
+
+msgid "Součást Hané"
+msgstr "Part of Haná"
+
+msgid "M. Václavek (Ottův slovník, 1896, podle Z. Jelínkové) vede Hanou v širším smyslu od Bludova po Napajedla."
+msgstr "M. Václavek (Ottův slovník, 1896, as cited by Z. Jelínková) has Haná in the broader sense running from Bludov to Napajedla."
+
+msgid "NÚLK (Haná, s. 149) zahrnuje Šumpersko do severní Hané; Z. Jelínková uvádí Zábřeh a Mohelnici mezi hlavními středisky Hané."
+msgstr "NÚLK (Haná, p. 149) includes Šumpersko in northern Haná; Z. Jelínková lists Zábřeh and Mohelnice among the main centres of Haná."
+
+msgid "Okolí Zábřehu, Mohelnice, Loštic a Uničova počítá k Horní Hané i Národopisná encyklopedie (s. 242): domy tu na rozdíl od vlastní Hané zůstaly štítem k návsi."
+msgstr "The Encyclopaedia (p. 242) also counts the surroundings of Zábřeh, Mohelnice, Loštice and Uničov as part of Horní Haná: unlike in Haná proper, the houses here have remained gable-end on to the village green."
+
+msgid "Horní Haná zvlášť, Šumpersko mimo ni"
+msgstr "Horní Haná separate, Šumpersko outside it"
+
+msgid "R. Malach a M. Válka (2015) mají na mapě Hanou, Horní Hanou a Šumpersko jako tři regiony."
+msgstr "R. Malach and M. Válka (2015) have Haná, Horní Haná and Šumpersko on their map as three regions."
+
+msgid "J. Pešta (Plošný průzkum lidové architektury, NPÚ 2014, s. 74) spojuje horský typ staveb na Šumpersku s Rýmařovskem a Potštátskem."
+msgstr "J. Pešta (Plošný průzkum lidové architektury, NPÚ 2014, p. 74) links the mountain type of buildings in Šumpersko with Rýmařovsko and Potštátsko."
+
+msgid "Uničov a Šternberk"
+msgstr "Uničov and Šternberk"
+
+msgid "Na okraji Hané"
+msgstr "On the edge of Haná"
+
+msgid "B. Dudík (1873) jmenuje mezi krajními osadami Hanáků Babice, Želechovice, Střelice a Mladeč."
+msgstr "B. Dudík (1873) names Babice, Želechovice, Střelice and Mladeč among the outermost settlements of the Hanaks."
+
+msgid "Svazek Haná (NÚLK, s. 12) počítá k okraji Hané Uničovsko."
+msgstr "The volume Haná (NÚLK, p. 12) counts Uničovsko as part of the edge of Haná."
+
+msgid "Mimo Hanou"
+msgstr "Outside Haná"
+
+msgid "Na mapě Malacha a Války (2015) patří obě města k Jesenicku."
+msgstr "On the map by Malach and Válka (2015) both towns belong to Jesenicko."
+
+msgid "Vyškovsko"
+msgstr "Vyškovsko"
+
+msgid "K Hané, nebo mimo ni"
+msgstr "Part of Haná, or outside it"
+
+msgid "Jurende vede Vyškovem západní hranici Hané, na mapě z počátku 19. století leží uvnitř."
+msgstr "Jurende draws the western boundary of Haná through Vyškov; on the map from the beginning of the 19th century it lies inside."
+
+msgid "Podle Národopisné encyklopedie (s. 242) někteří badatelé vyškovský kroj s Hanou nespojují. Z. Jelínková uvádí Vyškov mezi středisky Hané, jeho okolí ale popisuje i v širším Brněnsku."
+msgstr "According to the Encyclopaedia (p. 242), some scholars do not associate the Vyškov folk costume with Haná. Z. Jelínková lists Vyškov among the centres of Haná, but also describes its surroundings within the wider Brněnsko."
+
+msgid "<1>Malach–Válka 2015:</1> vzájemná hranice Hané a Horní Hané se od této mapy liší jen u tří katastrů (Pňovice, Tři Dvory, Strukov); okraj vrchoviny u Hamrů, Rychtářova a Javoříčka je v Drahansku. Sever Zábřežska je přechodný pás mezi Horní Hanou a Šumperskem."
+msgstr "<1>Malach–Válka 2015:</1> the boundary between Haná and Horní Haná differs from this map in only three cadastral areas (Pňovice, Tři Dvory, Strukov); the edge of the highlands near Hamry, Rychtářov and Javoříčko is in Drahansko. The north of Zábřežsko is a transition belt between Horní Haná and Šumpersko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Haná a Horní Haná mají společnou plochu, menší než na této mapě; ze Šumperska je vybarvený jen okraj u Bludova."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Haná and Horní Haná share one area, smaller than on this map; of Šumpersko only the edge near Bludov is coloured."
+
+msgid "Zařazení v mapě po katastrech: Rozsah Hané a její sever"
+msgstr "Classification on the map by cadastral area: The extent of Haná and its north"
+
+msgid "Haná ve většině pojetí; Komenský má jen okrsek jižně od Prostějova"
+msgstr "Haná in most conceptions; Komenský has only a district south of Prostějov"
+
+msgid "Haná ve většině pojetí; F. J. Schwoy (1786) obyvatele u Blaty a Bečvy k Hanákům nepočítal"
+msgstr "Haná in most conceptions; F. J. Schwoy (1786) did not count the inhabitants by the Blata and the Bečva among the Hanaks"
+
+msgid "krajní osady Hanáků (Dudík 1873)"
+msgstr "outermost settlements of the Hanaks (Dudík 1873)"
+
+msgid "Jesenicko, přechod: Haná"
+msgstr "Jesenicko, transition: Haná"
+
+msgid "úzké jádro (Jeřábek); severní mez u Jurendeho"
+msgstr "the narrow core (Jeřábek); northern limit in Jurende"
+
+msgid "severní mez u Jurendeho; v úzkém pojetí mimo Hanou"
+msgstr "northern limit in Jurende; outside Haná in the narrow conception"
+
+msgid "západní mez u Jurendeho; v úzkém pojetí mimo Hanou"
+msgstr "western limit in Jurende; outside Haná in the narrow conception"
+
+msgid "mez Hané u Jurendeho"
+msgstr "limit of Haná in Jurende"
+
+msgid "Slovácko (Uherskohradišťsko)"
+msgstr "Slovácko (Uherskohradišťsko)"
+
+msgid "severní mez u Jurendeho"
+msgstr "northern limit in Jurende"
+
+msgid "Horní Haná (Národopisná encyklopedie, s. 242)"
+msgstr "Horní Haná (Národopisná encyklopedie, p. 242)"
+
+msgid "severní mez Hané u Václavka (1896)"
+msgstr "northern limit of Haná in Václavek (1896)"
+
+msgid "severní Haná (NÚLK); mimo Hanou (Malach–Válka)"
+msgstr "northern Haná (NÚLK); outside Haná (Malach–Válka)"
+
+msgid "Hřebečsko bylo do poválečného vysídlení německý jazykový ostrov kolem Svitav, Moravské Třebové a Lanškrouna. Sporné je, které vsi u Mohelnice a Jevíčka k němu ještě patřily a zda se k němu počítá i menší ostrov šesti vsí u Konice. Hřebečsko v Čechách je popsané u mapy Česka."
+msgstr "Until the post-war expulsion, Hřebečsko was a German language island around Svitavy, Moravská Třebová and Lanškroun. What is disputed is which villages near Mohelnice and Jevíčko still belonged to it and whether the smaller island of six villages near Konice is also counted as part of it. Hřebečsko in Bohemia is described with the map of the Czech Republic."
+
+msgid "Vsi u Mohelnice (Líšnice, Vyšehorky, Svinov, Vacetín, Zavadilka)"
+msgstr "Villages near Mohelnice (Líšnice, Vyšehorky, Svinov, Vacetín, Zavadilka)"
+
+msgid "K Hřebečsku"
+msgstr "Part of Hřebečsko"
+
+msgid "Místopis spolku Hřebečsko je uvádí v heslech Líšnice, Vyšehorky, Svinov se Zavadilkou a Vacetín."
+msgstr "The gazetteer of the Hřebečsko association lists them in the entries Líšnice, Vyšehorky, Svinov with Zavadilka, and Vacetín."
+
+msgid "Soupis krajanského sdružení Schönhengstgau má v okrese Hohenstadt vsi Lexen, Allerheiligen a Schweine; k poslední počítá i Dwazetin a Vierhöfen."
+msgstr "The list of the Schönhengstgau homeland association has the villages of Lexen, Allerheiligen and Schweine in the Hohenstadt district; it also counts Dwazetin and Vierhöfen with the last of these."
+
+msgid "Na mapě J. Bayera z první poloviny 19. století sahá Hřebečsko k Líšnici a Mohelnici (Národopisná encyklopedie, s. 288–289)."
+msgstr "On J. Bayer’s map from the first half of the 19th century, Hřebečsko extends to Líšnice and Mohelnice (Národopisná encyklopedie, pp. 288–289)."
+
+msgid "K Horní Hané"
+msgstr "Part of Horní Haná"
+
+msgid "R. Malach a M. Válka (2015) mají Svinov, Vacetín a Zavadilku v Horní Hané, Líšnici v přechodném pásu mezi ní a Hřebečskem."
+msgstr "R. Malach and M. Válka (2015) have Svinov, Vacetín and Zavadilka in Horní Haná, and Líšnice in the transition belt between it and Hřebečsko."
+
+msgid "Národopisná encyklopedie (s. 242) počítá k Horní Hané i okolí Mohelnice."
+msgstr "The Encyclopaedia (p. 242) also counts the surroundings of Mohelnice as part of Horní Haná."
+
+msgid "Vsi mezi Jevíčkem a Moravskou Třebovou (Chornice, Březina, Pacov, Přední a Zadní Arnoštov)"
+msgstr "Villages between Jevíčko and Moravská Třebová (Chornice, Březina, Pacov, Přední Arnoštov and Zadní Arnoštov)"
+
+msgid "M. Gehre (1886, přetisk 1915, s. 35–37) vede obrys jazykového ostrova přes Šnekov (dnes část Březiny), Chornice a Zadní Arnoštov a počítá je i Přední Arnoštov k čistě německým obcím."
+msgstr "M. Gehre (1886, reprint 1915, pp. 35–37) draws the outline of the language island through Šnekov (now part of Březina), Chornice and Zadní Arnoštov and counts these, as well as Přední Arnoštov, among the purely German municipalities."
+
+msgid "F. Held (1888) má podle sčítání z roku 1880 v Březině, Pacově a obou Arnoštovech 95 až 100 % Němců."
+msgstr "F. Held (1888), following the 1880 census, has 95 to 100% Germans in Březina, Pacov and both Arnoštovs."
+
+msgid "K Malé Hané"
+msgstr "Part of Malá Haná"
+
+msgid "B. Popelka (Jevický okres, 1912, s. 2) jmenuje Chornice mezi obcemi roviny kolem Jevíčka."
+msgstr "B. Popelka (Jevický okres, 1912, p. 2) names Chornice among the municipalities of the plain around Jevíčko."
+
+msgid "R. Malach a M. Válka (2015) mají Chornice a Zadní Arnoštov v Malé Hané, Březinu a Přední Arnoštov na rozhraní obou oblastí."
+msgstr "R. Malach and M. Válka (2015) have Chornice and Zadní Arnoštov in Malá Haná, and Březina and Přední Arnoštov in the boundary zone of the two areas."
+
+msgid "Brodecko u Konice (Brodek, Dešná, Lhota, Labutice, Runářov, Skřípov)"
+msgstr "Brodecko near Konice (Brodek, Dešná, Lhota, Labutice, Runářov, Skřípov)"
+
+msgid "Samostatný ostrov mezi Hanou a Hřebečskem"
+msgstr "A separate island between Haná and Hřebečsko"
+
+msgid "L. Novotný (sborník Státního okresního archivu Prostějov, s. 38) ho od Hřebečska odlišuje."
+msgstr "L. Novotný (proceedings of the Státní okresní archiv Prostějov, p. 38) distinguishes it from Hřebečsko."
+
+msgid "U Labutic popisuje starší přechod k češtině, takže užší výčet má jen pět vsí."
+msgstr "For Labutice he describes an earlier shift to Czech, so the narrower list has only five villages."
+
+msgid "Část Hřebečska"
+msgstr "Part of Hřebečsko"
+
+msgid "Počítá ho k němu jen část literatury, jak uvádí místopis Hřebečska."
+msgstr "Only part of the literature counts it as belonging there, as the gazetteer of Hřebečsko states."
+
+msgid "<1>Malach–Válka 2015:</1> Hřebečsko má na východě menší rozsah. Svinov, Vacetín a Zavadilka jsou v Horní Hané, Líšnice a Mohelnice v přechodném pásu. Brodecký ostrov leží v Drahansku a je ohraničený jen hranicí německy mluvícího obyvatelstva."
+msgstr "<1>Malach–Válka 2015:</1> Hřebečsko has a smaller extent in the east. Svinov, Vacetín and Zavadilka are in Horní Haná, Líšnice and Mohelnice in the transition belt. The Brodek island lies in Drahansko and is outlined only by the boundary of the German-speaking population."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Hřebečsko je vybarvené na moravské straně, ostrov u Konice je vyznačený jen bývalou jazykovou hranicí."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Hřebečsko is coloured on the Moravian side; the island near Konice is marked only by the former language boundary."
+
+msgid "Zařazení v mapě po katastrech: Okraje Hřebečska: Mohelnicko, Jevíčsko a brodecký ostrov u Konice"
+msgstr "Classification on the map by cadastral area: The edges of Hřebečsko: Mohelnicko, Jevíčsko and the Brodek language island near Konice"
+
+msgid "na obrysu jazykového ostrova (Gehre 1886)"
+msgstr "on the outline of the language island (Gehre 1886)"
+
+msgid "německá obec (Gehre 1886)"
+msgstr "a German municipality (Gehre 1886)"
+
+msgid "německá obec podle sčítání 1880 (Held 1888)"
+msgstr "a German municipality according to the 1880 census (Held 1888)"
+
+msgid "v obou místopisných soupisech Hřebečska"
+msgstr "in both gazetteer lists of Hřebečsko"
+
+msgid "v soupisech Hřebečska chybí"
+msgstr "missing from the lists of Hřebečsko"
+
+msgid "brodecký jazykový ostrov"
+msgstr "the Brodek language island"
+
+msgid "brodecký jazykový ostrov, dřív přešly k češtině (Novotný)"
+msgstr "the Brodek language island, shifted to Czech earlier (Novotný)"
+
+msgid "Pásmo mezi Hanou a Valašskem kolem Lipníku nad Bečvou, Hranic, Kelče a Bystřice pod Hostýnem. Prameny ho popisují jako část Hané, jako přechod nebo jako samostatnou oblast, a různě vidí i to, zda leží na jednom, nebo na obou březích Bečvy."
+msgstr "The zone between Haná and Valašsko around Lipník nad Bečvou, Hranice, Kelč and Bystřice pod Hostýnem. The sources describe it as part of Haná, as a transition or as a separate area, and they also differ on whether it lies on one or both banks of the Bečva."
+
+msgid "Část Hané"
+msgstr "Part of Haná"
+
+msgid "Národopisná encyklopedie (2007, s. 238–239) k Hané počítá i Záhoří a jeho obyvatele, Podhoráky, uvádí mezi hanáckými skupinami. Autorem hesla je R. Jeřábek, který zároveň mluví o přechodném pásmu."
+msgstr "The Encyclopaedia (2007, pp. 238–239) also counts Záhoří as part of Haná and lists its inhabitants, the Podhoráks, among the Hanak groups. The author of the entry is R. Jeřábek, who at the same time speaks of a transition zone."
+
+msgid "K. J. Jurende (1815) vede východní hranici Hané Lipníkem a Bystřicí pod Hostýnem."
+msgstr "K. J. Jurende (1815) draws the eastern boundary of Haná through Lipník and Bystřice pod Hostýnem."
+
+msgid "Z. Jelínková (NÚLK, Malá Haná a Záhoří) ho popisuje jako okrajovou oblast Hané s vlastním tanečním stylem."
+msgstr "Z. Jelínková (NÚLK, Malá Haná a Záhoří) describes it as a marginal area of Haná with its own dance style."
+
+msgid "Přechod mezi Hanou a Valašskem"
+msgstr "A transition between Haná and Valašsko"
+
+msgid "R. Jeřábek (Vlastivěda moravská 2000, s. 16 a 23) mluví o přechodném pásmu, ve kterém se setkávají jazykové i kulturní prvky obou oblastí."
+msgstr "R. Jeřábek (Vlastivěda moravská 2000, pp. 16 and 23) speaks of a transition zone in which linguistic and cultural elements of both areas meet."
+
+msgid "Podle Jelínkové tu působí tance z Hané i z Rusavy; slavnostní tanec záhorský má blíž k lašským a valašským starodávným než k hanácké cófavé."
+msgstr "According to Jelínková, dances from both Haná and Rusava have an influence here; the ceremonial dance záhorský is closer to the Lach and Wallachian starodávný dances than to the Hanak cófavá."
+
+msgid "Východní okraj k Valašsku"
+msgstr "The eastern edge as part of Valašsko"
+
+msgid "B. Dudík vedl hranici Valašska od Fryštáku přes Rusavu, Podhradní Lhotu a Rajnochovice k Policím a Brankám."
+msgstr "B. Dudík drew the boundary of Valašsko from Fryšták through Rusava, Podhradní Lhota and Rajnochovice to Police and Branky."
+
+msgid "J. Válek počítá k severnímu Valašsku i Kelč."
+msgstr "J. Válek also counts Kelč as part of northern Valašsko."
+
+msgid "R. Malach a M. Válka (2015) mají na mapě region Kelečsko, Pobečví a Záhoří."
+msgstr "R. Malach and M. Válka (2015) have a region of Kelečsko, Pobečví and Záhoří on their map."
+
+msgid "J. H. A. Gallaš (podle Z. Jelínkové) jmenuje Záhoráky jako zvláštní skupinu obyvatel; F. Přikryl vymezil Záhoří roku 1891 v Záhorské kronice (Národopisná revue 3/2014)."
+msgstr "J. H. A. Gallaš (as cited by Z. Jelínková) names the Záhoráci as a separate group of inhabitants; F. Přikryl defined Záhoří in 1891 in Záhorská kronika (Národopisná revue 3/2014)."
+
+msgid "Jen levý břeh Bečvy"
+msgstr "Only the left bank of the Bečva"
+
+msgid "Záhorský kroj vymezuje Národopisná encyklopedie (s. 1187) na levém břehu mezi Lipníkem, Hranicemi, Bystřicí pod Hostýnem a Dřevohosticemi."
+msgstr "The Encyclopaedia (p. 1187) places the Záhoří folk costume on the left bank between Lipník, Hranice, Bystřice pod Hostýnem and Dřevohostice."
+
+msgid "Záhoráci a vedle nich Bečváři"
+msgstr "The Záhoráci and, next to them, the Bečváři"
+
+msgid "J. H. A. Gallaš (podle Z. Jelínkové) klade Záhoráky od Bystřice pod Hostýnem téměř k Valašskému Meziříčí a odlišuje od nich Bečváře v údolí řeky u Hranic, Drahotuš a Lipníka."
+msgstr "J. H. A. Gallaš (as cited by Z. Jelínková) places the Záhoráci from Bystřice pod Hostýnem almost to Valašské Meziříčí and distinguishes from them the Bečváři in the river valley near Hranice, Drahotuše and Lipník."
+
+msgid "Oba břehy"
+msgstr "Both banks"
+
+msgid "Z. Jelínková klade Záhoří po obou stranách Bečvy a dělí ho na lipenské a hostýnské; svatební tanec dokládá i z Veselíčka na pravém břehu."
+msgstr "Z. Jelínková places Záhoří on both sides of the Bečva and divides it into a Lipník part and a Hostýn part; she also records the wedding dance from Veselíčko on the right bank."
+
+msgid "<1>Malach–Válka 2015:</1> okolí Lipníku, Dřevohostic a Bystřice pod Hostýnem je přechodný pás mezi Hanou a Záhořím; v 11 katastrech, které jsou tady v Záhoří, převažuje Haná (Lipník, Osek, Bílavsko, Hlinsko pod Hostýnem). Lešná a Perná u Valašského Meziříčí jsou naopak v Záhoří."
+msgstr "<1>Malach–Válka 2015:</1> the surroundings of Lipník, Dřevohostice and Bystřice pod Hostýnem are a transition belt between Haná and Záhoří; in 11 cadastral areas that are in Záhoří here, Haná predominates (Lipník, Osek, Bílavsko, Hlinsko pod Hostýnem). Lešná and Perná near Valašské Meziříčí are, by contrast, in Záhoří."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Záhoří je na mapě jen jménem, bez plochy."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Záhoří is on the map by name only, not as an area."
+
+msgid "Zařazení v mapě po katastrech: Záhoří"
+msgstr "Classification on the map by cadastral area: Záhoří"
+
+msgid "Záhoří, přechod: Haná"
+msgstr "Záhoří, transition: Haná"
+
+msgid "lipenské Záhoří (Jelínková); mez Hané u Jurendeho; Bečváři u Gallaše"
+msgstr "the Lipník part of Záhoří (Jelínková); limit of Haná in Jurende; Bečváři in Gallaš"
+
+msgid "svatební tanec ze Záhoří na pravém břehu Bečvy (Jelínková)"
+msgstr "wedding dance from Záhoří on the right bank of the Bečva (Jelínková)"
+
+msgid "Bečváři v údolí řeky (Gallaš)"
+msgstr "Bečváři in the river valley (Gallaš)"
+
+msgid "hostýnské Záhoří; mez Hané u Jurendeho"
+msgstr "the Hostýn part of Záhoří; limit of Haná in Jurende"
+
+msgid "mez záhorského kroje (Národopisná encyklopedie)"
+msgstr "limit of the Záhoří folk costume (Národopisná encyklopedie)"
+
+msgid "u Jelínkové mez hostýnského Záhoří; u Jurendeho mez Hané"
+msgstr "in Jelínková the limit of the Hostýn part of Záhoří; in Jurende the limit of Haná"
+
+msgid "Záhoří u Gallaše a Jelínkové; k Valašsku u J. Válka"
+msgstr "Záhoří in Gallaš and Jelínková; part of Valašsko in J. Válek"
+
+msgid "na Dudíkově hranici Valašska"
+msgstr "on Dudík’s boundary of Valašsko"
+
+msgid "Okolí Zlína na horním a středním toku Dřevnice leží na styku Valašska, Hané a Slovácka. Někdy se vyčleňuje jako Podřevnicko. Rozhraní Slovácka a Valašska na Luhačovicku, Slavičínsku a Bojkovsku popisují sporná území u mapy Slovácka."
+msgstr "The surroundings of Zlín on the upper and middle course of the Dřevnice lie where Valašsko, Haná and Slovácko meet. They are sometimes set apart as Podřevnicko. The boundary zone between Slovácko and Valašsko in Luhačovicko, Slavičínsko and Bojkovsko is described in the disputed areas accompanying the map of Slovácko."
+
+msgid "Součást Valašska"
+msgstr "Part of Valašsko"
+
+msgid "F. Bartoš zahrnul celé bývalé zlínské panství do Valašska podle shodných rysů kroje."
+msgstr "F. Bartoš included the whole of the former Zlín estate in Valašsko on the basis of shared features of the folk costume."
+
+msgid "J. Válek počítá Zlín a Vizovice k jižnímu Valašsku."
+msgstr "J. Válek counts Zlín and Vizovice as part of southern Valašsko."
+
+msgid "Z. Jelínková (NÚLK, Valašsko, s. 3) uvádí Zlínsko s Vizovickem jako část středního Valašska; na téže straně ale klade Zlín a Vizovice na jih."
+msgstr "Z. Jelínková (NÚLK, Valašsko, p. 3) gives Zlínsko with Vizovicko as part of central Valašsko; on the same page, however, she places Zlín and Vizovice in the south."
+
+msgid "Přechodná oblast Podřevnicko"
+msgstr "The transitional area of Podřevnicko"
+
+msgid "Jméno zavedl J. Žíla-Lipjan po roce 1920 podle polohy na Dřevnici; R. Jeřábek (Vlastivěda moravská 2000, s. 24) ho označuje za nelidové a uznává ho jen pro místní potřebu."
+msgstr "The name was introduced by J. Žíla-Lipjan after 1920, based on the location on the Dřevnice; R. Jeřábek (Vlastivěda moravská 2000, p. 24) describes it as not of folk origin and accepts it only for local use."
+
+msgid "F. Bartoš ve starší práci uvedl, že se obyvatelé zlínského panství nehlásili k Valachům, Hanákům ani Slovákům."
+msgstr "In an earlier work, F. Bartoš stated that the inhabitants of the Zlín estate did not identify themselves as Wallachs, Hanaks or Slováci (people of Slovácko)."
+
+msgid "R. Malach a M. Válka (2015) vyznačují Podřevnicko jako podoblast Valašska."
+msgstr "R. Malach and M. Válka (2015) mark Podřevnicko as a sub-area of Valašsko."
+
+msgid "Nářečím ke Slovácku"
+msgstr "Part of Slovácko by dialect"
+
+msgid "F. Bartoš (Dialektologie moravská 1886) řadí zlínské různořečí k nářečí slovenskému, dnes označovanému jako slovácké."
+msgstr "F. Bartoš (Dialektologie moravská 1886) assigns the Zlín subdialect to the Slovak dialect, now referred to as the dialect of Slovácko."
+
+msgid "Západ údolí k Hané"
+msgstr "The west of the valley as part of Haná"
+
+msgid "Zábečáci, jedna z hanáckých skupin, sahali podle starších autorů od Přerova až k Otrokovicím."
+msgstr "The Zábečáci, one of the Hanak groups, extended according to older authors from Přerov as far as Otrokovice."
+
+msgid "Mapa Hané z počátku 19. století je kreslí na stejném území."
+msgstr "The map of Haná from the beginning of the 19th century draws them in the same territory."
+
+msgid "<1>Malach–Válka 2015:</1> Zlín, Fryšták a Vizovice jsou ve Valašsku, okolí Zlína a Vizovic v něm má vyznačenou podoblast Podřevnicko; Otrokovice jsou na Hané."
+msgstr "<1>Malach–Válka 2015:</1> Zlín, Fryšták and Vizovice are in Valašsko, within which the surroundings of Zlín and Vizovice are marked as the sub-area Podřevnicko; Otrokovice is in Haná."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Podřevnicko je napsané jménem uvnitř plochy Valašska."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Podřevnicko is given by name inside the area of Valašsko."
+
+msgid "Zařazení v mapě po katastrech: Zlínsko (Podřevnicko)"
+msgstr "Classification on the map by cadastral area: Zlínsko (Podřevnicko)"
+
+msgid "Bartoš nejdřív mimo Valašsko, později k Valašsku; Podřevnicko u Žíly-Lipjana"
+msgstr "in Bartoš at first outside Valašsko, later part of Valašsko; Podřevnicko in Žíla-Lipjan"
+
+msgid "jižní Valašsko (Válek), střední Valašsko (Jelínková)"
+msgstr "southern Valašsko (Válek), central Valašsko (Jelínková)"
+
+msgid "Slovácko (Luhačovské Zálesí)"
+msgstr "Slovácko (Luhačovské Zálesí)"
+
+msgid "na jižním úseku Dudíkovy hranice Valašska"
+msgstr "on the southern section of Dudík’s boundary of Valašsko"
+
+msgid "konec území Zábečáků, hanácké skupiny"
+msgstr "the end of the territory of the Zábečáci, a Hanak group"
+
+msgid "jižní mez Hané u Jurendeho (1815)"
+msgstr "southern limit of Haná in Jurende (1815)"
+
+msgid "Mezi Hodslavicemi, Frenštátem a Hukvaldy se setkává valašský kroj a pastevectví s lašským nářečím. Prameny kladou hranici jednou severně od Štramberka, jindy jižně od Frenštátu."
+msgstr "Between Hodslavice, Frenštát and Hukvaldy, Wallachian folk costume and pastoralism meet the Lach dialect. The sources place the boundary sometimes north of Štramberk, sometimes south of Frenštát."
+
+msgid "Frenštát a Trojanovice"
+msgstr "Frenštát and Trojanovice"
+
+msgid "Kroj: podle R. Jeřábka (Národopisná revue 1/2002, s. 9; Vlastivěda moravská 2000, s. 26) se Frenštátsko od ostatního Lašska liší a blíží se Rožnovsku."
+msgstr "Folk costume: according to R. Jeřábek (Národopisná revue 1/2002, p. 9; Vlastivěda moravská 2000, p. 26), Frenštátsko differs from the rest of Lašsko and is close to Rožnovsko."
+
+msgid "J. Válek počítá Frenštát k severnímu Valašsku, Z. Jelínková (NÚLK, Valašsko, s. 3) uvádí Frenštátsko mezi jeho podoblastmi."
+msgstr "J. Válek counts Frenštát as part of northern Valašsko; Z. Jelínková (NÚLK, Valašsko, p. 3) lists Frenštátsko among its sub-areas."
+
+msgid "K. J. Jurende vedl valašskou hranici ještě severněji, přes Frenštát a Místek."
+msgstr "K. J. Jurende drew the boundary of Valašsko even further north, through Frenštát and Místek."
+
+msgid "Nářečí: F. Bartoš (1906, podle Z. Jelínkové) jmenuje Frenštát mezi městy, v jejichž okolí žijí Laši."
+msgstr "Dialect: F. Bartoš (1906, as cited by Z. Jelínková) names Frenštát among the towns around which Lachs live."
+
+msgid "Tatáž Jeřábkova studie z roku 2000 (s. 26) uvádí obyvatele Frenštátska mezi skupinami uvnitř Lašska."
+msgstr "The same study by Jeřábek from 2000 (p. 26) lists the inhabitants of Frenštátsko among the groups within Lašsko."
+
+msgid "Valašsko-lašské pomezí"
+msgstr "The Valašsko–Lašsko borderland"
+
+msgid "Z. Jelínková (NÚLK, Lašsko, s. 4 a 16) vyčleňuje pás od Frenštátu a Trojanovic ke Kunčicím, Tiché, Kozlovicím a Hukvaldům. Tance z Kunčic mají blízko k tancům z Trojanovic a Frenštátu, zápisy z pomezí jsou i ze Lhotky a Pstruží."
+msgstr "Z. Jelínková (NÚLK, Lašsko, pp. 4 and 16) sets apart a belt from Frenštát and Trojanovice to Kunčice, Tichá, Kozlovice and Hukvaldy. The dances from Kunčice are close to those from Trojanovice and Frenštát; there are also records from the borderland from Lhotka and Pstruží."
+
+msgid "Štramberk, Kopřivnice a okolí"
+msgstr "Štramberk, Kopřivnice and surroundings"
+
+msgid "F. Bartoš (1906, podle Z. Jelínkové) a Z. Jelínková; podle R. Jeřábka patří Štrambersko k Lašsku zčásti, na přechodu k Valašsku."
+msgstr "F. Bartoš (1906, as cited by Z. Jelínková) and Z. Jelínková; according to R. Jeřábek, Štrambersko belongs to Lašsko in part, in the transition to Valašsko."
+
+msgid "B. Dudík vedl severní hranici Valašska přes Lichnov, Štramberk, Kopřivnici, Hájov, Rychaltice a Palkovice."
+msgstr "B. Dudík drew the northern boundary of Valašsko through Lichnov, Štramberk, Kopřivnice, Hájov, Rychaltice and Palkovice."
+
+msgid "J. Válek má Štramberk i Starý Jičín v severním Valašsku."
+msgstr "J. Válek has both Štramberk and Starý Jičín in northern Valašsko."
+
+msgid "Hodslavice, Mořkov a Veřovice"
+msgstr "Hodslavice, Mořkov and Veřovice"
+
+msgid "Valašské nářečí s lašskými rysy"
+msgstr "A Wallachian dialect with Lach features"
+
+msgid "F. Bartoš (Dialektologie moravská 1886, s. 84) je řadí ke starojickému různořečí valašského nářečí a uvádí u něj i lašskou podobu výslovnosti."
+msgstr "F. Bartoš (Dialektologie moravská 1886, p. 84) assigns them to the Starý Jičín subdialect of the Wallachian dialect and also gives a Lach form of pronunciation for it."
+
+msgid "Z. Jelínková vede přes Hodslavice a Veřovice hranici Lašska."
+msgstr "Z. Jelínková draws the boundary of Lašsko through Hodslavice and Veřovice."
+
+msgid "B. Dudík vede hranici Valašska přes Hodslavice a Mořkov a dál ke Štramberku; Veřovice nejmenuje."
+msgstr "B. Dudík draws the boundary of Valašsko through Hodslavice and Mořkov and on to Štramberk; he does not name Veřovice."
+
+msgid "<1>Malach–Válka 2015:</1> Frenštát, Trojanovice, Bordovice, Veřovice, Mořkov, Hodslavice a Hostašovice jsou v přechodném pásu mezi Valašskem a Lašskem."
+msgstr "<1>Malach–Válka 2015:</1> Frenštát, Trojanovice, Bordovice, Veřovice, Mořkov, Hodslavice and Hostašovice are in the transition belt between Valašsko and Lašsko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Valašsko a Lašsko dělí úzký nevybarvený pás; Frenštát je na jeho valašské straně, Štramberk na lašské."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Valašsko and Lašsko are separated by a narrow uncoloured belt; Frenštát is on its Valašsko side, Štramberk on its Lašsko side."
+
+msgid "Zařazení v mapě po katastrech: Frenštátsko a pomezí Valašska s Lašskem"
+msgstr "Classification on the map by cadastral area: Frenštátsko and the borderland of Valašsko and Lašsko"
+
+msgid "Valašsko, přechod: Lašsko"
+msgstr "Valašsko, transition: Lašsko"
+
+msgid "krojem k Rožnovsku (Jeřábek); začátek pomezí (Jelínková)"
+msgstr "by folk costume close to Rožnovsko (Jeřábek); the beginning of the borderland (Jelínková)"
+
+msgid "Lašsko, přechod: Valašsko"
+msgstr "Lašsko, transition: Valašsko"
+
+msgid "tance blízké Trojanovicím a Frenštátu (Jelínková)"
+msgstr "dances close to those of Trojanovice and Frenštát (Jelínková)"
+
+msgid "Hukvaldy: konec pomezí i střed Lašska (Jelínková)"
+msgstr "Hukvaldy: both the end of the borderland and the centre of Lašsko (Jelínková)"
+
+msgid "zápisy tanců z pomezí (Jelínková)"
+msgstr "records of dances from the borderland (Jelínková)"
+
+msgid "Lašsko, přechod: Kravařsko"
+msgstr "Lašsko, transition: Kravařsko"
+
+msgid "k Lašsku (Bartoš 1906, Jelínková); k Valašsku (Dudík, Válek)"
+msgstr "part of Lašsko (Bartoš 1906, Jelínková); part of Valašsko (Dudík, Válek)"
+
+msgid "starojické různořečí (Bartoš 1886)"
+msgstr "the Starý Jičín subdialect (Bartoš 1886)"
+
+msgid "Kravařsko (Kuhländchen) byla oblast po obou stranách Moravské brány s převážně německým obyvatelstvem, které bylo po roce 1945 vysídleno. Starší autoři k ní počítali od osmnácti po sedmdesát obcí a rozcházejí se hlavně na západě u Oder a na východě u Příbora a Štramberka."
+msgstr "Kravařsko (Kuhländchen) was an area on both sides of the Moravian Gate with a predominantly German population, which was expelled after 1945. Older authors counted from eighteen to seventy municipalities in it, and they diverge mainly in the west near Odry and in the east near Příbor and Štramberk."
+
+msgid "Kolik obcí"
+msgstr "How many municipalities"
+
+msgid "26 obcí a 18 sporných"
+msgstr "26 municipalities and 18 disputed ones"
+
+msgid "Tak podle R. Jeřábka (Vlastivěda moravská 2000, s. 28) uváděly práce z počátku 19. století; ze 44 obcí leželo deset ve Slezsku a sedm bylo českých."
+msgstr "According to R. Jeřábek (Vlastivěda moravská 2000, p. 28), this is what works from the beginning of the 19th century stated; of the 44 municipalities, ten lay in Silesia and seven were Czech."
+
+msgid "Až 70 obcí, nebo jen 18"
+msgstr "As many as 70 municipalities, or only 18"
+
+msgid "Jiné práce podle téhož přehledu počítaly 70 obcí, z toho deset českých, nebo naopak 18 a případně dalších devět."
+msgstr "According to the same overview, other works counted 70 municipalities, ten of them Czech, or on the contrary 18 and possibly another nine."
+
+msgid "R. Jeřábek připomíná, že se do počtů promítaly národnostní spory."
+msgstr "R. Jeřábek recalls that national disputes were reflected in the numbers."
+
+msgid "Západ: Odry a okolí"
+msgstr "The west: Odry and surroundings"
+
+msgid "Odersko patří ke Kravařsku"
+msgstr "Odersko belongs to Kravařsko"
+
+msgid "K. J. Jurende (1809) počítá Odry mezi místa, která ke Kravařsku patří „zcela jistě“."
+msgstr "K. J. Jurende (1809) counts Odry among the places that belong to Kravařsko “quite certainly”."
+
+msgid "H. Schulig (1908) počítá ke Kravařsku Odry, Jakubčovice, Loučky a Tošovice však ne."
+msgstr "H. Schulig (1908) counts Odry as part of Kravařsko, but not Jakubčovice, Loučky and Tošovice."
+
+msgid "J. Ullrich k němu řadí většinu Oderska (L. Kučerová 2016, s. 27)."
+msgstr "J. Ullrich assigns most of Odersko to it (L. Kučerová 2016, p. 27)."
+
+msgid "Podle Z. Vachové (1980) rozšířil o Odry s nejbližším okolím Beckovo vymezení z roku 1854 i J. Mňuk."
+msgstr "According to Z. Vachová (1980), J. Mňuk also extended Beck’s definition from 1854 to include Odry and its immediate surroundings."
+
+msgid "R. Jeřábek popisuje Kravařsko kolem Oder, Nového Jičína a Příbora."
+msgstr "R. Jeřábek describes Kravařsko as lying around Odry, Nový Jičín and Příbor."
+
+msgid "Krajanský spolek pokládá za nejzápadnější obec Kravařska Heřmánky, podle hranice bývalého soudního okresu Odry; Lipnou řadí jen k širšímu pojetí a Vítkov uvádí jako sousední město."
+msgstr "The homeland association regards Heřmánky as the westernmost municipality of Kravařsko, following the boundary of the former judicial district of Odry; it assigns Lipná only to the broader conception and gives Vítkov as a neighbouring town."
+
+msgid "Odersko je sporné, nebo patří k Jeseníkům"
+msgstr "Odersko is disputed, or belongs to the Jeseníky"
+
+msgid "J. G. Meinert měl podle L. Kučerové (2016) pochybnosti u Oder, Fulneku i Nového Jičína."
+msgstr "According to L. Kučerová (2016), J. G. Meinert had doubts about Odry, Fulnek and Nový Jičín."
+
+msgid "J. Beck (1854) Odry v soupisu obcí Kravařska nemá."
+msgstr "J. Beck (1854) does not have Odry in his list of the municipalities of Kravařsko."
+
+msgid "R. Malach a M. Válka (2015) řadí Odry na mapě k Jesenicku."
+msgstr "R. Malach and M. Válka (2015) assign Odry to Jesenicko on their map."
+
+msgid "Východ: Příbor, Štramberk a Ženklava"
+msgstr "The east: Příbor, Štramberk and Ženklava"
+
+msgid "Kniha Moravské Kravařsko (Příbor 1898, s. 30) klade Příbor do Kravařska i v užším smyslu."
+msgstr "The book Moravské Kravařsko (Příbor 1898, p. 30) places Příbor in Kravařsko even in the narrower sense."
+
+msgid "J. Ullrich počítal k jeho horské části Štramberk, Ženklavu a Životice."
+msgstr "J. Ullrich counted Štramberk, Ženklava and Životice as belonging to its mountain part."
+
+msgid "Bývalá jazyková hranice vedla podle databáze německých hřbitovů Cimiterium přes Mošnov, Skorotín, Sedlnici a Ženklavu."
+msgstr "According to the Cimiterium database of German cemeteries, the former language boundary ran through Mošnov, Skorotín, Sedlnice and Ženklava."
+
+msgid "Z. Jelínková (NÚLK, Lašsko, s. 3–4) zahrnuje do Lašska okolí Kopřivnice, Štramberka, Příbora, Nového i Starého Jičína a píše, že se u Nového Jičína a Příbora v některých případech překrývá s Kravařskem."
+msgstr "Z. Jelínková (NÚLK, Lašsko, pp. 3–4) includes in Lašsko the surroundings of Kopřivnice, Štramberk, Příbor, Nový Jičín and Starý Jičín, and writes that near Nový Jičín and Příbor it overlaps in some cases with Kravařsko."
+
+msgid "R. Jeřábek uvádí Příbor u obou oblastí."
+msgstr "R. Jeřábek lists Příbor under both areas."
+
+msgid "<1>Malach–Válka 2015:</1> Odry, Heřmánky a dalších osm katastrů Oderska a Hranicka je v Jesenicku, okolí Příbora a Štramberka v Lašsku."
+msgstr "<1>Malach–Válka 2015:</1> Odry, Heřmánky and eight other cadastral areas of Odersko and Hranicko are in Jesenicko, the surroundings of Příbor and Štramberk in Lašsko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> plocha Kravařska přechází v Lašsko, dělí je bývalá jazyková hranice. Odry leží mimo ni, Příbor a Štramberk na straně Lašska."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> the area of Kravařsko passes into Lašsko; they are divided by the former language boundary. Odry lies outside it, Příbor and Štramberk on the Lašsko side."
+
+msgid "<1>J. Bayer (první polovina 19. století):</1> Kravařsko kreslí jako smíšené území vedle Vasrpoláků na severu."
+msgstr "<1>J. Bayer (first half of the 19th century):</1> draws Kravařsko as a mixed territory next to the Vasrpoláci in the north."
+
+msgid "Zařazení v mapě po katastrech: Rozsah Kravařska"
+msgstr "Classification on the map by cadastral area: The extent of Kravařsko"
+
+msgid "Kravařsko, přechod: Jesenicko"
+msgstr "Kravařsko, transition: Jesenicko"
+
+msgid "Kravařsko (Jurende 1809, Schulig 1908, Jeřábek); chybí u Becka 1854, u Meinerta sporné"
+msgstr "Kravařsko (Jurende 1809, Schulig 1908, Jeřábek); missing in Beck 1854, disputed in Meinert"
+
+msgid "nejzápadnější obec podle krajanského spolku"
+msgstr "the westernmost municipality according to the homeland association"
+
+msgid "v soupisu Oderska krajanského spolku"
+msgstr "in the homeland association’s list of Odersko"
+
+msgid "v soupisu Oderska krajanského spolku; podle H. Schuliga (1908) ke Kravařsku nepatří"
+msgstr "in the homeland association’s list of Odersko; according to H. Schulig (1908) not part of Kravařsko"
+
+msgid "jen v širším pojetí (krajanský spolek)"
+msgstr "only in the broader conception (homeland association)"
+
+msgid "sousední město (krajanský spolek)"
+msgstr "a neighbouring town (homeland association)"
+
+msgid "u Meinerta sporné"
+msgstr "disputed in Meinert"
+
+msgid "Kravařsko (Moravské Kravařsko 1898); u Jeřábka v obou oblastech"
+msgstr "Kravařsko (Moravské Kravařsko 1898); in Jeřábek in both areas"
+
+msgid "horská část Kravařska (Ullrich); Lašsko (Jelínková)"
+msgstr "the mountain part of Kravařsko (Ullrich); Lašsko (Jelínková)"
+
+msgid "horská část Kravařska (Ullrich), bod jazykové hranice"
+msgstr "the mountain part of Kravařsko (Ullrich), a point on the language boundary"
+
+msgid "bod bývalé jazykové hranice"
+msgstr "a point on the former language boundary"
+
+msgid "okolí i u Jelínkové v Lašsku; u Válka ve Valašsku"
+msgstr "the surroundings are also in Lašsko in Jelínková; in Valašsko in Válek"
+
+msgid "Řeka Ostravice byla hranicí Moravy a Slezska. Frýdek a horní povodí Morávky leží na slezské straně, národopisné práce je ale často počítají k Lašsku. Sporné je i samo Lašsko: zda jde o svébytnou oblast a jak daleko sahá."
+msgstr "The river Ostravice was the boundary between Moravia and Silesia. Frýdek and the upper basin of the Morávka lie on the Silesian side, but ethnographic works often count them as part of Lašsko. Lašsko itself is also disputed: whether it is a distinctive area and how far it extends."
+
+msgid "Frýdek, Dobrá, Morávka a okolí"
+msgstr "Frýdek, Dobrá, Morávka and surroundings"
+
+msgid "Z. Jelínková (NÚLK, Lašsko, s. 3–4) vede hranici Lašska kolem Morávky, Pražma a Dobré k Frýdku-Místku a Sedlištím."
+msgstr "Z. Jelínková (NÚLK, Lašsko, pp. 3–4) draws the boundary of Lašsko around Morávka, Pražmo and Dobrá to Frýdek-Místek and Sedliště."
+
+msgid "R. Jeřábek (Vlastivěda moravská 2000, s. 25–26) k Lašsku počítá Frýdecko-Místecko a přilehlou část těšínského Slezska."
+msgstr "R. Jeřábek (Vlastivěda moravská 2000, pp. 25–26) counts Frýdecko-Místecko and the adjacent part of Cieszyn Silesia as part of Lašsko."
+
+msgid "K Těšínskému Slezsku"
+msgstr "Part of Cieszyn Silesia"
+
+msgid "Tance těšínského Slezska popisuje NÚLK (Slezsko) na území mezi Odrou, Ostravicí a státní hranicí, tedy včetně pravého břehu Ostravice."
+msgstr "NÚLK (Slezsko) describes the dances of Cieszyn Silesia in the territory between the Odra, the Ostravice and the state border, that is, including the right bank of the Ostravice."
+
+msgid "R. Malach a M. Válka (2015) vedou hranici regionů po zemské hranici na Ostravici."
+msgstr "R. Malach and M. Válka (2015) draw the boundary of the regions along the boundary of the historical lands on the Ostravice."
+
+msgid "Co je Lašsko"
+msgstr "What Lašsko is"
+
+msgid "Menší oblast mezi Ostravou a Frenštátem"
+msgstr "A smaller area between Ostrava and Frenštát"
+
+msgid "Z. Jelínková ho dělí na valašsko-lašské pomezí, horské Lašsko a nížinné Lašsko."
+msgstr "Z. Jelínková divides it into the Valašsko–Lašsko borderland, mountain Lašsko and lowland Lašsko."
+
+msgid "R. Jeřábek uvádí okolí Kopřivnice, Příbora, Frýdku a Místku, Ostravy a Frýdlantu, zčásti Štrambersko a Frenštátsko."
+msgstr "R. Jeřábek lists the surroundings of Kopřivnice, Příbor, Frýdek and Místek, Ostrava and Frýdlant, and in part Štrambersko and Frenštátsko."
+
+msgid "Umělé jméno z literatury"
+msgstr "An artificial name from the literature"
+
+msgid "Podle R. Jeřábka se název oblasti objevuje až na přelomu 19. a 20. století a místní lidé si Laši běžně neříkali; slovo bylo spíš posměšné."
+msgstr "According to R. Jeřábek, the name of the area does not appear until the turn of the 19th and 20th centuries, and local people did not commonly call themselves Laši; the word was rather derisive."
+
+msgid "Jméno Laši je doložené už v těšínském urbáři z 18. století, tam ale jde o obyvatele nížin na Těšínsku."
+msgstr "The name Laši is recorded as early as the Těšín urbarium (register of feudal dues) from the 18th century, but there it refers to the inhabitants of the lowlands in the Těšín area."
+
+msgid "Rozsáhlé Lachy až k horní Visle"
+msgstr "An extensive Lachy as far as the upper Vistula"
+
+msgid "J. Vochala v meziválečné a poválečné době ztotožňoval Lachy s celým územím východně od Sudet až po horní Povislí. R. Jeřábek to odmítá."
+msgstr "In the interwar and post-war period, J. Vochala identified Lachy with the whole territory east of the Sudetes as far as the upper Vistula region. R. Jeřábek rejects this."
+
+msgid "Území lašského nářečí"
+msgstr "The territory of the Lach dialect"
+
+msgid "F. Bartoš (Dialektologie moravská 1886) k lašskému nářečí počítá Opavsko, část Těšínska, pruské Slezsko a okolí Frenštátu, Štramberka, Příbora, Ostravy, Místku a Frýdlantu."
+msgstr "F. Bartoš (Dialektologie moravská 1886) counts Opavsko, part of the Těšín area, Prussian Silesia and the surroundings of Frenštát, Štramberk, Příbor, Ostrava, Místek and Frýdlant as belonging to the Lach dialect."
+
+msgid "Vasrpoláci na severu"
+msgstr "Vasrpoláci (“Water Poles”) in the north"
+
+msgid "Smíšené obyvatelstvo na česko-polsko-německém pomezí"
+msgstr "A mixed population in the Czech-Polish-German borderland"
+
+msgid "Mapa J. Bayera z první poloviny 19. století je kreslí od podhůří Jeseníků za Ostravici."
+msgstr "J. Bayer’s map from the first half of the 19th century draws them from the foothills of the Jeseníky to beyond the Ostravice."
+
+msgid "R. Jeřábek je pokládá spíš za jazykovou skupinu, která z národopisné mapy zmizela."
+msgstr "R. Jeřábek regards them rather as a linguistic group that has disappeared from the ethnographic map."
+
+msgid "<1>Malach–Válka 2015:</1> 25 katastrů, které jsou tady v Lašsku, má v Těšínském Slezsku: Frýdek, Dobrou, Sedliště, Morávku, Pražmo a Raškovice, ale i Bašku, Pržno a Staré Hamry. Mezi obyvateli Těšínského Slezska jmenuje legenda i Lachy a Vodopoláky."
+msgstr "<1>Malach–Válka 2015:</1> 25 cadastral areas that are in Lašsko here are placed in Cieszyn Silesia: Frýdek, Dobrá, Sedliště, Morávka, Pražmo and Raškovice, but also Baška, Pržno and Staré Hamry. Among the inhabitants of Cieszyn Silesia the legend also names Lachs and Vodopoláci (“Water Poles”)."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Lašsko má plochu po obou stranách Ostravice, těšínské Slezsko je jen jménem."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Lašsko is shown as an area on both sides of the Ostravice; Cieszyn Silesia is given by name only."
+
+msgid "Zařazení v mapě po katastrech: Lašsko a Těšínsko: Frýdecko"
+msgstr "Classification on the map by cadastral area: Lašsko and the Těšín area: Frýdecko"
+
+msgid "na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u těšínského Slezska"
+msgstr "on the boundary of Lašsko in Jelínková; the right bank of the Ostravice, in NÚLK also under Cieszyn Silesia"
+
+msgid "podle polohy uvnitř přibližné hranice Jelínkové"
+msgstr "by location inside Jelínková’s approximate boundary"
+
+msgid "Lašsko, přechod: Těšínské Slezsko"
+msgstr "Lašsko, transition: Cieszyn Silesia"
+
+msgid "uvnitř hranice Lašska jen podle polohy; zápis tance v užším Těšínsku (NÚLK, Slezsko, s. 76)"
+msgstr "inside the boundary of Lašsko only by location; a dance recorded in the narrower Těšín area (NÚLK, Slezsko, p. 76)"
+
+msgid "Lašsko (Bartoš, Jeřábek, Jelínková)"
+msgstr "Lašsko (Bartoš, Jeřábek, Jelínková)"
+
+msgid "pravý břeh Ostravice"
+msgstr "the right bank of the Ostravice"
+
+msgid "Opavské Slezsko prameny berou jako jednu oblast se třemi částmi, nebo z něj vyčleňují Hlučínsko. Různě vidí i okraje: české obce u Studénky a Spálova a Krnovsko a Vítkovsko, kde se po roce 1945 vyměnilo obyvatelstvo."
+msgstr "The sources treat Opava Silesia as one area with three parts, or set Hlučínsko apart from it. They also differ on the edges: the Czech municipalities near Studénka and Spálov, and Krnovsko and Vítkovsko, where the population was replaced after 1945."
+
+msgid "Vnitřní dělení"
+msgstr "Internal division"
+
+msgid "Jedna oblast se třemi částmi"
+msgstr "One area with three parts"
+
+msgid "H. Podešvová (podle NÚLK, Slezsko, s. 9) dělí Opavsko na užší Opavsko, Hlučínsko na levém břehu Opavy a Klimkovsko. Rozdíly jsou podle ní malé a hlavně v kroji, oblast je v tanci, písni a zvycích neobyčejně jednotná."
+msgstr "H. Podešvová (as cited by NÚLK, Slezsko, p. 9) divides Opavsko into Opavsko in the narrower sense, Hlučínsko on the left bank of the Opava, and Klimkovsko. According to her, the differences are small and mainly in folk costume; in dance, song and customs the area is exceptionally uniform."
+
+msgid "Jméno Opavsko se podle ní jako národopisný pojem užívá až po roce 1945."
+msgstr "According to her, the name Opavsko has been used as an ethnographic term only since 1945."
+
+msgid "Hlučínsko zvlášť"
+msgstr "Hlučínsko separate"
+
+msgid "R. Malach a M. Válka (2015) mají Hlučínsko na mapě jako samostatný region."
+msgstr "R. Malach and M. Válka (2015) have Hlučínsko on their map as a region in its own right."
+
+msgid "Území bylo v letech 1742–1920 součástí Pruska, zatímco Opavsko zůstalo u Rakouska."
+msgstr "The territory was part of Prussia in 1742–1920, while Opavsko remained with Austria."
+
+msgid "Studénka a Pustějov k Opavsku"
+msgstr "Studénka and Pustějov as part of Opavsko"
+
+msgid "Podle H. Podešvové mají opavskou lidovou kulturu, i když je od Opavska dělí pruh nově osídleného území kolem Bílovce."
+msgstr "According to H. Podešvová, they have the folk culture of Opavsko, even though they are separated from Opavsko by a strip of resettled territory around Bílovec."
+
+msgid "R. Malach a M. Válka (2015) mají obě obce v Kravařsku, H. Schulig (1908, s. 335) k němu počítá Studénku."
+msgstr "R. Malach and M. Válka (2015) have both municipalities in Kravařsko; H. Schulig (1908, p. 335) counts Studénka as part of it."
+
+msgid "Spálovsko k severní Hané"
+msgstr "Spálovsko as part of northern Haná"
+
+msgid "H. Podešvová píše, že ostrov českých obcí kolem Spálova se blíží severohanácké kultuře."
+msgstr "H. Podešvová writes that the island of Czech municipalities around Spálov is close to the culture of northern Haná."
+
+msgid "Krnovsko a Vítkovsko bez zařazení"
+msgstr "Krnovsko and Vítkovsko unclassified"
+
+msgid "Bývalé okresy Krnov a Vítkov označuje H. Podešvová za etnograficky neidentifikovatelné. Po válce byly nově osídlené."
+msgstr "H. Podešvová describes the former districts of Krnov and Vítkov as ethnographically unidentifiable. They were resettled after the war."
+
+msgid "Na mapě Malacha a Války patří Krnovsko k regionu Krnovsko – Osoblažsko a Vítkovsko k Jesenicku."
+msgstr "On the map by Malach and Válka, Krnovsko belongs to the region Krnovsko – Osoblažsko and Vítkovsko to Jesenicko."
+
+msgid "<1>Malach–Válka 2015:</1> Hlučínsko má stejný rozsah jako na této mapě, Opavské Slezsko se liší u osmi okrajových katastrů."
+msgstr "<1>Malach–Válka 2015:</1> Hlučínsko has the same extent as on this map; Opava Silesia differs in eight cadastral areas on its edge."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> opavské Slezsko je na mapě jen jménem, bez plochy."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Opava Silesia is on the map by name only, not as an area."
+
+msgid "Zařazení v mapě po katastrech: Opavsko, Hlučínsko a Klimkovsko"
+msgstr "Classification on the map by cadastral area: Opavsko, Hlučínsko and Klimkovsko"
+
+msgid "Klimkovsko (Podešvová)"
+msgstr "Klimkovsko (Podešvová)"
+
+msgid "Hlučínsko (Podešvová; Malach–Válka)"
+msgstr "Hlučínsko (Podešvová; Malach–Válka)"
+
+msgid "Kravařsko, přechod: Opavské Slezsko"
+msgstr "Kravařsko, transition: Opava Silesia"
+
+msgid "opavská lidová kultura (Podešvová)"
+msgstr "folk culture of Opavsko (Podešvová)"
+
+msgid "blíží se severohanácké kultuře (Podešvová)"
+msgstr "close to the culture of northern Haná (Podešvová)"
+
+msgid "etnograficky neidentifikovatelné okresy (Podešvová)"
+msgstr "ethnographically unidentifiable districts (Podešvová)"
+
+msgid "krajní body Opavska (Podešvová)"
+msgstr "outermost points of Opavsko (Podešvová)"
+
+msgid "Horské obce kolem Jablunkova na pomezí Slezska, Polska a Slovenska obývají Goralé. Prameny je popisují buď jako samostatnou skupinu, nebo jako horskou část Těšínska."
+msgstr "The mountain municipalities around Jablunkov in the borderland of Silesia, Poland and Slovakia are inhabited by Gorals. The sources describe them either as a separate group or as the mountain part of the Těšín area."
+
+msgid "Samostatná goralská oblast"
+msgstr "A separate Goral area"
+
+msgid "R. Jeřábek má na mapě (Národopisná encyklopedie 2007) na Jablunkovsku vlastní plochu Goralů."
+msgstr "On his map (Národopisná encyklopedie 2007), R. Jeřábek has a separate area of the Gorals in Jablunkovsko."
+
+msgid "Z. Jelínková (NÚLK, Slezsko) popisuje goralskou oblast zvlášť podle tance ověnžok, který se tančil v Hrčavě, v dalších obcích na Jablunkovsku a u polských Goralů."
+msgstr "Z. Jelínková (NÚLK, Slezsko) describes the Goral area separately on the basis of the dance ověnžok, which was danced in Hrčava, in other municipalities in Jablunkovsko and among the Polish Gorals."
+
+msgid "Část Těšínského Slezska"
+msgstr "Part of Cieszyn Silesia"
+
+msgid "Tatáž práce zahrnuje Jablunkovsko do tanců těšínského Slezska jako jeho horskou část, vedle užšího Těšínska, Třinecka a Orlovska."
+msgstr "The same work includes Jablunkovsko in the dances of Cieszyn Silesia as its mountain part, alongside the narrower Těšín area, Třinecko and Orlovsko."
+
+msgid "R. Malach a M. Válka (2015) mají na mapě jen region Těšínské Slezsko, Goraly ale v legendě jmenují mezi jeho obyvateli."
+msgstr "R. Malach and M. Válka (2015) have only the region of Cieszyn Silesia on their map, but in the legend they name the Gorals among its inhabitants."
+
+msgid "<1>Malach–Válka 2015:</1> celé Jablunkovsko má v Těšínském Slezsku."
+msgstr "<1>Malach–Válka 2015:</1> the whole of Jablunkovsko is placed in Cieszyn Silesia."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> kolem Jablunkova je plocha Goralů, ostatní Těšínsko je jen jménem."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> there is an area of the Gorals around Jablunkov; the rest of the Těšín area is given by name only."
+
+msgid "Zařazení v mapě po katastrech: Jablunkovsko a Goralé"
+msgstr "Classification on the map by cadastral area: Jablunkovsko and the Gorals"
+
+msgid "ověnžok, tanec Goralů (Jelínková)"
+msgstr "ověnžok, a dance of the Gorals (Jelínková)"
+
+msgid "horská část Těšínska (Jelínková); vlastní měšťanský kroj odlišný od goralského (Národopisná encyklopedie, s. 916)"
+msgstr "the mountain part of the Těšín area (Jelínková); its own burgher costume, different from the Goral one (Národopisná encyklopedie, p. 916)"
+
+msgid "goralská oblast (Jelínková); horská část Těšínska"
+msgstr "the Goral area (Jelínková); the mountain part of the Těšín area"
+
+msgid "Pás podél rakouské hranice od Slavonic přes Znojmo po Mikulov měl do roku 1945 převážně německé obyvatelstvo. Prameny se liší v tom, zda ho vůbec popisují jako oblast, kam patří české obce mezi ním a kde začíná Horácko a Slovácko."
+msgstr "The belt along the Austrian border from Slavonice through Znojmo to Mikulov had a predominantly German population until 1945. The sources differ on whether they describe it as an area at all, where the Czech municipalities within it belong, and where Horácko and Slovácko begin."
+
+msgid "Celé Podyjí"
+msgstr "Podyjí as a whole"
+
+msgid "R. Malach a M. Válka (2015) mají na mapě region Podyjí."
+msgstr "R. Malach and M. Válka (2015) have a region of Podyjí on their map."
+
+msgid "J. Pešta (Plošný průzkum lidové architektury, NPÚ 2014, s. 79) popisuje Podyjí jako celek ze Znojemska, Vranovska a Mikulovska."
+msgstr "J. Pešta (Plošný průzkum lidové architektury, NPÚ 2014, p. 79) describes Podyjí as a unit made up of Znojemsko, Vranovsko and Mikulovsko."
+
+msgid "Území bez vlastního jména"
+msgstr "A territory without a name of its own"
+
+msgid "R. Jeřábek (Vlastivěda moravská 2000, s. 15) píše o německém osídlení v úzkém pruhu od Slavonic ke Znojmu a v širším pásu v Dyjskosvrateckém úvalu téměř k Brnu a Břeclavi; jako národopisnou oblast ho nepojmenovává."
+msgstr "R. Jeřábek (Vlastivěda moravská 2000, p. 15) writes of German settlement in a narrow strip from Slavonice to Znojmo and in a wider belt in the Dyjskosvratecký úval lowland almost to Brno and Břeclav; he does not name it as an ethnographic region."
+
+msgid "Dačicko a Jemnicko"
+msgstr "Dačicko and Jemnicko"
+
+msgid "Z. Jelínková (NÚLK, Horácko, s. 4) spojuje Telečsko, Dačicko a Jemnicko do jednoho celku se silnými jihočeskými vlivy."
+msgstr "Z. Jelínková (NÚLK, Horácko, p. 4) joins Telečsko, Dačicko and Jemnicko into one unit with strong South Bohemian influences."
+
+msgid "J. Pešta (s. 77) jmenuje Dačicko u jižního Horácka."
+msgstr "J. Pešta (p. 77) names Dačicko under southern Horácko."
+
+msgid "Muzeum v Dačicích dokládá horácký ženský oděv ještě kolem roku 1920 v Chlumci."
+msgstr "The museum in Dačice documents Horácko women’s dress as late as around 1920 in Chlumec."
+
+msgid "Pohraniční obce k německému pásu"
+msgstr "The border municipalities as part of the German belt"
+
+msgid "Slavonicko a obce v okolí Cizkrajova, Peče, Starého Hobzí a Českého Rudolce leží na mapě Malacha a Války za hranicí německy mluvícího obyvatelstva; souvislé německé osídlení od Slavonic ke Znojmu popisuje i R. Jeřábek."
+msgstr "On the map by Malach and Válka, Slavonicko and the municipalities around Cizkrajov, Peč, Staré Hobzí and Český Rudolec lie beyond the boundary of the German-speaking population; R. Jeřábek also describes continuous German settlement from Slavonice to Znojmo."
+
+msgid "České obce u Znojma (Přímětice, Plaveč, Hluboké Mašůvky)"
+msgstr "Czech municipalities near Znojmo (Přímětice, Plaveč, Hluboké Mašůvky)"
+
+msgid "Ke skupině s Moravskokrumlovskem a Moravskobudějovickem"
+msgstr "Grouped with Moravskokrumlovsko and Moravskobudějovicko"
+
+msgid "Z. Jelínková je spojuje zvyky, krojem a tancem s jižní částí Podhorácka."
+msgstr "Z. Jelínková links them by customs, folk costume and dance with the southern part of Podhorácko."
+
+msgid "R. Malach a M. Válka (2015) mají Přímětice, dnes část Znojma, v Podhorácku; na této mapě jsou v Podyjí."
+msgstr "R. Malach and M. Válka (2015) have Přímětice, now part of Znojmo, in Podhorácko; on this map it is in Podyjí."
+
+msgid "<1>Malach–Válka 2015:</1> Valticko, Lednice, Hustopeče a Popice (10 katastrů, které jsou tady ve Slovácku) jsou v Podyjí. Velké Němčice, Vranovice, Přibice a Smolín leží v přechodném pásu mezi Slováckem a Podhoráckem, čtyři katastry u Dačic v Horácku."
+msgstr "<1>Malach–Válka 2015:</1> Valticko, Lednice, Hustopeče and Popice (10 cadastral areas that are in Slovácko here) are in Podyjí. Velké Němčice, Vranovice, Přibice and Smolín lie in the transition belt between Slovácko and Podhorácko, four cadastral areas near Dačice in Horácko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Podyjí na mapě plochu nemá, jsou v něm jen německá jména obyvatel (Thayaner, Südmährer). Horácko sahá přes Dačicko a Jemnicko až ke Slavonicím."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Podyjí is not shown as an area on the map; it contains only German names of the inhabitants (Thayaner, Südmährer). Horácko extends across Dačicko and Jemnicko as far as Slavonice."
+
+msgid "Zařazení v mapě po katastrech: Podyjí a Dačicko"
+msgstr "Classification on the map by cadastral area: Podyjí and Dačicko"
+
+msgid "s Telečskem jeden celek (Jelínková)"
+msgstr "one unit with Telečsko (Jelínková)"
+
+msgid "horácký oděv kolem roku 1920 (muzeum v Dačicích)"
+msgstr "Horácko dress around 1920 (museum in Dačice)"
+
+msgid "německé osídlení do roku 1945"
+msgstr "German settlement until 1945"
+
+msgid "české osídlení spřízněné s Moravskokrumlovskem (Jelínková)"
+msgstr "Czech settlement related to Moravskokrumlovsko (Jelínková)"
+
+msgid "Znojemsko, Vranovsko a Mikulovsko (Pešta)"
+msgstr "Znojemsko, Vranovsko and Mikulovsko (Pešta)"
+
+msgid "Slovácko, u Malacha a Války Podyjí"
+msgstr "Slovácko, in Malach and Válka Podyjí"
+
+msgid "Slovácko (Podluží)"
+msgstr "Slovácko (Podluží)"
+
+msgid "u Malacha a Války přechodný pás Slovácka a Podhorácka"
+msgstr "in Malach and Válka the transition belt of Slovácko and Podhorácko"

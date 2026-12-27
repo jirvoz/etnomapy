@@ -10,12 +10,16 @@ každé mapy přibudou odkazy na ostatní.
 Spuštění z kořene projektu:
     .venv/bin/python -I skripty/web.py                # celý web
     .venv/bin/python -I skripty/web.py slovacko       # znovu jen obrázky a data vyjmenovaných map (stránky vždy všechny)
+    .venv/bin/python -I skripty/web.py stranky        # jen stránky, bez obrázků a dat (po změně textů nebo překladů)
+
+Jazykové verze (web/en/…) z českých stránek dělá web_preklad.py podle slovníků ve web_preklady/.
 """
 from pathlib import Path
 import shutil
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import katalog
+import web_preklad
 import web_spolecne as W
 from web_spolecne import CC_BY, KONTAKT, REPO, WEB, e
 
@@ -91,7 +95,7 @@ def stranka_mapy(mapa, obsah, mapy):
     casti.append('<div class="tiraz-oddily">\n' + "\n".join(
         "<div>\n" + "\n".join(oddil(i, *oddily[i][1:]) for i in s) + "\n</div>" for s in sloupce) + "\n</div>")
     koren = W.cesta_ke_koreni(adresa)
-    telo = (W.zahlavi(mapy, mapa, mapa.NAZEV, obsah.PODTITUL, koren, pole) + f"\n\n{MAIN}\n{vysledky}" + "\n\n".join(casti) + "\n</main>\n\n"
+    telo = (W.zahlavi(mapy, mapa, mapa.NAZEV, obsah.PODTITUL, adresa, pole) + f"\n\n{MAIN}\n{vysledky}" + "\n\n".join(casti) + "\n</main>\n\n"
             + W.pata(f"Etnografická mapa {mapa.NAZEV_2P}, verze z&nbsp;{mapa.DATUM}."))
     hlava = W.hlavicka(obsah.TITUL, obsah.POPIS, obsah.POPIS_KRATCE, adresa, f"{mapa.KOD}/img/{obsah.NAHLED}_nahled.jpg")
     return W.stranka(hlava, telo, koren, skripty)
@@ -101,7 +105,7 @@ def podstranka(mapa, obsah, mapy, p):
     """Podstránka mapy: slovník {adresa, titul, nadpis, podtitul, popis, telo, trida} z obsah.podstranky()."""
     adresa = f"{mapa.KOD}/{p['adresa']}/"
     koren = W.cesta_ke_koreni(adresa)
-    telo = (W.zahlavi(mapy, mapa, p["nadpis"], p["podtitul"], koren) + f"\n\n{MAIN}\n{p['telo']}\n</main>\n\n"
+    telo = (W.zahlavi(mapy, mapa, p["nadpis"], p["podtitul"], adresa) + f"\n\n{MAIN}\n{p['telo']}\n</main>\n\n"
             + W.pata(f"Etnografická mapa {mapa.NAZEV_2P}, verze z&nbsp;{mapa.DATUM}.", "../#licence"))
     hlava = W.hlavicka(p["titul"], p["popis"], p["popis"], adresa, f"{mapa.KOD}/img/{obsah.NAHLED}_nahled.jpg")
     return W.stranka(hlava, telo, koren, ["web.js"], p["trida"])
@@ -149,7 +153,7 @@ def rozcestnik(mapy, obsahy):
     return W.stranka(hlava, f"""<header class="hlava">
 <div class="titul"><h1>{W.logo("./", "Etnomapy")}</h1><p>etnografické mapy volně ke stažení a k tisku</p></div>
 <nav aria-label="Na stránce"><a href="#mapy">Mapy</a><a href="#cteni">Jak mapy číst</a><a href="#upravy">Vlastní úpravy</a><a href="#licence">Licence</a><a href="#kontakt">Kontakt</a><a href="{REPO}">Repozitář na&nbsp;GitHubu</a></nav>
-</header>
+{web_preklad.prepinac("")}</header>
 
 {MAIN}
 <div class="listy" id="mapy">
@@ -193,18 +197,38 @@ a data odvozená z OpenStreetMap na své stránce: {licence}.</dd>
 {W.pata("Etnomapy.")}""", "./", [presun], "uvodni")
 
 
+def zapis_stranky(stranky):
+    """Zapíše české stránky a jejich jazykové verze (web_preklad.py)."""
+    def zapis(adresa, s):
+        (WEB / adresa).mkdir(parents=True, exist_ok=True)
+        (WEB / adresa / "index.html").write_text(s, encoding="utf-8")
+    for adresa, s in stranky.items():
+        zapis(adresa, s)
+    for j in web_preklad.JAZYKY:
+        shutil.rmtree(WEB / j, ignore_errors=True)
+    for j in web_preklad.dostupne():
+        preklady, chybi = web_preklad.slovnik(j), {}
+        for adresa, s in stranky.items():
+            prelozena, nove = web_preklad.preloz(s, j, adresa, stranky, preklady)
+            zapis(f"{j}/{adresa}", prelozena)
+            chybi |= nove
+        print(f"{j}: stránek {len(stranky)}" + (f" ! nepřeložených úseků: {len(chybi)} (zůstaly česky; viz web_preklad.py)" if chybi else ""))
+
+
 def main():
     mapy = katalog.na_web()
     if not mapy:
         raise SystemExit("žádná mapa nemá v mapa.py NA_WEB = True")
-    if nezname := set(sys.argv[1:]) - {m.KOD for m in mapy}:
+    jen_stranky = sys.argv[1:] == ["stranky"]
+    if not jen_stranky and (nezname := set(sys.argv[1:]) - {m.KOD for m in mapy}):
         raise SystemExit(f"na webu není mapa: {', '.join(sorted(nezname))} (jsou: {', '.join(m.KOD for m in mapy)})")
     WEB.mkdir(exist_ok=True)
     for d in WEB.iterdir():      # složky map, které na webu už nejsou
-        if d.is_dir() and not d.is_symlink() and d.name not in {"pisma"} | {m.KOD for m in mapy}:
+        if d.is_dir() and not d.is_symlink() and d.name not in {"pisma", *web_preklad.JAZYKY} | {m.KOD for m in mapy}:
             shutil.rmtree(d)
     W.styl_a_pisma()
     W.logo_a_ikony()
+    stranky = {}      # adresa od kořene webu -> HTML
     obsahy = [katalog.modul(m.SLOZKA / "web_obsah.py") for m in mapy]
     for m, o in zip(mapy, obsahy):
         if not sys.argv[1:] or m.KOD in sys.argv[1:]:
@@ -213,14 +237,14 @@ def main():
             if hasattr(o, "pripravit"):
                 o.pripravit()
             W.data_osm(m, o.KONCEPTY)
-        (WEB / m.KOD / "index.html").write_text(stranka_mapy(m, o, mapy), encoding="utf-8")
+        stranky[f"{m.KOD}/"] = stranka_mapy(m, o, mapy)
         for p in o.podstranky() if hasattr(o, "podstranky") else []:
-            (WEB / m.KOD / p["adresa"]).mkdir(exist_ok=True)
-            (WEB / m.KOD / p["adresa"] / "index.html").write_text(podstranka(m, o, mapy, p), encoding="utf-8")
+            stranky[f"{m.KOD}/{p['adresa']}/"] = podstranka(m, o, mapy, p)
     for stara, nova in STARE_ADRESY.items():
         if (WEB / nova).is_dir() and not (WEB / stara).is_symlink():
             (WEB / stara).symlink_to(nova)
-    (WEB / "index.html").write_text(presmerovani(mapy[0], obsahy[0]) if len(mapy) == 1 else rozcestnik(mapy, obsahy), encoding="utf-8")
+    stranky[""] = presmerovani(mapy[0], obsahy[0]) if len(mapy) == 1 else rozcestnik(mapy, obsahy)
+    zapis_stranky(stranky)
     (WEB / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
     velikost = sum(f.stat().st_size for f in WEB.rglob("*") if f.is_file() and not f.is_symlink())
     print(f"web/: {', '.join(m.NAZEV for m in mapy)}; {velikost / 1e6:.1f} MB")

@@ -29,12 +29,23 @@ b,strong{font-weight:600}
 .hlava nav a{text-decoration:none}
 .hlava nav a:hover{text-decoration:underline}
 .hlava nav a[aria-current]{font-weight:800}
+.jazyky{margin:0;font-size:.95rem;padding-bottom:.2em}
+.jazyky a{text-decoration:none;border:1px solid var(--lin);border-radius:3px;padding:.15em .55em}
+.jazyky a:hover{border-color:var(--ink)}
 .domu img{display:block;width:158px;height:auto}
 .hlava>.titul{flex:0 0 100%;margin-top:14px}
 .titul:has(.hledani){display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.7em 2.5em}
 .uvodni .hlava>.titul{flex:0 1 auto;margin-top:0}
 .uvodni h1 img{display:block;width:min(300px,78vw);height:auto}
 .uvodni .titul p{margin-top:.35em}
+/* přepínač jazyka je vždy vpravo nahoře */
+.uvodni .hlava{position:relative}
+.uvodni .jazyky{position:absolute;top:24px;right:var(--okraj)}
+@media (max-width:1060px){
+  .hlava>.domu~nav{flex:0 0 100%;order:1}
+  .hlava>.domu~.titul{order:2}
+}
+@media (max-width:450px){.uvodni h1 img{width:62vw}}
 
 /* rám mapy: silná čára kolem listu, tenký rám má mapa sama */
 .ram{display:block;margin:0;border:2.5px solid var(--ink);background:#fff}
@@ -300,6 +311,7 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
 @media (max-width:700px){
   .hlava nav a{padding:.5em 0}
   .hlava nav{gap:0 1.5em;padding-bottom:0}
+  .jazyky a{padding:.45em .8em}
   .dal-na-strance{line-height:2.3}
   .podoby-odkazy{line-height:2.2!important}
   .dal-na-strance a,.podoby-odkazy a{padding:.45em 0}
@@ -332,7 +344,7 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
   body{font-size:1rem}
   .hlava,main,.pata{max-width:none;padding-left:0;padding-right:0}
   .hlava{padding-top:0}
-  .preskocit,.hlava nav,.dal-na-strance,.prehled-podob,.hledani,.nalezy,.k-hledani,.cisla-uzemi,.prechod,.zpet,.stahnout,.dal,dialog{display:none!important}
+  .preskocit,.hlava nav,.jazyky,.dal-na-strance,.prehled-podob,.hledani,.nalezy,.k-hledani,.cisla-uzemi,.prechod,.zpet,.stahnout,.dal,dialog{display:none!important}
   h2,h3,h4,.cast{break-after:avoid}
   .list,.rada article,.velky-list article,.dvojice article,.trojice>div,.nazor,.legenda li,li,tr,.mapka,.u-nazory>p{break-inside:avoid}
   .rada{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 16px}

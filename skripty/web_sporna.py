@@ -35,9 +35,13 @@ def web_text(t):
     return re.sub(r"(?<!\*)\*([^*<>]+)\*(?!\*)", r"<em>\1</em>", md2html(t))
 
 
+JMENA_OBCI = {"katastr", "obec", "gmina", "vesnice"}      # sloupce se jmény, která se do jiných jazyků nepřekládají
+
+
 def tabulka(hl, radky):
+    td = ['<td translate="no">' if h in JMENA_OBCI else "<td>" for h in hl]
     return (f'<div {W.POSUVNA}><table class="ku"><thead><tr>' + "".join(f"<th>{e(h)}</th>" for h in hl) + "</tr></thead><tbody>" +
-            "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in radky) + "</tbody></table></div>")
+            "".join("<tr>" + "".join(f"{t}{e(c)}</td>" for t, c in zip(td, r)) + "</tr>" for r in radky) + "</tbody></table></div>")
 
 
 def prehled(body, cil, kotvy=False):

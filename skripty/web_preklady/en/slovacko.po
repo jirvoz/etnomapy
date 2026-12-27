@@ -1,0 +1,1826 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+msgid "Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: dvanáct podob mapy od podrobné po uměleckou, zajímavosti a sporná území s přehledem různých názorů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři."
+msgstr "A map of the ethnographic regions of Slovácko, free to download and to print as a poster: twelve versions of the map from detailed to artistic, points of interest, and the disputed areas with an overview of the differing views. The data and scripts for making your own changes are in an open repository."
+
+msgid "Slovácko – etnografická mapa národopisných regionů | Etnomapy"
+msgstr "Slovácko – ethnographic map of its regions | Etnomapy"
+
+msgid "Mapa národopisných regionů Slovácka volně ke stažení: dvanáct podob mapy k tisku, zajímavosti a sporná území s přehledem různých názorů."
+msgstr "A map of the ethnographic regions of Slovácko, free to download: twelve versions of the map for printing, points of interest, and the disputed areas with an overview of the differing views."
+
+msgid "etnografická mapa moravského Slovácka"
+msgstr "ethnographic map of Slovácko in Moravia"
+
+msgid "Hledání obce potřebuje JavaScript. Abecední rejstřík všech obcí má mapa C."
+msgstr "The municipality search needs JavaScript. Map C has an alphabetical index of all municipalities."
+
+msgid "Na stránce: <1>mapy</1>, <2>o mapě</2>, <3>zajímavosti</3>, <4>podregiony</4>, <5>sporná území</5>, <6>jak mapa vznikla</6>, <7>licence</7>, <8>kontakt</8>, <9>prameny</9>, <10>repozitář na GitHubu</10>."
+msgstr "On this page: <1>maps</1>, <2>about the map</2>, <3>points of interest</3>, <4>subregions</4>, <5>disputed areas</5>, <6>how the map was made</6>, <7>licence</7>, <8>contact</8>, <9>sources</9>, <10>GitHub repository</10>."
+
+msgid "Dvanáct podob mapy"
+msgstr "Twelve versions of the map"
+
+msgid "Všechny mapy vycházejí ze stejných dat a zachycují stejné hranice. Liší se pojetím. Na začátku najdete mapy pro praktické použití, na konci umělecké plakáty. Kliknutím na náhled mapu zvětšíte."
+msgstr "All the maps are based on the same data and show the same boundaries. They differ in their approach. Maps for practical use come first, artistic posters last. Click a preview to enlarge the map."
+
+msgid "C S rejstříkem"
+msgstr "C With index"
+
+msgid "D Úsporná"
+msgstr "D Economical"
+
+msgid "D"
+msgstr "D"
+
+msgid "E Úsporná s reliéfem"
+msgstr "E Economical with relief"
+
+msgid "E"
+msgstr "E"
+
+msgid "F Černobílá"
+msgstr "F Black and white"
+
+msgid "F"
+msgstr "F"
+
+msgid "G Jednoduchá"
+msgstr "G Simple"
+
+msgid "G"
+msgstr "G"
+
+msgid "H Nástěnná"
+msgstr "H Wall map"
+
+msgid "H"
+msgstr "H"
+
+msgid "I Moderní plakát"
+msgstr "I Modern poster"
+
+msgid "I"
+msgstr "I"
+
+msgid "J Stará mapa"
+msgstr "J Old map"
+
+msgid "J"
+msgstr "J"
+
+msgid "K Ze jmen"
+msgstr "K Made of names"
+
+msgid "K"
+msgstr "K"
+
+msgid "L Řezy krajinou"
+msgstr "L Landscape sections"
+
+msgid "L"
+msgstr "L"
+
+msgid "K hledání obcí"
+msgstr "For finding a municipality"
+
+msgid "Mapa A – Podrobná: náhled mapy Slovácka"
+msgstr "Map A – Detailed: preview of the map of Slovácko"
+
+msgid "Každý katastr zvlášť, odstínem rozlišené krojové okrsky podle Niederleho a Klvani (1918–1923), všechny obce popsané, šrafou přechodná pásma a tečkami obce s tradicí přenesenou po roce 1945. Katastry, u kterých pramen krojový typ neuvádí, mají jen šedavý tón podregionu."
+msgstr "Each cadastral area separately, costume districts after Niederle and Klvaňa (1918–1923) distinguished by shade, all municipalities labelled, transition zones shown by hatching and municipalities with a tradition brought in after 1945 by dots. Cadastral areas for which the source gives no costume type have only a greyish tone of the subregion."
+
+msgid "Nejvíc informací: každý si najde svou dědinu i krojový okrsek. Poctivě ukazuje, co je nejisté."
+msgstr "The most information: everyone can find their own village and its costume district. It shows honestly what is uncertain."
+
+msgid "Popisků je hodně, na A3 jsou proto drobné; na zeď je lepší A1 až A0. Výtvarně nejstřízlivější. Krojový typ u Niederleho chybí zhruba pětině katastrů, hlavně na Hanáckém Slovácku."
+msgstr "There are many labels, so they are small on A3; for the wall, A1 to A0 is better. The plainest in artistic terms. Niederle gives no costume type for roughly a fifth of the cadastral areas, mainly in Hanácké Slovácko."
+
+msgid "Mapa B – Atlasová s reliéfem: náhled mapy Slovácka"
+msgstr "Map B – Atlas style with relief: preview of the map of Slovácko"
+
+msgid "Klasická kartografie: stínovaný reliéf, tlumené barvy s lemem podél hranic, řeky, silnice, vrcholy a všechny obce Slovácka."
+msgstr "Classic cartography: shaded relief, muted colours with a band along the boundaries, rivers, roads, peaks and all the municipalities of Slovácko."
+
+msgid "Působí odborně a je vidět, jak podregiony souvisejí s krajinou (Chřiby, Bílé Karpaty, úval Moravy). Dobře snese hodně popisků."
+msgstr "It looks professional and shows how the subregions relate to the landscape (Chřiby, Bílé Karpaty, the Morava valley). It copes well with a large number of labels."
+
+msgid "Méně „folklorní“ nálada."
+msgstr "Less of a “folk” mood."
+
+msgid "Mapa C – S rejstříkem: náhled mapy Slovácka"
+msgstr "Map C – With index: preview of the map of Slovácko"
+
+msgid "A3 na výšku"
+msgstr "A3 portrait"
+
+msgid "Formát na výšku: nahoře mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík všech měst a dědin Slovácka (i těch, které jsou dnes částí jiné obce) s barvou podregionu a čtvercem sítě."
+msgstr "Portrait format: at the top a map with a 10 × 10 km grid and all municipalities, below it an alphabetical index of all the towns and villages of Slovácko (including those that are now part of another municipality) with the colour of the subregion and the grid square."
+
+msgid "Praktická: kdo hledá svou dědinu, najde ji v rejstříku a hned vidí, do kterého podregionu patří. Rejstřík je čitelný i na menším formátu."
+msgstr "Practical: anyone looking for their village will find it in the index and see at once which subregion it belongs to. The index is legible even in a smaller format."
+
+msgid "Mapa zabírá jen horní polovinu listu, je proto v menším měřítku a popisky dědin jsou hustě u sebe. Výtvarně střízlivá."
+msgstr "The map takes up only the upper half of the sheet, so it is at a smaller scale and the village labels are close together. Artistically plain."
+
+msgid "Levný tisk a malé formáty"
+msgstr "Low-cost printing and small formats"
+
+msgid "Mapa D – Úsporná: náhled mapy Slovácka"
+msgstr "Map D – Economical: preview of the map of Slovácko"
+
+msgid "PDF pro tisk {1} MB, podoba D"
+msgstr "PDF for printing {1} MB, version D"
+
+msgid "Barevná mapa na bílém papíře: podregion má jen světlý tón a sytější lem podél hranice, okolí Slovácka zůstává bílé. Všechny dědiny popsané, krojové okrsky čárkovanou hranicí a názvem, přechodná pásma šrafou v barvě sousedního podregionu, tečkami obce s tradicí přenesenou po roce 1945."
+msgstr "A colour map on white paper: each subregion has only a light tone and a stronger band along its boundary, and the surroundings of Slovácko stay white. All villages are labelled, costume districts are shown by a dashed boundary and a name, transition zones by hatching in the colour of the neighbouring subregion, and municipalities with a tradition brought in after 1945 by dots."
+
+msgid "Levný barevný tisk: potištěno je jen asi 40 % listu, většinou světlými tóny, zbytek zůstává bílý; tiskne se proto jako barevná grafika, ne jako plnobarevný tisk. Černé popisky na téměř bílém podkladu se dobře čtou a mapa snese i obyčejný papír."
+msgstr "Low-cost colour printing: only about 40% of the sheet is printed, mostly in light tones, and the rest stays white; it is therefore printed as colour graphics, not as full-colour printing. The black labels on an almost white background are easy to read, and ordinary paper is good enough for the map."
+
+msgid "Výtvarně střízlivá, bez reliéfu a silnic. Podregiony drží pohromadě hlavně lem; světlý tón plochy může na slabší tiskárně skoro zmizet."
+msgstr "Artistically plain, without relief or roads. It is mainly the band that holds the subregions together; on a weaker printer the light tone of the area may almost disappear."
+
+msgid "Mapa E – Úsporná s reliéfem: náhled mapy Slovácka"
+msgstr "Map E – Economical with relief: preview of the map of Slovácko"
+
+msgid "PDF pro tisk {1} MB, podoba E"
+msgstr "PDF for printing {1} MB, version E"
+
+msgid "Tatáž mapa se šedým stínováním terénu a s vrcholy. Za hranicí Slovácka stíny během několika kilometrů zeslábnou do bílé."
+msgstr "The same map with grey terrain shading and peaks. Beyond the boundary of Slovácko the shading fades to white within a few kilometres."
+
+msgid "Ukazuje Chřiby, Bílé Karpaty i roviny Podluží a jejich pokračování za hranicí. Okolí zůstává převážně bílé, potištěno je asi 45 % listu."
+msgstr "It shows Chřiby, Bílé Karpaty and the plains of Podluží, and how they continue beyond the boundary. The surroundings remain mostly white; about 45% of the sheet is printed."
+
+msgid "Stíny ubírají drobným popiskům na čitelnosti. Stínování je rastrový obrázek vložený do vektorové mapy, při velkém zvětšení je měkčí než kresba."
+msgstr "The shading makes the small labels less legible. It is a raster image embedded in the vector map, so at high magnification it is softer than the line work."
+
+msgid "Mapa F – Černobílá: náhled mapy Slovácka"
+msgstr "Map F – Black and white: preview of the map of Slovácko"
+
+msgid "A3 na šířku"
+msgstr "A3 landscape"
+
+msgid "PDF pro tisk {1} MB, podoba F"
+msgstr "PDF for printing {1} MB, version F"
+
+msgid "Mapa černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, mřížka, křížky, kroužky), ne barvou ani polotónem."
+msgstr "A map in black on white paper. The subregions are distinguished by a technical pattern (dots, lines, grid, crosses, circles), not by colour or halftone."
+
+msgid "Vytiskne se na každé černobílé tiskárně a snese i kopírku; hodí se do školy, na vývěsku nebo k vybarvení."
+msgstr "It prints on any black-and-white printer and can even be photocopied; suitable for schools, for noticeboards or for colouring in."
+
+msgid "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."
+msgstr "Plain, with no artistic treatment; only towns and the names of the subregions, no villages or transition zones."
+
+msgid "Mapa G – Jednoduchá: náhled mapy Slovácka"
+msgstr "Map G – Simple: preview of the map of Slovácko"
+
+msgid "PDF pro tisk {1} MB, podoba G"
+msgstr "PDF for printing {1} MB, version G"
+
+msgid "Mapa pro malé formáty: devět barevných ploch s názvem přímo uvnitř (legenda proto není potřeba), patnáct měst a obcí a řeky Morava, Dyje a Olšava. Mapa má formát A5 na šířku, písmo je vzhledem k mapě velké a hranice jsou zjednodušené."
+msgstr "A map for small formats: nine coloured areas with the name written directly inside (so no legend is needed), fifteen towns and villages, and the rivers Morava, Dyje and Olšava. The map is A5 landscape, the lettering is large in relation to the map and the boundaries are simplified."
+
+msgid "Čitelná i jako pohlednice (A6), v brožuře, v prezentaci nebo jako obrázek v článku; snese i černobílý tisk, protože podregiony určují názvy, ne jen barvy. Z vektorového PDF ji lze vytisknout i ve velkém formátu."
+msgstr "Legible even as a postcard (A6), in a brochure, in a presentation or as a picture in an article; it also works in black and white, because the subregions are identified by names, not just by colours. From the vector PDF it can also be printed in a large format."
+
+msgid "Jen nejdůležitější města a obce, žádné další dědiny, krojové okrsky ani přechodná pásma. Hranice jsou zaoblené, takže se nehodí k hledání konkrétní obce."
+msgstr "Only the most important towns and villages, no other villages, costume districts or transition zones. The boundaries are rounded, so it is not suitable for looking up a particular municipality."
+
+msgid "Plakát na zeď"
+msgstr "Wall posters"
+
+msgid "Mapa H – Nástěnná: náhled mapy Slovácka"
+msgstr "Map H – Wall map: preview of the map of Slovácko"
+
+msgid "PDF pro tisk {1} MB, podoba H"
+msgstr "PDF for printing {1} MB, version H"
+
+msgid "Plochy podregionů v barvách krojových nití, podél hranic prošité předním stehem, pod nimi jemný reliéf; tmavý titulní pás a legenda jako barevné karty podregionů."
+msgstr "The areas of the subregions in the colours of costume threads, stitched along the boundaries with a running stitch, with a subtle relief beneath them; a dark title band and a legend in the form of coloured cards of the subregions."
+
+msgid "Živá a z dálky přehledná; barvy vycházejí přímo ze slováckých krojů. Mapa zabírá celou plochu listu, a proto působí klidně a území má dost místa."
+msgstr "Lively and clear from a distance; the colours come directly from the costumes of Slovácko. The map fills the whole area of the sheet, so it has a calm effect and the region has plenty of space."
+
+msgid "Na tmavých plochách (Podluží, Horňácko, Uherskobrodsko) se hůř čtou drobné popisky obcí."
+msgstr "On the dark areas (Podluží, Horňácko, Uherskobrodsko) the small municipality labels are harder to read."
+
+msgid "Mapa I – Moderní plakát: náhled mapy Slovácka"
+msgstr "Map I – Modern poster: preview of the map of Slovácko"
+
+msgid "PDF pro tisk {1} MB, podoba I"
+msgstr "PDF for printing {1} MB, version I"
+
+msgid "Formát na výšku, ploché syté barvy, zaoblené tvary, velká typografie a devět karet podregionů s jejich středisky a tím, čím jsou známé."
+msgstr "Portrait format, flat saturated colours, rounded shapes, large typography and nine cards of the subregions with their centres and what they are known for."
+
+msgid "Nejvíc „plakátový“, čitelný na první pohled, dobře se tiskne i v menším formátu."
+msgstr "The most “poster-like”, readable at first glance, and it also prints well in a smaller format."
+
+msgid "Jen vybraná města, žádné dědiny; tvary jsou zjednodušené, takže se nehodí k hledání konkrétní obce."
+msgstr "Only selected towns, no villages; the shapes are simplified, so it is not suitable for looking up a particular municipality."
+
+msgid "Mapa J – Stará mapa: náhled mapy Slovácka"
+msgstr "Map J – Old map: preview of the map of Slovácko"
+
+msgid "PDF pro tisk {1} MB, podoba J"
+msgstr "PDF for printing {1} MB, version J"
+
+msgid "Pergamen, kopečková kresba hor, akvarelově lemované hranice, kartuš s titulem, růžice a zeměpisná síť."
+msgstr "Parchment, mountains drawn as hillocks, boundaries edged in watercolour, a title cartouche, a compass rose and a geographic grid."
+
+msgid "Dekorativní, hodí se do interiéru; připomíná staré mapy Moravy (Komenský, Müller)."
+msgstr "Decorative, suitable for interiors; reminiscent of the old maps of Moravia (Komenský, Müller)."
+
+msgid "Stylizace je na úkor přesnosti čtení; drobné popisky jsou na texturovaném pozadí hůř čitelné."
+msgstr "The stylisation comes at the expense of precise reading; the small labels are harder to read on the textured background."
+
+msgid "Mapa K – Ze jmen: náhled mapy Slovácka"
+msgstr "Map K – Made of names: preview of the map of Slovácko"
+
+msgid "PDF pro tisk {1} MB, podoba K"
+msgstr "PDF for printing {1} MB, version K"
+
+msgid "Typografická mapa: každý katastr nese jméno své dědiny nebo města, velikost písma odpovídá počtu obyvatel katastru (sčítání 2021), barva písma podregionu. Hranice se nekreslí, řeky jsou napsané svým jménem podél toku, kurzívou jsou přechodná pásma a tradice přenesená po roce 1945."
+msgstr "A typographic map: each cadastral area carries the name of its village or town, the size of the lettering corresponds to the population of the cadastral area (2021 census), and the colour of the lettering to the subregion. Boundaries are not drawn, rivers are written as their own names along their course, and italics mark transition zones and traditions brought in after 1945."
+
+msgid "Výrazný dekorativní plakát; každý si v něm najde svou dědinu a mapa sama říká, že Slovácko tvoří jeho dědiny."
+msgstr "A striking decorative poster; everyone can find their own village in it, and the map itself says that Slovácko is made up of its villages."
+
+msgid "Jména měst se do jejich katastrů nevejdou, proto přesahují k sousedům a jméno nemusí stát přesně na místě dědiny. Malé dědiny jsou napsané drobně; nejlíp mapa vynikne na A1 až A0. Krojové okrsky neukazuje."
+msgstr "The names of towns do not fit into their cadastral areas, so they extend into neighbouring ones, and a name may not stand exactly where the village is. Small villages are written in small letters; the map looks best at A1 to A0. It does not show costume districts."
+
+msgid "Mapa L – Řezy krajinou: náhled mapy Slovácka"
+msgstr "Map L – Landscape sections: preview of the map of Slovácko"
+
+msgid "PDF pro tisk {1} MB, podoba L"
+msgstr "PDF for printing {1} MB, version L"
+
+msgid "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. Barva čáry označuje podregion. Změna barvy vyznačuje jeho hranici. Legenda je zároveň graf nadmořských výšek podregionů, od Podluží (150–293 m) po Moravské Kopanice (330–911 m)."
+msgstr "A map made only of lines: each line is an elevation profile of the terrain from west to east, seen obliquely from the south and vertically exaggerated. The colour of the line indicates the subregion. A change of colour marks its boundary. The legend is also a chart of the elevations of the subregions, from Podluží (150–293 m) to Moravské Kopanice (330–911 m)."
+
+msgid "Výrazný dekorativní plakát; ukazuje, jak se Slovácko zvedá od niv Moravy a Dyje k Bílým Karpatům. Čárovou kresbu zvládne i kreslicí plotr."
+msgstr "A striking decorative poster; it shows how Slovácko rises from the floodplains of the Morava and the Dyje to Bílé Karpaty. The line drawing can also be done by a pen plotter."
+
+msgid "Tmavý podklad znamená při tisku hodně barvy. Za hřebeny je kresba zakrytá, takže z mapy nejde přesně vyčíst, kam patří která obec; popsaná jsou jen města a měřítko platí jen od západu k východu."
+msgstr "The dark background means a lot of ink when printing. The drawing is hidden behind the ridges, so the map cannot show exactly where each municipality belongs; only towns are labelled, and the scale applies only from west to east."
+
+msgid "Mapy mají formát A3, jednoduchá mapa G má formát A5. Z vektorového PDF můžete vytisknout i plakát formátu A1 až B0. Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam se hodí mapa G. Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzívou jsou popsané krojové okrsky."
+msgstr "The maps are in A3 format; the simple map G is A5. From the vector PDF you can also print a poster from A1 to B0. On A3 the smallest lettering is five points; on A4 it already comes out very small, and map G is the better choice there. Hatching marks a transition zone or a tradition brought in after 1945; costume districts are labelled in italics."
+
+msgid "Mapa národopisných regionů Slovácka – Dolňácka s Uherskohradišťskem, Uherskobrodskem, Strážnickem a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic a Luhačovského Zálesí – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Najdete tu dvanáct podob mapy s PDF pro tisk, pár zajímavostí a území, na jejichž zařazení se prameny neshodnou, s přehledem různých názorů."
+msgstr "A map of the ethnographic regions of Slovácko – Dolňácko with Uherskohradišťsko, Uherskobrodsko, Strážnicko and Kyjovsko, Horňácko, Podluží, Hanácké Slovácko, Moravské Kopanice and Luhačovské Zálesí – free to download for anyone who wants to print it as a poster or use it in other materials. Here you will find twelve versions of the map with PDFs for printing, a few points of interest, and the areas on whose classification the sources disagree, with an overview of the differing views."
+
+msgid "Názory badatelů na to, jak Slovácko rozdělit na regiony, nejsou jednotné. Kdo chce změnit členění regionů nebo vzhled mapy, najde v <1>repozitáři projektu</1> data, skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod pro lidi i agenty je v souboru <2>AGENTS.md</2>)."
+msgstr "Scholars' views on how to divide Slovácko into regions are not uniform. Anyone who wants to change the division into regions or the look of the map will find the data, scripts and instructions in the <1>project repository</1> and can adapt it themselves, for example with the help of an AI agent (the instructions for both people and agents are in the file <2>AGENTS.md</2>)."
+
+msgid "Tisk plakátu vám za úplatu zprostředkuji. Pokud máte zájem o tisk, dotaz nebo návrh na zlepšení, napište mi na <1>etnomapy@kosarky.cz</1>."
+msgstr "I can arrange the printing of a poster for you for a fee. If you are interested in a print, or have a question or a suggestion for improvement, write to me at <1>etnomapy@kosarky.cz</1>."
+
+msgid "Slovácko v číslech a zajímavosti"
+msgstr "Slovácko in figures and points of interest"
+
+msgid "rozloha Slovácka na mapě"
+msgstr "area of Slovácko on the map"
+
+msgid "podregionů na mapě"
+msgstr "subregions on the map"
+
+msgid "krojových okrsků popsal J. Klvaňa (1899)"
+msgstr "costume districts described by J. Klvaňa (1899)"
+
+msgid "nadmořská výška: od soutoku Moravy a Dyje po Velkou Javořinu"
+msgstr "elevation: from the confluence of the Morava and the Dyje to Velká Javořina"
+
+msgid "katastrů, u kterých se prameny rozcházejí nebo mlčí"
+msgstr "cadastral areas on which the sources disagree or are silent"
+
+msgid "dokladů ze {1} pramenů ke sporným územím"
+msgstr "pieces of evidence from {1} sources on the disputed areas"
+
+msgid "Slovácku se dřív říkalo <1>Moravské Slovensko</1>; tak se jmenuje i základní národopisná monografie z let 1918–1923, ze které vychází většina dnešních vymezení."
+msgstr "Slovácko used to be called <1>Moravské Slovensko</1> (Moravian Slovakia); this is also the title of the fundamental ethnographic monograph of 1918–1923, on which most of today's definitions are based."
+
+msgid "Slovácko <1>nikdy nebylo správní jednotkou</1>. Dnes je rozdělené mezi Jihomoravský a Zlínský kraj a jeho hranice se dají kreslit jen podle kroje, nářečí a zvyků – proto se mapy od sebe liší."
+msgstr "Slovácko <1>was never an administrative unit</1>. Today it is divided between the South Moravian Region and the Zlín Region, and its boundaries can be drawn only according to costume, dialect and customs – which is why the maps differ from one another."
+
+msgid "Na seznamu nehmotného dědictví UNESCO má Slovácko <1>verbuňk</1> (2005), <2>jízdu králů</2> (2011; Vlčnov, Hluk, Kunovice, Skoronice) a spolu s dalšími zeměmi <3>modrotisk</3> (2018; dílna ve Strážnici)."
+msgstr "On the UNESCO list of intangible heritage, Slovácko has the <1>verbuňk</1> (2005), the <2>Ride of the Kings</2> (2011; Vlčnov, Hluk, Kunovice, Skoronice) and, together with other countries, <3>blueprint (modrotisk) textile printing</3> (2018; workshop in Strážnice)."
+
+msgid "Josef Klvaňa popsal už roku 1899 na Slovácku <1>28 krojových okrsků</1> a ke každému vyjmenoval obce; v monografii Moravské Slovensko (1918) je sdružil do osmi skupin. Z jeho seznamů vycházejí i hranice na mapě."
+msgstr "As early as 1899 Josef Klvaňa described <1>28 costume districts</1> in Slovácko and listed the municipalities of each; in the monograph Moravské Slovensko (1918) he combined them into eight groups. The boundaries on the map are also based on his lists."
+
+msgid "Podle Klvani platilo <1>„jedna farnost, jeden kroj“</1>: krojové okrsky se kryly s velkými farnostmi 17. a 18. století, protože různé kroje v jednom kostele by budily posměch."
+msgstr "According to Klvaňa, the rule was <1>“one parish, one costume”</1>: the costume districts coincided with the large parishes of the 17th and 18th centuries, because different costumes in one church would have provoked ridicule."
+
+msgid "V <1>Moravském Žižkově</1> se nosil dvojí kroj. Obec vznikla koncem 18. století, osadili ji zčásti hanáčtí Slováci a zčásti Podlužáci a jejich rody se podle Klvani krojem lišily ještě po sto letech."
+msgstr "In <1>Moravský Žižkov</1> two different costumes were worn. The village was founded at the end of the 18th century and settled partly by people of Hanácké Slovácko and partly by people of Podluží, and according to Klvaňa their families still differed in costume a hundred years later."
+
+msgid "<1>Horňácko</1> je jediný podregion, na jehož rozsahu se prameny shodnou beze zbytku: devět obcí."
+msgstr "<1>Horňácko</1> is the only subregion on whose extent the sources agree completely: nine municipalities."
+
+msgid "Slovo <1>kopanice</1> patřilo původně jen osadám Žítková, Vápenice, Vyškovec a Lopeník: na strmých svazích se nedalo orat, a tak se půda kopala motykou."
+msgstr "The word <1>kopanice</1> originally belonged only to the settlements of Žítková, Vápenice, Vyškovec and Lopeník: the steep slopes could not be ploughed, so the soil was dug with a hoe (kopat = to dig)."
+
+msgid "Národní ústav lidové kultury vydal v letech 2000–2003 šest brožur o <1>slováckém verbuňku</1>; každá vyjmenovává obce svého regionu, a tak jsou zatím nejpodrobnějším novodobým vymezením podregionů."
+msgstr "In 2000–2003 the National Institute of Folk Culture (NÚLK) published six booklets on the <1>Slovácko verbuňk</1>; each lists the municipalities of its region, which makes them the most detailed modern definition of the subregions so far."
+
+msgid "Soutěž o nejlepšího tanečníka verbuňku má <1>šest regionálních kol</1>: Horňácko, Strážnicko, Uherskohradišťsko s Uherskobrodskem, Kyjovsko, Hanácké Slovácko a Podluží. Kopanice ani Luhačovské Zálesí vlastní typ verbuňku nemají."
+msgstr "The competition for the best verbuňk dancer has <1>six regional rounds</1>: Horňácko, Strážnicko, Uherskohradišťsko with Uherskobrodsko, Kyjovsko, Hanácké Slovácko and Podluží. Neither Kopanice nor Luhačovské Zálesí has its own type of verbuňk."
+
+msgid "Slovo <1>Zálesí</1> se stěhovalo: v 19. století jím F. Bartoš označoval Uherskobrodsko a Luhačovicko dohromady, dnes patří jen okolí Luhačovic. Atlas krajiny ČR (2009) ho vede jako region vymezený jen vlastivědným výzkumem, ne jako etnografický region."
+msgstr "The word <1>Zálesí</1> has moved: in the 19th century F. Bartoš used it for Uherskobrodsko and Luhačovicko together, whereas today it belongs only to the surroundings of Luhačovice. Atlas krajiny ČR (2009) lists it as a region defined only by regional studies research, not as an ethnographic region."
+
+msgid "<1>Hodonín</1> dal podlužáckému kroji jedno ze jmen (Klvaňa mu říká „břeclavsko-hodonský“), mezi obcemi, kde se nosil, ho ale Klvaňa nejmenuje."
+msgstr "<1>Hodonín</1> gave the Podluží costume one of its names (Klvaňa calls it the “Břeclav–Hodonín” costume), but Klvaňa does not name the town among the municipalities where it was worn."
+
+msgid "Slovácko mělo přesah i za dnešní hranice: na slovenské <1>Záhorie</1> a do Rakouska. Podlužácký kroj se podle Klvani nosil ještě kolem roku 1870 v Cáhnově (Hohenau) a Ranšpurku (Rabensburg)."
+msgstr "Slovácko also extended beyond today's borders: into <1>Záhorie</1> in Slovakia and into Austria. According to Klvaňa, the Podluží costume was still worn around 1870 in Cáhnov (Hohenau) and Ranšpurk (Rabensburg)."
+
+msgid "Podregiony na mapě"
+msgstr "Subregions on the map"
+
+msgid "Uherskohradišťsko"
+msgstr "Uherskohradišťsko"
+
+msgid "Střed Dolňácka: od Napajedel a Halenkovic přes Uherské Hradiště a Kunovice po Hluk, na západě Buchlovsko a podhůří Chřibů. Na mapě k němu patří i Ostrožsko. V Kunovicích a v Hluku se jezdí jízda králů."
+msgstr "The centre of Dolňácko: from Napajedla and Halenkovice through Uherské Hradiště and Kunovice to Hluk, with Buchlovsko and the foothills of Chřiby in the west. On the map, Ostrožsko also belongs to it. The Ride of the Kings is held in Kunovice and Hluk."
+
+msgid "{1} obcí, {2} katastrů, {3} km². Krojové typy (Niederle 1923): buchlovský, hradišťský, kunovský, luhačovsko-pozlovský, uherskoostrožský."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km². Costume types (Niederle 1923): Buchlovice, Hradiště, Kunovice, Luhačovice–Pozlovice, Uherský Ostroh."
+
+msgid "Uherskobrodsko"
+msgstr "Uherskobrodsko"
+
+msgid "Dolňácko pod Bílými Karpatami: Uherský Brod, Vlčnov, Nivnice, Bánov. NÚLK sem řadí 19 obcí; na mapě k němu patří i Bojkovsko a podle Plockovy mapy Strání s Březovou (sporné, šrafou). Vlčnovská jízda králů se koná každý rok."
+msgstr "Dolňácko below Bílé Karpaty: Uherský Brod, Vlčnov, Nivnice, Bánov. NÚLK places 19 municipalities here; on the map, Bojkovsko also belongs to it, as do, following Plocek's map, Strání and Březová (disputed, hatched). The Vlčnov Ride of the Kings takes place every year."
+
+msgid "{1} obcí, {2} katastrů, {3} km². Krojové typy (Niederle 1923): bojkovský, bánovský, březovský, hradčovský, nivnický, straňanský, uherskobrodský, vlčnovský."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km². Costume types (Niederle 1923): Bojkovice, Bánov, Březová, Hradčovice, Nivnice, Strání, Uherský Brod, Vlčnov."
+
+msgid "Strážnicko"
+msgstr "Strážnicko"
+
+msgid "Strážnice, Petrov, Sudoměřice a Radějov; na mapě i Veselsko (Veselí nad Moravou, Vnorovy, Kněždub, Hroznová Lhota). Od roku 1946 se tu koná Mezinárodní folklorní festival; ve Strážnici pracuje modrotisková dílna."
+msgstr "Strážnice, Petrov, Sudoměřice and Radějov; on the map also Veselsko (Veselí nad Moravou, Vnorovy, Kněždub, Hroznová Lhota). The International Folklore Festival has been held here since 1946; there is a working blueprint (modrotisk) workshop in Strážnice."
+
+msgid "{1} obcí, {2} katastrů, {3} km². Krojové typy (Niederle 1923): rohatecký, strážnický, veselský."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km². Costume types (Niederle 1923): Rohatec, Strážnice, Veselí."
+
+msgid "Kyjovsko"
+msgstr "Kyjovsko"
+
+msgid "Kyjovské Dolňácko: severní část kolem Kyjova a jižní kolem Dubňan, Milotic a Svatobořic-Mistřína; na jihozápadě přechod k Podluží (Mutěnice, Hovorany). V Kyjově se od roku 1921 koná Slovácký rok."
+msgstr "The Kyjov part of Dolňácko: a northern part around Kyjov and a southern part around Dubňany, Milotice and Svatobořice-Mistřín; in the south-west a transition to Podluží (Mutěnice, Hovorany). The Slovácký rok festival has been held in Kyjov since 1921."
+
+msgid "{1} obcí, {2} katastrů, {3} km². Krojové typy (Niederle 1923): bohuslavský, jihokyjovský, mutěnsko-hovoranský, osvětimansko-domanínský, severokyjovský, vracovský, žeravský."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km². Costume types (Niederle 1923): Bohuslavice, southern Kyjov, Mutěnice–Hovorany, Osvětimany–Domanín, northern Kyjov, Vracov, Žeravice."
+
+msgid "Horňácko"
+msgstr "Horňácko"
+
+msgid "Devět obcí v Bílých Karpatech kolem Velké nad Veličkou – vymezení, na kterém se prameny shodnou nejlíp. Známé hudeckými muzikami a Horňáckými slavnostmi."
+msgstr "Nine municipalities in Bílé Karpaty around Velká nad Veličkou – the definition on which the sources agree best. Known for its hudecká muzika string bands and the Horňácké slavnosti festival."
+
+msgid "{1} obcí, {2} katastrů, {3} km². Krojové typy (Niederle 1923): horňácký."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km². Costume types (Niederle 1923): Horňácko."
+
+msgid "Podluží"
+msgstr "Podluží"
+
+msgid "Nížina mezi Moravou a Dyjí: jižní část kolem Břeclavi, Lanžhota a Tvrdonic, severní kolem Mikulčic, Prušánek a Dolních Bojanovic. Charakteristický mužský kroj s červenými nohavicemi. Na Valticku a v Lednici jde o tradici obnovenou po roce 1945."
+msgstr "The lowland between the Morava and the Dyje: a southern part around Břeclav, Lanžhot and Tvrdonice, a northern part around Mikulčice, Prušánky and Dolní Bojanovice. The men's costume with red trousers is characteristic. In Valticko and in Lednice the tradition was renewed after 1945."
+
+msgid "{1} obcí, {2} katastrů, {3} km². Krojové typy (Niederle 1923): hanáckoslovácký jižní, podlužácký."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km². Costume types (Niederle 1923): southern Hanácké Slovácko, Podluží."
+
+msgid "Hanácké Slovácko"
+msgstr "Hanácké Slovácko"
+
+msgid "Přechod mezi Slováckem a Hanou: Ždánicko, Kloboucko a jih kolem Kobylí, Velkých Pavlovic a Čejkovic; vinařský kraj."
+msgstr "The transition between Slovácko and Haná: Ždánicko, Kloboucko and the south around Kobylí, Velké Pavlovice and Čejkovice; a wine-growing region."
+
+msgid "{1} obcí, {2} katastrů, {3} km². Krojové typy (Niederle 1923): hanáckoslovácký jižní, hanáckoslovácký severní."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km². Costume types (Niederle 1923): southern Hanácké Slovácko, northern Hanácké Slovácko."
+
+msgid "Moravské Kopanice"
+msgstr "Moravské Kopanice"
+
+msgid "Rozptýlené osídlení v Bílých Karpatech kolem Starého Hrozenkova (Žítková, Vápenice, Vyškovec, Lopeník). Strání a Březová, které se ke Kopanicím někdy počítají, jsou podle Plockovy mapy zakreslené u Uherskobrodska."
+msgstr "Dispersed settlement in Bílé Karpaty around Starý Hrozenkov (Žítková, Vápenice, Vyškovec, Lopeník). Strání and Březová, which are sometimes counted as part of Kopanice, are drawn with Uherskobrodsko, following Plocek's map."
+
+msgid "{1} obcí, {2} katastrů, {3} km². Krojové typy (Niederle 1923): kopaničářský."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km². Costume types (Niederle 1923): Kopanice."
+
+msgid "Luhačovské Zálesí"
+msgstr "Luhačovské Zálesí"
+
+msgid "Okolí Luhačovic na přechodu Slovácka, Valašska a Hané. Vymezil je národopisec Antonín Václavík (1930)."
+msgstr "The surroundings of Luhačovice at the transition between Slovácko, Valašsko and Haná. It was defined by the ethnographer Antonín Václavík (1930)."
+
+msgid "{1} obcí, {2} katastrů, {3} km². Krojové typy (Niederle 1923): luhačovsko-pozlovský."
+msgstr "{1} municipalities, {2} cadastral areas, {3} km². Costume types (Niederle 1923): Luhačovice–Pozlovice."
+
+msgid "Počty platí pro hranice na mapě. Obec se počítá k podregionu, ve kterém leží největší část jejích katastrů."
+msgstr "The counts apply to the boundaries on the map. A municipality is counted in the subregion containing the largest part of its cadastral areas."
+
+msgid "Hranice národopisných oblastí nejsou čáry, ale přechodná pásma, a badatelé je vedou různě podle toho, zda vycházejí z kroje, nářečí, tance, správních vazeb, nebo z dnešní folklorní praxe. Tady je 12 území, na jejichž zařazení se prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Přehled vychází z 1 829 dokladů ze 196 pramenů pro 227 obcí a ze čtyř map jiných autorů."
+msgstr "The boundaries of ethnographic regions are not lines but transition zones, and scholars draw them differently depending on whether they start from costume, dialect, dance, administrative ties or present-day folklore practice. Here are 12 areas on whose classification the sources disagree, each with the individual views: who holds them and what they rest on. The overview is based on 1,829 pieces of evidence from 196 sources for 227 municipalities and on four maps by other authors."
+
+msgid "Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jednomu podregionu; kam ho řadí, ukazuje u každého území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká."
+msgstr "The order of the views does not express their weight. The map has to assign each cadastral area to just one subregion; where it places it is shown for each area by the detail and by the “on the map” column. This says nothing about whether the other views are correct."
+
+msgid "Veselsko a Ostrožsko"
+msgstr "Veselsko and Ostrožsko"
+
+msgid "Veselsko ke Strážnicku, Ostrožsko k Uherskohradišťsku · Veselsko a Ostrožsko jako vlastní oblast · Obojí ke Strážnicku, jen Hluk k Uherskohradišťsku · Veselsko jako přechodné pásmo"
+msgstr "Veselsko with Strážnicko, Ostrožsko with Uherskohradišťsko · Veselsko and Ostrožsko as an area of their own · Both with Strážnicko, only Hluk with Uherskohradišťsko · Veselsko as a transition zone"
+
+msgid "Strání, Březová a Lopeník"
+msgstr "Strání, Březová and Lopeník"
+
+msgid "Kopanice v širším smyslu, až po Strání · Strání a Březová k Uherskobrodsku · Kopanice jen 4–5 obcí, Strání a Březová samostatně"
+msgstr "Kopanice in the broader sense, as far as Strání · Strání and Březová with Uherskobrodsko · Kopanice only 4–5 municipalities, Strání and Březová separate"
+
+msgid "Rozhraní Podluží a Hanáckého Slovácka"
+msgstr "The boundary zone between Podluží and Hanácké Slovácko"
+
+msgid "Celý pás k Hanáckému Slovácku · Moravský Žižkov, Nový Poddvorov a Podivín k Podluží · Přechodné pásmo"
+msgstr "The whole belt with Hanácké Slovácko · Moravský Žižkov, Nový Poddvorov and Podivín with Podluží · Transition zone"
+
+msgid "Bojkovsko, Slavičínsko a Vlachovsko"
+msgstr "Bojkovsko, Slavičínsko and Vlachovsko"
+
+msgid "<1>Bojkovsko:</1> Ke Slovácku, k Uherskobrodsku · Samostatný přechodný okrsek · K Valašsku · Ke Kopanicím a Zálesí"
+msgstr "<1>Bojkovsko:</1> Part of Slovácko, with Uherskobrodsko · A separate transitional district · Part of Valašsko · With Kopanice and Zálesí"
+
+msgid "<1>Západní Slavičínsko:</1> K Luhačovskému Zálesí, nebo obecně ke Slovácku · K Valašsku · Přechod mezi oběma"
+msgstr "<1>Western Slavičínsko:</1> Part of Luhačovské Zálesí, or of Slovácko in general · Part of Valašsko · A transition between the two"
+
+msgid "<1>Vlachovsko a Povláří:</1> K Valašsku · K Moravskému Slovensku"
+msgstr "<1>Vlachovsko and Povláří:</1> Part of Valašsko · Part of Moravian Slovakia"
+
+msgid "<1>Příslušnost ke Slovácku:</1> Podregion Slovácka · Přechodná oblast, která se ke Slovácku přidružuje · Samostatné území mimo Slovácko"
+msgstr "<1>Whether it belongs to Slovácko:</1> A subregion of Slovácko · A transition area associated with Slovácko · A separate area outside Slovácko"
+
+msgid "<1>Rozsah:</1> Užší vymezení · Širší vymezení"
+msgstr "<1>Extent:</1> Narrower definition · Broader definition"
+
+msgid "Podhůří Chřibů a Bzenecko"
+msgstr "The foothills of Chřiby and Bzenecko"
+
+msgid "<1>Osvětimansko:</1> K Uherskohradišťsku · Ke Kyjovsku"
+msgstr "<1>Osvětimansko:</1> Part of Uherskohradišťsko · Part of Kyjovsko"
+
+msgid "<1>Bzenecko:</1> Ke Kyjovsku · K Veselsku · K Uherskohradišťsku · Samostatné Bzenecko"
+msgstr "<1>Bzenecko:</1> Part of Kyjovsko · Part of Veselsko · Part of Uherskohradišťsko · Bzenecko as an area in its own right"
+
+msgid "Západ Podluží: Valticko, Lednice a charvátské obce"
+msgstr "Western Podluží: Valticko, Lednice and the Croat villages"
+
+msgid "K Podluží celé, včetně Valtic a Lednice · Jen někdejší charvátské obce se Starou Břeclaví · Lednice ano, Valtice ne · Moravští Charváti jako zvláštní skupina"
+msgstr "All of it part of Podluží, including Valtice and Lednice · Only the former Croat villages with Stará Břeclav · Lednice yes, Valtice no · Moravian Croats as a distinct group"
+
+msgid "Hodonín, Rohatec a Mutěnsko-Hovoransko"
+msgstr "Hodonín, Rohatec and Mutěnsko-Hovoransko"
+
+msgid "<1>Hodonín:</1> K Podluží · Mimo Podluží, jako Hodonínsko"
+msgstr "<1>Hodonín:</1> Part of Podluží · Outside Podluží, as Hodonínsko"
+
+msgid "<1>Rohatec:</1> Ke Strážnicku · K Podluží · Samostatně"
+msgstr "<1>Rohatec:</1> Part of Strážnicko · Part of Podluží · Separate"
+
+msgid "<1>Mutěnsko-Hovoransko:</1> Ke Kyjovsku · K Podluží, nebo jako přechod k němu · Čejč, Terezín a Karlín k Hanáckému Slovácku"
+msgstr "<1>Mutěnsko-Hovoransko:</1> Part of Kyjovsko · Part of Podluží, or a transition to it · Čejč, Terezín and Karlín with Hanácké Slovácko"
+
+msgid "Koryčansko"
+msgstr "Koryčansko"
+
+msgid "Krajní obce Slovácka, u Kyjovska · Mimo Slovácko, k jižní Hané"
+msgstr "Outermost municipalities of Slovácko, with Kyjovsko · Outside Slovácko, with southern Haná"
+
+msgid "Západní okraj: Hustopečsko, Kloboucko a Ždánicko"
+msgstr "The western edge: Hustopečsko, Kloboucko and Ždánicko"
+
+msgid "Úzká hranice: jen obce slováckého nářečí · Široká hranice: celé Kloboucko a Ždánicko · Nejširší hranice: i obce dosídlené po roce 1945 · Dosídlené obce mimo národopisné oblasti"
+msgstr "Narrow boundary: only municipalities with the Slovácko dialect · Broad boundary: all of Kloboucko and Ždánicko · Broadest boundary: also municipalities resettled after 1945 · Resettled municipalities outside the ethnographic regions"
+
+msgid "Severní okraj: Napajedelsko"
+msgstr "The northern edge: Napajedelsko"
+
+msgid "<1>Halenkovice a Žlutava:</1> Ke Slovácku · K Hané"
+msgstr "<1>Halenkovice and Žlutava:</1> Part of Slovácko · Part of Haná"
+
+msgid "<1>Pohořelice a Oldřichovice:</1> Mimo Slovácko · Bez výslovného zařazení"
+msgstr "<1>Pohořelice and Oldřichovice:</1> Outside Slovácko · Without explicit classification"
+
+msgid "<1>Otrokovice, Kvasice a Tlumačov:</1> Mimo Slovácko"
+msgstr "<1>Otrokovice, Kvasice and Tlumačov:</1> Outside Slovácko"
+
+msgid "Vnitřní členění Dolňácka"
+msgstr "The internal division of Dolňácko"
+
+msgid "Čtyři velké oblasti · Pět a více oblastí · Krojové okrsky"
+msgstr "Four large areas · Five or more areas · Costume districts"
+
+msgid "Všech dvanáct území podrobně: názory, doklady a detailní mapy"
+msgstr "All twelve areas in detail: views, evidence and detail maps"
+
+msgid "Podregiony se skládají z <1>katastrálních území</1>, ne z dnešních obcí: staré prameny jmenují vesnice, které jsou dnes sloučené, a velká města zasahují do více oblastí."
+msgstr "The subregions are made up of <1>cadastral areas</1>, not of today's municipalities: the old sources name villages that have since been merged, and large towns extend into more than one area."
+
+msgid "Každý pramen je převedený do tabulky „katastr × pramen“. Přednost mají seznamy obcí NÚLK (2000–2003), pak Niederleho krojové typy (1923) a další práce; kde se prameny rozcházejí, je katastr označený jako sporný. Tabulka má dvanáct pramenů včetně Klvaňových krojových okrsků z roku 1899 a seznamu obcí z nominace verbuňku."
+msgstr "Each source is converted into a “cadastral area × source” table. The NÚLK lists of municipalities (2000–2003) take precedence, followed by Niederle's costume types (1923) and other works; where the sources disagree, the cadastral area is marked as disputed. The table has twelve sources, including Klvaňa's costume districts of 1899 and the list of municipalities from the verbuňk nomination."
+
+msgid "Mapa je v lokálním příčném Mercatorově zobrazení se středem na Slovácku, takže sever míří přesně nahoru. Při tisku na formát A0 vychází měřítko zhruba 1 : 105 000."
+msgstr "The map is in a local transverse Mercator projection centred on Slovácko, so north points exactly upwards. When printed at A0, the scale is roughly 1:105,000."
+
+msgid "Zařazení obcí jsem porovnal se čtyřmi mapami (Folklorní mapa Moravy J. Plocka, Malach–Válka 2015, atlas Jihomoravského kraje 2017 a Jeřábkova mapa). Každou mapu jsem zasadil do souřadnicového systému a u jednotlivých katastrů zjistil, do kterého regionu je mapa řadí."
+msgstr "I compared the classification of municipalities with four maps (Folklorní mapa Moravy by J. Plocek, Malach–Válka 2015, the 2017 atlas of the South Moravian Region and Jeřábek's map). I fitted each map into the coordinate system and determined, for the individual cadastral areas, which region the map assigns them to."
+
+msgid "Mapa: Etnomapy Kosárky.cz, etnomapy.kosarky.cz/slovacko/, CC BY 4.0; podkladová data ČÚZK, OpenStreetMap, Copernicus"
+msgstr "Map: Etnomapy Kosárky.cz, etnomapy.kosarky.cz/slovacko/, CC BY 4.0; base data ČÚZK, OpenStreetMap, Copernicus"
+
+msgid "U mapy K přidejte k podkladovým datům ČSÚ. Pokud jste mapu upravili, připište to. Úplné údaje o zdrojích jsou v tiráži mapy; u výřezu bez tiráže uveďte i povinná znění ze seznamu podkladových dat."
+msgstr "For map K, add ČSÚ to the base data. If you have modified the map, add a note saying so. Full details of the sources are in the credits on the map; for a cut-out without the credits, also include the mandatory wordings from the list of base data."
+
+msgid "<1>Silnice, železnice, sídla, vrcholy a hranice Slovenska s Rakouskem:</1> mapová data z <2>OpenStreetMap</2>, licence <3>ODbL 1.0</3>. Data odvozená z OSM, jak vstupují do map, a postup jejich vzniku jsou ke stažení pod ODbL: <4>GeoPackage</4>, <5>popis</5>, dotazy Overpass (<6>silnice a železnice</6>, <7>sídla a vrcholy</7>, <8>hranice Slovensko–Rakousko</8>) a <9>skript zpracování</9> s <10>nastavením mapy</10>."
+msgstr "<1>Roads, railways, settlements, peaks and the border between Slovakia and Austria:</1> map data from <2>OpenStreetMap</2>, <3>ODbL 1.0</3> licence. The data derived from OSM, as used in the maps, and the procedure by which they were created can be downloaded under the ODbL: <4>GeoPackage</4>, <5>description</5>, Overpass queries (<6>roads and railways</6>, <7>settlements and peaks</7>, <8>Slovakia–Austria border</8>) and the <9>processing script</9> with the <10>map settings</10>."
+
+msgid "<1>Počty obyvatel</1> (mapa K): Český statistický úřad, Výsledky Sčítání lidu, domů a bytů 2021 – <2>otevřená data</2> (počet obyvatel základních sídelních jednotek), licence <3>CC BY 4.0</3>, podmínky: <4>Podmínky pro využívání a další zveřejňování statistických údajů ČSÚ</4>. Upraveno: sečteno po katastrálních územích podle RÚIAN; jde o odvozený údaj, ne o oficiální statistiku ČSÚ."
+msgstr "<1>Population figures</1> (map K): Czech Statistical Office (ČSÚ), Results of the 2021 Population and Housing Census – <2>open data</2> (population of basic settlement units), <3>CC BY 4.0</3> licence, terms: <4>Terms for the use and further publication of ČSÚ statistical data</4>. Modified: summed by cadastral area according to RÚIAN; this is a derived figure, not an official ČSÚ statistic."
+
+msgid "Detailní mapy u sporných území jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů, se kterými je zařazení porovnané, se tu nezveřejňují. Na sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ v tabulkách po katastrech (orientační strojové čtení těchto map) se licence CC BY 4.0 nevztahuje."
+msgstr "The detail maps of the disputed areas are my own drawing from the same base data. The maps by other authors with which the classification is compared are not published here. The CC BY 4.0 licence does not apply to the “Plocek 2002”, “Malach–Válka” and “Jeřábek” columns in the tables by cadastral area (an approximate machine reading of those maps)."
+
+msgid "Podněty ke zlepšení map nebo celého projektu, opravy a dotazy posílejte na <1>etnomapy@kosarky.cz</1>. Zvlášť mě zajímá, kam podle vás patří obce ve sporných územích a jestli znáte další doklady."
+msgstr "Please send suggestions for improving the maps or the whole project, corrections and questions to <1>etnomapy@kosarky.cz</1>. I am particularly interested in where you think the municipalities in the disputed areas belong, and whether you know of any further evidence."
+
+msgid "Prameny a podklady"
+msgstr "Sources and base materials"
+
+msgid "NÚLK: <1>Lidové tance z Čech, Moravy a Slezska – Mužské taneční projevy I–VI</1> (slovácký verbuňk, 2000–2003), kapitoly Územní vymezení se seznamy obcí"
+msgstr "NÚLK: <1>Lidové tance z Čech, Moravy a Slezska – Mužské taneční projevy I–VI</1> (Slovácko verbuňk, 2000–2003), the chapters “Územní vymezení” (territorial definition) with lists of municipalities"
+
+msgid "J. Klvaňa: <1>Kroj lidu slovenského na Moravě</1> (1899) – 28 krojových okrsků se seznamy obcí, volné dílo v digitální knihovně MZK"
+msgstr "J. Klvaňa: <1>Kroj lidu slovenského na Moravě</1> (1899) – 28 costume districts with lists of municipalities, public domain, in the MZK digital library"
+
+msgid "L. Niederle (ed.): <1>Moravské Slovensko I–II</1> (1918, 1922–23) – krojové typy a seznamy obcí, převzato přes diplomovou práci L. Sečkové (UP Olomouc 2007)"
+msgstr "L. Niederle (ed.): <1>Moravské Slovensko I–II</1> (1918, 1922–23) – costume types and lists of municipalities, taken from the master's thesis by L. Sečková (UP Olomouc 2007)"
+
+msgid "A. Boháč: <1>hranice Moravského Slovenska</1>, in Moravské Slovensko II (1922), volné dílo v digitální knihovně KFBZ"
+msgstr "A. Boháč: <1>the boundary of Moravian Slovakia</1>, in Moravské Slovensko II (1922), public domain, in the KFBZ digital library"
+
+msgid "F. V. Peřinka: <1>Vlastivěda moravská – Val.-Klobucký okres</1> (1905), volné dílo v digitální knihovně KFBZ"
+msgstr "F. V. Peřinka: <1>Vlastivěda moravská – Val.-Klobucký okres</1> (1905), public domain, in the KFBZ digital library"
+
+msgid "J. Chloupek, A. Studnička: <1>K postavení kopaničářských dialektů mezi nářečími východomoravskými</1> (Sborník prací FF brněnské univerzity, 1955)"
+msgstr "J. Chloupek, A. Studnička: <1>K postavení kopaničářských dialektů mezi nářečími východomoravskými</1> (Sborník prací FF brněnské univerzity, 1955)"
+
+msgid "R. Jeřábek: <1>Etnické a etnografické skupiny a oblasti</1>, in Lidová kultura na Moravě (Vlastivěda moravská 10, 2000), volně v digitální knihovně NÚLK"
+msgstr "R. Jeřábek: <1>Etnické a etnografické skupiny a oblasti</1>, in Lidová kultura na Moravě (Vlastivěda moravská 10, 2000), freely available in the NÚLK digital library"
+
+msgid "J. Pajer: <1>Zvláštnosti lidové kultury strážnického Dolňácka</1> (Národopisné aktuality 10, 1973), volně v digitální knihovně NÚLK"
+msgstr "J. Pajer: <1>Zvláštnosti lidové kultury strážnického Dolňácka</1> (Národopisné aktuality 10, 1973), freely available in the NÚLK digital library"
+
+msgid "<1>Tematický atlas Jihomoravského kraje</1> (2017), mapa Národopisné oblasti"
+msgstr "<1>Tematický atlas Jihomoravského kraje</1> (2017), map Národopisné oblasti"
+
+msgid "NÚLK: <1>Slovácký verbuňk – nominace a seznam obcí</1> (2004)"
+msgstr "NÚLK: <1>Slovácko verbuňk – nomination and list of municipalities</1> (2004)"
+
+msgid "D. Drápala, M. Pavlicová: <1>Etnografická rajonizace</1> (Národopisná revue 3/2014)"
+msgstr "D. Drápala, M. Pavlicová: <1>Etnografická rajonizace</1> (Národopisná revue 3/2014)"
+
+msgid "M. Šimša: <1>Regionální typy lidového oděvu</1> – přednášky (FF MU, 2025)"
+msgstr "M. Šimša: <1>Regionální typy lidového oděvu</1> – lectures (FF MU, 2025)"
+
+msgid "L. Jaborník: <1>Geograficko-etnografická charakteristika regionu Podluží</1> (JČU 2013)"
+msgstr "L. Jaborník: <1>Geograficko-etnografická charakteristika regionu Podluží</1> (JČU 2013)"
+
+msgid "K. Zigáčková: <1>Lidový oděv a kroj v životě obyvatel Podluží na příkladu obce Dolní Bojanovice</1> (diplomová práce MU)"
+msgstr "K. Zigáčková: <1>Lidový oděv a kroj v životě obyvatel Podluží na příkladu obce Dolní Bojanovice</1> (master's thesis, MU)"
+
+msgid "E. Rusňáková: <1>Hodové slavnosti ve vybraných obcích hanáckého Slovácka</1> (bakalářská práce MU)"
+msgstr "E. Rusňáková: <1>Hodové slavnosti ve vybraných obcích hanáckého Slovácka</1> (bachelor's thesis, MU)"
+
+msgid "T. Gabrhelová: <1>Vymezení regionálních typů lidového oděvu v oblasti moravsko-slovenského pomezí</1> (diplomová práce MU)"
+msgstr "T. Gabrhelová: <1>Vymezení regionálních typů lidového oděvu v oblasti moravsko-slovenského pomezí</1> (master's thesis, MU)"
+
+msgid "Z. Tesaříková: <1>Soutěž verbířů na MFF ve Strážnici a verbuňk na Kyjovsku a Podluží</1> (bakalářská práce MU)"
+msgstr "Z. Tesaříková: <1>Soutěž verbířů na MFF ve Strážnici a verbuňk na Kyjovsku a Podluží</1> (bachelor's thesis, MU)"
+
+msgid "O. Maňák: <1>Kulturní tradice regionu Ostrožsko</1> (diplomová práce)"
+msgstr "O. Maňák: <1>Kulturní tradice regionu Ostrožsko</1> (master's thesis)"
+
+msgid "M. Němeček: <1>Imaginativní geografie vybraného regionu – mentální mapy Slovácka</1> (UP Olomouc 2018)"
+msgstr "M. Němeček: <1>Imaginativní geografie vybraného regionu – mentální mapy Slovácka</1> (UP Olomouc 2018)"
+
+msgid "<1>Sborník Slovácko</1> (Slovácké muzeum): M. Kondrová 2004 o krojových okrscích, L. Tarcalová aj."
+msgstr "<1>Sborník Slovácko</1> (Slovácké muzeum): M. Kondrová 2004 on costume districts, L. Tarcalová and others"
+
+msgid "<1>Wikipedie</1>: Slovácko, Dolňácko, Horňácko, Podluží, Moravské Kopanice, Hanácké Slovácko, Luhačovské Zálesí"
+msgstr "<1>Wikipedia</1>: Slovácko, Dolňácko, Horňácko, Podluží, Moravské Kopanice, Hanácké Slovácko, Luhačovské Zálesí"
+
+msgid "Podnětem k mapě byla Folklorní mapa Moravy (J. Plocek, Gnosis Brno 2002). Její kresbu ani rozvržení nepřebírám. Pro porovnání je po katastrech přečtená (sloupec „Plocek 2002“ u sporných území) a podle ní je zařazení Strání a Březové k Uherskobrodsku (sporné území 2)."
+msgstr "The impulse for the map was Folklorní mapa Moravy (J. Plocek, Gnosis Brno 2002). I do not take over its drawing or its layout. For comparison it has been read by cadastral area (the “Plocek 2002” column for the disputed areas), and the classification of Strání and Březová with Uherskobrodsko follows it (disputed area 2)."
+
+msgid "Etnografická mapa Slovácka, verze z {1}. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Ethnographic map of Slovácko, version of {1}. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+
+msgid "Na mapě Slovácka taková obec není."
+msgstr "There is no such municipality on the map of Slovácko."
+
+msgid "12 území Slovácka, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."
+msgstr "12 areas of Slovácko on whose classification the sources disagree: the individual views, evidence and detail maps."
+
+msgid "Sporná území Slovácka – různé názory na rozdělení | Etnomapy"
+msgstr "Disputed areas of Slovácko – differing views on its division | Etnomapy"
+
+msgid "různé názory na rozdělení Slovácka na regiony"
+msgstr "differing views on the division of Slovácko into regions"
+
+msgid "Zpět na mapu Slovácka"
+msgstr "Back to the map of Slovácko"
+
+msgid "Mezi Strážnicí a Uherským Hradištěm leží dvě skupiny obcí s vlastním krojem: Veselsko (Veselí nad Moravou, Vnorovy, Kněždub, Hroznová a Tvarožná Lhota, Kozojídky, Žeraviny, Tasov) a Ostrožsko (Uherský Ostroh, Ostrožská Nová Ves, Ostrožská Lhota, Blatnice, Blatnička, Hluk). Prameny se liší v tom, ke které větší oblasti je počítají a zda je vedou samostatně. Ani rozhraní mezi nimi není ostré: Milokošť, dnes část Veselí, má u Klvani (1899) kroj ostrožský a Blatnici s Blatničkou řadí novější práce (J. M. Krist 2002, Vlastivěda moravská 1999) k Veselsku."
+msgstr "Between Strážnice and Uherské Hradiště lie two groups of municipalities with their own costume: Veselsko (Veselí nad Moravou, Vnorovy, Kněždub, Hroznová Lhota and Tvarožná Lhota, Kozojídky, Žeraviny, Tasov) and Ostrožsko (Uherský Ostroh, Ostrožská Nová Ves, Ostrožská Lhota, Blatnice, Blatnička, Hluk). The sources differ on which larger area they count them in and whether they treat them separately. Nor is the boundary between the two sharp: Milokošť, now part of Veselí, has the Ostroh costume in Klvaňa (1899), and more recent works (J. M. Krist 2002, Vlastivěda moravská 1999) assign Blatnice and Blatnička to Veselsko."
+
+msgid "Veselsko ke Strážnicku, Ostrožsko k Uherskohradišťsku"
+msgstr "Veselsko with Strážnicko, Ostrožsko with Uherskohradišťsko"
+
+msgid "Nářečí: F. Bartoš (1886) vede čáru právě mezi Ostrohem a Veselím."
+msgstr "Dialect: F. Bartoš (1886) draws the line precisely between Ostroh and Veselí."
+
+msgid "Kroj: podle J. Klvani (1899) se Veselan od Strážničana skoro nedá rozeznat; Vlastivěda moravská (1914) píše, že Žeraviny, Hroznová Lhota a Kozojídky měly kroj strážnický s odchylkami a Kněždub s Tvarožnou Lhotou se mu přizpůsobovaly."
+msgstr "Costume: according to J. Klvaňa (1899), a person from Veselí can hardly be told apart from one from Strážnice; Vlastivěda moravská (1914) writes that Žeraviny, Hroznová Lhota and Kozojídky had the Strážnice costume with variations, and that Kněždub and Tvarožná Lhota were adapting to it."
+
+msgid "Slovácké muzeum (L. Tarcalová, M. Kondrová 2022) i M. Šimša počítají Ostrožsko k uherskohradišťskému Dolňácku, Z. Jelínková ho tam řadí tancem."
+msgstr "Slovácké muzeum (L. Tarcalová, M. Kondrová 2022) and M. Šimša both count Ostrožsko as part of the Uherské Hradiště Dolňácko; Z. Jelínková places it there on the basis of dance."
+
+msgid "Východ Veselska je dnes v Mikroregionu i MAS Strážnicko."
+msgstr "The east of Veselsko now belongs to both the Strážnicko microregion and the Strážnicko local action group (MAS)."
+
+msgid "Odpovídá to členění Dolňácka na čtyři oblasti, které používá většina přehledových prací."
+msgstr "This corresponds to the division of Dolňácko into four areas used by most survey works."
+
+msgid "Veselsko a Ostrožsko jako vlastní oblast"
+msgstr "Veselsko and Ostrožsko as an area of their own"
+
+msgid "L. Tarcalová (2014, 2016) uvádí „uherskoostrožské a veselské Dolňácko“ jako jednu z devíti oblastí Slovácka."
+msgstr "L. Tarcalová (2014, 2016) gives “the Uherský Ostroh and Veselí Dolňácko” as one of the nine areas of Slovácko."
+
+msgid "Klvaňa popisuje oba kroje jako samostatné a příbuzné typy; M. Kondrová (2004) je vede mimo Uherskohradišťsko."
+msgstr "Klvaňa describes the two costumes as separate, related types; M. Kondrová (2004) treats them as outside Uherskohradišťsko."
+
+msgid "J. M. Krist (NÚLK 2002) Ostrožsko z Uherskohradišťska výslovně vyřazuje. NÚLK jmenuje Veselsko i Ostrožsko jako subregiony a na mapce k dílu o Kyjovsku kreslí souseda „Veselsko-Ostrožsko“ zvlášť."
+msgstr "J. M. Krist (NÚLK 2002) explicitly excludes Ostrožsko from Uherskohradišťsko. NÚLK names both Veselsko and Ostrožsko as subregions, and on the small map in the volume on Kyjovsko it draws the neighbouring “Veselsko-Ostrožsko” separately."
+
+msgid "O. Maňák (diplomová práce): Ostrožsko je „uhersko-ostrožský krojový okrsek“ dolňáckých krojů, Veselí „veselské Dolňácko“."
+msgstr "O. Maňák (master's thesis): Ostrožsko is the “Uherský Ostroh costume district” of the Dolňácko costumes, Veselí the “Veselí Dolňácko”."
+
+msgid "Veselí a Uherský Ostroh tvoří souvislé území; město Veselí je členem Mikroregionu Ostrožsko–Veselsko."
+msgstr "Veselí and Uherský Ostroh form a continuous area; the town of Veselí is a member of the Ostrožsko–Veselsko microregion."
+
+msgid "Obojí ke Strážnicku, jen Hluk k Uherskohradišťsku"
+msgstr "Both with Strážnicko, only Hluk with Uherskohradišťsko"
+
+msgid "Krist (2002): verbuňkem jde o jednu oblast kromě Hluku."
+msgstr "Krist (2002): in terms of the verbuňk it is one area, except for Hluk."
+
+msgid "Mapa subregionů v nominaci verbuňku (2004) vede „typ strážnický“ až po Uherský Ostroh a Blatnici."
+msgstr "The map of subregions in the verbuňk nomination (2004) shows the “Strážnice type” as far as Uherský Ostroh and Blatnice."
+
+msgid "A. Jagošová (2018): tři subregiony se nejčastěji sdružují pod jméno Strážnicko."
+msgstr "A. Jagošová (2018): the three subregions are most often grouped under the name Strážnicko."
+
+msgid "Soutěž verbířů má šest regionálních kol (Horňácko, strážnické Dolňácko, Uherskohradišťsko s Uherskobrodskem, kyjovské Dolňácko, hanácké Slovácko, Podluží); Veselsko ani Ostrožsko vlastní kolo nemají."
+msgstr "The verbuňk dancers' competition has six regional rounds (Horňácko, the Strážnice Dolňácko, Uherskohradišťsko with Uherskobrodsko, the Kyjov Dolňácko, Hanácké Slovácko, Podluží); neither Veselsko nor Ostrožsko has a round of its own."
+
+msgid "Veselsko jako přechodné pásmo"
+msgstr "Veselsko as a transition zone"
+
+msgid "J. Pajer (1973): hranice mezi kulturou Dolňácka a slovenského Záhoří probíhá právě obcemi Veselska (Vnorovy, Kozojídky, Žeraviny, Hroznová Lhota, Tvarožná Lhota, Kněždub); k Záhoří se kloní jen Strážnice, Petrov, Sudoměřice a Radějov."
+msgstr "J. Pajer (1973): the boundary between the culture of Dolňácko and that of Záhorie in Slovakia runs right through the municipalities of Veselsko (Vnorovy, Kozojídky, Žeraviny, Hroznová Lhota, Tvarožná Lhota, Kněždub); only Strážnice, Petrov, Sudoměřice and Radějov lean towards Záhorie."
+
+msgid "Už Klvaňa (1899) popisuje Veselsko jako místo, kde se střetá ostrožský a strážnický vliv."
+msgstr "Klvaňa (1899) already describes Veselsko as a place where the influences of Ostroh and Strážnice meet."
+
+msgid "<1>Plocek 2002:</1> žlutá barva Uherskohradišťska pokrývá Ostrožsko, Hluk, Blatnici, Blatničku, Moravský Písek, Milokošť a město Veselí; v barvě Strážnicka jsou Zarazice, Veselí-Předměstí, Vnorovy, Lidéřovice, Kozojídky, Žeraviny, Hroznová Lhota, Kněždub a Tvarožná Lhota. Tasov padá do barvy Horňácka, Rohatec na rozhraní s Kyjovskem."
+msgstr "<1>Plocek 2002:</1> the yellow of Uherskohradišťsko covers Ostrožsko, Hluk, Blatnice, Blatnička, Moravský Písek, Milokošť and the town of Veselí; Zarazice, Veselí-Předměstí, Vnorovy, Lidéřovice, Kozojídky, Žeraviny, Hroznová Lhota, Kněždub and Tvarožná Lhota are in the colour of Strážnicko. Tasov falls within the colour of Horňácko, Rohatec on the boundary with Kyjovsko."
+
+msgid "<1>Malach–Válka 2015, Jeřábek, atlas JMK 2017:</1> Dolňácko uvnitř nedělí."
+msgstr "<1>Malach–Válka 2015, Jeřábek, South Moravian Region atlas 2017:</1> do not divide Dolňácko internally."
+
+msgid "<1>Mapka NÚLK (díl IV, 2002):</1> Strážnicko, Veselsko a Uherskoostrožsko jako tři plošky."
+msgstr "<1>NÚLK map (vol. IV, 2002):</1> Strážnicko, Veselsko and Uherskoostrožsko as three small areas."
+
+msgid "Zařazení v mapě po katastrech: Veselsko a Ostrožsko"
+msgstr "Classification on the map by cadastral area: Veselsko and Ostrožsko"
+
+msgid "Po katastrech: zařazení v mapě, krojové okrsky, NÚLK a čtení map"
+msgstr "By cadastral area: classification on the map, costume districts, NÚLK and map readings"
+
+msgid "Klvaňa 1899"
+msgstr "Klvaňa 1899"
+
+msgid "Klvaňa/Niederle 1918–23"
+msgstr "Klvaňa/Niederle 1918–23"
+
+msgid "NÚLK 2000–03"
+msgstr "NÚLK 2000–03"
+
+msgid "nominace 2004"
+msgstr "nomination 2004"
+
+msgid "Plocek 2002"
+msgstr "Plocek 2002"
+
+msgid "Jeřábek"
+msgstr "Jeřábek"
+
+msgid "A1a hradišťský (dolácký) – polešovský"
+msgstr "A1a Hradiště (Doláci) – Polešovice"
+
+msgid "A1 hradišťský – polešovský; A4 veselský"
+msgstr "A1 Hradiště – Polešovice; A4 Veselí"
+
+msgid "Veselsko"
+msgstr "Veselsko"
+
+msgid "ano"
+msgstr "yes"
+
+msgid "v oblasti"
+msgstr "within the area"
+
+msgid "A9 veselský"
+msgstr "A9 Veselí"
+
+msgid "A4 veselský"
+msgstr "A4 Veselí"
+
+msgid "A2 uherskoostrožský"
+msgstr "A2 Uherský Ostroh"
+
+msgid "A3 uherskoostrožský"
+msgstr "A3 Uherský Ostroh"
+
+msgid "A19 strážnický"
+msgstr "A19 Strážnice"
+
+msgid "A5 strážnický"
+msgstr "A5 Strážnice"
+
+msgid "A20 rohatecký"
+msgstr "A20 Rohatec"
+
+msgid "A6 rohatecký"
+msgstr "A6 Rohatec"
+
+msgid "Strážnicko – nejblíže (nezařazeno)"
+msgstr "Strážnicko – closest (unassigned)"
+
+msgid "Uherskoostrožsko"
+msgstr "Uherskoostrožsko"
+
+msgid "Uherskoostrožsko (kroj) / Uherskohradišťsko (verbuňk)"
+msgstr "Uherskoostrožsko (costume) / Uherskohradišťsko (verbuňk)"
+
+msgid "Sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ jsou strojově přečtené z georeferencovaných map a jsou orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6 (katastr leží na hranici barev)."
+msgstr "The “Plocek 2002”, “Malach–Válka” and “Jeřábek” columns are machine-read from georeferenced maps and are approximate; the number in brackets is the share of the prevailing colour if it is below 0.6 (the cadastral area lies on a boundary between colours)."
+
+msgid "Jádro Moravských Kopanic (Starý Hrozenkov, Žítková, Vápenice, Vyškovec) vymezují prameny stejně. Rozcházejí se u Strání, Březové a Lopeníku: ne v popisu, ale v tom, podle čeho třídí – podle kroje, nářečí, tance, nebo osídlení. Lopeník je přitom osídlením kopanice, krojem a tancem patří k Březové."
+msgstr "The core of Moravské Kopanice (Starý Hrozenkov, Žítková, Vápenice, Vyškovec) is defined in the same way by the sources. They diverge on Strání, Březová and Lopeník: not in the description but in what they classify by – costume, dialect, dance or settlement. Lopeník is a kopanice settlement by its settlement pattern, but by costume and dance it belongs with Březová."
+
+msgid "Kopanice v širším smyslu, až po Strání"
+msgstr "Kopanice in the broader sense, as far as Strání"
+
+msgid "Kroj: J. Klvaňa (1899) řadí okrsky straňanský, březovský a starohrozenkovský spolu s veleckým mezi kroje „horňácké čili kopaničářské“, odděleně od uherskobrodských."
+msgstr "Costume: J. Klvaňa (1899) places the Strání, Březová and Starý Hrozenkov districts, together with that of Velká, among the “Horňácko or Kopanice” costumes, separately from those of Uherský Brod."
+
+msgid "Nářečí: Bartoš, Folprecht, Trávníček i Bělič řadí Strání a Březovou ke kopaničářským nářečím."
+msgstr "Dialect: Bartoš, Folprecht, Trávníček and Bělič all assign Strání and Březová to the Kopanice dialects."
+
+msgid "J. Chloupek a A. Studnička (1955): jádro kopaničářských nářečí tvoří Nová Lhota, Březová s Olšovcem a Starý Hrozenkov s osadami; Březovsko a Hrozenkovsko jsou nejsvéráznější."
+msgstr "J. Chloupek and A. Studnička (1955): the core of the Kopanice dialects is formed by Nová Lhota, Březová with Olšovec, and Starý Hrozenkov with its settlements; Březovsko and Hrozenkovsko are the most distinctive."
+
+msgid "Tanec: Z. Jelínková je popisuje v jednom oddíle s Kopanicemi; NÚLK (2002) uvádí, že podle převládajícího pojetí k Uherskobrodsku nepatří."
+msgstr "Dance: Z. Jelínková describes them in one section with Kopanice; NÚLK (2002) states that according to the prevailing conception they do not belong to Uherskobrodsko."
+
+msgid "Dnes tvoří se Starým Hrozenkovem jeden Mikroregion Bílé Karpaty."
+msgstr "Today they form a single microregion, Bílé Karpaty, together with Starý Hrozenkov."
+
+msgid "Strání a Březová k Uherskobrodsku"
+msgstr "Strání and Březová with Uherskobrodsko"
+
+msgid "Klvaňa v monografii Moravské Slovensko (1918) oba typy přeřadil do skupiny uherskobrodské; z ní vychází i Niederle."
+msgstr "In the monograph Moravské Slovensko (1918), Klvaňa moved both types to the Uherský Brod group; Niederle also follows it."
+
+msgid "M. Kondrová ze Slováckého muzea (2004) píše „Březová na Uherskobrodsku“, Zlínský kraj (2021) zapsal straňanský tanec Pod šable jako tanec „z Uherskobrodska“, M. Šimša ukazuje Strání v přednášce o Uherskobrodsku."
+msgstr "M. Kondrová of Slovácké muzeum (2004) writes “Březová in Uherskobrodsko”, the Zlín Region (2021) registered the Strání dance Pod šable (“under the sabres”) as a dance “from Uherskobrodsko”, and M. Šimša shows Strání in a lecture on Uherskobrodsko."
+
+msgid "Tak je kreslí Plockova mapa."
+msgstr "This is how Plocek's map draws them."
+
+msgid "Kopanice jen 4–5 obcí, Strání a Březová samostatně"
+msgstr "Kopanice only 4–5 municipalities, Strání and Březová separate"
+
+msgid "Část pramenů mluví o „Kopanicích, Březové a Strání“ jako o třech věcech vedle sebe: tři Klvaňovy okrsky (č. 22–24), tři centra, tři kroje. Klvaňa to vysvětluje tím, že Strání je od Březové i od Brodu odděleno hřbety."
+msgstr "Some of the sources speak of “Kopanice, Březová and Strání” as three things side by side: three of Klvaňa's districts (nos. 22–24), three centres, three costumes. Klvaňa explains this by the fact that Strání is separated by ridges from both Březová and Brod."
+
+msgid "R. Jeřábek (2000): etnografický okrsek Kopanice zahrnuje jen čtyři vesnice, s nimiž kulturně souvisejí další čtyři obce."
+msgstr "R. Jeřábek (2000): the ethnographic district of Kopanice comprises only four villages, to which four other municipalities are culturally related."
+
+msgid "T. Gabrhelová (diplomová práce MU): Kopanice tvoří pět obcí (Starý Hrozenkov, Žítková, Lopeník, Vyškovec, Vápenice); Strání a Bystřici pod Lopeníkem k nim připisují jen někteří badatelé. Na okolí Starého Hrozenkova se omezuje i Floriánová (2007) a nominace verbuňku (2004)."
+msgstr "T. Gabrhelová (master's thesis, MU): Kopanice consists of five municipalities (Starý Hrozenkov, Žítková, Lopeník, Vyškovec, Vápenice); only some scholars add Strání and Bystřice pod Lopeníkem to them. Floriánová (2007) and the verbuňk nomination (2004) also limit it to the surroundings of Starý Hrozenkov."
+
+msgid "Chloupek a Studnička (1955): Strání jde nářečně s územím na západ od něj, Březová s Hrozenkovskem; za kopaničářské osady se podle nich považují jen Žítková, Vápenice, Vyškovec a Lopeník."
+msgstr "Chloupek and Studnička (1955): in dialect Strání goes with the area to the west of it, Březová with Hrozenkovsko; according to them, only Žítková, Vápenice, Vyškovec and Lopeník are regarded as Kopanice settlements."
+
+msgid "J. Beneš (sborník Slovácko 1968–69) vymezuje Uherskobrodsko pěti krojovými okrsky s 20 obcemi (brodský, hradčovský, vlčnovský, nivnický, bánovský); Strání a Březovou kreslí mimo ně."
+msgstr "J. Beneš (Slovácko yearbook 1968–69) defines Uherskobrodsko by five costume districts with 20 municipalities (Brod, Hradčovice, Vlčnov, Nivnice, Bánov); Strání and Březová are drawn outside them."
+
+msgid "Straňanský soubor Javorina (web souboru, 2026) se nehlásí ke Kopanicím ani k Uherskobrodsku; k vlastním tancům přibírá tance z Hrozenkova, Korytné, Dolního Němčí a Myjavy."
+msgstr "The Strání ensemble Javorina (ensemble website, 2026) identifies with neither Kopanice nor Uherskobrodsko; to its own dances it adds dances from Hrozenkov, Korytná, Dolní Němčí and Myjava."
+
+msgid "<1>Plocek 2002:</1> Strání a Březová jsou v barvě Uherskobrodska, Lopeník a zčásti Bystřice pod Lopeníkem v barvě Kopanic."
+msgstr "<1>Plocek 2002:</1> Strání and Březová are in the colour of Uherskobrodsko, Lopeník and part of Bystřice pod Lopeníkem in the colour of Kopanice."
+
+msgid "<1>Malach–Válka 2015:</1> vzor Kopanic mají jen Starý Hrozenkov, Žítková, Vápenice a Vyškovec; Strání, Březová a Lopeník jsou ve Slovácku bez podoblasti."
+msgstr "<1>Malach–Válka 2015:</1> only Starý Hrozenkov, Žítková, Vápenice and Vyškovec have the Kopanice pattern; Strání, Březová and Lopeník are in Slovácko without a sub-area."
+
+msgid "<1>Jeřábek:</1> nápis Kopanice se táhne od Starého Hrozenkova ke Strání, bez hranice."
+msgstr "<1>Jeřábek:</1> the Kopanice label extends from Starý Hrozenkov to Strání, with no boundary."
+
+msgid "<1>Mapa v nominaci verbuňku (2004):</1> Strání leží mimo vybarvené subregiony, Kopanice jsou vyznačeny zvlášť."
+msgstr "<1>Map in the verbuňk nomination (2004):</1> Strání lies outside the coloured subregions; Kopanice is marked separately."
+
+msgid "Zařazení v mapě po katastrech: Strání, Březová a Lopeník"
+msgstr "Classification on the map by cadastral area: Strání, Březová and Lopeník"
+
+msgid "A23 březovský („horňácký čili kopaničářský“)"
+msgstr "A23 Březová (“Horňácko or Kopanice”)"
+
+msgid "C16 březovský"
+msgstr "C16 Březová"
+
+msgid "A24 starohrozenkovský („horňácký čili kopaničářský“)"
+msgstr "A24 Starý Hrozenkov (“Horňácko or Kopanice”)"
+
+msgid "E18 kopaničářský (starohrozenkovský)"
+msgstr "E18 Kopanice (Starý Hrozenkov)"
+
+msgid "v oblasti (jádro)"
+msgstr "within the area (core)"
+
+msgid "A7 bánovský"
+msgstr "A7 Bánov"
+
+msgid "C14 bánovský"
+msgstr "C14 Bánov"
+
+msgid "mimo Uherskobrodsko (Kopanice v širším smyslu)"
+msgstr "outside Uherskobrodsko (Kopanice in the broader sense)"
+
+msgid "A8 nivnický"
+msgstr "A8 Nivnice"
+
+msgid "C13 nivnický"
+msgstr "C13 Nivnice"
+
+msgid "A22 straňanský („horňácký čili kopaničářský“)"
+msgstr "A22 Strání (“Horňácko or Kopanice”)"
+
+msgid "C15 straňanský"
+msgstr "C15 Strání"
+
+msgid "Mezi Podivínem a Čejkovicemi leží pás obcí (Velké Bílovice, Moravský Žižkov, Čejkovice, Nový Poddvorov, Rakvice a Podivín), který odborné práce většinou počítají k Hanáckému Slovácku. Dnešní kroj, svazky obcí a některé mapy ukazují u části z nich k Podluží."
+msgstr "Between Podivín and Čejkovice lies a belt of municipalities (Velké Bílovice, Moravský Žižkov, Čejkovice, Nový Poddvorov, Rakvice and Podivín) which scholarly works mostly count as part of Hanácké Slovácko. For some of them, today's costume, associations of municipalities and some maps point to Podluží."
+
+msgid "Celý pás k Hanáckému Slovácku"
+msgstr "The whole belt with Hanácké Slovácko"
+
+msgid "Velké Bílovice, Čejkovice a Rakvice tam řadí odborné prameny od J. Klvani (1899) po Moravské zemské muzeum (2024) a také atlas JMK. Členy svazku Region Podluží tyto tři obce nejsou."
+msgstr "Velké Bílovice, Čejkovice and Rakvice are placed there by scholarly sources from J. Klvaňa (1899) to the Moravian Museum (Moravské zemské muzeum, 2024), and also by the South Moravian Region atlas. These three municipalities are not members of the Region Podluží association."
+
+msgid "Z. Jelínková (1984, s. 7) vede hranici Hanáckého Slovácka po silnici „Velké Němčice – Šakvice – Starovičky – Rakvice – Podivín“ a dál „na Velké Bílovice, Moravský Žižkov, Nový Podvorov, Čejkovice“; zavádky z Velkých Bílovic, Moravského Žižkova a Čejkovic má ve sbírce."
+msgstr "Z. Jelínková (1984, p. 7) draws the boundary of Hanácké Slovácko along the road “Velké Němčice – Šakvice – Starovičky – Rakvice – Podivín” and on “to Velké Bílovice, Moravský Žižkov, Nový Podvorov, Čejkovice”; the collection includes zavádka dances from Velké Bílovice, Moravský Žižkov and Čejkovice."
+
+msgid "R. Jeřábek (2000) jmenuje jako hraniční obce Hanáckého Slovácka Podivín, Žižkov, Velké Bílovice, Nový i Starý Poddvorov a Čejkovice. Podivín tam počítá i Klvaňa a Jeřábek v práci z roku 1996."
+msgstr "R. Jeřábek (2000) names Podivín, Žižkov, Velké Bílovice, both Nový Poddvorov and Starý Poddvorov, and Čejkovice as the border municipalities of Hanácké Slovácko. Klvaňa also counts Podivín there, as does Jeřábek in a work from 1996."
+
+msgid "Živá praxe: v Bílovicích se tančí zavádka, tanečníci z Bílovic a Rakvic soutěží ve verbuňku za Hanácké Slovácko. Chasa v Moravském Žižkově nosí kroj Hanáckého Slovácka a tančí zavádku; dětský soubor Žižkovjánek se učí tance „z velké části z Hanáckého Slovácka“ (program festivalu Kraj beze stínu 2023)."
+msgstr "Living practice: the zavádka is danced in Bílovice, and dancers from Bílovice and Rakvice compete in the verbuňk for Hanácké Slovácko. The chasa (village youth) in Moravský Žižkov wears the costume of Hanácké Slovácko and dances the zavádka; the children's ensemble Žižkovjánek learns dances “largely from Hanácké Slovácko” (programme of the Kraj beze stínu festival 2023)."
+
+msgid "B. Žáček (sborník Hodonín, 1935, s. 88–90) řadí Starý Poddvorov a Moravský Žižkov ke kroji hanácko-slovenskému."
+msgstr "B. Žáček (the Hodonín volume, 1935, pp. 88–90) assigns Starý Poddvorov and Moravský Žižkov to the Hanak–Slovak (hanácko-slovenský) costume."
+
+msgid "J. Kružík (Kroje na Podluží, asi 1982, mapa) nechává Moravský Žižkov, Velké Bílovice a Čejkovice mimo Podluží."
+msgstr "J. Kružík (Kroje na Podluží, c. 1982, map) leaves Moravský Žižkov, Velké Bílovice and Čejkovice outside Podluží."
+
+msgid "Moravský Žižkov, Nový Poddvorov a Podivín k Podluží"
+msgstr "Moravský Žižkov, Nový Poddvorov and Podivín with Podluží"
+
+msgid "Nový Poddvorov: podlužácký kroj od poloviny 20. století (NÚLK, J. Matuszková 2014), člen Regionu Podluží."
+msgstr "Nový Poddvorov: Podluží costume since the mid-20th century (NÚLK, J. Matuszková 2014), a member of Region Podluží."
+
+msgid "J. Kružík (asi 1982) kreslí Starý i Nový Poddvorov uvnitř Podluží."
+msgstr "J. Kružík (c. 1982) draws both Starý Poddvorov and Nový Poddvorov inside Podluží."
+
+msgid "Moravský Žižkov: dvojí kroj už u Klvani (1899), protože obec osadili zčásti hanáčtí Slováci, zčásti Podlužáci; dnes je členem Regionu Podluží a obyvatelé se k Podluží hlásí."
+msgstr "Moravský Žižkov: two different costumes already in Klvaňa (1899), because the village was settled partly by people of Hanácké Slovácko and partly by people of Podluží; today it is a member of Region Podluží and its inhabitants identify with Podluží."
+
+msgid "Podivín: dnešní kroj, hody od roku 1976 a atlas JMK. K. Zigáčková (diplomová práce MU): v Podivíně dnes převažují podlužácké kroje, historicky ale do Podluží nespadá."
+msgstr "Podivín: today's costume, the hody (parish feast) since 1976 and the South Moravian Region atlas. K. Zigáčková (master's thesis, MU): Podluží costumes prevail in Podivín today, but historically it does not fall within Podluží."
+
+msgid "Přechodné pásmo"
+msgstr "Transition zone"
+
+msgid "NÚLK píše, že oba procesy, příklon k Podluží i k Hanáckému Slovácku, pokračují."
+msgstr "NÚLK writes that both processes, the leaning towards Podluží and the leaning towards Hanácké Slovácko, are continuing."
+
+msgid "Doklady pro obě strany mají hlavně Moravský Žižkov, Nový Poddvorov a Podivín."
+msgstr "Evidence for both sides exists mainly for Moravský Žižkov, Nový Poddvorov and Podivín."
+
+msgid "<1>Plocek 2002:</1> Velké Bílovice, Čejkovice, Rakvice a Nový Poddvorov v barvě Hanáckého Slovácka; Moravský Žižkov, Starý Poddvorov a Podivín v barvě Podluží."
+msgstr "<1>Plocek 2002:</1> Velké Bílovice, Čejkovice, Rakvice and Nový Poddvorov in the colour of Hanácké Slovácko; Moravský Žižkov, Starý Poddvorov and Podivín in the colour of Podluží."
+
+msgid "<1>Malach–Válka 2015:</1> vzor Podluží mají Moravský Žižkov, Nový i Starý Poddvorov; Velké Bílovice, Čejkovice, Rakvice a Podivín leží v mezeře mezi vzory obou podoblastí."
+msgstr "<1>Malach–Válka 2015:</1> Moravský Žižkov, Nový Poddvorov and Starý Poddvorov have the Podluží pattern; Velké Bílovice, Čejkovice, Rakvice and Podivín lie in the gap between the patterns of the two sub-areas."
+
+msgid "<1>Atlas JMK 2017:</1> šrafa Hanáckého Slovácka pokrývá Velké Bílovice, Čejkovice, Rakvice a zasahuje přes oba Poddvorovy; Moravský Žižkov a Podivín jsou v Podluží."
+msgstr "<1>South Moravian Region atlas 2017:</1> the hatching of Hanácké Slovácko covers Velké Bílovice, Čejkovice and Rakvice and extends across both Nový Poddvorov and Starý Poddvorov; Moravský Žižkov and Podivín are in Podluží."
+
+msgid "Zařazení v mapě po katastrech: Rozhraní Podluží a Hanáckého Slovácka"
+msgstr "Classification on the map by cadastral area: The boundary zone between Podluží and Hanácké Slovácko"
+
+msgid "Hanácké Slovácko – jih"
+msgstr "Hanácké Slovácko – south"
+
+msgid "B25 hanácko-slovácký jižní"
+msgstr "B25 southern Hanácké Slovácko"
+
+msgid "H28 hanáckoslovácký jižní"
+msgstr "H28 southern Hanácké Slovácko"
+
+msgid "A17 mutěnsko-hovoranský"
+msgstr "A17 Mutěnice–Hovorany"
+
+msgid "B8 mutěnsko-hovoranský"
+msgstr "B8 Mutěnice–Hovorany"
+
+msgid "Podluží – přejatý podlužácký kroj (přechod)"
+msgstr "Podluží – adopted Podluží costume (transition)"
+
+msgid "A18 břeclavsko-hodonský čili podlužácký"
+msgstr "A18 Břeclav–Hodonín or Podluží"
+
+msgid "B9 podlužácký"
+msgstr "B9 Podluží"
+
+msgid "Podluží – severní"
+msgstr "Podluží – northern"
+
+msgid "Podluží – jižní"
+msgstr "Podluží – southern"
+
+msgid "A18 břeclavsko-hodonský čili podlužácký; B25 hanácko-slová…"
+msgstr "A18 Břeclav–Hodonín or Podluží; B25 southern Hanácké Slov…"
+
+msgid "B9 podlužácký; H28 hanáckoslovácký jižní"
+msgstr "B9 Podluží; H28 southern Hanácké Slovácko"
+
+msgid "Hanácké Slovácko – jih; Podluží – přejatý podlužácký kroj …"
+msgstr "Hanácké Slovácko – south; Podluží – adopted Podluží costume …"
+
+msgid "Hanácké Slovácko – dříve (dnes kroj Podluží); Podluží – př…"
+msgstr "Hanácké Slovácko – formerly (now Podluží costume); Podluží – ad…"
+
+msgid "Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobrodskem, Zálesím, Kopanicemi a Valašskem. Prameny se neshodnou, zda ho počítat ke Slovácku, nebo k Valašsku, a každou ze tří jeho částí hodnotí jinak."
+msgstr "Klvaňa's extinct “Slavičín–Bojkovice” costume type lies between Uherskobrodsko, Zálesí, Kopanice and Valašsko. The sources disagree on whether to count it as part of Slovácko or of Valašsko, and they assess each of its three parts differently."
+
+msgid "Bojkovsko (Bojkovice, Bzová, Krhov, Hostětín, Komňa, Pitín, Nezdenice, Záhorovice)"
+msgstr "Bojkovsko (Bojkovice, Bzová, Krhov, Hostětín, Komňa, Pitín, Nezdenice, Záhorovice)"
+
+msgid "Ke Slovácku, k Uherskobrodsku"
+msgstr "Part of Slovácko, with Uherskobrodsko"
+
+msgid "F. Bartoš (1886): farnosti Bojkovice, Pitín a Komňa patří k Záhoří, tedy k uherskobrodským Slovákům. J. Klvaňa (1899): řečí se od sousedních Slováků neliší."
+msgstr "F. Bartoš (1886): the parishes of Bojkovice, Pitín and Komňa belong to Záhoří, that is, to the Moravian Slovaks of Uherskobrodsko. J. Klvaňa (1899): in speech they do not differ from the neighbouring Moravian Slovaks."
+
+msgid "Klvaňa (1918): kroj komenský (Komňa, Bzová, Krhov) se ze slavicko-bojkovských nejvíc chýlil ke slovenskému, bánovsko-bystřickému; kroj bojkovský (Bojkovice, Pitín) byl „jedním z městských krojů slovenských“."
+msgstr "Klvaňa (1918): of the Slavičín–Bojkovice costumes, the Komňa costume (Komňa, Bzová, Krhov) leaned most towards the Moravian Slovak costume of Bánov and Bystřice; the Bojkovice costume (Bojkovice, Pitín) was “one of the [Moravian] Slovak town costumes”."
+
+msgid "Seznam obcí Slovácka v nominaci verbuňku (2004) uvádí Bojkovice, Hostětín, Komňu, Pitín, Nezdenice i Záhorovice."
+msgstr "The list of municipalities of Slovácko in the verbuňk nomination (2004) includes Bojkovice, Hostětín, Komňa, Pitín, Nezdenice and Záhorovice."
+
+msgid "Správně a spádově jde o Uherskobrodsko."
+msgstr "Administratively and by catchment it is Uherskobrodsko."
+
+msgid "Samostatný přechodný okrsek"
+msgstr "A separate transitional district"
+
+msgid "NÚLK (2002) i Zlínský kraj uvádějí, že Bojkovsko leží mimo vlastní Uherskobrodsko."
+msgstr "NÚLK (2002) and the Zlín Region both state that Bojkovsko lies outside Uherskobrodsko proper."
+
+msgid "Klvaňa (1899, 1918) mu dává vlastní okrsek ve skupině valašsko-slováckých krojů; klade ho za hranici slováckého kroje a ke Slovácku ho jen „přidružuje“. M. Kondrová (2004) vede „Slavičínsko-Bojkovicko“ jako samostatný krojový okrsek."
+msgstr "Klvaňa (1899, 1918) gives it a district of its own in the group of Valašsko–Slovácko costumes, places it beyond the boundary of the Slovácko costume and merely “associates” it with Slovácko. M. Kondrová (2004) treats “Slavičínsko-Bojkovicko” as a separate costume district."
+
+msgid "R. Jeřábek (2000) řadí část Luhačovicka, Slavičínska a Bojkovicka k přechodnému pásmu na okraji Valašska."
+msgstr "R. Jeřábek (2000) assigns part of Luhačovicko, Slavičínsko and Bojkovicko to a transition zone on the edge of Valašsko."
+
+msgid "A. Václavík (1930, s. 620): Luhačovsko a Bojkovsko se Bzovou, Krhovem, Záhorovicemi, Nezdenicemi a Komňou „patřily jistě k této oblasti valašského charakteru“."
+msgstr "A. Václavík (1930, p. 620): Luhačovsko and Bojkovsko with Bzová, Krhov, Záhorovice, Nezdenice and Komňa “certainly belonged to this area of Valašsko character”."
+
+msgid "A. Jeřábková (sborník Slovácko 1968–69, s. 21): na počátku 19. století patřily krojem k valašskému typu ještě Bojkovice, Komňa, Bzová, Krhov, Pitín a Hostětín; podle její mapky leží Záhorovice ještě uvnitř, Nezdenice na hranici a Šumice už mimo."
+msgstr "A. Jeřábková (Slovácko yearbook 1968–69, p. 21): at the beginning of the 19th century Bojkovice, Komňa, Bzová, Krhov, Pitín and Hostětín still belonged to the Valašsko type by costume; according to the author's map, Záhorovice is still inside, Nezdenice on the boundary and Šumice already outside."
+
+msgid "Mapa Malach–Válka kreslí Bojkovice, Pitín, Krhov, Hostětín a Bzovou už do Valašska."
+msgstr "The Malach–Válka map already draws Bojkovice, Pitín, Krhov, Hostětín and Bzová in Valašsko."
+
+msgid "Ke Kopanicím a Zálesí"
+msgstr "With Kopanice and Zálesí"
+
+msgid "Bojkovický soubor Světlovan (web souboru, 2026) jmenuje jako oblasti svého regionu Kopanice a Zálesí, Uherskobrodsko jen na jedné ze dvou stránek. Bojkovský a komenský kroj nosí jako rekonstrukce z let 1975 a 1954."
+msgstr "The Bojkovice ensemble Světlovan (ensemble website, 2026) names Kopanice and Zálesí as the areas of its region, and Uherskobrodsko on only one of two pages. It wears the Bojkovice and Komňa costumes as reconstructions from 1975 and 1954."
+
+msgid "Západní Slavičínsko (Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Petrůvka, Rokytnice, Šanov)"
+msgstr "Western Slavičínsko (Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Petrůvka, Rokytnice, Šanov)"
+
+msgid "K Luhačovskému Zálesí, nebo obecně ke Slovácku"
+msgstr "Part of Luhačovské Zálesí, or of Slovácko in general"
+
+msgid "Václavík (1930, s. 8–9) řadí k Zálesí Nevšovou, Lipovou, Rudimov a Petrůvku; Slavičín je dnes sídlem MAS Luhačovské Zálesí."
+msgstr "Václavík (1930, pp. 8–9) assigns Nevšová, Lipová, Rudimov and Petrůvka to Zálesí; Slavičín is now the seat of the Luhačovské Zálesí local action group (MAS)."
+
+msgid "Bartoš (1886) i F. V. Peřinka (1905): slavičínská farnost patří ke Slovákům, i bývalým krojem."
+msgstr "Bartoš (1886) and F. V. Peřinka (1905): the parish of Slavičín belongs to the Moravian Slovaks, by its former costume as well."
+
+msgid "Václavík (1930, s. 9) ostatní Slavičínsko ze Zálesí výslovně vyjímá: obce na Slavičínsku a Bojkovsku „nepříslušejí do obvodu luhačovského Zálesí“. Slavičín, Hrádek, Divnice, Rokytnice ani Šanov v jeho výčtu nejsou."
+msgstr "Václavík (1930, p. 9) explicitly excludes the rest of Slavičínsko from Zálesí: the municipalities in Slavičínsko and Bojkovsko “do not belong to the district of Luhačovské Zálesí”. Slavičín, Hrádek, Divnice, Rokytnice and Šanov are not in his list."
+
+msgid "Jeřábková (1968–69) řadí kroj slavičínsko-bojkovický jako celek k valašskému typu; mezi hraničními obcemi jmenuje Šanov a Rokytnici."
+msgstr "Jeřábková (1968–69) assigns the Slavičín–Bojkovice costume as a whole to the Valašsko type, naming Šanov and Rokytnice among the border municipalities."
+
+msgid "Klvaňa (1899): slavičínský kroj zanikl kolem roku 1870 a nejsevernější osady se nosily po valašsku."
+msgstr "Klvaňa (1899): the Slavičín costume died out around 1870, and the northernmost settlements dressed in the Valašsko manner."
+
+msgid "Slavičín je členem Jižního Valašska a v seznamu obcí Slovácka z roku 2004 není; k Valašsku ho kladou mapy Plockova i Malach–Válka."
+msgstr "Slavičín is a member of Jižní Valašsko and is not in the 2004 list of municipalities of Slovácko; both Plocek's map and the Malach–Válka map place it in Valašsko."
+
+msgid "Přechod mezi oběma"
+msgstr "A transition between the two"
+
+msgid "Slavičínská cimbálová muzika Slavičan (web muziky, 2026) hraje folklor „jihovýchodního Valašska a Luhačovského Zálesí“."
+msgstr "The Slavičín cimbalom band Slavičan (band website, 2026) plays the folklore of “south-eastern Valašsko and Luhačovské Zálesí”."
+
+msgid "Vlachovsko a Povláří (Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří)"
+msgstr "Vlachovsko and Povláří (Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří)"
+
+msgid "Bartoš (1886) výslovně: Vlachovice jsou pohraniční valašská farnost; Peřinka (1905) to přebírá."
+msgstr "Bartoš (1886) explicitly: Vlachovice is a border parish of Valašsko; Peřinka (1905) takes this over."
+
+msgid "Jeřábková (1968–69) jmenuje Vlachovice, Vrbětice a Bohuslavice nad Vláří mezi obcemi valašského typu kroje; Václavík (1930) uvádí Vlachovice, Haluzice a Loučku jen mezi obcemi, které se k Zálesí řadí „někdy“."
+msgstr "Jeřábková (1968–69) names Vlachovice, Vrbětice and Bohuslavice nad Vláří among the municipalities with the Valašsko type of costume; Václavík (1930) lists Vlachovice, Haluzice and Loučka only among the municipalities that are “sometimes” assigned to Zálesí."
+
+msgid "Obce jsou většinou jen ve valašských svazcích (Jižní Valašsko, Ploština) a hlásí se k jižnímu Valašsku včetně rekonstruovaného kroje."
+msgstr "Most of the municipalities belong only to Valašsko associations (Jižní Valašsko, Ploština) and identify with southern Valašsko, including a reconstructed costume."
+
+msgid "K Moravskému Slovensku"
+msgstr "Part of Moravian Slovakia"
+
+msgid "Klvaňa (1899 i 1918) řadí Vlachovice a Vrbětice ke slavičínskému kroji, A. Boháč (1922) celé Vlachovsko k Moravskému Slovensku."
+msgstr "Klvaňa (both 1899 and 1918) assigns Vlachovice and Vrbětice to the Slavičín costume, A. Boháč (1922) all of Vlachovsko to Moravian Slovakia."
+
+msgid "F. Kretz (Slovácko, 1924, mapa) má uvnitř národnostní hranice Slovácka Vlachovice, Vrbětice, Vlachovu Lhotu, Křekov, Haluzice i Bohuslavice nad Vláří; Mirošov už ne."
+msgstr "F. Kretz (Slovácko, 1924, map) has Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice and Bohuslavice nad Vláří inside the ethnic boundary of Slovácko, but no longer Mirošov."
+
+msgid "<1>Plocek 2002:</1> Bojkovice, Krhov, Hostětín, Komňa, Pitín, Nezdenice a Záhorovice v barvě Uherskobrodska (Bzová na rozhraní s Kopanicemi); celé Slavičínsko a Vlachovsko v barvě Valašska; Šanov a Rudimov na rozhraní, Petrůvka v Zálesí."
+msgstr "<1>Plocek 2002:</1> Bojkovice, Krhov, Hostětín, Komňa, Pitín, Nezdenice and Záhorovice in the colour of Uherskobrodsko (Bzová on the boundary with Kopanice); all of Slavičínsko and Vlachovsko in the colour of Valašsko; Šanov and Rudimov on the boundary, Petrůvka in Zálesí."
+
+msgid "<1>Malach–Válka 2015:</1> Valašsko začíná už u Bojkovic (i Pitín, Krhov, Hostětín a Bzová); Komňa, Nezdenice a Záhorovice zůstávají ve Slovácku."
+msgstr "<1>Malach–Válka 2015:</1> Valašsko begins as early as Bojkovice (also Pitín, Krhov, Hostětín and Bzová); Komňa, Nezdenice and Záhorovice remain in Slovácko."
+
+msgid "<1>Jeřábek:</1> většina oblasti leží mimo vybarvení."
+msgstr "<1>Jeřábek:</1> most of the area lies outside the coloured areas."
+
+msgid "Zařazení v mapě po katastrech: Bojkovsko, Slavičínsko a Vlachovsko"
+msgstr "Classification on the map by cadastral area: Bojkovsko, Slavičínsko and Vlachovsko"
+
+msgid "C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý)"
+msgstr "C28 Slavičín–Bojkovice (Valašsko–Slovácko, almost extinct)"
+
+msgid "G26 slavičsko-bojkovský"
+msgstr "G26 Slavičín–Bojkovice"
+
+msgid "C27 luhačovsko-pozlovský (valašsko-slovácký)"
+msgstr "C27 Luhačovice–Pozlovice (Valašsko–Slovácko)"
+
+msgid "G25 luhačovsko-pozlovský"
+msgstr "G25 Luhačovice–Pozlovice"
+
+msgid "Valašsko / zčásti Slovácko"
+msgstr "Valašsko / partly Slovácko"
+
+msgid "Luhačovické Zálesí"
+msgstr "Luhačovické Zálesí"
+
+msgid "A6 uherskobrodský"
+msgstr "A6 Uherský Brod"
+
+msgid "C10 uherskobrodský"
+msgstr "C10 Uherský Brod"
+
+msgid "Prameny se liší v tom, zda je Zálesí podregion Slovácka jako ostatní, přechodná oblast, nebo samostatné území mimo Slovácko, a také v tom, které okrajové obce k němu patří."
+msgstr "The sources differ on whether Zálesí is a subregion of Slovácko like the others, a transition area, or a separate area outside Slovácko, and also on which outlying municipalities belong to it."
+
+msgid "Příslušnost ke Slovácku"
+msgstr "Whether it belongs to Slovácko"
+
+msgid "Podregion Slovácka"
+msgstr "A subregion of Slovácko"
+
+msgid "L. Niederle a J. Klvaňa (1918) ho do Moravského Slovenska zahrnuli; nářečí je slovácké (Trávníček, Bělič)."
+msgstr "L. Niederle and J. Klvaňa (1918) included it in Moravian Slovakia; the dialect is that of Slovácko (Trávníček, Bělič)."
+
+msgid "NÚLK ho vydává a vystavuje jako součást Slovácka; D. Drápala a M. Pavlicová (2014): dnes ke Slovácku tíhne čím dál víc."
+msgstr "NÚLK publishes and exhibits it as part of Slovácko; D. Drápala and M. Pavlicová (2014): today it gravitates more and more towards Slovácko."
+
+msgid "Plockova mapa pro něj má vlastní barvu vedle ostatních podregionů."
+msgstr "Plocek's map has a separate colour for it alongside the other subregions."
+
+msgid "Přechodná oblast, která se ke Slovácku přidružuje"
+msgstr "A transition area associated with Slovácko"
+
+msgid "Mluví o ní většina autorů: A. Václavík (podtitul knihy z roku 1930), Z. Jelínková, L. Tarcalová i dnešní mikroregion a MAS."
+msgstr "Most authors speak of it: A. Václavík (the subtitle of the 1930 book), Z. Jelínková, L. Tarcalová, and also today's microregion and local action group (MAS)."
+
+msgid "Václavík (1930, s. 614–620): území se přiděluje „buď moravskému Slovensku nebo moravskému Valašsku“; znaků, jimiž se blíží Valašsku, je nejvíc, hanáckých nejméně, a přesto je Zálesí „v podstatě vlastním celkem“. Slovácké vlivy sílí od jihozápadu: Zlámanec přešel ke kroji dolskému, Velkoořechovsko se přizpůsobuje Dolákům."
+msgstr "Václavík (1930, pp. 614–620): the area is assigned “either to Moravian Slovakia or to Moravian Valašsko”; the features that bring it close to Valašsko are the most numerous, those of Haná the fewest, and yet Zálesí is “essentially an entity of its own”. Slovácko influences grow stronger from the south-west: Zlámanec went over to the Dolsko (Doláci) costume, and Velkoořechovsko is adapting to the Doláci."
+
+msgid "Klvaňa (1896, 1899, 1918): kroj je „valašsko-slovácký“ a oblast se ke Slovácku jen „přidružuje“."
+msgstr "Klvaňa (1896, 1899, 1918): the costume is “Valašsko–Slovácko” and the area is merely “associated” with Slovácko."
+
+msgid "A. Jeřábková (sborník Slovácko 1968–69): na počátku 19. století patřil luhačovický kroj k valašskému typu; hraničními obcemi proti slováckému kroji byly Zlámanec, Kelníky, Velký Ořechov, Kaňovice a Biskupice. Slovácké prvky sem pronikly až během 19. století."
+msgstr "A. Jeřábková (Slovácko yearbook 1968–69): at the beginning of the 19th century the Luhačovice costume belonged to the Valašsko type; the border municipalities towards the Slovácko costume were Zlámanec, Kelníky, Velký Ořechov, Kaňovice and Biskupice. Slovácko elements did not reach here until the 19th century."
+
+msgid "R. Jeřábek (2000): po Václavíkově monografii se pojem Zálesí zúžil na okolí Luhačovic, přechodné pásmo na rozhraní Hané, Valašska a Slovácka."
+msgstr "R. Jeřábek (2000): after Václavík's monograph the term Zálesí narrowed to the surroundings of Luhačovice, a transition zone at the meeting point of Haná, Valašsko and Slovácko."
+
+msgid "Atlas krajiny ČR (2009; Jeřábek, Vařeka, Woitsch) píše Luhačovické Zálesí kurzívou, tedy jako „region vymezený pouze vlastivědným výzkumem“; Dolňácko, Horňácko, Podluží, Hanácké Slovácko a Kopanice tučně jako etnografické regiony."
+msgstr "Atlas krajiny ČR (2009; Jeřábek, Vařeka, Woitsch) prints Luhačovické Zálesí in italics, that is, as “a region defined only by regional studies research”; Dolňácko, Horňácko, Podluží, Hanácké Slovácko and Kopanice are in bold as ethnographic regions."
+
+msgid "Samostatné území mimo Slovácko"
+msgstr "A separate area outside Slovácko"
+
+msgid "Doležálek (2006) a Škubal (1995) ho ke Slovácku nepočítají; je podle nich svébytný region."
+msgstr "Doležálek (2006) and Škubal (1995) do not count it as part of Slovácko; according to them it is a distinctive region of its own."
+
+msgid "Nominace verbuňku (2004) jádro Zálesí mezi obce Slovácka nezařadila; v seznamu jsou jen některé krajní obce, například Zlámanec."
+msgstr "The verbuňk nomination (2004) did not include the core of Zálesí among the municipalities of Slovácko; only some outlying municipalities are on the list, for example Zlámanec."
+
+msgid "Turisticky patří ke Zlínsku a Luhačovicku; v mentálních mapách (L. Sečková 2007) leží většinou vně."
+msgstr "For tourism it belongs to Zlínsko and Luhačovicko; in mental maps (L. Sečková 2007) it mostly lies outside."
+
+msgid "Užší vymezení"
+msgstr "Narrower definition"
+
+msgid "Václavík (1930, s. 8–9) vyjmenovává 28 obcí. Polichno k nim počítá jen „zčásti“; Březnici a Bohuslavice u Zlína uvádí jen mezi obcemi, které se k Zálesí řadí „někdy“."
+msgstr "Václavík (1930, pp. 8–9) lists 28 municipalities. Polichno is counted among them only “partly”; Březnice and Bohuslavice u Zlína are given only among the municipalities that are “sometimes” assigned to Zálesí."
+
+msgid "F. Bartoš (1886) řadí Březnici ke Zlínsku; Polichno má Klvaňa u uherskobrodského kroje."
+msgstr "F. Bartoš (1886) assigns Březnice to Zlínsko; Klvaňa has Polichno under the Uherský Brod costume."
+
+msgid "Širší vymezení"
+msgstr "Broader definition"
+
+msgid "Dnešní mikroregion zahrnuje i Březnici a Bohuslavice u Zlína a Želechovice nad Dřevnicí; stejně je i s Polichnem a Zlámancem kreslí Plockova mapa."
+msgstr "Today's microregion also includes Březnice, Bohuslavice u Zlína and Želechovice nad Dřevnicí; Plocek's map draws it in the same way, with Polichno and Zlámanec as well."
+
+msgid "<1>Plocek 2002:</1> vlastní barva; patří do ní i Březnice a Bohuslavice u Zlína, Želechovice nad Dřevnicí, Polichno a Zlámanec. Sehradice a Slopné už jsou v barvě Valašska."
+msgstr "<1>Plocek 2002:</1> a colour of its own; it also includes Březnice and Bohuslavice u Zlína, Želechovice nad Dřevnicí, Polichno and Zlámanec. Sehradice and Slopné are already in the colour of Valašsko."
+
+msgid "<1>Malach–Válka 2015:</1> vzor Luhačovického Zálesí uvnitř Slovácka má 20 katastrů (jádro od Kelníků po Slopné a Polichno); Bohuslavice u Zlína a Březnice jsou už Valašsko."
+msgstr "<1>Malach–Válka 2015:</1> the Luhačovické Zálesí pattern within Slovácko covers 20 cadastral areas (the core from Kelníky to Slopné and Polichno); Bohuslavice u Zlína and Březnice are already Valašsko."
+
+msgid "<1>Jeřábek:</1> většina Zálesí leží mimo vybarvení, nápis „(luhačovické) Zálesí“ je v bílém."
+msgstr "<1>Jeřábek:</1> most of Zálesí lies outside the coloured areas; the label “(luhačovické) Zálesí” is on white."
+
+msgid "<1>Atlas krajiny ČR 2009:</1> Luhačovické Zálesí kurzívou vedle Závrší a Podřevnicka."
+msgstr "<1>Atlas krajiny ČR 2009:</1> Luhačovické Zálesí in italics next to Závrší and Podřevnicko."
+
+msgid "Zařazení v mapě po katastrech: Luhačovské Zálesí"
+msgstr "Classification on the map by cadastral area: Luhačovské Zálesí"
+
+msgid "Pás obcí pod jižním svahem Chřibů dělí okresní a krajská hranice: Osvětimany, Medlovice, Hostějov, Újezdec, Stříbrnice, Vážany, Ořechov a Buchlovsko jsou v okrese Uherské Hradiště, Domanín, Syrovín, Těmice, Žeravice a Ježov v okrese Hodonín. Klvaňův osvětimansko-domanínský kroj leží na obou stranách a prameny ho přiřazují různě."
+msgstr "The belt of municipalities below the southern slope of Chřiby is divided by a district and regional boundary: Osvětimany, Medlovice, Hostějov, Újezdec, Stříbrnice, Vážany, Ořechov and Buchlovsko are in Uherské Hradiště District; Domanín, Syrovín, Těmice, Žeravice and Ježov are in Hodonín District. Klvaňa's Osvětimany–Domanín costume lies on both sides, and the sources assign it differently."
+
+msgid "Osvětimansko (Osvětimany, Medlovice, Hostějov, Újezdec)"
+msgstr "Osvětimansko (Osvětimany, Medlovice, Hostějov, Újezdec)"
+
+msgid "K Uherskohradišťsku"
+msgstr "Part of Uherskohradišťsko"
+
+msgid "NÚLK (2002) jmenuje Osvětimany, Medlovice a Hostějov mezi 48 obcemi Uherskohradišťska (Újezdec v jeho výčtu chybí)."
+msgstr "NÚLK (2002) names Osvětimany, Medlovice and Hostějov among the 48 municipalities of Uherskohradišťsko (Újezdec is missing from its list)."
+
+msgid "J. Klvaňa (1899) popisuje domanínsko-osvětimanský kroj jako podobný hradišťskému; F. Bartoš (1886) dává Domanín, Syrovín, Osvětimany a Buchlovice do jedné třídy s Velehradem a Polešovicemi."
+msgstr "J. Klvaňa (1899) describes the Domanín–Osvětimany costume as similar to that of Hradiště; F. Bartoš (1886) puts Domanín, Syrovín, Osvětimany and Buchlovice in one class with Velehrad and Polešovice."
+
+msgid "M. Náplavová (sborník Slovácko 1968–69): ženský osvětimanský kroj je třeba řadit ke kroji buchlovskému; Osvětimany patřily k buchlovskému panství."
+msgstr "M. Náplavová (Slovácko yearbook 1968–69): the women's costume of Osvětimany should be classed with the Buchlovice costume; Osvětimany belonged to the Buchlov estate."
+
+msgid "L. Tarcalová (sborník Slovácko 2019): chasa z Medlovic, Buchlovic, Ořechova a Polešovic chodí v kroji v průvodu Slováckých slavností vína v Uherském Hradišti; Osvětimany jsou v jejím přehledu obcí Uherskohradišťska u masopustu."
+msgstr "L. Tarcalová (Slovácko yearbook 2019): the chasa (village youth) from Medlovice, Buchlovice, Ořechov and Polešovice walks in costume in the procession of the Slovácké slavnosti vína wine festival in Uherské Hradiště; Osvětimany appears in the author's overview of Uherskohradišťsko municipalities under masopust (Shrovetide)."
+
+msgid "Ke Kyjovsku"
+msgstr "Part of Kyjovsko"
+
+msgid "Klvaňa (1918) typ přeřadil mezi „podhorácké“ kroje vedle severokyjovského; M. Šimša má „Chřibské Podhorácko“ v přednášce o Kyjovsku."
+msgstr "Klvaňa (1918) moved the type to the “Podhorácko” costumes alongside that of northern Kyjov; M. Šimša has “Chřibské Podhorácko” in a lecture on Kyjovsko."
+
+msgid "F. Babík a F. Viktorín (1936) vedou Osvětimany, Medlovice, Hostějov, Újezdec a Syrovín mezi skupinami kroje na Kyjovsku; podle Náplavové (1968–69) se v Osvětimanech po zániku původního kroje nosí při slavnostech kroj kyjovský."
+msgstr "F. Babík and F. Viktorín (1936) list Osvětimany, Medlovice, Hostějov, Újezdec and Syrovín among the costume groups in Kyjovsko; according to Náplavová (1968–69), after the original costume died out, the Kyjov costume is worn in Osvětimany on festive occasions."
+
+msgid "R. Jeřábek (2000): obcím Kyjovska na jižních svazích Chřibů se v 19. století říkalo Podhoráci; oblast je plynulým přechodem k jižní Hané a k Hanáckému Slovácku."
+msgstr "R. Jeřábek (2000): in the 19th century the people of the Kyjovsko villages on the southern slopes of Chřiby were called Podhoráci; the area is a smooth transition to southern Haná and to Hanácké Slovácko."
+
+msgid "Plockova mapa kreslí Osvětimany, Medlovice, Hostějov, Újezdec a Ořechov v barvě Kyjovska."
+msgstr "Plocek's map draws Osvětimany, Medlovice, Hostějov, Újezdec and Ořechov in the colour of Kyjovsko."
+
+msgid "Bzenecko (Bzenec, Domanín, Syrovín, Těmice, Žeravice, Moravský Písek)"
+msgstr "Bzenecko (Bzenec, Domanín, Syrovín, Těmice, Žeravice, Moravský Písek)"
+
+msgid "Bartoš (1886) řadí nářečí Bzence ke kyjovskému typu."
+msgstr "Bartoš (1886) assigns the dialect of Bzenec to the Kyjov type."
+
+msgid "Domanín, Syrovín, Těmice a Žeravice jsou správně i svazkově na kyjovské straně; Bzenec je členem MAS Kyjovské Slovácko v pohybu."
+msgstr "Domanín, Syrovín, Těmice and Žeravice are on the Kyjov side both administratively and by association of municipalities; Bzenec is a member of the local action group MAS Kyjovské Slovácko v pohybu."
+
+msgid "K Veselsku"
+msgstr "Part of Veselsko"
+
+msgid "Z. Jelínková řadí Bzenecko, Moravskopísecko i Těmice tanečně k Veselsku."
+msgstr "Z. Jelínková assigns Bzenecko, Moravskopísecko and Těmice to Veselsko on the basis of dance."
+
+msgid "Klvaňa: v Moravském Písku nosili muži veselský kroj, ženy hradišťský."
+msgstr "Klvaňa: in Moravský Písek the men wore the Veselí costume, the women that of Hradiště."
+
+msgid "Plockova mapa tam kreslí Moravský Písek; Bartoš (1886) má Domanín a Syrovín v jedné třídě s Velehradem a Polešovicemi."
+msgstr "Plocek's map draws Moravský Písek there; Bartoš (1886) has Domanín and Syrovín in one class with Velehrad and Polešovice."
+
+msgid "Samostatné Bzenecko"
+msgstr "Bzenecko as an area in its own right"
+
+msgid "NÚLK (2000) vede Bzenecko-Moravskopísecko jako sousední oblast, ne jako Kyjovsko."
+msgstr "NÚLK (2000) treats Bzenecko-Moravskopísecko as a neighbouring area, not as Kyjovsko."
+
+msgid "Dnešní Mikroregion Bzenecko má přesně těchto šest obcí."
+msgstr "Today's Bzenecko microregion has exactly these six municipalities."
+
+msgid "<1>Plocek 2002:</1> Osvětimany, Medlovice, Hostějov, Újezdec a Ořechov v barvě Kyjovska; Vážany, Stříbrnice, Polešovice a Moravský Písek v barvě Uherskohradišťska. Stupava a Staré Hutě už padají do barvy Hané (hrubá kresba v lesích Chřibů), Buchlovice na okraj."
+msgstr "<1>Plocek 2002:</1> Osvětimany, Medlovice, Hostějov, Újezdec and Ořechov in the colour of Kyjovsko; Vážany, Stříbrnice, Polešovice and Moravský Písek in the colour of Uherskohradišťsko. Stupava and Staré Hutě already fall within the colour of Haná (rough drawing in the forests of Chřiby), Buchlovice on its edge."
+
+msgid "<1>Malach–Válka, Jeřábek, atlas JMK:</1> Dolňácko uvnitř nedělí."
+msgstr "<1>Malach–Válka, Jeřábek, South Moravian Region atlas:</1> do not divide Dolňácko internally."
+
+msgid "Zařazení v mapě po katastrech: Podhůří Chřibů a Bzenecko"
+msgstr "Classification on the map by cadastral area: The foothills of Chřiby and Bzenecko"
+
+msgid "A11 domanínsko-osvětimanský"
+msgstr "A11 Domanín–Osvětimany"
+
+msgid "F21 osvětimansko-domanínský"
+msgstr "F21 Osvětimany–Domanín"
+
+msgid "A14 kyjovský čili podhorácký"
+msgstr "A14 Kyjov or Podhorácko"
+
+msgid "F19 podhorácký severokyjovský"
+msgstr "F19 Podhorácko, northern Kyjov"
+
+msgid "Kyjovsko – severní"
+msgstr "Kyjovsko – northern"
+
+msgid "A12 žeravský"
+msgstr "A12 Žeravice"
+
+msgid "F23 žeravský"
+msgstr "F23 Žeravice"
+
+msgid "A10 buchlovský"
+msgstr "A10 Buchlovice"
+
+msgid "F22 buchlovský"
+msgstr "F22 Buchlovice"
+
+msgid "A1 hradišťský – polešovský"
+msgstr "A1 Hradiště – Polešovice"
+
+msgid "A1b hradišťský – velehradsko-spytinovský"
+msgstr "A1b Hradiště – Velehrad–Spytihněv"
+
+msgid "A1 hradišťský – velehradsko-spytinovský"
+msgstr "A1 Hradiště – Velehrad–Spytihněv"
+
+msgid "Valticko patřilo do roku 1920 k Dolním Rakousům. Hlohovec, Poštorná a Charvátská Nová Ves byly charvátské obce, které splynuly s Podlužím; Valtice a Lednice byly převážně německé a po roce 1945 dosídlené. Prameny se liší podle toho, zda popisují starší národopisný stav, nebo dnešní folklorní praxi."
+msgstr "Until 1920 Valticko belonged to Lower Austria. Hlohovec, Poštorná and Charvátská Nová Ves were Croat villages that merged with Podluží; Valtice and Lednice were predominantly German and were resettled after 1945. The sources differ according to whether they describe the older ethnographic situation or present-day folklore practice."
+
+msgid "K Podluží celé, včetně Valtic a Lednice"
+msgstr "All of it part of Podluží, including Valtice and Lednice"
+
+msgid "Atlas JMK, Jaborníkova syntéza map, Z. Jelínková („až k Lednici a Valticím“) a Plockova mapa."
+msgstr "The South Moravian Region atlas, Jaborník's synthesis of maps, Z. Jelínková (“as far as Lednice and Valtice”) and Plocek's map."
+
+msgid "Ve Valticích se dnes hoduje v podlužáckém kroji; folklor je tu doložený od roku 1999."
+msgstr "In Valtice the hody (parish feast) is now celebrated in Podluží costume; folklore has been documented here since 1999."
+
+msgid "Jen někdejší charvátské obce se Starou Břeclaví"
+msgstr "Only the former Croat villages with Stará Břeclav"
+
+msgid "NÚLK (2001) jmenuje k jižnímu Podluží jen Hlohovec, Poštornou, Charvátskou Novou Ves a Starou Břeclav; Valtice a Lednici vynechává."
+msgstr "NÚLK (2001) names only Hlohovec, Poštorná, Charvátská Nová Ves and Stará Břeclav as part of southern Podluží; it leaves out Valtice and Lednice."
+
+msgid "R. Jeřábek (2000): Podluží leží mezi Břeclaví a Hodonínem a přičítají se k němu bývalé charvátské obce Poštorná, Charvátská Nová Ves a Hlohovec; celkem 18 obcí. Valtice ani Lednici nejmenuje."
+msgstr "R. Jeřábek (2000): Podluží lies between Břeclav and Hodonín, and the former Croat villages of Poštorná, Charvátská Nová Ves and Hlohovec are counted with it; 18 municipalities in all. Neither Valtice nor Lednice is named."
+
+msgid "J. Klvaňa (1899): „týž kroj nosí dosud dolnorakouské osady blízké (české) Hlohovec, Charvatská Nová Ves, Poštorná“. Tradice je v nich doložená od roku 1811 dodnes a obyvatelstvo se roku 1945 neměnilo."
+msgstr "J. Klvaňa (1899): “the same costume is still worn by the nearby (Czech) Lower Austrian settlements of Hlohovec, Charvatská Nová Ves, Poštorná”. The tradition is documented in them from 1811 to the present day, and the population did not change in 1945."
+
+msgid "V Lednici žilo roku 1910 jen 99 Čechů a mapy Jeřábka i Malacha a Války ji nechávají mimo Podluží."
+msgstr "In 1910 only 99 Czechs lived in Lednice, and both Jeřábek's map and that of Malach and Válka leave it outside Podluží."
+
+msgid "Lednice ano, Valtice ne"
+msgstr "Lednice yes, Valtice no"
+
+msgid "Lednice má doloženou starou slováckou vrstvu: J. A. Zeman (1811), B. Dudík (1873); Klvaňa (1899) ji má v seznamu podlužáckého kroje s poznámkou „skorém úplně poněmčilé“. Pro Valtice takový doklad není."
+msgstr "Lednice has a documented old Slovácko layer: J. A. Zeman (1811), B. Dudík (1873); Klvaňa (1899) has it in the list for the Podluží costume with the note “almost completely Germanised”. There is no such evidence for Valtice."
+
+msgid "A. Káňová (web Lednický kroj) počítá Lednici k západní části Podluží: podlužácký kroj tu podle ní ustoupil tak, že ji badatelé přestali k Podluží řadit. Dnešní kroj přebírá součásti z celého Podluží i ze sousedních regionů, původní se teprve obnovuje."
+msgstr "A. Káňová (Lednický kroj website) counts Lednice as part of western Podluží: according to this author, the Podluží costume receded here to such an extent that scholars stopped assigning Lednice to Podluží. Today's costume takes elements from all of Podluží and from neighbouring regions; the original one is only now being revived."
+
+msgid "K. Zigáčková (diplomová práce MU): Lednice se do poloviny 19. století řadila k Podluží; Valtice, Bulhary a Mikulov patří k obcím, které se k Podluží hlásí, ač do něj historicky nespadají."
+msgstr "K. Zigáčková (master's thesis, MU): until the mid-19th century Lednice was assigned to Podluží; Valtice, Bulhary and Mikulov are among the municipalities that identify with Podluží although historically they do not fall within it."
+
+msgid "Moravští Charváti jako zvláštní skupina"
+msgstr "Moravian Croats as a distinct group"
+
+msgid "Jeřábkova mapa i mapa Malach–Válka tu Charváty vyznačují; Atlas krajiny ČR (2009) píše „Moravští Charváti“ kurzívou jako region vymezený jen vlastivědným výzkumem."
+msgstr "Both Jeřábek's map and the Malach–Válka map mark Croats here; Atlas krajiny ČR (2009) prints “Moravští Charváti” (Moravian Croats) in italics as a region defined only by regional studies research."
+
+msgid "Jiné texty uvádějí, že Charváti u Břeclavi splynuli s Podlužím už v 18.–19. století a že charvátské obce v užším smyslu ležely u Mikulova."
+msgstr "Other texts state that the Croats near Břeclav merged with Podluží as early as the 18th–19th centuries and that the Croat villages in the narrower sense lay near Mikulov."
+
+msgid "J. Kružík (asi 1982) nazývá západní část Podluží Charvátským Podlužím; Úvaly nechává mimo ně a zvlášť píše o původních charvátských obcích Jevišovka, Nový Přerov a Dobré Pole."
+msgstr "J. Kružík (c. 1982) calls the western part of Podluží Charvátské Podluží (Croat Podluží), leaves Úvaly outside it, and writes separately about the original Croat villages of Jevišovka, Nový Přerov and Dobré Pole."
+
+msgid "<1>Plocek 2002:</1> Valtice, Lednice, Hlohovec, Poštorná a Charvátská Nová Ves v barvě Podluží; Úvaly, Nejdek, Bulhary a Přítluky bíle."
+msgstr "<1>Plocek 2002:</1> Valtice, Lednice, Hlohovec, Poštorná and Charvátská Nová Ves in the colour of Podluží; Úvaly, Nejdek, Bulhary and Přítluky white."
+
+msgid "<1>Malach–Válka 2015:</1> Valticko a Lednice jsou „bývalá německá oblast“ se vzorem Charvátů; Podluží začíná u Poštorné a Břeclavi."
+msgstr "<1>Malach–Válka 2015:</1> Valticko and Lednice are a “former German area” with the Croat pattern; Podluží begins at Poštorná and Břeclav."
+
+msgid "<1>Atlas JMK 2017:</1> šrafa Podluží sahá přes Poštornou a Charvátskou Novou Ves k Valticím a k Lednici; Hlohovec zčásti; Úvaly, Sedlec, Bulhary, Nejdek a Přítluky mimo."
+msgstr "<1>South Moravian Region atlas 2017:</1> the hatching of Podluží extends across Poštorná and Charvátská Nová Ves to Valtice and to Lednice; Hlohovec partly; Úvaly, Sedlec, Bulhary, Nejdek and Přítluky outside."
+
+msgid "<1>Jeřábek:</1> Valtice, Lednice a Hlohovec mimo vybarvení, s nápisem Charváti."
+msgstr "<1>Jeřábek:</1> Valtice, Lednice and Hlohovec outside the coloured areas, with the label Charváti (Croats)."
+
+msgid "Zařazení v mapě po katastrech: Západ Podluží: Valticko, Lednice a charvátské obce"
+msgstr "Classification on the map by cadastral area: Western Podluží: Valticko, Lednice and the Croat villages"
+
+msgid "mimo (bílá)"
+msgstr "outside (white)"
+
+msgid "býv. německá oblast (dosídlená)"
+msgstr "former German area (resettled)"
+
+msgid "A18 podlužácký – dolnorakouské osady (do 1920)"
+msgstr "A18 Podluží – Lower Austrian settlements (until 1920)"
+
+msgid "býv. německá oblast (dosídlená) – Charváti / zčásti Slovácko"
+msgstr "former German area (resettled) – Croats / partly Slovácko"
+
+msgid "býv. německá oblast (dosídlená) – Charváti"
+msgstr "former German area (resettled) – Croats"
+
+msgid "Podluží / zčásti býv. německá oblast"
+msgstr "Podluží / partly former German area"
+
+msgid "Na rozhraní Kyjovska, Podluží, Strážnicka a Hanáckého Slovácka leží Hodonín, pro který prameny neuvádějí vlastní krojový typ, Rohatec s vlastním přechodným krojem a mutěnsko-hovoranský okrsek (Mutěnice, Hovorany, Čejč, Terezín, Karlín, Šardice)."
+msgstr "On the boundary between Kyjovsko, Podluží, Strážnicko and Hanácké Slovácko lie Hodonín, for which the sources give no costume type of its own, Rohatec with its own transitional costume, and the Mutěnice–Hovorany district (Mutěnice, Hovorany, Čejč, Terezín, Karlín, Šardice)."
+
+msgid "Hodonín"
+msgstr "Hodonín"
+
+msgid "K Podluží"
+msgstr "Part of Podluží"
+
+msgid "J. Klvaňa nazval podlužácký kroj „břeclavsko-hodonský“; Z. Jelínková začíná Podluží u Hodonína."
+msgstr "J. Klvaňa called the Podluží costume the “Břeclav–Hodonín” costume; Z. Jelínková begins Podluží at Hodonín."
+
+msgid "Plockova mapa i atlas JMK kreslí Hodonín do Podluží."
+msgstr "Both Plocek's map and the South Moravian Region atlas draw Hodonín in Podluží."
+
+msgid "Mimo Podluží, jako Hodonínsko"
+msgstr "Outside Podluží, as Hodonínsko"
+
+msgid "Mezi obcemi podlužáckého kroje Hodonín nejmenuje Klvaňa (1899) ani NÚLK (2001); NÚLK mluví o „Hodonínsku“ a „hodonínském Dolňácku“."
+msgstr "Neither Klvaňa (1899) nor NÚLK (2001) names Hodonín among the municipalities of the Podluží costume; NÚLK speaks of “Hodonínsko” and “the Hodonín Dolňácko”."
+
+msgid "Sousední obce na sever (Rohatec, Dubňany, Ratíškovice) podlužácký kroj nemají."
+msgstr "The neighbouring municipalities to the north (Rohatec, Dubňany, Ratíškovice) do not have the Podluží costume."
+
+msgid "Rohatec"
+msgstr "Rohatec"
+
+msgid "Ke Strážnicku"
+msgstr "Part of Strážnicko"
+
+msgid "NÚLK (J. M. Krist 2002): „má nejblíže ke Strážnicku“; stejně L. Tarcalová (2014) a mapa v nominaci verbuňku (2004)."
+msgstr "NÚLK (J. M. Krist 2002): “is closest to Strážnicko”; likewise L. Tarcalová (2014) and the map in the verbuňk nomination (2004)."
+
+msgid "Klvaňa (1899) popisuje jeho kroj jako přechod od jižního Kyjovska ke Strážnicku."
+msgstr "Klvaňa (1899) describes its costume as a transition from southern Kyjovsko to Strážnicko."
+
+msgid "J. Vencálek (1999) vede Podluží „k Hodonínu a Rohatci“; k Podluží ukazuje i název tance u Jelínkové."
+msgstr "J. Vencálek (1999) takes Podluží “to Hodonín and Rohatec”; the name of a dance in Jelínková also points to Podluží."
+
+msgid "Samostatně"
+msgstr "Separate"
+
+msgid "L. Tarcalová a M. Kondrová ze Slováckého muzea (2022) ho vedou mezi samostatnými krojovými ostrůvky."
+msgstr "L. Tarcalová and M. Kondrová of Slovácké muzeum (2022) list it among the separate small costume islands."
+
+msgid "Mutěnsko-Hovoransko"
+msgstr "Mutěnsko-Hovoransko"
+
+msgid "Mužský kroj je podle Klvani blízký dubňansko-milotskému."
+msgstr "According to Klvaňa, the men's costume is close to that of Dubňany and Milotice."
+
+msgid "Hovorany, Čejč, Karlín a Šardice jsou svazkově na Kyjovsku."
+msgstr "Hovorany, Čejč, Karlín and Šardice belong to Kyjovsko by association of municipalities."
+
+msgid "K Podluží, nebo jako přechod k němu"
+msgstr "Part of Podluží, or a transition to it"
+
+msgid "Klvaňa (1918) dal okrsek do skupiny s podlužáckým krojem, ženský kroj se už v roce 1899 klonil k Podluží; NÚLK vede Mutěnsko-Hovoransko mimo národopisné Kyjovsko."
+msgstr "Klvaňa (1918) put the district in the group with the Podluží costume, and the women's costume already leaned towards Podluží in 1899; NÚLK treats Mutěnsko-Hovoransko as outside ethnographic Kyjovsko."
+
+msgid "R. Jeřábek (2000) popisuje šíření podlužáckého kroje do obcí na severní hranici Podluží, hlavně na Kyjovsku."
+msgstr "R. Jeřábek (2000) describes the spread of the Podluží costume to municipalities on the northern boundary of Podluží, mainly in Kyjovsko."
+
+msgid "K. Zigáčková (diplomová práce MU): v Mutěnicích se od meziválečného období nosí severopodlužácký kroj, dnes ve všech generacích; v Čejči, Hovoranech, Karlíně a Šardicích nosí svobodní podlužácké červenice, dívky variantu kyjovského kroje."
+msgstr "K. Zigáčková (master's thesis, MU): in Mutěnice the northern Podluží costume has been worn since the interwar period, today by all generations; in Čejč, Hovorany, Karlín and Šardice unmarried men wear the Podluží červenice (red trousers) and girls a variant of the Kyjov costume."
+
+msgid "Mutěnice samy píší o folklorních tradicích „umocněných podlužáckými kroji“ (text obce na portálu Kudy z nudy)."
+msgstr "Mutěnice itself writes of folklore traditions “enhanced by Podluží costumes” (the municipality's text on the Kudy z nudy portal)."
+
+msgid "Čejč, Terezín a Karlín k Hanáckému Slovácku"
+msgstr "Čejč, Terezín and Karlín with Hanácké Slovácko"
+
+msgid "Kreslí je tam Plockova mapa a atlas JMK, Terezín a Karlín také mapa Malach–Válka."
+msgstr "Plocek's map and the South Moravian Region atlas draw them there, and the Malach–Válka map does so for Terezín and Karlín."
+
+msgid "<1>Plocek 2002:</1> Hodonín na okraji barvy Podluží; Mutěnice, Hovorany, Šardice, Dubňany a Ratíškovice v Kyjovsku; Čejč, Terezín a Karlín v barvě Hanáckého Slovácka; Rohatec na rozhraní Kyjovska a Strážnicka."
+msgstr "<1>Plocek 2002:</1> Hodonín on the edge of the Podluží colour; Mutěnice, Hovorany, Šardice, Dubňany and Ratíškovice in Kyjovsko; Čejč, Terezín and Karlín in the colour of Hanácké Slovácko; Rohatec on the boundary between Kyjovsko and Strážnicko."
+
+msgid "<1>Atlas JMK 2017:</1> Hodonín v šrafě Podluží; Mutěnice, Šardice a Dubňany v Dolňácku; Čejč, Terezín a Karlín v Hanáckém Slovácku."
+msgstr "<1>South Moravian Region atlas 2017:</1> Hodonín in the hatching of Podluží; Mutěnice, Šardice and Dubňany in Dolňácko; Čejč, Terezín and Karlín in Hanácké Slovácko."
+
+msgid "<1>Malach–Válka 2015:</1> vzor Podluží začíná až jižně od Hodonína; Terezín a Karlín ve vzoru Hanáckého Slovácka."
+msgstr "<1>Malach–Válka 2015:</1> the Podluží pattern begins only south of Hodonín; Terezín and Karlín in the pattern of Hanácké Slovácko."
+
+msgid "Zařazení v mapě po katastrech: Hodonín, Rohatec a Mutěnsko-Hovoransko"
+msgstr "Classification on the map by cadastral area: Hodonín, Rohatec and Mutěnsko-Hovoransko"
+
+msgid "A16 dubňansko-milotský"
+msgstr "A16 Dubňany–Milotice"
+
+msgid "B7 jihokyjovský (milotsko-dubňanský)"
+msgstr "B7 southern Kyjov (Milotice–Dubňany)"
+
+msgid "Kyjovsko – jižní"
+msgstr "Kyjovsko – southern"
+
+msgid "Koryčany s dnešními částmi Blišice, Lískovec a Jestřabice leží v okrese Kroměříž, na rozhraní Slovácka a Hané. Kroj tu byl poměštěný už v roce 1886 a podle Klvani zanikl; prameny se liší v tom, zda sem Slovácko ještě sahá."
+msgstr "Koryčany with its present-day parts Blišice, Lískovec and Jestřabice lies in Kroměříž District, on the boundary between Slovácko and Haná. The costume here had already taken on town features by 1886 and, according to Klvaňa, died out; the sources differ on whether Slovácko still extends this far."
+
+msgid "Krajní obce Slovácka, u Kyjovska"
+msgstr "Outermost municipalities of Slovácko, with Kyjovsko"
+
+msgid "J. Klvaňa (1918) a A. Boháč (1922) je jmenují jako krajní obce Moravského Slovenska."
+msgstr "J. Klvaňa (1918) and A. Boháč (1922) name them as outermost municipalities of Moravian Slovakia."
+
+msgid "F. Kretz (1924) vede na své mapě hranici Slovácka po hřebeni Chřibů, Koryčany a jejich dnešní části jsou uvnitř."
+msgstr "F. Kretz (1924) draws the boundary of Slovácko on his map along the ridge of Chřiby; Koryčany and its present-day parts are inside."
+
+msgid "F. Bartoš (1886) dokládá slovenský kroj a kyjovské nářečí."
+msgstr "F. Bartoš (1886) documents the Moravian Slovak costume and the Kyjov dialect."
+
+msgid "Do roku 1960 patřily k okresu Kyjov."
+msgstr "Until 1960 they belonged to Kyjov District."
+
+msgid "Mapa Malach–Válka je má ve Slovácku."
+msgstr "The Malach–Válka map has them in Slovácko."
+
+msgid "Mimo Slovácko, k jižní Hané"
+msgstr "Outside Slovácko, with southern Haná"
+
+msgid "Klvaňa (1899) do hranice zahrnul jen Jestřabice."
+msgstr "Klvaňa (1899) included only Jestřabice within the boundary."
+
+msgid "NÚLK (2000) má sever od Kyjovska jako „jižní Hanou“; seznam obcí Slovácka z roku 2004 je neuvádí."
+msgstr "NÚLK (2000) has the area north of Kyjovsko as “southern Haná”; the 2004 list of municipalities of Slovácko does not include them."
+
+msgid "Plockova mapa je kreslí do Hané."
+msgstr "Plocek's map draws them in Haná."
+
+msgid "<1>Plocek 2002:</1> Koryčansko v barvě Hané."
+msgstr "<1>Plocek 2002:</1> Koryčansko in the colour of Haná."
+
+msgid "<1>Malach–Válka 2015:</1> Koryčany uvnitř Slovácka."
+msgstr "<1>Malach–Válka 2015:</1> Koryčany inside Slovácko."
+
+msgid "<1>Atlas JMK 2017:</1> Koryčany mimo."
+msgstr "<1>South Moravian Region atlas 2017:</1> Koryčany outside."
+
+msgid "Zařazení v mapě po katastrech: Koryčansko"
+msgstr "Classification on the map by cadastral area: Koryčansko"
+
+msgid "Západní hranice Slovácka vychází jinak podle nářečí, jinak podle kroje a jinak podle dnešní folklorní praxe, ke které se přihlásily i obce dosídlené po roce 1945."
+msgstr "The western boundary of Slovácko comes out one way by dialect, another by costume and another by present-day folklore practice, which municipalities resettled after 1945 have also joined."
+
+msgid "Úzká hranice: jen obce slováckého nářečí"
+msgstr "Narrow boundary: only municipalities with the Slovácko dialect"
+
+msgid "J. Klvaňa (1899), Vlastivěda moravská (1909) i A. Boháč (1922) se shodnou: na Kloboucku jsou slovácké jen Brumovice, Krumvíř a Morkůvky; od Klobouk po Ždánice se mluví hanácky."
+msgstr "J. Klvaňa (1899), Vlastivěda moravská (1909) and A. Boháč (1922) agree: in Kloboucko only Brumovice, Krumvíř and Morkůvky belong to Slovácko; from Klobouky to Ždánice the Haná dialect is spoken."
+
+msgid "Klvaňa (1899) vede hranici Podivín – Rakvice – Němčičky – Brumovice – Morkůvky – Krumvíř – Stavěšice – Strážovice – Sobůlky. Boháč nechává mimo i Starovičky a Bořetice."
+msgstr "Klvaňa (1899) draws the boundary Podivín – Rakvice – Němčičky – Brumovice – Morkůvky – Krumvíř – Stavěšice – Strážovice – Sobůlky. Boháč also leaves out Starovičky and Bořetice."
+
+msgid "F. Kretz (1924, mapa) má uvnitř Slovácka Krumvíř, Morkůvky, Brumovice, Němčičky, Želetice, Nenkovice a Ostrovánky; Klobouky, Boleradice, Dambořice, Žarošice, Ždánice, Archlebov, Hustopeče i Starovičky jsou vně. Věteřov a Násedlovice leží na čáře."
+msgstr "F. Kretz (1924, map) has Krumvíř, Morkůvky, Brumovice, Němčičky, Želetice, Nenkovice and Ostrovánky inside Slovácko; Klobouky, Boleradice, Dambořice, Žarošice, Ždánice, Archlebov, Hustopeče and Starovičky are outside. Věteřov and Násedlovice lie on the line."
+
+msgid "Široká hranice: celé Kloboucko a Ždánicko"
+msgstr "Broad boundary: all of Kloboucko and Ždánicko"
+
+msgid "R. Jeřábek (1996), NÚLK (2001) a Seifertová (2009); kreslí ji tak i mapa Malach–Válka a atlas JMK."
+msgstr "R. Jeřábek (1996), NÚLK (2001) and Seifertová (2009); the Malach–Válka map and the South Moravian Region atlas also draw it this way."
+
+msgid "Jeřábek (2000): severozápadní hranice proti Brněnsku je nezřetelná; počítá s Boleradicemi, Diváky, Borkovany a s obcemi na jižních svazích Ždánického lesa (Dambořice, Uhřice, Žarošice, Archlebov, Ždánice)."
+msgstr "Jeřábek (2000): the north-western boundary with Brněnsko is indistinct; included are Boleradice, Diváky, Borkovany and the municipalities on the southern slopes of Ždánický les (Dambořice, Uhřice, Žarošice, Archlebov, Ždánice)."
+
+msgid "Z. Jelínková (1984, s. 7) vede severozápadní hranici přes Žarošice, Uhřice, Dambořice, Borkovany, Těšany, Šitbořice a Křepice. Otnice, Bošovice a Lovčičky v tom výčtu nejsou; má je seznam Moravského zemského muzea (2024)."
+msgstr "Z. Jelínková (1984, p. 7) draws the north-western boundary through Žarošice, Uhřice, Dambořice, Borkovany, Těšany, Šitbořice and Křepice. Otnice, Bošovice and Lovčičky are not in that enumeration; they are in the list of the Moravian Museum (2024)."
+
+msgid "Společným znakem je kroj a zvyk, ne nářečí: zavádka žije i v obcích hanáckého nářečí (Klobouky, Boleradice, Archlebov, Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánsku nosí týž kroj."
+msgstr "The common feature is costume and custom, not dialect: the zavádka is also alive in municipalities with the Haná dialect (Klobouky, Boleradice, Archlebov, Dražůvky, Lovčice). Klvaňa (1899) already writes that the municipalities in Kloboucko and Ždánsko wear the same costume."
+
+msgid "Chasa ze Ždánic se představuje jako „soubor zpracovávající písně a tance z Hanáckého Slovácka“ a vystupuje na jeho přehlídce (program festivalu Kraj beze stínu 2023)."
+msgstr "The chasa (village youth) of Ždánice presents itself as “an ensemble working with songs and dances from Hanácké Slovácko” and performs at the showcase of that region (programme of the Kraj beze stínu festival 2023)."
+
+msgid "Nejširší hranice: i obce dosídlené po roce 1945"
+msgstr "Broadest boundary: also municipalities resettled after 1945"
+
+msgid "Hustopeče a Popice dnes patří mezi obce se zavádkou; NÚLK i Moravské zemské muzeum mluví o příklonu k Hanáckému Slovácku. V kroji Hanáckého Slovácka se hoduje i v Přítlukách."
+msgstr "Hustopeče and Popice are now among the municipalities with the zavádka; NÚLK and the Moravian Museum both speak of a leaning towards Hanácké Slovácko. The hody (parish feast) is celebrated in the costume of Hanácké Slovácko in Přítluky too."
+
+msgid "Pro Kurdějov a Starovice se doklad o dnešním folkloru nenašel; Starovice uvádí jen seznam Moravského zemského muzea."
+msgstr "For Kurdějov and Starovice no evidence of present-day folklore was found; Starovice is given only in the list of the Moravian Museum."
+
+msgid "Dosídlené obce mimo národopisné oblasti"
+msgstr "Resettled municipalities outside the ethnographic regions"
+
+msgid "Jeřábek (2000): na Valticku, Mikulovsku a jihu Hustopečska neměl český živel do poloviny 20. století podmínky pro vlastní kulturu."
+msgstr "Jeřábek (2000): in Valticko, Mikulovsko and the south of Hustopečsko, the Czech element did not have the conditions for a culture of its own until the mid-20th century."
+
+msgid "Dnešní kroj bývá v dosídlených obcích přejatý: v Klentnici si dosídlenci „zvolili kyjovský kroj“ (web obce) a mikulovské soubory Pálava a Palavánek zpracovávají tradice všech krajů, odkud dosídlenci přišli."
+msgstr "In resettled municipalities today's costume is often an adopted one: in Klentnice the settlers “chose the Kyjov costume” (municipality website), and the Mikulov ensembles Pálava and Palavánek work with the traditions of all the regions from which the settlers came."
+
+msgid "<1>Plocek 2002:</1> barva Hanáckého Slovácka sahá po Hustopeče, Kurdějov, Nikolčice, Křepice, Šitbořice a Klobouky; Otnice, Bošovice a Lovčičky jsou už Brněnsko; Starovice a Popice bíle; město Ždánice na hranici s Hanou."
+msgstr "<1>Plocek 2002:</1> the colour of Hanácké Slovácko extends as far as Hustopeče, Kurdějov, Nikolčice, Křepice, Šitbořice and Klobouky; Otnice, Bošovice and Lovčičky are already Brněnsko; Starovice and Popice white; the town of Ždánice on the boundary with Haná."
+
+msgid "<1>Malach–Válka 2015:</1> Hustopeče, Starovice a Popice jsou „bývalá německá oblast“; Otnice Brněnsko; jinak vzor Hanáckého Slovácka."
+msgstr "<1>Malach–Válka 2015:</1> Hustopeče, Starovice and Popice are a “former German area”; Otnice Brněnsko; otherwise the pattern of Hanácké Slovácko."
+
+msgid "<1>Atlas JMK 2017:</1> šrafa sahá po Hustopeče, Kurdějov, Nikolčice, Křepice a Šitbořice, u Těšan a Moutnic se překrývá s Brněnskem; Popice, Strachotín a Uherčice mimo."
+msgstr "<1>South Moravian Region atlas 2017:</1> the hatching extends as far as Hustopeče, Kurdějov, Nikolčice, Křepice and Šitbořice, and overlaps with Brněnsko near Těšany and Moutnice; Popice, Strachotín and Uherčice outside."
+
+msgid "<1>Jeřábek:</1> mimo vybarvení leží mimo jiné Hustopeče, Starovice, Kurdějov, Šakvice, Popice, Ždánice, Bošovice, Otnice a Lovčičky."
+msgstr "<1>Jeřábek:</1> places outside the coloured areas include Hustopeče, Starovice, Kurdějov, Šakvice, Popice, Ždánice, Bošovice, Otnice and Lovčičky."
+
+msgid "Zařazení v mapě po katastrech: Západní okraj: Hustopečsko, Kloboucko a Ždánicko"
+msgstr "Classification on the map by cadastral area: The western edge: Hustopečsko, Kloboucko and Ždánicko"
+
+msgid "býv. německá oblast (dosídlená) / zčásti Slovácko"
+msgstr "former German area (resettled) / partly Slovácko"
+
+msgid "Hanácké Slovácko – sever: Ždánicko"
+msgstr "Hanácké Slovácko – north: Ždánicko"
+
+msgid "Hanácké Slovácko – sever: Kloboucko"
+msgstr "Hanácké Slovácko – north: Kloboucko"
+
+msgid "Hanácké Slovácko – nově se hlásí"
+msgstr "Hanácké Slovácko – newly identifies with it"
+
+msgid "B26 hanácko-slovácký severní"
+msgstr "B26 northern Hanácké Slovácko"
+
+msgid "H27 hanáckoslovácký severní"
+msgstr "H27 northern Hanácké Slovácko"
+
+msgid "Hanácké Slovácko / zčásti býv. německá oblast"
+msgstr "Hanácké Slovácko / partly former German area"
+
+msgid "H28 (hanácké nářečí)"
+msgstr "H28 (Haná dialect)"
+
+msgid "Napajedla, Spytihněv, Komárov a Šarovy počítají ke Slovácku všechny prameny. Rozdíly jsou jen u krajních obcí na styku s Hanou a Zlínskem."
+msgstr "All the sources count Napajedla, Spytihněv, Komárov and Šarovy as part of Slovácko. They differ only on the outermost municipalities where it meets Haná and Zlínsko."
+
+msgid "Halenkovice a Žlutava"
+msgstr "Halenkovice and Žlutava"
+
+msgid "Ke Slovácku"
+msgstr "Part of Slovácko"
+
+msgid "Nářečí (F. Bartoš 1886), kroj (J. Klvaňa 1899, Žlutava jen částečně), hranice u Klvani i u A. Boháče (1922) a Z. Jelínková."
+msgstr "Dialect (F. Bartoš 1886), costume (J. Klvaňa 1899, Žlutava only partly), the boundary in Klvaňa as well as in A. Boháč (1922) and Z. Jelínková."
+
+msgid "Halenkovice uvádí i výčet NÚLK (2002) a seznam z nominace verbuňku (2004); Žlutava v obou chybí."
+msgstr "Halenkovice is also given in the NÚLK enumeration (2002) and in the list from the verbuňk nomination (2004); Žlutava is missing from both."
+
+msgid "F. Kretz (1924, mapa) má obě obce uvnitř hranice Slovácka."
+msgstr "F. Kretz (1924, map) has both municipalities inside the boundary of Slovácko."
+
+msgid "Podle Jelínkové byly obě obce osídleny z Valašska a tanečně se přizpůsobily okolí."
+msgstr "According to Jelínková, both villages were settled from Valašsko and adapted to their surroundings in dance."
+
+msgid "Tak je kreslí jen Plockova mapa."
+msgstr "Only Plocek's map draws them this way."
+
+msgid "Pohořelice a Oldřichovice"
+msgstr "Pohořelice and Oldřichovice"
+
+msgid "Mimo Slovácko"
+msgstr "Outside Slovácko"
+
+msgid "F. Kretz (1924, mapa) vede hranici Slovácka mezi Napajedly a oběma obcemi; Komárov a Šarovy jsou uvnitř."
+msgstr "F. Kretz (1924, map) draws the boundary of Slovácko between Napajedla and the two municipalities; Komárov and Šarovy are inside."
+
+msgid "Bez výslovného zařazení"
+msgstr "Without explicit classification"
+
+msgid "Ostatní starší prameny ani seznamy NÚLK je nejmenují. Leží mezi Napajedly a Komárovem; mapa Malach–Válka má Oldřichovice ve Slovácku."
+msgstr "Neither the other older sources nor the NÚLK lists name them. They lie between Napajedla and Komárov; the Malach–Válka map has Oldřichovice in Slovácko."
+
+msgid "Otrokovice, Kvasice a Tlumačov"
+msgstr "Otrokovice, Kvasice and Tlumačov"
+
+msgid "Boháč (1922) končí hranici u ústí Dřevnice do Moravy a výčet NÚLK (2002) je neuvádí; mapa Malach–Válka řadí Otrokovice k Hané."
+msgstr "Boháč (1922) ends the boundary at the point where the Dřevnice flows into the Morava, and the NÚLK enumeration (2002) does not include them; the Malach–Válka map assigns Otrokovice to Haná."
+
+msgid "<1>Plocek 2002:</1> Napajedla, Spytihněv, Komárov a Topolná v barvě Uherskohradišťska; Halenkovice a Žlutava v barvě Hané; Pohořelice a Oldřichovice bíle."
+msgstr "<1>Plocek 2002:</1> Napajedla, Spytihněv, Komárov and Topolná in the colour of Uherskohradišťsko; Halenkovice and Žlutava in the colour of Haná; Pohořelice and Oldřichovice white."
+
+msgid "<1>Malach–Válka 2015:</1> vše včetně Oldřichovic ve Slovácku; Otrokovice už Haná."
+msgstr "<1>Malach–Válka 2015:</1> everything including Oldřichovice in Slovácko; Otrokovice already Haná."
+
+msgid "Zařazení v mapě po katastrech: Severní okraj: Napajedelsko"
+msgstr "Classification on the map by cadastral area: The northern edge: Napajedelsko"
+
+msgid "Haná / zčásti Slovácko"
+msgstr "Haná / partly Slovácko"
+
+msgid "A1d hradišťský – bílovský"
+msgstr "A1d Hradiště – Bílovice"
+
+msgid "A1 hradišťský – bilovský"
+msgstr "A1 Hradiště – Bílovice"
+
+msgid "Dolňácko je největší část Slovácka a prameny ho dělí různě podrobně. R. Jeřábek (2000) připomíná, že sám název Dolňácko je umělý a vžil se až mezi válkami."
+msgstr "Dolňácko is the largest part of Slovácko, and the sources divide it in varying detail. R. Jeřábek (2000) points out that the very name Dolňácko is artificial and became established only between the wars."
+
+msgid "Čtyři velké oblasti"
+msgstr "Four large areas"
+
+msgid "Uherskohradišťsko, Uherskobrodsko, Strážnicko a Kyjovsko rozlišuje většina přehledových prací, text nominace verbuňku (2004) i Plockova mapa."
+msgstr "Uherskohradišťsko, Uherskobrodsko, Strážnicko and Kyjovsko are distinguished by most survey works, the text of the verbuňk nomination (2004) and Plocek's map."
+
+msgid "Jeřábek (2000) mluví o uherskohradišťském, strážnickém a „popřípadě i kyjovském“ Dolňácku; Uherskobrodsko se podle něj dřív počítalo k Záhoří."
+msgstr "Jeřábek (2000) speaks of the Uherské Hradiště, the Strážnice and “possibly also the Kyjov” Dolňácko; according to him, Uherskobrodsko used to be counted as part of Záhoří."
+
+msgid "Pět a více oblastí"
+msgstr "Five or more areas"
+
+msgid "Z. Jelínková rozlišuje pět tanečních oblastí: Uherskobrodsko, Uherskohradišťsko s Napajedelskem a Uherskoostrožskem, Veselsko s Moravskopíseckem a Bzeneckem, Strážnicko a Kyjovsko."
+msgstr "Z. Jelínková distinguishes five dance areas: Uherskobrodsko, Uherskohradišťsko with Napajedelsko and Uherskoostrožsko, Veselsko with Moravskopísecko and Bzenecko, Strážnicko, and Kyjovsko."
+
+msgid "L. Tarcalová (2014, 2016) vede zvlášť uherskoostrožské a veselské Dolňácko a Mutěnicko-Hovoransko, v Kyjovsku rozlišuje jih, sever a Vracov."
+msgstr "L. Tarcalová (2014, 2016) lists the Uherský Ostroh and Veselí Dolňácko and Mutěnicko-Hovoransko separately, and within Kyjovsko distinguishes the south, the north and Vracov."
+
+msgid "NÚLK (2000–2002) jmenuje jako subregiony i Veselsko a Uherskoostrožsko a dělí Kyjovsko na severní a jižní."
+msgstr "NÚLK (2000–2002) also names Veselsko and Uherskoostrožsko as subregions and divides Kyjovsko into a northern and a southern part."
+
+msgid "Krojové okrsky"
+msgstr "Costume districts"
+
+msgid "J. Klvaňa (1899) popsal na Slovácku 28 krojových okrsků a v roce 1918 je sdružil do osmi skupin. Je to jediné členění se seznamem obcí pro celé Slovácko."
+msgstr "J. Klvaňa (1899) described 28 costume districts in Slovácko and in 1918 combined them into eight groups. It is the only division with a list of municipalities for the whole of Slovácko."
+
+msgid "Slovácké muzeum s okrsky pracuje dodnes (M. Kondrová 2004). Část z nich je historická, například žeravský a bohuslavský kroj už zanikly."
+msgstr "Slovácké muzeum still works with the districts today (M. Kondrová 2004). Some of them are historical; for example, the Žeravice and Bohuslavice costumes have already died out."
+
+msgid "<1>Plocek 2002:</1> čtyři oblasti (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko)."
+msgstr "<1>Plocek 2002:</1> four areas (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko)."
+
+msgid "Všech 65 katastrů, u kterých se prameny rozcházejí nebo zařazení neuvádějí"
+msgstr "All 65 cadastral areas on which the sources disagree or give no classification"
+
+msgid "Katastrální území"
+msgstr "Cadastral area"
+
+msgid "Obec"
+msgstr "Municipality"
+
+msgid "V mapě"
+msgstr "On the map"
+
+msgid "V čem se prameny liší"
+msgstr "How the sources differ"
+
+msgid "prameny neuvádějí krojový typ, zařazeno podle sousedů"
+msgstr "the sources give no costume type; classified by its neighbours"
+
+msgid "Boháč 1922: mimo Moravské Slovensko (vklíněná obec)"
+msgstr "Boháč 1922: outside Moravian Slovakia (wedged-in municipality)"
+
+msgid "k Hanáckému Slovácku se hlásí nově (NÚLK)"
+msgstr "newly identifies with Hanácké Slovácko (NÚLK)"
+
+msgid "dosídlená obec bez dokladu dnešního folkloru"
+msgstr "resettled municipality with no evidence of present-day folklore"
+
+msgid "tradice přenesená po roce 1945"
+msgstr "tradition brought in after 1945"
+
+msgid "NÚLK (podle Jeřábka): Hanácké Slovácko × DSO Region Podluží / syntéza map (Jaborník)"
+msgstr "NÚLK (after Jeřábek): Hanácké Slovácko × DSO Region Podluží / synthesis of maps (Jaborník)"
+
+msgid "Jelínková řadí tanečně k Veselsku (s Moravskopíseckem a Bzeneckem); prameny neuvádějí krojový typ, zařazeno podle sousedů"
+msgstr "Jelínková assigns it to Veselsko by dance (with Moravskopísecko and Bzenecko); the sources give no costume type; classified by its neighbours"
+
+msgid "Podchřibí: Kyjovsko nebo Uherskohradišťsko?"
+msgstr "Podchřibí: Kyjovsko or Uherskohradišťsko?"
+
+msgid "Osvětimansko: NÚLK a Klvaňa 1899 Uherskohradišťsko × Klvaňa 1918 a Plockova mapa Kyjovsko"
+msgstr "Osvětimansko: NÚLK and Klvaňa 1899 Uherskohradišťsko × Klvaňa 1918 and Plocek's map Kyjovsko"
+
+msgid "přechod Kyjovsko / Podluží"
+msgstr "transition Kyjovsko / Podluží"
+
+msgid "Bzenecko: Kyjovsko, nebo podle Plockovy mapy Uherskohradišťsko"
+msgstr "Bzenecko: Kyjovsko, or according to Plocek's map Uherskohradišťsko"
+
+msgid "přejatý podlužácký kroj – přechod k Podluží (NÚLK); přechod Kyjovsko / Podluží"
+msgstr "adopted Podluží costume – transition to Podluží (NÚLK); transition Kyjovsko / Podluží"
+
+msgid "Jelínková řadí tanečně k Veselsku (s Moravskopíseckem a Bzeneckem); Podchřibí: Kyjovsko nebo Uherskohradišťsko?"
+msgstr "Jelínková assigns it to Veselsko by dance (with Moravskopísecko and Bzenecko); Podchřibí: Kyjovsko or Uherskohradišťsko?"
+
+msgid "dvojí kroj od Klvani 1899: Podluží × Hanácké Slovácko"
+msgstr "two different costumes since Klvaňa 1899: Podluží × Hanácké Slovácko"
+
+msgid "přejatý podlužácký kroj – přechod k Podluží (NÚLK); NÚLK (podle Jeřábka): Hanácké Slovácko × DSO Region Podluží / syntéza map (Jaborník)"
+msgstr "adopted Podluží costume – transition to Podluží (NÚLK); NÚLK (after Jeřábek): Hanácké Slovácko × DSO Region Podluží / synthesis of maps (Jaborník)"
+
+msgid "dříve Hanácké Slovácko, dnes kroj Podluží (NÚLK); přejatý podlužácký kroj – přechod k Podluží (NÚLK)"
+msgstr "formerly Hanácké Slovácko, now Podluží costume (NÚLK); adopted Podluží costume – transition to Podluží (NÚLK)"
+
+msgid "Veselsko: samostatná skupina mezi Strážnickem a Uherskohradišťskem (NÚLK)"
+msgstr "Veselsko: a separate group between Strážnicko and Uherskohradišťsko (NÚLK)"
+
+msgid "„má nejblíže ke Strážnicku“ (NÚLK), jinak nezařazeno"
+msgstr "“is closest to Strážnicko” (NÚLK), otherwise unassigned"
+
+msgid "přechod Zálesí / Valašsko (Slavičínsko, Bojkovsko)"
+msgstr "transition Zálesí / Valašsko (Slavičínsko, Bojkovsko)"
+
+msgid "NÚLK: k Uherskobrodsku nepatří (Kopanice v širším smyslu) × Niederle: kroj uherskobrodského okruhu"
+msgstr "NÚLK: does not belong to Uherskobrodsko (Kopanice in the broader sense) × Niederle: costume of the Uherský Brod group"
+
+msgid "Ostrožsko: krojem samostatné, verbuňkem blíž Veselsku a Strážnicku (NÚLK)"
+msgstr "Ostrožsko: separate by costume, by verbuňk closer to Veselsko and Strážnicko (NÚLK)"
+
+msgid "bez pramene – doplněno kvůli souvislosti území"
+msgstr "no source – added for the sake of a continuous area"

@@ -1,0 +1,2057 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+msgid "Mapa národopisných podoblastí moravského Valašska volně ke stažení a k tisku jako plakát: Rožnovsko, Vsetínsko, Valašskokloboucko, Vizovicko a další po jednotlivých obcích. Sporná území s přehledem různých názorů, prameny a postup."
+msgstr "A map of the ethnographic sub-areas of Moravian Valašsko, free to download and to print as a poster: Rožnovsko, Vsetínsko, Valašskokloboucko, Vizovicko and others, municipality by municipality. Disputed areas with an overview of the different views, sources and method."
+
+msgid "Valašsko – etnografická mapa národopisných podoblastí | Etnomapy"
+msgstr "Valašsko – ethnographic map of its sub-areas | Etnomapy"
+
+msgid "Mapa třinácti národopisných podoblastí moravského Valašska volně ke stažení a k tisku, sporná území s přehledem různých názorů."
+msgstr "A map of the thirteen ethnographic sub-areas of Moravian Valašsko, free to download and print, and disputed areas with an overview of the different views."
+
+msgid "etnografická mapa moravského Valašska"
+msgstr "ethnographic map of Moravian Valašsko"
+
+msgid "Hledání obce potřebuje JavaScript. Všechny obce jsou popsané na mapách A a B."
+msgstr "Searching for a municipality requires JavaScript. All municipalities are labelled on maps A and B."
+
+msgid "Na stránce: <1>mapy</1>, <2>o mapě</2>, <3>zajímavosti</3>, <4>podoblasti</4>, <5>různá dělení</5>, <6>sporná území</6>, <7>jak mapa vznikla</7>, <8>licence</8>, <9>kontakt</9>, <10>prameny</10>, <11>repozitář na GitHubu</11>."
+msgstr "On this page: <1>maps</1>, <2>about the map</2>, <3>points of interest</3>, <4>sub-areas</4>, <5>different divisions</5>, <6>disputed areas</6>, <7>how the map was made</7>, <8>licence</8>, <9>contact</9>, <10>sources</10>, <11>repository on GitHub</11>."
+
+msgid "Tři podoby mapy"
+msgstr "Three versions of the map"
+
+msgid "Všechny mapy vycházejí ze stejných dat a zachycují stejné hranice. Kliknutím na náhled mapu zvětšíte."
+msgstr "All the maps are based on the same data and show the same boundaries. Click a preview to enlarge the map."
+
+msgid "C Jednoduchá"
+msgstr "C Simple"
+
+msgid "K hledání obcí a pro malé formáty"
+msgstr "For finding municipalities and for small formats"
+
+msgid "Mapa A – Podrobná: náhled mapy Valašska"
+msgstr "Map A – Detailed: preview of the map of Valašsko"
+
+msgid "Každý katastr zvlášť a všechny obce popsané. Tenkou čarou jsou menší skupiny obcí, které mají v pramenech vlastní jméno (Závrší, Rusavsko, Zádveřicko a další), šrafou přechodná pásma k sousedním regionům."
+msgstr "Every cadastral area separately and all municipalities labelled. A thin line marks smaller groups of municipalities that have a name of their own in the sources (Závrší, Rusavsko, Zádveřicko and others); hatching marks transition zones to neighbouring regions."
+
+msgid "Nejvíc informací: každý si najde svou dědinu, podoblast i to, jestli leží na přechodu k sousednímu regionu."
+msgstr "The most information: everyone can find their own village, its sub-area and whether it lies in the transition to a neighbouring region."
+
+msgid "Popisky dědin jsou na A3 drobné; na zeď je lepší A1 až A0. Výtvarně střízlivá, bez reliéfu."
+msgstr "The village labels are tiny at A3; for a wall, A1 to A0 is better. Visually restrained, without relief."
+
+msgid "Mapa B – Atlasová s reliéfem: náhled mapy Valašska"
+msgstr "Map B – Atlas style with relief: preview of the map of Valašsko"
+
+msgid "A3 na výšku, {1} : {2}"
+msgstr "A3 portrait, {1}:{2}"
+
+msgid "Klasická kartografie na výšku: stínovaný reliéf, tlumené barvy s lemem podél hranic, řeky, silnice, vrcholy a všechny obce."
+msgstr "Classic cartography in portrait format: shaded relief, muted colours with a band along the boundaries, rivers, roads, peaks and all municipalities."
+
+msgid "Je z ní vidět, jak podoblasti souvisejí s krajinou: údolí obou Bečev, Senice a Dřevnice, hřebeny Beskyd, Javorníků a Hostýnských vrchů."
+msgstr "It shows how the sub-areas relate to the landscape: the valleys of both Bečva rivers, the Senice and the Dřevnice, and the ridges of the Beskydy, the Javorníky and the Hostýnské vrchy."
+
+msgid "Stínování terénu je rastrový obrázek, při velkém zvětšení je měkčí než kresba."
+msgstr "The terrain shading is a raster image; at high magnification it is softer than the line work."
+
+msgid "Mapa C – Jednoduchá: náhled mapy Valašska"
+msgstr "Map C – Simple: preview of the map of Valašsko"
+
+msgid "Mapa pro malé formáty: třináct barevných ploch s názvem přímo uvnitř, největší města a řeky. Písmo je vzhledem k mapě velké a hranice jsou zjednodušené."
+msgstr "A map for small formats: thirteen coloured areas with the name right inside, the largest towns and the rivers. The lettering is large in relation to the map and the boundaries are simplified."
+
+msgid "Čitelná i jako pohlednice, v brožuře nebo v prezentaci; z vektorového PDF ji lze vytisknout i ve velkém."
+msgstr "Legible even as a postcard, in a brochure or in a presentation; from the vector PDF it can also be printed large."
+
+msgid "Žádné dědiny ani přechodná pásma. Hranice jsou zaoblené, takže se nehodí k hledání konkrétní obce."
+msgstr "No villages and no transition zones. The boundaries are rounded, so it is not suitable for finding a particular municipality."
+
+msgid "Mapy A a B mají formát A3, jednoduchá mapa C formát A5. Z vektorového PDF můžete vytisknout i plakát formátu A1 až B0. Šrafa značí přechodné pásmo k sousednímu regionu."
+msgstr "Maps A and B are in A3 format, the simple map C in A5. From the vector PDF you can also print a poster in A1 to B0 format. Hatching marks a transition zone to a neighbouring region."
+
+msgid "Mapa národopisných podoblastí moravského Valašska – Rožnovska, Vsetínska, Valašskomeziříčska, údolí Senice, Valašskokloboucka, Brumovska, Vizovicka a dalších – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Najdete tu tři podoby mapy s PDF pro tisk a území, na jejichž zařazení se prameny neshodnou, s přehledem různých názorů."
+msgstr "A map of the ethnographic sub-areas of Moravian Valašsko – Rožnovsko, Vsetínsko, Valašskomeziříčsko, the Senice valley, Valašskokloboucko, Brumovsko, Vizovicko and others – free to download for anyone who wants to print it as a poster or use it in other materials. Here you will find three versions of the map with PDFs for printing, and the areas on whose classification the sources disagree, with an overview of the different views."
+
+msgid "Jádro Valašska je jasné, okraje ne: na západě, severu i jihu přechází do Hané, Lašska a Slovácka postupně a badatelé vedou hranici různě. Ani vnitřní dělení není ustálené. Kdo chce oblasti vymezit jinak, najde v <1>repozitáři projektu</1> data, skripty i návod (soubor <2>AGENTS.md</2>)."
+msgstr "The core of Valašsko is clear, the edges are not: in the west, north and south it passes gradually into Haná, Lašsko and Slovácko, and scholars draw the boundary in different ways. Nor is there a settled internal division. Anyone who wants to define the areas differently will find the data, scripts and instructions (the file <2>AGENTS.md</2>) in the <1>project repository</1>."
+
+msgid "Valašsko v číslech a zajímavosti"
+msgstr "Valašsko in figures and points of interest"
+
+msgid "rozloha Valašska na mapě"
+msgstr "area of Valašsko on the map"
+
+msgid "podoblastí na mapě"
+msgstr "sub-areas on the map"
+
+msgid "krojových okrsků popsal J. Klvaňa (1916)"
+msgstr "costume districts described by J. Klvaňa (1916)"
+
+msgid "nadmořská výška: od Dřevnice pod Zlínem po hřeben Čertova mlýna"
+msgstr "elevation: from the Dřevnice below Zlín to the ridge of Čertův mlýn"
+
+msgid "území, na jejichž zařazení se prameny neshodnou"
+msgstr "areas on whose classification the sources disagree"
+
+msgid "Roku 1815 psal K. J. Jurende o Valaších u pramenů Bečvy, u Rožnova a Meziříčí. Valachy kolem Vsetína, Klobouk a Brumova nazýval <1>Zálesáky</1>."
+msgstr "In 1815 K. J. Jurende wrote of Wallachs at the sources of the Bečva, near Rožnov and Meziříčí. The Wallachs around Vsetín, Klobouky and Brumov he called <1>Zálesáci</1>."
+
+msgid "<1>Valašské muzeum v přírodě</1> v Rožnově pod Radhoštěm bylo založeno roku 1925 a je národní kulturní památkou. Patří k němu i Libušín a Maměnka na Pustevnách."
+msgstr "The <1>Wallachian Open Air Museum</1> (Valašské muzeum v přírodě) in Rožnov pod Radhoštěm was founded in 1925 and is a national cultural monument. Libušín and Maměnka at Pustevny also belong to it."
+
+msgid "<1>Rusava</1> má v pramenech zvláštní postavení: J. Štika ji pokládá za nejzápadnější obec jádra, Valašské muzeum v přírodě za valašskou enklávu a J. Klvaňa jí dal samostatný krojový okrsek."
+msgstr "<1>Rusava</1> has a special position in the sources: J. Štika regards it as the westernmost village of the core, the Wallachian Open Air Museum as a Wallachian enclave, and J. Klvaňa gave it a costume district of its own."
+
+msgid "Lipová, Nevšová a Rudimov byly podle F. V. Peřinky „úplně miškářské“ osady. Miškáři, tedy zvěroklestiči, měli vlastní <1>hantýrku</1>."
+msgstr "According to F. V. Peřinka, Lipová, Nevšová and Rudimov were “entirely miškář” settlements. The miškáři, that is, animal gelders, had their own <1>cant</1>."
+
+msgid "Ve <1>Valašských Kloboukách</1> kvetlo v letech 1865–1885 huňařství; vyráběly se tu huně na slovácký i valašský kroj a papuče."
+msgstr "In <1>Valašské Klobouky</1> the craft of huňařství (making huně, coarse shaggy woollen coats) flourished in 1865–1885; huně for the costume of both Slovácko and Valašsko were made here, as well as slippers."
+
+msgid "<1>Vesnickými památkovými zónami</1> jsou Podťaté ve Velkých Karlovicích, Kychová v Huslenkách a Zděchov."
+msgstr "The <1>village conservation zones</1> are Podťaté in Velké Karlovice, Kychová in Huslenky, and Zděchov."
+
+msgid "Ve <1>Velkých Karlovicích</1> stojí dřevěný kostel Panny Marie Sněžné dokončený roku 1754, ve <2>Velké Lhotě</2> dřevěný toleranční kostel z roku 1783."
+msgstr "In <1>Velké Karlovice</1> stands the wooden Church of Our Lady of the Snows, completed in 1754, and in <2>Velká Lhota</2> a wooden Toleration church from 1783."
+
+msgid "Část pramenů uvádí <1>valašské enklávy</1> i v Chřibech mimo souvislé Valašsko, například Halenkovice, Žlutava, Jankovice a Košíky. Osídlení tam v 17. století vzniklo za hraběte z Rottalu."
+msgstr "Some sources also place <1>Wallachian enclaves</1> in the Chřiby, outside continuous Valašsko, for example Halenkovice, Žlutava, Jankovice and Košíky. The settlement there arose in the 17th century under Count Rottal."
+
+msgid "Pojem <1>Podřevnicko</1> pro okolí Zlína a Vizovic zavedl J. Žíla-Lipjan, podle R. Jeřábka po roce 1920, podle A. Prudké počátkem 30. let."
+msgstr "The term <1>Podřevnicko</1> for the surroundings of Zlín and Vizovice was introduced by J. Žíla-Lipjan, according to R. Jeřábek after 1920, according to A. Prudká in the early 1930s."
+
+msgid "Podoblasti na mapě"
+msgstr "Sub-areas on the map"
+
+msgid "Frenštátsko a Hodslavsko"
+msgstr "Frenštátsko and Hodslavsko"
+
+msgid "Severní úpatí Beskyd od Hostašovic po Trojanovice. Valašský kroj a pastevectví se tu setkávají s lašským nářečím, proto je celé vyšrafované jako přechod k Lašsku."
+msgstr "The northern foot of the Beskydy from Hostašovice to Trojanovice. Wallachian costume and pastoralism meet the Lach dialect here, so the whole sub-area is hatched as a transition to Lašsko."
+
+msgid "Rožnovsko"
+msgstr "Rožnovsko"
+
+msgid "Údolí Rožnovské Bečvy a s ním Velké a Malé Karlovice na horním toku Vsetínské Bečvy, které patřily k rožnovskému panství."
+msgstr "The valley of the Rožnovská Bečva and with it Velké Karlovice and Malé Karlovice on the upper reaches of the Vsetínská Bečva, which belonged to the Rožnov estate."
+
+msgid "Valašskomeziříčsko"
+msgstr "Valašskomeziříčsko"
+
+msgid "Okolí soutoku obou Bečev. Lešensko na severozápadě je přechodné ke Kravařsku."
+msgstr "The surroundings of the confluence of the two Bečva rivers. Lešensko in the north-west is transitional to Kravařsko."
+
+msgid "Podhoří"
+msgstr "Podhoří"
+
+msgid "Severní podhůří Hostýnských vrchů od Branek po Chvalčov. Celé je přechodné k Záhoří; jméno používá J. Klvaňa pro část okrsku kolem Branek a Loučky."
+msgstr "The northern foothills of the Hostýnské vrchy from Branky to Chvalčov. All of it is transitional to Záhoří; J. Klvaňa uses the name for the part of a district around Branky and Loučka."
+
+msgid "Vsetínsko"
+msgstr "Vsetínsko"
+
+msgid "Vsacko podél Vsetínské Bečvy od Karolinky po Jablůnku, na západě Hošťálková, Ratiboř a Liptál."
+msgstr "Vsacko along the Vsetínská Bečva from Karolinka to Jablůnka, and in the west Hošťálková, Ratiboř and Liptál."
+
+msgid "Údolí Senice"
+msgstr "Údolí Senice"
+
+msgid "Od Leskovce a Valašské Polanky po Střelnou a Lačnov. Říká se mu i Senicko, jeho jižní části Hornolidečsko."
+msgstr "The Senice valley from Leskovec and Valašská Polanka to Střelná and Lačnov. It is also called Senicko, and its southern part Hornolidečsko."
+
+msgid "Valašskokloboucko"
+msgstr "Valašskokloboucko"
+
+msgid "Valašské Klobouky a osm okolních vesnic od Tichova po Študlov."
+msgstr "Valašské Klobouky and eight surrounding villages from Tichov to Študlov."
+
+msgid "Brumovsko"
+msgstr "Brumovsko"
+
+msgid "Údolí Brumovky a Vláry až ke slovenské hranici. Nedašov, Nedašova Lhota a Návojná tvoří Závrší s vlastním krojem. Patří sem i Vlachovsko."
+msgstr "The valleys of the Brumovka and the Vlára as far as the Slovak border. Nedašov, Nedašova Lhota and Návojná form Závrší, which has its own costume. Vlachovsko also belongs here."
+
+msgid "Újezdsko"
+msgstr "Újezdsko"
+
+msgid "Újezd, Vysoké Pole, Drnovice, Loučka a Haluzice; M. Václavek mu říká Záhorsko."
+msgstr "Újezd, Vysoké Pole, Drnovice, Loučka and Haluzice; M. Václavek calls it Záhorsko."
+
+msgid "Vizovicko"
+msgstr "Vizovicko"
+
+msgid "Horní povodí Dřevnice a Lutoninky s Vizovicemi a Slušovicemi. Zádveřice, Raková a Veselá leží na okraji Valašska; Zádveřice jsou přechodné ke Slovácku."
+msgstr "The upper basin of the Dřevnice and the Lutoninka with Vizovice and Slušovice. Zádveřice, Raková and Veselá lie on the edge of Valašsko; Zádveřice is transitional to Slovácko."
+
+msgid "Fryštácko"
+msgstr "Fryštácko"
+
+msgid "Bývalé lukovské panství na jihozápadním okraji Hostýnských vrchů a k němu Rusava. Okolí Fryštáku a Lukova je přechodné k Hané."
+msgstr "The former Lukov estate on the south-western edge of the Hostýnské vrchy, together with Rusava. The surroundings of Fryšták and Lukov are transitional to Haná."
+
+msgid "Zlínsko"
+msgstr "Zlínsko"
+
+msgid "Zlín a vesnice při dolní Dřevnici, na západě Malenovsko. Styk Valašska, Hané a Slovácka, celé šrafou."
+msgstr "Zlín and the villages on the lower Dřevnice, with Malenovsko in the west. The meeting point of Valašsko, Haná and Slovácko, hatched throughout."
+
+msgid "Slavičínsko"
+msgstr "Slavičínsko"
+
+msgid "Slavičín a okolí na jihozápadním okraji. Kroj měl valašské i slovácké prvky; celé je přechodné ke Slovácku."
+msgstr "Slavičín and its surroundings on the south-western edge. The costume had elements of both Valašsko and Slovácko; all of it is transitional to Slovácko."
+
+msgid "Počty platí pro hranice na mapě. Obec se počítá k podoblasti, ve které leží největší část jejích katastrů."
+msgstr "The counts apply to the boundaries on the map. A municipality is counted in the sub-area that contains the largest part of its cadastral areas."
+
+msgid "Jak Valašsko dělí prameny"
+msgstr "How the sources divide Valašsko"
+
+msgid "Ustálené dělení neexistuje. Počet podoblastí závisí na tom, jestli pramen sleduje kroj, tanec, vědomí obyvatel nebo stará panství. Pořadí nevyjadřuje váhu pramenů."
+msgstr "There is no settled division. The number of sub-areas depends on whether a source follows costume, dance, the inhabitants’ sense of identity or the old estates. The order does not express the weight of the sources."
+
+msgid "M. Václavek (Adresář a popis Valašska, 1898)"
+msgstr "M. Václavek (Adresář a popis Valašska, 1898)"
+
+msgid "Třináct podoblastí s výčty obcí: Brumovsko, Klobucko, Údolí Senice, Vsacko, Vyzovsko, Záhorsko, Slušovsko, Fryštácko, Meziříčsko, Rožnovsko, Frenštátsko, Kelecko a Jicko (Starojicko s Hustopečskem a Hodslavskem). Zlín ani Slavičínsko nemá."
+msgstr "Thirteen sub-areas with lists of municipalities: Brumovsko, Klobucko, Údolí Senice, Vsacko, Vyzovsko, Záhorsko, Slušovsko, Fryštácko, Meziříčsko, Rožnovsko, Frenštátsko, Kelecko and Jicko (Starojicko with Hustopečsko and Hodslavsko). It has neither Zlín nor Slavičínsko."
+
+msgid "J. Klvaňa (Soupis krojů valašských na Moravě, 1916)"
+msgstr "J. Klvaňa (Soupis krojů valašských na Moravě, 1916)"
+
+msgid "Osmnáct krojových okrsků od Hranicka po Brumovsko, včetně Zlínska a Malenovska. A. Kubeša k nim roku 1947 přidal Frenštátsko, Štrambersko, Příborsko a Bystřicko."
+msgstr "Eighteen costume districts from Hranicko to Brumovsko, including Zlínsko and Malenovsko. In 1947 A. Kubeša added Frenštátsko, Štrambersko, Příborsko and Bystřicko to them."
+
+msgid "J. Štika (Etnografický region Moravské Valašsko, 1973)"
+msgstr "J. Štika (Etnografický region Moravské Valašsko, 1973)"
+
+msgid "Jádro, okrajové území a přechodná oblast podle toho, za koho se obyvatelé pokládali a za koho je měli sousedé."
+msgstr "Core, edge area and transition area according to what the inhabitants considered themselves to be and what their neighbours considered them to be."
+
+msgid "Z. Jelínková (Lidové tance, NÚLK 1994)"
+msgstr "Z. Jelínková (Lidové tance, NÚLK 1994)"
+
+msgid "Severní, střední a jižní Valašsko podle tanců a hudby."
+msgstr "Northern, central and southern Valašsko according to dances and music."
+
+msgid "A. Jeřábková (Národopisná encyklopedie, 2007)"
+msgstr "A. Jeřábková (Národopisná encyklopedie, 2007)"
+
+msgid "Severní a jižní typ valašského kroje a na jihozápadě smíšený typ na Vizovicku a Zlínsku."
+msgstr "A northern and a southern type of Wallachian costume and, in the south-west, a mixed type in Vizovicko and Zlínsko."
+
+msgid "Valašské muzeum v přírodě (Uchováno budoucím generacím, 2015)"
+msgstr "Wallachian Open Air Museum (Uchováno budoucím generacím, 2015)"
+
+msgid "Rožnovsko, Vsetínsko, Valašskomeziříčsko, Senicko, přilehlé Kelečsko a valašské enklávy v Chřibech."
+msgstr "Rožnovsko, Vsetínsko, Valašskomeziříčsko, Senicko, the adjacent Kelečsko and the Wallachian enclaves in the Chřiby."
+
+msgid "K. Kuča (Krojové oblasti České republiky, 2021)"
+msgstr "K. Kuča (Krojové oblasti České republiky, 2021)"
+
+msgid "Tři krojové oblasti: Rožnovsko-Meziříčská, Vsetínská a Jihovalašská."
+msgstr "Three costume areas: Rožnovsko-Meziříčská (Rožnov and Meziříčí), Vsetínská (Vsetín) and Jihovalašská (South Wallachian)."
+
+msgid "Hranice národopisných oblastí nejsou čáry, ale přechodná pásma, a badatelé je vedou různě podle toho, zda vycházejí z kroje, nářečí, vědomí obyvatel, tance nebo ze starých panství. Tady je 14 území na okrajích Valašska i uvnitř něj, na jejichž zařazení se prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají."
+msgstr "The boundaries of ethnographic regions are not lines but transition zones, and scholars draw them differently depending on whether they start from costume, dialect, the inhabitants’ sense of identity, dance or the old estates. Here are 14 areas at the edges of Valašsko and inside it on whose classification the sources disagree, each with the individual views: who holds them and what they are based on."
+
+msgid "Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jedné podoblasti; kam ho řadí, ukazuje u každého území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká. Pohled ze strany sousedů popisují sporná území <1>mapy Slovácka</1> a <2>mapy Moravy a Slezska</2>."
+msgstr "The order of the views does not express their weight. The map has to assign each cadastral area to just one sub-area; where it assigns it is shown for each area by the detail map and the “on the map” column. That says nothing about whether the other views are correct. The neighbours’ perspective is described in the disputed areas of the <1>map of Slovácko</1> and the <2>map of Moravia and Silesia</2>."
+
+msgid "Rozsah Valašska: jádro, okraje a přechod"
+msgstr "The extent of Valašsko: core, edges and transition"
+
+msgid "<1>Podle čeho Valašsko vymezit:</1> Podle vědomí obyvatel · Podle kroje · Podle nářečí · Podle panství a správy"
+msgstr "<1>By what criteria to define Valašsko:</1> By the inhabitants’ sense of identity · By costume · By dialect · By estates and administration"
+
+msgid "<1>Dá se vést přesná hranice:</1> Přechodná pásma místo čáry · Soupis obcí"
+msgstr "<1>Can an exact boundary be drawn:</1> Transition zones instead of a line · A list of municipalities"
+
+msgid "<1>Jak se rozsah měnil:</1> Menší Valašsko před 19. stoletím · Ústup na severu"
+msgstr "<1>How the extent changed:</1> A smaller Valašsko before the 19th century · Retreat in the north"
+
+msgid "Slavičínsko a Vlachovsko"
+msgstr "Slavičínsko and Vlachovsko"
+
+msgid "<1>Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Rokytnice:</1> Mimo Valašsko, ke Slovákům · K luhačovskému Zálesí · Krojem k Valašsku · Okraj Valašska · Dnešní vědomí obyvatel"
+msgstr "<1>Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Rokytnice:</1> Outside Valašsko, with the people of Slovácko · Part of Luhačovské Zálesí · Part of Valašsko by costume · Edge of Valašsko · The inhabitants’ sense of identity today"
+
+msgid "<1>Bohuslavice nad Vláří a Šanov:</1> Mimo Valašsko · K Valašsku"
+msgstr "<1>Bohuslavice nad Vláří and Šanov:</1> Outside Valašsko · Part of Valašsko"
+
+msgid "<1>Vlachovice, Vrbětice, Vlachova Lhota, Křekov a Haluzice:</1> K Valašsku · Krojem na rozhraní"
+msgstr "<1>Vlachovice, Vrbětice, Vlachova Lhota, Křekov and Haluzice:</1> Part of Valašsko · In the boundary zone by costume"
+
+msgid "Zlínsko a Malenovsko"
+msgstr "Zlínsko and Malenovsko"
+
+msgid "<1>Zlín a východní část údolí:</1> K Valašsku · Mimo Valašsko, ke Slovákům · Přechodné území"
+msgstr "<1>Zlín and the eastern part of the valley:</1> Part of Valašsko · Outside Valašsko, with the people of Slovácko · Transition area"
+
+msgid "<1>Malenovsko:</1> K Valašsku · Mimo Valašsko · Přechodné území"
+msgstr "<1>Malenovsko:</1> Part of Valašsko · Outside Valašsko · Transition area"
+
+msgid "Fryštácko a Lukovsko"
+msgstr "Fryštácko and Lukovsko"
+
+msgid "<1>Fryšták, Dolní a Horní Ves, Vítová, Lukov, Lukoveček, Štípa, Kostelec:</1> K Valašsku · Okraj a přechod k Hané · K Hané"
+msgstr "<1>Fryšták, Dolní Ves and Horní Ves, Vítová, Lukov, Lukoveček, Štípa, Kostelec:</1> Part of Valašsko · Edge and transition to Haná · Part of Haná"
+
+msgid "<1>Kde začíná Haná:</1> Za Fryštákem a Lukovečkem · Neostré rozhraní"
+msgstr "<1>Where Haná begins:</1> Beyond Fryšták and Lukoveček · A blurred boundary zone"
+
+msgid "<1>Rusava:</1> K Valašsku · Enkláva mimo souvislé Valašsko"
+msgstr "<1>Rusava:</1> Part of Valašsko · An enclave outside continuous Valašsko"
+
+msgid "Vizovicko, Slušovsko a pojem Podřevnicko"
+msgstr "Vizovicko, Slušovsko and the term Podřevnicko"
+
+msgid "<1>Vizovice, Slušovice a obce na sever a východ od nich:</1> K Valašsku · Přechodové Podřevnicko · Valaši i Slováci"
+msgstr "<1>Vizovice, Slušovice and the municipalities to the north and east of them:</1> Part of Valašsko · Transitional Podřevnicko · Both Wallachs and people of Slovácko"
+
+msgid "<1>Zádveřice, Raková a Veselá:</1> K Valašsku · Okraj Valašska · Mimo Valašsko"
+msgstr "<1>Zádveřice, Raková and Veselá:</1> Part of Valašsko · Edge of Valašsko · Outside Valašsko"
+
+msgid "<1>Pojem Podřevnicko:</1> Užitečný název přechodového kraje · Umělý název"
+msgstr "<1>The term Podřevnicko:</1> A useful name for a transitional region · An artificial name"
+
+msgid "Hostýnské vrchy: Chvalčov a Rajnochovice"
+msgstr "Hostýnské vrchy: Chvalčov and Rajnochovice"
+
+msgid "<1>Chvalčov a Chvalčova Lhota:</1> K Valašsku · K Hané nebo Záhoří · Okraj, nebo přechod · Vlastní krojový okrsek"
+msgstr "<1>Chvalčov and Chvalčova Lhota:</1> Part of Valašsko · Part of Haná or Záhoří · Edge or transition · A costume district of its own"
+
+msgid "<1>Rajnochovice a Podhradní Lhota:</1> K Valašsku · Okraj Valašska · Kelečsko jako přilehlé území"
+msgstr "<1>Rajnochovice and Podhradní Lhota:</1> Part of Valašsko · Edge of Valašsko · Kelečsko as an adjacent area"
+
+msgid "<1>Bystřice pod Hostýnem:</1> K Záhoří · K Valašsku"
+msgstr "<1>Bystřice pod Hostýnem:</1> Part of Záhoří · Part of Valašsko"
+
+msgid "Kelečsko a Podhoří"
+msgstr "Kelečsko and Podhoří"
+
+msgid "<1>Kelč, Babice, Lhota, Komárovice, Kladeruby, Němetice:</1> K Valašsku · K Záhoří · Přechodné nebo přilehlé území"
+msgstr "<1>Kelč, Babice, Lhota, Komárovice, Kladeruby, Němetice:</1> Part of Valašsko · Part of Záhoří · Transitional or adjacent area"
+
+msgid "<1>Kunovice, Police a Komárno:</1> K Valašsku · K Záhoří · Okraj a přechod"
+msgstr "<1>Kunovice, Police and Komárno:</1> Part of Valašsko · Part of Záhoří · Edge and transition"
+
+msgid "<1>Branky, Loučka, Podolí a Lázy:</1> K Valašsku · Okraj Valašska · Kelečsko"
+msgstr "<1>Branky, Loučka, Podolí and Lázy:</1> Part of Valašsko · Edge of Valašsko · Kelečsko"
+
+msgid "<1>Choryně:</1> K Valašsku · K Záhoří a Hané"
+msgstr "<1>Choryně:</1> Part of Valašsko · Part of Záhoří and Haná"
+
+msgid "Lešensko, Hustopečsko a Starojicko"
+msgstr "Lešensko, Hustopečsko and Starojicko"
+
+msgid "<1>Lešná, Lhotka, Perná, Příluky, Vysoká, Jasenice, Mštěnovice a Bynina:</1> K Valašsku · Přechod ke Kravařsku · Okraj Valašska"
+msgstr "<1>Lešná, Lhotka, Perná, Příluky, Vysoká, Jasenice, Mštěnovice and Bynina:</1> Part of Valašsko · Transition to Kravařsko · Edge of Valašsko"
+
+msgid "<1>Hustopečsko a Pobečví:</1> K Valašsku · Přechod"
+msgstr "<1>Hustopečsko and Pobečví:</1> Part of Valašsko · Transition"
+
+msgid "<1>Starojicko:</1> K Valašsku · Ke Kravařsku"
+msgstr "<1>Starojicko:</1> Part of Valašsko · Part of Kravařsko"
+
+msgid "<1>Frenštát, Trojanovice a Bordovice:</1> K Valašsku · K Lašsku · Pomezí a okraj"
+msgstr "<1>Frenštát, Trojanovice and Bordovice:</1> Part of Valašsko · Part of Lašsko · Borderland and edge"
+
+msgid "<1>Hodslavice, Hostašovice, Mořkov a Veřovice:</1> K Valašsku · Okraj Valašska · Hranice Lašska"
+msgstr "<1>Hodslavice, Hostašovice, Mořkov and Veřovice:</1> Part of Valašsko · Edge of Valašsko · Boundary of Lašsko"
+
+msgid "Kozlovicko, horní Ostravice a Štramberk"
+msgstr "Kozlovicko, the upper Ostravice and Štramberk"
+
+msgid "<1>Kozlovice, Měrkovice, Kunčice, Pstruží, Lhotka:</1> K Valašsku · Okraj a přechod · K Lašsku"
+msgstr "<1>Kozlovice, Měrkovice, Kunčice, Pstruží, Lhotka:</1> Part of Valašsko · Edge and transition · Part of Lašsko"
+
+msgid "<1>Čeladná, Ostravice a Staré Hamry:</1> K Valašsku · Okraj Valašska · K Lašsku"
+msgstr "<1>Čeladná, Ostravice and Staré Hamry:</1> Part of Valašsko · Edge of Valašsko · Part of Lašsko"
+
+msgid "<1>Štramberk a Příborsko:</1> K Valašsku · K Lašsku · Přechod"
+msgstr "<1>Štramberk and Příborsko:</1> Part of Valašsko · Part of Lašsko · Transition"
+
+msgid "Slopné, Lhoty a Luhačovicko"
+msgstr "Slopné, the Lhotas and Luhačovicko"
+
+msgid "<1>Slopné:</1> K Valašsku · K luhačovskému Zálesí"
+msgstr "<1>Slopné:</1> Part of Valašsko · Part of Luhačovské Zálesí"
+
+msgid "<1>Sehradice, Horní a Dolní Lhota:</1> K Valašsku · Mimo Valašsko · Přechodné území"
+msgstr "<1>Sehradice, Horní Lhota and Dolní Lhota:</1> Part of Valašsko · Outside Valašsko · Transition area"
+
+msgid "<1>Luhačovice a okolí:</1> Valašský typ kroje na počátku 19. století · Slovácko nebo samostatné Zálesí"
+msgstr "<1>Luhačovice and surroundings:</1> Wallachian type of costume at the beginning of the 19th century · Slovácko or a separate Zálesí"
+
+msgid "Valašské enklávy v Chřibech"
+msgstr "Wallachian enclaves in the Chřiby"
+
+msgid "Valašské enklávy · Podle pozdějšího kroje a nářečí ke Slovácku nebo Hané"
+msgstr "Wallachian enclaves · Part of Slovácko or Haná by later costume and dialect"
+
+msgid "Vnitřní členění Valašska"
+msgstr "The internal division of Valašsko"
+
+msgid "<1>Kolik má Valašsko částí:</1> Sever a jih · Tři části · Drobnější podoblasti po obcích"
+msgstr "<1>How many parts Valašsko has:</1> North and south · Three parts · Smaller sub-areas by municipality"
+
+msgid "<1>Velké a Malé Karlovice:</1> K Rožnovsku · Ke Vsetínsku"
+msgstr "<1>Velké Karlovice and Malé Karlovice:</1> Part of Rožnovsko · Part of Vsetínsko"
+
+msgid "<1>Zašová, Střítež, Veselá, obě Lhoty, Brňov, Malá a Valašská Bystřice:</1> K Valašskomeziříčsku · K Rožnovsku · Kroj Valašské Bystřice"
+msgstr "<1>Zašová, Střítež, Veselá, both Lhotas, Brňov, Malá Bystřice and Valašská Bystřice:</1> Part of Valašskomeziříčsko · Part of Rožnovsko · The costume of Valašská Bystřice"
+
+msgid "<1>Údolí Senice a Hornolidečsko:</1> Samostatná podoblast · Součást Vsetínska · K jihu"
+msgstr "<1>The Senice valley and Hornolidečsko:</1> A sub-area in its own right · Part of Vsetínsko · Towards the south"
+
+msgid "<1>Skupiny s vlastním krojem:</1> Závrší (Nedašov, Nedašova Lhota, Návojná) · Nový Hrozenkov a okolí · Pržensko (Jablůnka, Pržno, Mikulůvka, Ratiboř, Kateřinice)"
+msgstr "<1>Groups with their own costume:</1> Závrší (Nedašov, Nedašova Lhota, Návojná) · Nový Hrozenkov and surroundings · Pržensko (Jablůnka, Pržno, Mikulůvka, Ratiboř, Kateřinice)"
+
+msgid "Slovenská strana Javorníků a Bílých Karpat"
+msgstr "The Slovak side of the Javorníky and the White Carpathians"
+
+msgid "Hranice Valašska je na zemské hranici · Společné znaky na obou stranách · Valaši na slovenské straně"
+msgstr "The boundary of Valašsko is on the provincial border · Shared features on both sides · Wallachs on the Slovak side"
+
+msgid "Vnější hranice je stejná jako na <1>mapě Moravy a Slezska</1>. Podoblasti se skládají z <2>katastrálních území</2>, ne z dnešních obcí; tabulka je <3>v repozitáři</3>."
+msgstr "The outer boundary is the same as on the <1>map of Moravia and Silesia</1>. The sub-areas are composed of <2>cadastral areas</2>, not of today’s municipalities; the table is <3>in the repository</3>."
+
+msgid "Podoblasti vycházejí z výčtů obcí M. Václavka (1898), J. Klvani (1916), A. Kubeši (1947) a Valašského muzea v přírodě (2015). Kde se neshodnou, je rozdíl uvedený v tabulce v poznámce. Podhoří, Zlínsko, Slavičínsko a spojené Frenštátsko s Hodslavskem u Václavka v této podobě nejsou."
+msgstr "The sub-areas are based on the lists of municipalities by M. Václavek (1898), J. Klvaňa (1916), A. Kubeša (1947) and the Wallachian Open Air Museum (2015). Where they disagree, the difference is given in a note in the table. Podhoří, Zlínsko, Slavičínsko and the combined Frenštátsko and Hodslavsko do not appear in this form in Václavek."
+
+msgid "<1>Šrafa</1> vyznačuje okraje, které prameny řadí i k sousedům nebo je popisují jako přechodné: k Lašsku, Kravařsku, Záhoří, Hané a Slovácku."
+msgstr "<1>Hatching</1> marks the edges that the sources also assign to the neighbours or describe as transitional: to Lašsko, Kravařsko, Záhoří, Haná and Slovácko."
+
+msgid "Menší skupiny obcí na mapě A (například Závrší nebo Rusavsko) mají jméno podle pramenů, které je popsaly."
+msgstr "Smaller groups of municipalities on map A (for example Závrší or Rusavsko) take their names from the sources that described them."
+
+msgid "Slovenská strana Javorníků a Bílých Karpat na mapě jako Valašsko není; důvody a souvislosti popisuje sporné území 14."
+msgstr "The Slovak side of the Javorníky and the White Carpathians is not shown as Valašsko on the map; the reasons and context are described in disputed area 14."
+
+msgid "A a C:"
+msgstr "A and C:"
+
+msgid "Mapa: Etnomapy Kosárky.cz, etnomapy.kosarky.cz/valassko/, CC BY 4.0; podkladová data ČÚZK, OpenStreetMap"
+msgstr "Map: Etnomapy Kosárky.cz, etnomapy.kosarky.cz/valassko/, CC BY 4.0; base data ČÚZK, OpenStreetMap"
+
+msgid "B:"
+msgstr "B:"
+
+msgid "Mapa: Etnomapy Kosárky.cz, etnomapy.kosarky.cz/valassko/, CC BY 4.0; podkladová data ČÚZK, OpenStreetMap, Copernicus"
+msgstr "Map: Etnomapy Kosárky.cz, etnomapy.kosarky.cz/valassko/, CC BY 4.0; base data ČÚZK, OpenStreetMap, Copernicus"
+
+msgid "<1>Silnice, železnice, sídla, vrcholy a hranice Slovenska s Polskem:</1> mapová data z <2>OpenStreetMap</2>, licence <3>ODbL 1.0</3>. Data odvozená z OSM, jak vstupují do map, a postup jejich vzniku jsou ke stažení pod ODbL: <4>GeoPackage</4>, <5>popis</5>, dotazy Overpass (<6>silnice a železnice</6>, <7>sídla a vrcholy</7>, <8>hranice Slovensko–Polsko</8>) a <9>skript zpracování</9> s <10>nastavením mapy</10>."
+msgstr "<1>Roads, railways, settlements, peaks and the border between Slovakia and Poland:</1> map data from <2>OpenStreetMap</2>, <3>ODbL 1.0</3> licence. The data derived from OSM, as used in the maps, and the way they were produced can be downloaded under the ODbL: <4>GeoPackage</4>, <5>description</5>, Overpass queries (<6>roads and railways</6>, <7>settlements and peaks</7>, <8>Slovakia–Poland border</8>) and the <9>processing script</9> with the <10>map settings</10>."
+
+msgid "Podněty, opravy a dotazy posílejte na <1>etnomapy@kosarky.cz</1>. Zvlášť mě zajímá, kam se hlásí obce ve sporných územích a jestli znáte další doklady."
+msgstr "Please send suggestions, corrections and questions to <1>etnomapy@kosarky.cz</1>. I am particularly interested in where the municipalities in the disputed areas feel they belong and whether you know of further evidence."
+
+msgid "M. Václavek: <1>Adresář a popis Valašska</1> (1898), s. 17–22 – výčty obcí podle podoblastí, volné dílo"
+msgstr "M. Václavek: <1>Adresář a popis Valašska</1> (1898), pp. 17–22 – lists of municipalities by sub-area, public domain"
+
+msgid "J. Klvaňa: <1>Soupis krojů valašských na Moravě</1> (Národopisný věstník českoslovanský 11, 1916) – výčty obcí podle krojových okrsků"
+msgstr "J. Klvaňa: <1>Soupis krojů valašských na Moravě</1> (Národopisný věstník českoslovanský 11, 1916) – lists of municipalities by costume district"
+
+msgid "J. Klvaňa: <1>Lidové kroje na moravském Slovensku</1> (Moravské Slovensko I, 1918)"
+msgstr "J. Klvaňa: <1>Lidové kroje na moravském Slovensku</1> (Moravské Slovensko I, 1918)"
+
+msgid "A. Kubeša: <1>Valašské kroje</1> (Naše Valašsko 10, 1947)"
+msgstr "A. Kubeša: <1>Valašské kroje</1> (Naše Valašsko 10, 1947)"
+
+msgid "J. Štika: <1>Etnografický region Moravské Valašsko</1> (1973)"
+msgstr "J. Štika: <1>Etnografický region Moravské Valašsko</1> (1973)"
+
+msgid "J. Válek: <1>Poznámky k mapě moravského Valašska</1> (Časopis Moravského musea zemského 1908–1911)"
+msgstr "J. Válek: <1>Poznámky k mapě moravského Valašska</1> (Časopis Moravského musea zemského 1908–1911)"
+
+msgid "J. Válek: <1>Hranice Moravského Valašska</1> (Naše Valašsko 1, 1930)"
+msgstr "J. Válek: <1>Hranice Moravského Valašska</1> (Naše Valašsko 1, 1930)"
+
+msgid "F. Bartoš: <1>Dialektologie moravská II</1> (1895)"
+msgstr "F. Bartoš: <1>Dialektologie moravská II</1> (1895)"
+
+msgid "G. Wolny: Die Markgrafschaft Mähren – <1>Prerauer Kreis</1> (1835)"
+msgstr "G. Wolny: Die Markgrafschaft Mähren – <1>Prerauer Kreis</1> (1835)"
+
+msgid "G. Wolny: Die Markgrafschaft Mähren – <1>Hradischer Kreis</1> (1838)"
+msgstr "G. Wolny: Die Markgrafschaft Mähren – <1>Hradischer Kreis</1> (1838)"
+
+msgid "E. Peck: <1>Okresní hejtmanství Holešovské</1> (1892) s mapou L. Klabusaye"
+msgstr "E. Peck: <1>Okresní hejtmanství Holešovské</1> (1892) with a map by L. Klabusay"
+
+msgid "E. Domluvil: Vlastivěda moravská – <1>Val.-Meziříčský okres</1> (1914)"
+msgstr "E. Domluvil: Vlastivěda moravská – <1>Val.-Meziříčský okres</1> (1914)"
+
+msgid "J. Felix: Vlastivěda moravská – <1>Frenštátský okres</1> (1908)"
+msgstr "J. Felix: Vlastivěda moravská – <1>Frenštátský okres</1> (1908)"
+
+msgid "F. V. Peřinka: Vlastivěda moravská – <1>Vizovský okres</1> (1907)"
+msgstr "F. V. Peřinka: Vlastivěda moravská – <1>Vizovský okres</1> (1907)"
+
+msgid "F. V. Peřinka: Vlastivěda moravská – <1>Val.-Klobucký okres</1> (1905)"
+msgstr "F. V. Peřinka: Vlastivěda moravská – <1>Val.-Klobucký okres</1> (1905)"
+
+msgid "K. Kadlec: <1>Valaši a valašské právo v zemích slovanských a uherských</1> (1916)"
+msgstr "K. Kadlec: <1>Valaši a valašské právo v zemích slovanských a uherských</1> (1916)"
+
+msgid "A. Václavík: <1>Luhačovské Zálesí</1> (1930)"
+msgstr "A. Václavík: <1>Luhačovské Zálesí</1> (1930)"
+
+msgid "L. Rutte: <1>Starý zlínský kroj</1> (Naše Valašsko 7, 1941)"
+msgstr "L. Rutte: <1>Starý zlínský kroj</1> (Naše Valašsko 7, 1941)"
+
+msgid "A. Jeřábková: <1>Delimitace regionálních typů lidového oděvu na rozhraní Valašska a Moravského Slovenska</1> (Slovácko 9–10, 1968–69)"
+msgstr "A. Jeřábková: <1>Delimitace regionálních typů lidového oděvu na rozhraní Valašska a Moravského Slovenska</1> (Slovácko 9–10, 1968–69)"
+
+msgid "V. Nekuda (ed.): <1>Zlínsko</1> (1995) – K. Pavlištík o lidové kultuře, V. Kovářů o kroji, J. Kolařík o nářečí"
+msgstr "V. Nekuda (ed.): <1>Zlínsko</1> (1995) – K. Pavlištík on folk culture, V. Kovářů on costume, J. Kolařík on dialect"
+
+msgid "Lidová kultura na Moravě (Vlastivěda moravská 10, 2000) – R. Jeřábek o oblastech, A. Jeřábková o oděvu"
+msgstr "Lidová kultura na Moravě (Vlastivěda moravská 10, 2000) – R. Jeřábek on the regions, A. Jeřábková on dress"
+
+msgid "Lidová kultura. Národopisná encyklopedie Čech, Moravy a Slezska (2007), hesla Valašsko a Valaši, valašský kroj"
+msgstr "Lidová kultura. Národopisná encyklopedie Čech, Moravy a Slezska (2007), entries Valašsko a Valaši, valašský kroj"
+
+msgid "Z. Jelínková: Lidové tance z Čech, Moravy a Slezska – <1>Valašsko</1> (NÚLK 1994)"
+msgstr "Z. Jelínková: Lidové tance z Čech, Moravy a Slezska – <1>Valašsko</1> (NÚLK 1994)"
+
+msgid "Z. Jelínková: Lidové tance z Čech, Moravy a Slezska – <1>Lašsko</1> (NÚLK 1996)"
+msgstr "Z. Jelínková: Lidové tance z Čech, Moravy a Slezska – <1>Lašsko</1> (NÚLK 1996)"
+
+msgid "O. Floriánová a kol.: <1>Lidové stavby známé neznámé – Zlínsko</1> (Slovácké muzeum 2009)"
+msgstr "O. Floriánová et al.: <1>Lidové stavby známé neznámé – Zlínsko</1> (Slovácké muzeum 2009)"
+
+msgid "M. Šerý, P. Šimáček: <1>Vnímání hranic obyvatelstvem regionů s rozdílnou kontinuitou socio-historického vývoje jako dílčí aspekt jejich regionální identity</1> (Geografie 118, 2013)"
+msgstr "M. Šerý, P. Šimáček: <1>Vnímání hranic obyvatelstvem regionů s rozdílnou kontinuitou socio-historického vývoje jako dílčí aspekt jejich regionální identity</1> (Geografie 118, 2013)"
+
+msgid "E. Románková (ed.): Uchováno budoucím generacím (Valašské muzeum v přírodě 2015)"
+msgstr "E. Románková (ed.): Uchováno budoucím generacím (Valašské muzeum v přírodě 2015)"
+
+msgid "Š. Hýblová: <1>Regionální identita přechodné oblasti na příkladu Slavičínska</1> (diplomová práce, UP Olomouc 2020)"
+msgstr "Š. Hýblová: <1>Regionální identita přechodné oblasti na příkladu Slavičínska</1> (master’s thesis, UP Olomouc 2020)"
+
+msgid "M. Hnilicová: <1>Regionální identita obyvatel moravského Záhoří na příkladu Bystřice pod Hostýnem</1> (sborník Muzeum a identita, Valašské muzeum v přírodě)"
+msgstr "M. Hnilicová: <1>Regionální identita obyvatel moravského Záhoří na příkladu Bystřice pod Hostýnem</1> (in the collected volume Muzeum a identita, Valašské muzeum v přírodě)"
+
+msgid "L. Uhlíková, P. Číhal, J. Káčer: Zlínský kraj v lidové písni – <1>Okres Vsetín</1> (2021)"
+msgstr "L. Uhlíková, P. Číhal, J. Káčer: Zlínský kraj v lidové písni – <1>Okres Vsetín</1> (2021)"
+
+msgid "V. Davídek: <1>Geografie a toponymie valašských dědin v československých Karpatech</1> (1968)"
+msgstr "V. Davídek: <1>Geografie a toponymie valašských dědin v československých Karpatech</1> (1968)"
+
+msgid "M. Šimša: <1>Geneze ženského sukňového a košilového oděvu na moravsko-slovenském pomezí</1> (Slovenský národopis 69, 2021)"
+msgstr "M. Šimša: <1>Geneze ženského sukňového a košilového oděvu na moravsko-slovenském pomezí</1> (Slovenský národopis 69, 2021)"
+
+msgid "Průvodce po Valašsku (Destinační společnost Valašsko 2021)"
+msgstr "Průvodce po Valašsku (Destinační společnost Valašsko 2021)"
+
+msgid "Všechna sporná území s doklady a tabulkami: <1>přehled v repozitáři projektu</1>"
+msgstr "All disputed areas with evidence and tables: <1>overview in the project repository</1>"
+
+msgid "Etnografická mapa Valašska, verze z {1}. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Ethnographic map of Valašsko, version of {1}. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+
+msgid "Na mapě Valašska taková obec není."
+msgstr "There is no such municipality on the map of Valašsko."
+
+msgid "14 území Valašska, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."
+msgstr "14 areas of Valašsko on whose classification the sources disagree: individual views, evidence and detail maps."
+
+msgid "Sporná území Valašska – různé názory na rozdělení | Etnomapy"
+msgstr "Disputed areas of Valašsko – differing views on the division | Etnomapy"
+
+msgid "různé názory na rozdělení Valašska na regiony"
+msgstr "differing views on the division of Valašsko into regions"
+
+msgid "Zpět na mapu Valašska"
+msgstr "Back to the map of Valašsko"
+
+msgid "Jméno Valašsko původně označovalo jen horský kraj, kde se chovaly ovce valašským způsobem, a postupně se rozšířilo na velkou část východní Moravy. Prameny se shodnou na jádru kolem obou Bečev, na Vsetínsku, Rožnovsku, Valašskokloboucku a Brumovsku. Liší se v tom, podle čeho vést okraj a zda ho vůbec vést jednou čarou. Jednotlivé okraje popisují další území."
+msgstr "The name Valašsko originally denoted only the mountain region where sheep were kept in the Wallachian manner, and it gradually spread to a large part of eastern Moravia. The sources agree on the core around both Bečva rivers, in Vsetínsko, Rožnovsko, Valašskokloboucko and Brumovsko. They differ on the criteria by which the edge should be drawn and on whether it should be drawn as a single line at all. The individual edges are described in the other areas."
+
+msgid "Podle čeho Valašsko vymezit"
+msgstr "By what criteria to define Valašsko"
+
+msgid "Podle vědomí obyvatel"
+msgstr "By the inhabitants’ sense of identity"
+
+msgid "J. Štika (1973) se ptal, za koho se lidé sami pokládají a za koho je mají sousedé. Rozlišil vlastní jádro, okrajové území a přechodnou oblast; výsledek ověřoval na lidové kultuře."
+msgstr "J. Štika (1973) asked what people considered themselves to be and what their neighbours considered them to be. He distinguished the core proper, the edge area and the transition area, and checked the result against folk culture."
+
+msgid "J. Válek (Naše Valašsko 1930) vycházel ze zjišťování pro národopisnou výstavu roku 1895 s dotazy na místě. K Valašsku počítal i Frenštátsko, Štramberk, Starojicko, Kelečsko a Zlín."
+msgstr "J. Válek (Naše Valašsko 1930) drew on the survey for the ethnographic exhibition of 1895, with enquiries made on the spot. He also counted Frenštátsko, Štramberk, Starojicko, Kelečsko and Zlín as part of Valašsko."
+
+msgid "J. Klvaňa (1916) popsal valašské kroje v osmnácti okrscích od Hranic a Hodslavic po Brumov a Malenovice. O Kelečsku, Hranicku, Starojicku a Hodslavsku píše, že je připojil, protože nejsou hanácké ani lašské."
+msgstr "J. Klvaňa (1916) described Wallachian costumes in eighteen districts from Hranice and Hodslavice to Brumov and Malenovice. Of Kelečsko, Hranicko, Starojicko and Hodslavsko he writes that he included them because they are neither Hanak nor Lach."
+
+msgid "B. Dudík (1873) vedl hranici valašského kroje přes Fryšták, Rusavu, Branky, Hodslavice a Štramberk k Palkovicím, na jihu přes Šanov, Nevšovou, Provodov a Želechovice."
+msgstr "B. Dudík (1873) drew the boundary of Wallachian costume through Fryšták, Rusava, Branky, Hodslavice and Štramberk towards Palkovice, and in the south through Šanov, Nevšová, Provodov and Želechovice."
+
+msgid "A. Jeřábková (sborník Slovácko 1968–69) kladla na počátek 19. století hranici valašského typu oděvu až za Luhačovice a Bojkovice."
+msgstr "A. Jeřábková (Slovácko yearbook 1968–69) placed the boundary of the Wallachian type of dress at the beginning of the 19th century all the way beyond Luhačovice and Bojkovice."
+
+msgid "Podle nářečí"
+msgstr "By dialect"
+
+msgid "F. Bartoš (Dialektologie moravská 1886) vyjmenoval pohraniční farnosti valašského nářečí: Štítná, Vlachovice, Újezd, Zádveřice, Hvozdná, Štípa, Fryšták, Rusava, Rajnochovice, Loučka, Branky, Choryně a Lešná. Proti slovenskému nářečí tu hranici vedl podle kroje (haleny)."
+msgstr "F. Bartoš (Dialektologie moravská 1886) listed the border parishes of the Wallachian dialect: Štítná, Vlachovice, Újezd, Zádveřice, Hvozdná, Štípa, Fryšták, Rusava, Rajnochovice, Loučka, Branky, Choryně and Lešná. Against the (Moravian) Slovak dialect he drew the boundary here by costume (the halena, a coarse woollen coat)."
+
+msgid "Štika (1973) upozorňuje, že se hranice jednotlivých nářečních znaků většinou nekryjí."
+msgstr "Štika (1973) points out that the boundaries of individual dialect features mostly do not coincide."
+
+msgid "Podle panství a správy"
+msgstr "By estates and administration"
+
+msgid "Popisy panství z 18. a 19. století (F. J. Schwoy, G. Wolny) mluví o Valaších hlavně na panstvích Rožnov a Meziříčí, Vsetín, Brumov a Hukvaldy."
+msgstr "Descriptions of the estates from the 18th and 19th centuries (F. J. Schwoy, G. Wolny) speak of Wallachs mainly on the estates of Rožnov and Meziříčí, Vsetín, Brumov and Hukvaldy."
+
+msgid "Dá se vést přesná hranice"
+msgstr "Can an exact boundary be drawn"
+
+msgid "Přechodná pásma místo čáry"
+msgstr "Transition zones instead of a line"
+
+msgid "R. Jeřábek (Národopisná encyklopedie 2007) soudí, že pokusy o přesnou hranici po katastrech nedávají přijatelné výsledky."
+msgstr "R. Jeřábek (the Ethnographic Encyclopaedia, Národopisná encyklopedie, 2007) holds that attempts at an exact boundary by cadastral area do not yield acceptable results."
+
+msgid "Štika (1973) má na západě široké přechodné území: Zlínsko, Malenovicko, Fryštácko, hostýnské Záhoří a Kelečsko."
+msgstr "Štika (1973) has a broad transition area in the west: Zlínsko, Malenovicko, Fryštácko, the Hostýn part of Záhoří and Kelečsko."
+
+msgid "Soupis obcí"
+msgstr "A list of municipalities"
+
+msgid "M. Václavek (Adresář a popis Valašska, 1898) vypsal kolem 190 obcí „dle starého rozdělení Valašska“."
+msgstr "M. Václavek (Adresář a popis Valašska, 1898) listed around 190 municipalities “according to the old division of Valašsko”."
+
+msgid "Válek (1929, podle R. Jeřábka 2000) napočítal 203 obcí."
+msgstr "Válek (1929, according to R. Jeřábek 2000) counted 203 municipalities."
+
+msgid "Jak se rozsah měnil"
+msgstr "How the extent changed"
+
+msgid "Menší Valašsko před 19. stoletím"
+msgstr "A smaller Valašsko before the 19th century"
+
+msgid "K. J. Jurende (1815) má Valachy u pramenů Bečvy, u Rožnova a Meziříčí; Valachy kolem Vsetína, Klobouk a Brumova nazývá podle E. Axmana Zálesáky."
+msgstr "K. J. Jurende (1815) has Wallachs at the sources of the Bečva, near Rožnov and Meziříčí; according to E. Axman, he calls the Wallachs around Vsetín, Klobouky and Brumov Zálesáci."
+
+msgid "K. Kadlec (1916) podle J. V. Práska uvádí jako západní mez na konci 18. století čáru Valašské Meziříčí – Valašské Klobouky; Kelč, Fryšták, Vizovice a Zlín se podle něj počítají k Valašsku až později."
+msgstr "K. Kadlec (1916), following J. V. Prásek, gives the line Valašské Meziříčí – Valašské Klobouky as the western limit at the end of the 18th century; according to him, Kelč, Fryšták, Vizovice and Zlín were counted as part of Valašsko only later."
+
+msgid "Podle Štiky (1973) se jádro během 19. století rozšířilo z panství hukvaldského, rožnovského a vsetínského na západ a na jih."
+msgstr "According to Štika (1973), during the 19th century the core expanded from the Hukvaldy, Rožnov and Vsetín estates to the west and south."
+
+msgid "Ústup na severu"
+msgstr "Retreat in the north"
+
+msgid "Štika (1973): Hukvaldsko s Frenštátem patřilo do poloviny 19. století k základnímu území Valašska; salaše a kroj tam zanikly a víc se zdůraznilo odlišné nářečí."
+msgstr "Štika (1973): until the mid-19th century Hukvaldsko with Frenštát belonged to the basic territory of Valašsko; the salaše (mountain sheep farms) and the costume died out there, and the different dialect came to be emphasised more."
+
+msgid "<1>Malach–Válka 2015:</1> ze 180 katastrů této mapy je ve Valašsku 171. Lešná a Perná jsou v Záhoří, Frenštátsko s Hodslavskem v přechodném pásu mezi Lašskem a Valašskem."
+msgstr "<1>Malach–Válka 2015:</1> of the 180 cadastral areas on this map, 171 are in Valašsko. Lešná and Perná are in Záhoří, Frenštátsko with Hodslavsko in the transition belt between Lašsko and Valašsko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> souvislá plocha Valašska nechává bez barvy Slavičínsko, jih Brumovska, okolí Malenovic, Lešensko a část Podhoří."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> the continuous area of Valašsko leaves Slavičínsko, the south of Brumovsko, the surroundings of Malenovice, Lešensko and part of Podhoří uncoloured."
+
+msgid "<1>J. Štika 1973:</1> mapa odlišuje okrajové a přechodné území od jádra; jako okraj má mimo jiné Slavičínsko, Lešensko, Hodslavsko a Frenštátsko, jako přechod Zlínsko a Fryštácko."
+msgstr "<1>J. Štika 1973:</1> the map distinguishes the edge and transition areas from the core; the edge includes, among others, Slavičínsko, Lešensko, Hodslavsko and Frenštátsko, the transition Zlínsko and Fryštácko."
+
+msgid "Zařazení v mapě po katastrech: Rozsah Valašska: jádro, okraje a přechod"
+msgstr "Classification on the map by cadastral area: The extent of Valašsko: core, edges and transition"
+
+msgid "Jihozápadní cíp mapy mezi Slavičínem, Vlárou a Bojkovicemi. Kroj tu měl valašské i slovácké prvky a zanikl už v 19. století. Prameny se liší v tom, zda tudy vede okraj Valašska, okraj Slovácka, nebo luhačovské Zálesí. Pohled ze strany Slovácka popisuje sporné území 4 u mapy Slovácka."
+msgstr "The south-western corner of the map between Slavičín, the Vlára and Bojkovice. The costume here had elements of both Valašsko and Slovácko and died out as early as the 19th century. The sources differ on whether this is where the edge of Valašsko, the edge of Slovácko or Luhačovské Zálesí runs. The perspective from the Slovácko side is described in disputed area 4 of the map of Slovácko."
+
+msgid "Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Rokytnice"
+msgstr "Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Rokytnice"
+
+msgid "Mimo Valašsko, ke Slovákům"
+msgstr "Outside Valašsko, with the people of Slovácko"
+
+msgid "F. Bartoš (1886): slavičínská farnost patří podle nářečí i bývalého kroje ke Slovákům."
+msgstr "F. Bartoš (1886): by both dialect and former costume, Slavičín parish belongs with the people of Slovácko."
+
+msgid "F. V. Peřinka (Val.-Klobucký okres, 1905) to přejímá; kroj označuje za poloslovácký až polovalašský."
+msgstr "F. V. Peřinka (Val.-Klobucký okres, 1905) adopts this; he describes the costume as half Slovácko to half Wallachian."
+
+msgid "M. Václavek (1898) Slavičínsko mezi obcemi Valašska nemá; J. Válek ho vynechal na mapě z roku 1910 i ve stati z roku 1930."
+msgstr "M. Václavek (1898) does not have Slavičínsko among the municipalities of Valašsko; J. Válek left it out both on his map of 1910 and in his article of 1930."
+
+msgid "K. Pavlištík (Zlínsko, 1995) kreslí Slavičín a Rokytnici na Slovácku."
+msgstr "K. Pavlištík (Zlínsko, 1995) draws Slavičín and Rokytnice in Slovácko."
+
+msgid "K luhačovskému Zálesí"
+msgstr "Part of Luhačovské Zálesí"
+
+msgid "A. Václavík (1930) a K. Pavlištík (1995) k němu počítají Nevšovou, Lipovou, Rudimov a Petrůvku."
+msgstr "A. Václavík (1930) and K. Pavlištík (1995) count Nevšová, Lipová, Rudimov and Petrůvka as part of it."
+
+msgid "O. Floriánová a kol. (Lidové stavby známé neznámé, 2009) vedou podle staveb k Zálesí většinu Slavičínska a Vrbětice; Rokytnice je u nich na rozhraní."
+msgstr "O. Floriánová et al. (Lidové stavby známé neznámé, 2009) assign most of Slavičínsko and Vrbětice to Zálesí on the basis of buildings; they have Rokytnice in the boundary zone."
+
+msgid "Krojem k Valašsku"
+msgstr "Part of Valašsko by costume"
+
+msgid "B. Dudík (1873) vede hranici valašského kroje přes Šanov, Rokytnici, Bohuslavice nad Vláří a Nevšovou; Slavičín zůstává uvnitř."
+msgstr "B. Dudík (1873) draws the boundary of Wallachian costume through Šanov, Rokytnice, Bohuslavice nad Vláří and Nevšová; Slavičín remains inside."
+
+msgid "A. Jeřábková (1968–69) počítá slavičínsko-bojkovský kroj počátku 19. století k valašskému typu."
+msgstr "A. Jeřábková (1968–69) counts the Slavičín-Bojkovice costume of the beginning of the 19th century as part of the Wallachian type."
+
+msgid "Okraj Valašska"
+msgstr "Edge of Valašsko"
+
+msgid "J. Štika (1973): Valaši z jádra obyvatele Slavičínska za Valachy nemají, cizí sousedé ano; vlastní povědomí je nevýrazné, ale spíš valašské. Na obrázku s jeho hranicí z roku 2009 leží Slavičínsko vně."
+msgstr "J. Štika (1973): Wallachs from the core do not regard the inhabitants of Slavičínsko as Wallachs, while neighbours from outside do; their own sense of identity is indistinct, but more Wallachian than not. In the figure with his boundary from 2009, Slavičínsko lies outside."
+
+msgid "J. Klvaňa (1918) popisuje kroj jako valašsko-slovenský: severní obce tíhly k Valachům, jižní k Bánovu."
+msgstr "J. Klvaňa (1918) describes the costume as Wallachian-Slovak: the northern villages inclined towards the Wallachs, the southern ones towards Bánov."
+
+msgid "Č. Kramoliš (1925): na Slavičínsku byl kroj „poloslovácký i polovalašský“."
+msgstr "Č. Kramoliš (1925): in Slavičínsko the costume was “both half Slovácko and half Wallachian”."
+
+msgid "Dnešní vědomí obyvatel"
+msgstr "The inhabitants’ sense of identity today"
+
+msgid "M. Šerý a P. Šimáček (Geografie 2013): většina dotázaných na Valašskokloboucku kreslila Slavičín do Valašska."
+msgstr "M. Šerý and P. Šimáček (Geografie 2013): most of the respondents in Valašskokloboucko drew Slavičín as part of Valašsko."
+
+msgid "Š. Hýblová (diplomová práce UP 2020): na mapách dotázaných ze Slavičínska leží Slavičín v pásmu, které k Valašsku zahrnula polovina až tři čtvrtiny z nich."
+msgstr "Š. Hýblová (master’s thesis, UP 2020): on the maps drawn by respondents from Slavičínsko, Slavičín lies in the zone that half to three quarters of them included in Valašsko."
+
+msgid "Bohuslavice nad Vláří a Šanov"
+msgstr "Bohuslavice nad Vláří and Šanov"
+
+msgid "Mimo Valašsko"
+msgstr "Outside Valašsko"
+
+msgid "Válek (1930): Bohuslavice nad Vláří vyloučil z Valašska už brumovský výbor pro výstavu roku 1895."
+msgstr "Válek (1930): Bohuslavice nad Vláří was excluded from Valašsko already by the Brumov committee for the exhibition of 1895."
+
+msgid "Štika (1973) má Šanov v přechodném území mezi Valašskem a Kopanicemi."
+msgstr "Štika (1973) has Šanov in the transition area between Valašsko and Kopanice."
+
+msgid "Obě obce jsou na Dudíkově hranici valašského kroje (1873) a mezi krajními obcemi valašského typu u Jeřábkové (1968–69)."
+msgstr "Both villages are on Dudík’s boundary of Wallachian costume (1873) and among the outermost villages of the Wallachian type in Jeřábková (1968–69)."
+
+msgid "Bohuslavice nad Vláří zahrnuly do Valašska nejméně tři čtvrtiny dotázaných u Hýblové (2020)."
+msgstr "In Hýblová (2020), at least three quarters of the respondents included Bohuslavice nad Vláří in Valašsko."
+
+msgid "Vlachovice, Vrbětice, Vlachova Lhota, Křekov a Haluzice"
+msgstr "Vlachovice, Vrbětice, Vlachova Lhota, Křekov and Haluzice"
+
+msgid "Bartoš (1886): Vlachovice jsou pohraniční valašská farnost."
+msgstr "Bartoš (1886): Vlachovice is a border Wallachian parish."
+
+msgid "Václavek (1898) řadí Vlachovice, Vrbětice a Vlachovu Lhotu k Brumovsku, Křekov ke Klobucku a Haluzice k Záhorsku."
+msgstr "Václavek (1898) assigns Vlachovice, Vrbětice and Vlachova Lhota to Brumovsko, Křekov to Klobucko and Haluzice to Záhorsko."
+
+msgid "Štika (1973) je má v jádru; Vlachovice a Haluzice jsou jeho krajní obce."
+msgstr "Štika (1973) has them in the core; Vlachovice and Haluzice are its outermost villages in his view."
+
+msgid "Krojem na rozhraní"
+msgstr "In the boundary zone by costume"
+
+msgid "Klvaňa (1918) je kromě Haluzic, které nejmenuje, počítá ke slavičínsko-bojkovskému okrsku. V soupisu valašských krojů z roku 1916 chybějí."
+msgstr "Klvaňa (1918) counts them, except for Haluzice, which he does not mention, as part of the Slavičín-Bojkovice district. They are missing from the 1916 list of Wallachian costumes."
+
+msgid "Václavík (1930, s. 10) uvádí podle Klvani jako čistě valašské obce až Jestřabí, Popov, Lipinu, Mirošov, Újezd a Loučku."
+msgstr "Václavík (1930, p. 10), following Klvaňa, names as purely Wallachian villages only Jestřabí, Popov, Lipina, Mirošov, Újezd and Loučka."
+
+msgid "<1>Malach–Válka 2015:</1> celé Slavičínsko i Vlachovsko je ve Valašsku, které pokračuje až k Bojkovicím a Pitínu."
+msgstr "<1>Malach–Válka 2015:</1> all of Slavičínsko and Vlachovsko is in Valašsko, which continues as far as Bojkovice and Pitín."
+
+msgid "<1>Plocek 2002:</1> Slavičínsko a Vlachovsko jsou v barvě Valašska, Rokytnice a Rudimov na rozhraní, Šanov většinou na Uherskobrodsku."
+msgstr "<1>Plocek 2002:</1> Slavičínsko and Vlachovsko are in the colour of Valašsko, Rokytnice and Rudimov in the boundary zone, Šanov mostly in Uherskobrodsko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Slavičínsko i Vlachovsko zůstávají bez barvy."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> both Slavičínsko and Vlachovsko remain uncoloured."
+
+msgid "<1>J. Válek 1910:</1> Slavičínsko, Rokytnice a Bohuslavice nad Vláří leží vně čáry, Vlachovsko uvnitř."
+msgstr "<1>J. Válek 1910:</1> Slavičínsko, Rokytnice and Bohuslavice nad Vláří lie outside the line, Vlachovsko inside."
+
+msgid "Zařazení v mapě po katastrech: Slavičínsko a Vlachovsko"
+msgstr "Classification on the map by cadastral area: Slavičínsko and Vlachovsko"
+
+msgid "Václavek 1898"
+msgstr "Václavek 1898"
+
+msgid "Klvaňa 1916"
+msgstr "Klvaňa 1916"
+
+msgid "Slavičínsko, přechod: Slovácko"
+msgstr "Slavičínsko, transition: Slovácko"
+
+msgid "slavičínská farnost: ke Slovákům (Bartoš, Peřinka); okraj Valašska (Štika 1973)"
+msgstr "Slavičín parish: with the people of Slovácko (Bartoš, Peřinka); edge of Valašsko (Štika 1973)"
+
+msgid "slavičínsko-bojkovský (1918)"
+msgstr "Slavičín-Bojkovice (1918)"
+
+msgid "k luhačovskému Zálesí (Václavík, Pavlištík); okraj Valašska (Štika 1973)"
+msgstr "part of Luhačovské Zálesí (Václavík, Pavlištík); edge of Valašsko (Štika 1973)"
+
+msgid "Slovácko (Pavlištík 1995); hranice valašského kroje (Dudík, Jeřábková); okraj Valašska (Štika 1973)"
+msgstr "Slovácko (Pavlištík 1995); boundary of Wallachian costume (Dudík, Jeřábková); edge of Valašsko (Štika 1973)"
+
+msgid "vyloučeny z Valašska roku 1895 (Válek 1930); valašský typ kroje (Jeřábková)"
+msgstr "excluded from Valašsko in 1895 (Válek 1930); Wallachian type of costume (Jeřábková)"
+
+msgid "krajní obec valašského kroje (Dudík, Jeřábková); přechod ke Kopanicím (Štika 1973)"
+msgstr "outermost village of Wallachian costume (Dudík, Jeřábková); transition to Kopanice (Štika 1973)"
+
+msgid "pohraniční valašská farnost (Bartoš); jádro (Štika 1973)"
+msgstr "border Wallachian parish (Bartoš); core (Štika 1973)"
+
+msgid "Klobucko"
+msgstr "Klobucko"
+
+msgid "slavičínsko-bojkovský kroj (Klvaňa 1918); jádro (Štika 1973)"
+msgstr "Slavičín-Bojkovice costume (Klvaňa 1918); core (Štika 1973)"
+
+msgid "Záhorsko"
+msgstr "Záhorsko"
+
+msgid "krajní obec jádra (Štika 1973); „někdy“ k Zálesí (Václavík)"
+msgstr "outermost village of the core (Štika 1973); “sometimes” part of Zálesí (Václavík)"
+
+msgid "luhačovsko-pozlovský (1918)"
+msgstr "Luhačovice-Pozlovice (1918)"
+
+msgid "Zálesí (Václavík); přechod (Štika 1973)"
+msgstr "Zálesí (Václavík); transition (Štika 1973)"
+
+msgid "v přechodném území Valašska, Bojkovice a Krhov jen zčásti (Štika 1973); valašský typ kroje počátku 19. století (Jeřábková)"
+msgstr "in the transition area of Valašsko, Bojkovice and Krhov only partly (Štika 1973); Wallachian type of costume of the beginning of the 19th century (Jeřábková)"
+
+msgid "Sloupce „Václavek 1898“ a „Klvaňa 1916“ převádějí na dnešní katastry výčty obcí obou autorů (podoblast, krojový okrsek); pomlčka znamená, že pramen obec nejmenuje. Údaje s letopočtem 1918 jsou z Klvaňovy pozdější práce o krojích Slovácka, s rokem 1947 z doplňku A. Kubeši. Sloupec „Malach–Válka“ je strojově přečtený z georeferencované mapy a je orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6; malý podíl často znamená přechodný pás, který mapa kreslí šrafou."
+msgstr "The columns “Václavek 1898” and “Klvaňa 1916” convert the two authors’ lists of municipalities (sub-area, costume district) to today’s cadastral areas; a dash means that the source does not mention the municipality. Entries dated 1918 come from Klvaňa’s later work on the costumes of Slovácko, those dated 1947 from A. Kubeša’s supplement. The “Malach–Válka” column is machine-read from the georeferenced map and is indicative only; the number in brackets is the share of the prevailing colour where it is below 0.6; a small share often means a transition belt, which the map draws as hatching."
+
+msgid "Dolní část údolí Dřevnice od Želechovic po Malenovice s vesnicemi na jih od Zlína. Bývalá panství zlínské a malenovické leží na styku Valašska, Slovácka a Hané a prameny je řadí ke všem třem, nebo je mají za přechodné území."
+msgstr "The lower part of the Dřevnice valley from Želechovice to Malenovice, with the villages to the south of Zlín. The former Zlín and Malenovice estates lie where Valašsko, Slovácko and Haná meet, and the sources assign them to all three or regard them as a transition area."
+
+msgid "Zlín a východní část údolí (Příluky, Lužkovice, Želechovice, Lípa, Jaroslavice, Kudlov, Prštné, Mladcová)"
+msgstr "Zlín and the eastern part of the valley (Příluky, Lužkovice, Želechovice, Lípa, Jaroslavice, Kudlov, Prštné, Mladcová)"
+
+msgid "J. Klvaňa (1916) má valašský krojový okrsek Zlínsko: Zlín, Prštné, Mladcová, Příluky, Lužkovice, Klečůvka, Želechovice, Lípa, Jaroslavice a Kudlov."
+msgstr "J. Klvaňa (1916) has a Wallachian costume district of Zlínsko: Zlín, Prštné, Mladcová, Příluky, Lužkovice, Klečůvka, Želechovice, Lípa, Jaroslavice and Kudlov."
+
+msgid "F. Bartoš už roku 1886 poznamenal, že podle kroje by Zlínsko patřilo k Valašsku; v druhém dílu Dialektologie (1895) to potvrzuje a zlínské nářečí vede mezi valašskými."
+msgstr "F. Bartoš noted as early as 1886 that by costume Zlínsko would belong to Valašsko; in the second volume of Dialektologie (1895) he confirms this and lists the Zlín dialect among the Wallachian ones."
+
+msgid "L. Rutte (Naše Valašsko 1941) má Zlínsko i Malenovsko za nejzápadnější výspu Valašska, zároveň za uzel tří oblastí."
+msgstr "L. Rutte (Naše Valašsko 1941) regards both Zlínsko and Malenovsko as the westernmost outpost of Valašsko and at the same time as a node of three regions."
+
+msgid "J. Válek (1930) počítá k Valašsku Zlín s Březnicí; V. Kovářů (Zlínsko, 1995) řadí kroj Zlína a okolí k valašským."
+msgstr "J. Válek (1930) counts Zlín with Březnice as part of Valašsko; V. Kovářů (Zlínsko, 1995) places the costume of Zlín and its surroundings among the Wallachian ones."
+
+msgid "F. V. Peřinka (Vizovský okres, 1907) počítá skoro celé zlínské panství k Valašsku, na jiném místě ale píše, že Zlínsko samo je ryze slovenské."
+msgstr "F. V. Peřinka (Vizovský okres, 1907) counts almost the whole Zlín estate as part of Valašsko, but elsewhere writes that Zlínsko itself is purely (Moravian) Slovak."
+
+msgid "Bartoš (1886) řadil zlínské nářečí ke slovenskému; lid panství se podle něj nehlásil k žádnému kmeni a jeho kroj se lišil od všech sousedů."
+msgstr "Bartoš (1886) classed the Zlín dialect as (Moravian) Slovak; according to him, the people of the estate did not claim to belong to any tribe and their costume differed from that of all their neighbours."
+
+msgid "Mapa L. Klabusaye (1892) má Příluky, Lužkovice, Želechovice, Lípu, Jaroslavice a Kudlov na Slovensku, tedy na Slovácku."
+msgstr "The map by L. Klabusay (1892) has Příluky, Lužkovice, Želechovice, Lípa, Jaroslavice and Kudlov in “Slovensko”, that is, in Slovácko."
+
+msgid "M. Václavek (1898) Zlín ani obce kolem něj k Valašsku nepočítá."
+msgstr "M. Václavek (1898) does not count Zlín or the villages around it as part of Valašsko."
+
+msgid "J. Štika (1973) má bývalé zlínské panství v přechodném území, Lípu a Klečůvku na okraji Valašska. Valašský vliv se podle něj v novější době spíš upevnil."
+msgstr "J. Štika (1973) has the former Zlín estate in the transition area, and Lípa and Klečůvka on the edge of Valašsko. According to him, Wallachian influence rather strengthened in more recent times."
+
+msgid "K. Pavlištík (Zlínsko, 1995) spojuje bývalá panství malenovické, zlínské, lukovské a vizovické do přechodové oblasti Podřevnicko."
+msgstr "K. Pavlištík (Zlínsko, 1995) combines the former estates of Malenovice, Zlín, Lukov and Vizovice into the transition area Podřevnicko."
+
+msgid "A. Jeřábková (2000, 2007) řadí okolí Zlína ke smíšenému typu kroje jihozápadního Valašska."
+msgstr "A. Jeřábková (2000, 2007) assigns the surroundings of Zlín to the mixed costume type of south-western Valašsko."
+
+msgid "Malenovsko (Malenovice, Louky, Lhotka, Karlovice, Lhota, Salaš, Březnice)"
+msgstr "Malenovsko (Malenovice, Louky, Lhotka, Karlovice, Lhota, Salaš, Březnice)"
+
+msgid "Klvaňa (1916) má Malenovsko jako samostatný valašský okrsek; kroj tu podle něj přecházel do slováckého."
+msgstr "Klvaňa (1916) has Malenovsko as a separate Wallachian district; according to him, the costume here was passing into that of Slovácko."
+
+msgid "A. Jeřábková (1968–69) uvádí Lhotku, Louky, Malenovice, Karlovice a Salaš jako krajní obce valašského typu oděvu na počátku 19. století."
+msgstr "A. Jeřábková (1968–69) gives Lhotka, Louky, Malenovice, Karlovice and Salaš as the outermost villages of the Wallachian type of dress at the beginning of the 19th century."
+
+msgid "Válek na mapě z roku 1910 i ve stati z roku 1930 malenovické panství k Valašsku nepočítá."
+msgstr "Neither on his map of 1910 nor in his article of 1930 does Válek count the Malenovice estate as part of Valašsko."
+
+msgid "Louky, Malenovice, Salaš, Lhotka, Lhota a Karlovice mají podle J. Běliče dolské nářečí. J. Kolařík (Zlínsko, 1995) dodává, že se mluvčí dolských nářečí pokládají za Moravské Slováky, ale u Salaše a případně Malenovic má tuto hranici za posunutou příliš na východ."
+msgstr "According to J. Bělič, Louky, Malenovice, Salaš, Lhotka, Lhota and Karlovice have the dolské dialect. J. Kolařík (Zlínsko, 1995) adds that speakers of the dolské dialects regard themselves as Moravian Slovaks, but in the case of Salaš and possibly Malenovice he considers this boundary to be shifted too far east."
+
+msgid "Štika (1973) má Malenovice, Louky, Lhotku, Karlovice, Lhotu a Salaš v přechodné oblasti."
+msgstr "Štika (1973) has Malenovice, Louky, Lhotka, Karlovice, Lhota and Salaš in the transition area."
+
+msgid "Březnici řadí A. Václavík (1930) mezi obce, které se počítají k Zálesí jen někdy."
+msgstr "A. Václavík (1930) places Březnice among the villages that are counted as part of Zálesí only sometimes."
+
+msgid "<1>Malach–Válka 2015:</1> celé Zlínsko i Malenovsko je ve Valašsku, okolí Zlína a Vizovic v něm má vyznačené Podřevnicko; na západě sousedí s Hanou, u Karlovic se Slováckem."
+msgstr "<1>Malach–Válka 2015:</1> all of Zlínsko and Malenovsko is in Valašsko, within which the surroundings of Zlín and Vizovice are marked as Podřevnicko; in the west it borders on Haná, near Karlovice on Slovácko."
+
+msgid "<1>Plocek 2002:</1> Zlín, Malenovice, Želechovice, Březnice a Salaš jsou v barvě luhačovského Zálesí, Lužkovice a Klečůvka ve Valašsku, západní okraj zůstává bílý."
+msgstr "<1>Plocek 2002:</1> Zlín, Malenovice, Želechovice, Březnice and Salaš are in the colour of Luhačovské Zálesí, Lužkovice and Klečůvka in Valašsko, and the western edge remains white."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Zlín je v ploše Valašska, Malenovice, Louky, Karlovice, Lhota a Salaš zůstávají bez barvy."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Zlín is in the area of Valašsko; Malenovice, Louky, Karlovice, Lhota and Salaš remain uncoloured."
+
+msgid "<1>J. Válek 1910:</1> Zlín leží přímo na čáře, Příluky, Lužkovice, Želechovice a Kudlov uvnitř, Prštné, Mladcová a Malenovsko vně."
+msgstr "<1>J. Válek 1910:</1> Zlín lies right on the line, Příluky, Lužkovice, Želechovice and Kudlov inside, Prštné, Mladcová and Malenovsko outside."
+
+msgid "Zařazení v mapě po katastrech: Zlínsko a Malenovsko"
+msgstr "Classification on the map by cadastral area: Zlínsko and Malenovsko"
+
+msgid "Zlínsko, přechod: Haná a Slovácko"
+msgstr "Zlínsko, transition: Haná and Slovácko"
+
+msgid "valašský kroj (Klvaňa, Rutte); mimo Valašsko (Bartoš 1886, Václavek); přechod (Štika 1973, Pavlištík)"
+msgstr "Wallachian costume (Klvaňa, Rutte); outside Valašsko (Bartoš 1886, Václavek); transition (Štika 1973, Pavlištík)"
+
+msgid "valašský kroj (Klvaňa, Rutte); vně čáry (Válek 1910)"
+msgstr "Wallachian costume (Klvaňa, Rutte); outside the line (Válek 1910)"
+
+msgid "valašský kroj (Klvaňa, Rutte); Slovensko (Klabusay 1892); přechod (Štika 1973)"
+msgstr "Wallachian costume (Klvaňa, Rutte); “Slovensko” (Klabusay 1892); transition (Štika 1973)"
+
+msgid "okraj Valašska (Štika 1973); Lípa na Slovensku, Klečůvka na čáře (Klabusay 1892)"
+msgstr "edge of Valašsko (Štika 1973); Lípa in “Slovensko”, Klečůvka on the line (Klabusay 1892)"
+
+msgid "Malenovsko"
+msgstr "Malenovsko"
+
+msgid "valašské Malenovsko (Klvaňa); dolské nářečí (Bělič); přechod (Štika 1973)"
+msgstr "Wallachian Malenovsko (Klvaňa); dolské dialect (Bělič); transition (Štika 1973)"
+
+msgid "ke Zlínsku (Bartoš 1886); valašské Malenovsko (Klvaňa); „někdy“ k Zálesí (Václavík)"
+msgstr "part of Zlínsko (Bartoš 1886); Wallachian Malenovsko (Klvaňa); “sometimes” part of Zálesí (Václavík)"
+
+msgid "kroj hanácký"
+msgstr "Hanak costume"
+
+msgid "kroj hanácký (Klvaňa); dolské nářečí (Kolařík 1995 podle Běliče)"
+msgstr "Hanak costume (Klvaňa); dolské dialect (Kolařík 1995 after Bělič)"
+
+msgid "valašské Malenovsko (Klvaňa) a valašský typ kroje (Jeřábková); Oldřichovice a Bohuslavice mimo Valašsko (Štika 1973)"
+msgstr "Wallachian Malenovsko (Klvaňa) and Wallachian type of costume (Jeřábková); Oldřichovice and Bohuslavice outside Valašsko (Štika 1973)"
+
+msgid "Bývalé panství Lukov na západním okraji Hostýnských vrchů. Směrem k Holešovu začíná Haná a prameny se liší v tom, kde přesně. Fryštácký kroj měl hanácké prvky a obyvatelé Fryštáku neměli vyhraněné vědomí příslušnosti."
+msgstr "The former Lukov estate on the western edge of the Hostýnské vrchy. Haná begins in the direction of Holešov, and the sources differ on exactly where. The Fryšták costume had Hanak elements and the inhabitants of Fryšták had no clear-cut sense of belonging."
+
+msgid "Fryšták, Dolní a Horní Ves, Vítová, Lukov, Lukoveček, Štípa, Kostelec"
+msgstr "Fryšták, Dolní Ves and Horní Ves, Vítová, Lukov, Lukoveček, Štípa, Kostelec"
+
+msgid "F. Bartoš (1886) počítá farnosti Fryšták a Štípa k pohraničním valašským."
+msgstr "F. Bartoš (1886) counts the parishes of Fryšták and Štípa among the border Wallachian ones."
+
+msgid "Mapa L. Klabusaye (1892), výčet M. Václavka (1898) i J. Válek (1910 a 1930) mají bývalé lukovské panství ve Valašsku."
+msgstr "The map by L. Klabusay (1892), the list by M. Václavek (1898) and J. Válek (1910 and 1930) all have the former Lukov estate in Valašsko."
+
+msgid "J. Klvaňa (1916) má Fryštácko mezi valašskými okrsky, krojem poněkud hanácké."
+msgstr "J. Klvaňa (1916) has Fryštácko among the Wallachian districts, somewhat Hanak in costume."
+
+msgid "P. Kvasnička (Holešovský okres, 1929): v Lukovečku a dál na východ je kroj valašský, Fryšták má vlastní zvláštní kroj."
+msgstr "P. Kvasnička (Holešovský okres, 1929): in Lukoveček and further east the costume is Wallachian; Fryšták has a distinctive costume of its own."
+
+msgid "B. Dudík (1873) má Fryšták jako nejzazší hranici Valachů a zároveň rozhraní Hanáků, Slováků a Valachů."
+msgstr "B. Dudík (1873) has Fryšták as the furthest limit of the Wallachs and at the same time the boundary zone between the Hanaks, the people of Slovácko and the Wallachs."
+
+msgid "Okraj a přechod k Hané"
+msgstr "Edge and transition to Haná"
+
+msgid "J. Štika (1973): Lukoveček, Lukov, Vítová a Štípa se k Valachům hlásí, ale Kašava a Vlčková je za ně nemají; Fryšták je nevyhraněný a jeho kultura přechodná. Na obrázku s jeho hranicí z roku 2009 leží všechny vně."
+msgstr "J. Štika (1973): Lukoveček, Lukov, Vítová and Štípa identify as Wallachian, but Kašava and Vlčková do not regard them as such; Fryšták is not clear-cut and its culture is transitional. In the figure with his boundary from 2009, all of them lie outside."
+
+msgid "K. Pavlištík (Zlínsko, 1995) kreslí Fryšták, Lukov i Držkovou v přechodovém Podřevnicku."
+msgstr "K. Pavlištík (Zlínsko, 1995) draws Fryšták, Lukov and Držková in transitional Podřevnicko."
+
+msgid "G. Wolny (1838) řadí celé lukovské panství k Hanákům a Valachy tu neuvádí."
+msgstr "G. Wolny (1838) assigns the whole Lukov estate to the Hanaks and does not mention Wallachs here."
+
+msgid "V. Kovářů (Zlínsko, 1995) uvádí na Fryštácku kroj východní Hané."
+msgstr "V. Kovářů (Zlínsko, 1995) gives the costume of eastern Haná for Fryštácko."
+
+msgid "Kde začíná Haná (Racková, Přílepy, Žopy)"
+msgstr "Where Haná begins (Racková, Přílepy, Žopy)"
+
+msgid "Za Fryštákem a Lukovečkem"
+msgstr "Beyond Fryšták and Lukoveček"
+
+msgid "Bartoš (1895) jmenuje jako pohraniční hanácké osady Rackovou, Přílepy, Žopy, Dobrotice a Brusné; stejně je má Klabusay (1892)."
+msgstr "Bartoš (1895) names Racková, Přílepy, Žopy, Dobrotice and Brusné as border Hanak settlements; Klabusay (1892) has them the same way."
+
+msgid "Neostré rozhraní"
+msgstr "A blurred boundary zone"
+
+msgid "Štika (1973): v Přílepích, Žopách a Dobroticích se nemají za pravé Hanáky; Rackovou počítají Přílepští kvůli nářečí k Valachům."
+msgstr "Štika (1973): in Přílepy, Žopy and Dobrotice people do not consider themselves true Hanaks; the people of Přílepy count Racková among the Wallachs because of its dialect."
+
+msgid "Racková se sama představuje jako poslední hanácká osada."
+msgstr "Racková presents itself as the last Hanak settlement."
+
+msgid "Rusava"
+msgstr "Rusava"
+
+msgid "Bartoš (1886), Klabusay (1892), Václavek (1898), Válek i Štika (1973); u Štiky je to nejzápadnější obec jádra."
+msgstr "Bartoš (1886), Klabusay (1892), Václavek (1898), Válek and Štika (1973); in Štika it is the westernmost village of the core."
+
+msgid "Klvaňa (1916) jí dává samostatný okrsek valašského kroje, A. Jeřábková (2007) zvláštní podobu severního typu."
+msgstr "Klvaňa (1916) gives it a separate district of Wallachian costume, A. Jeřábková (2007) a distinct form of the northern type."
+
+msgid "Enkláva mimo souvislé Valašsko"
+msgstr "An enclave outside continuous Valašsko"
+
+msgid "Valašské muzeum v přírodě (2015) ji uvádí mezi valašskými enklávami, které vznikly osídlením v 17. století."
+msgstr "The Wallachian Open Air Museum (2015) lists it among the Wallachian enclaves that arose through settlement in the 17th century."
+
+msgid "Dotázaní na Valašskokloboucku roku 2011 kladli Rusavu a Hostýnské vrchy většinou mimo Valašsko (Šerý a Šimáček 2013)."
+msgstr "In 2011, respondents in Valašskokloboucko mostly placed Rusava and the Hostýnské vrchy outside Valašsko (Šerý and Šimáček 2013)."
+
+msgid "<1>Malach–Válka 2015:</1> celé Fryštácko i Rusava jsou ve Valašsku."
+msgstr "<1>Malach–Válka 2015:</1> all of Fryštácko and Rusava are in Valašsko."
+
+msgid "<1>Plocek 2002:</1> Fryštácko je v barvě Valašska, Dolní Ves a Kostelec zůstávají bílé."
+msgstr "<1>Plocek 2002:</1> Fryštácko is in the colour of Valašsko; Dolní Ves and Kostelec remain white."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Fryštácko i Rusava jsou v ploše Valašska."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> both Fryštácko and Rusava are in the area of Valašsko."
+
+msgid "<1>L. Klabusay 1892:</1> hranici Valašska kreslí západně od Fryštáku a Lukovečka."
+msgstr "<1>L. Klabusay 1892:</1> draws the boundary of Valašsko to the west of Fryšták and Lukoveček."
+
+msgid "Zařazení v mapě po katastrech: Fryštácko a Lukovsko"
+msgstr "Classification on the map by cadastral area: Fryštácko and Lukovsko"
+
+msgid "Fryštácko, přechod: Haná"
+msgstr "Fryštácko, transition: Haná"
+
+msgid "pohraniční valašská farnost (Bartoš 1886); přechod (Štika 1973)"
+msgstr "border Wallachian parish (Bartoš 1886); transition (Štika 1973)"
+
+msgid "hlásí se k Valachům, okraj (Štika 1973); lukovské panství (Válek 1930)"
+msgstr "professes to be Wallachian, edge (Štika 1973); Lukov estate (Válek 1930)"
+
+msgid "valašský kroj (Kvasnička 1929); hlásí se k Valachům (Štika 1973)"
+msgstr "Wallachian costume (Kvasnička 1929); professes to be Wallachian (Štika 1973)"
+
+msgid "Štika (1973) v textu okraj, na mapě přechod"
+msgstr "Štika (1973): edge in the text, transition on the map"
+
+msgid "Slušovsko"
+msgstr "Slušovsko"
+
+msgid "Hvozdensko"
+msgstr "Hvozdensko"
+
+msgid "jádro (Štika 1973); valašské osady s nářečím blízkým zlínskému (Bartoš 1886)"
+msgstr "core (Štika 1973); Wallachian settlements with a dialect close to that of Zlín (Bartoš 1886)"
+
+msgid "jádro (Štika 1973); Držková v Podřevnicku (Pavlištík 1995)"
+msgstr "core (Štika 1973); Držková in Podřevnicko (Pavlištík 1995)"
+
+msgid "Rusavsko"
+msgstr "Rusavsko"
+
+msgid "samostatný okrsek kroje (Klvaňa); enkláva (Valašské muzeum 2015); jádro (Štika 1973)"
+msgstr "separate costume district (Klvaňa); enclave (Wallachian Open Air Museum 2015); core (Štika 1973)"
+
+msgid "pohraniční hanácké osady (Bartoš 1895, Klabusay 1892)"
+msgstr "border Hanak settlements (Bartoš 1895, Klabusay 1892)"
+
+msgid "Horní povodí Dřevnice a Lutoninky. Většina pramenů je počítá k Valašsku, novější literatura ale zavedla název Podřevnicko a část autorů ho má za samostatné přechodové území. Samostatně se řeší Zádveřice, Raková a Veselá na rozhraní se Zlínskem."
+msgstr "The upper basin of the Dřevnice and the Lutoninka. Most sources count it as part of Valašsko, but more recent literature has introduced the name Podřevnicko and some authors regard it as a separate transition area. Zádveřice, Raková and Veselá, in the boundary zone with Zlínsko, are dealt with separately."
+
+msgid "Vizovice, Slušovice a obce na sever a východ od nich"
+msgstr "Vizovice, Slušovice and the municipalities to the north and east of them"
+
+msgid "M. Václavek (1898) tu má dvě podoblasti, Vyzovsko a Slušovsko; J. Klvaňa (1916) krojový okrsek Vizovsko."
+msgstr "M. Václavek (1898) has two sub-areas here, Vyzovsko and Slušovsko; J. Klvaňa (1916) has the costume district Vizovsko."
+
+msgid "Mapa L. Klabusaye (1892) řadí k Valašsku Slušovsko i Vizovicko."
+msgstr "The map by L. Klabusay (1892) assigns both Slušovsko and Vizovicko to Valašsko."
+
+msgid "J. Štika (1973) má Vizovice, Slušovice a vše na sever a východ od nich v jádru."
+msgstr "J. Štika (1973) has Vizovice, Slušovice and everything to the north and east of them in the core."
+
+msgid "J. Válek (1929, podle R. Jeřábka 2000) počítá Vizovice k jižnímu Valašsku, Z. Jelínková (1994) podle tanců ke střednímu."
+msgstr "J. Válek (1929, according to R. Jeřábek 2000) counts Vizovice as part of southern Valašsko, Z. Jelínková (1994), on the basis of dances, as part of central Valašsko."
+
+msgid "Přechodové Podřevnicko"
+msgstr "Transitional Podřevnicko"
+
+msgid "K. Pavlištík (Zlínsko, 1995) kreslí Vizovice i s okolím v přechodové oblasti; otázku přitom nepokládá za dořešenou."
+msgstr "K. Pavlištík (Zlínsko, 1995) draws Vizovice and its surroundings in the transition area, though without regarding the question as fully resolved."
+
+msgid "A. Jeřábková (2000, 2007) řadí Vizovicko ke smíšenému typu kroje; mužský oděv je bližší severnímu, ženský jižnímu typu."
+msgstr "A. Jeřábková (2000, 2007) assigns Vizovicko to the mixed costume type; men’s dress is closer to the northern type, women’s to the southern."
+
+msgid "Valaši i Slováci"
+msgstr "Both Wallachs and people of Slovácko"
+
+msgid "E. Peck (Holešovské hejtmanství, 1892) píše, že na Vizovicku sídlí Valaši a Slováci."
+msgstr "E. Peck (Holešovské hejtmanství, 1892) writes that Wallachs and people of Slovácko live in Vizovicko."
+
+msgid "F. V. Peřinka (Vizovský okres, 1907): okres se čítá k valašskému kmeni, ale ne celý."
+msgstr "F. V. Peřinka (Vizovský okres, 1907): the district is counted as part of the Wallachian tribe, but not all of it."
+
+msgid "Zádveřice, Raková a Veselá"
+msgstr "Zádveřice, Raková and Veselá"
+
+msgid "F. Bartoš (1886) má Zádveřice mezi pohraničními valašskými farnostmi; Václavek (1898) řadí všechny tři ke Slušovsku."
+msgstr "F. Bartoš (1886) has Zádveřice among the border Wallachian parishes; Václavek (1898) assigns all three to Slušovsko."
+
+msgid "Klvaňa (1916) popisuje Zádveřice jako samostatný okrsek valašského kroje."
+msgstr "Klvaňa (1916) describes Zádveřice as a separate district of Wallachian costume."
+
+msgid "Štika (1973) má Zádveřice, Rakovou a Veselou na mapě v okrajovém území."
+msgstr "Štika (1973) has Zádveřice, Raková and Veselá in the edge area on the map."
+
+msgid "Klabusay (1892) má Zádveřice na Slovensku, tedy na Slovácku."
+msgstr "Klabusay (1892) has Zádveřice in “Slovensko”, that is, in Slovácko."
+
+msgid "A. Václavík (1930) uvádí Zádveřice mezi obcemi, které se někdy počítají k luhačovskému Zálesí."
+msgstr "A. Václavík (1930) lists Zádveřice among the villages that are sometimes counted as part of Luhačovské Zálesí."
+
+msgid "Pojem Podřevnicko"
+msgstr "The term Podřevnicko"
+
+msgid "Užitečný název přechodového kraje"
+msgstr "A useful name for a transitional region"
+
+msgid "Jméno zavedl J. Žíla-Lipjan, podle R. Jeřábka (2000) po roce 1920, podle A. Prudké (2017) počátkem 30. let; Pavlištík (1995) ho používá pro bývalá panství Malenovice, Zlín, Lukov, Vizovice a statek Klečůvka."
+msgstr "The name was introduced by J. Žíla-Lipjan, according to R. Jeřábek (2000) after 1920, according to A. Prudká (2017) in the early 1930s; Pavlištík (1995) uses it for the former estates of Malenovice, Zlín, Lukov and Vizovice and the Klečůvka manor."
+
+msgid "A. Prudká (Acta musealia 2017): etnografové s tímto pojmem stále pracují."
+msgstr "A. Prudká (Acta musealia 2017): ethnographers still work with this term."
+
+msgid "Umělý název"
+msgstr "An artificial name"
+
+msgid "R. Jeřábek (2000, 2007): název je nelidový a vyčleňování Podřevnicka bezdůvodné."
+msgstr "R. Jeřábek (2000, 2007): the name is not of folk origin and there is no reason to single out Podřevnicko."
+
+msgid "<1>Malach–Válka 2015:</1> Vizovicko je ve Valašsku, část kolem Vizovic a Zlína má vyznačenou podoblast Podřevnicko."
+msgstr "<1>Malach–Válka 2015:</1> Vizovicko is in Valašsko; the part around Vizovice and Zlín is marked as the sub-area Podřevnicko."
+
+msgid "<1>Plocek 2002:</1> celé Vizovicko i Zádveřice jsou v barvě Valašska."
+msgstr "<1>Plocek 2002:</1> all of Vizovicko, including Zádveřice, is in the colour of Valašsko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Podřevnicko je jen jméno uvnitř plochy Valašska."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Podřevnicko is only a name within the area of Valašsko."
+
+msgid "Zařazení v mapě po katastrech: Vizovicko, Slušovsko a pojem Podřevnicko"
+msgstr "Classification on the map by cadastral area: Vizovicko, Slušovsko and the term Podřevnicko"
+
+msgid "Vyzovsko"
+msgstr "Vyzovsko"
+
+msgid "Vizovsko"
+msgstr "Vizovsko"
+
+msgid "jádro (Štika 1973); Vizovice v Podřevnicku (Pavlištík 1995)"
+msgstr "core (Štika 1973); Vizovice in Podřevnicko (Pavlištík 1995)"
+
+msgid "jádro (Štika 1973); bývalé panství Lukov"
+msgstr "core (Štika 1973); former Lukov estate"
+
+msgid "jádro (Štika 1973); Václavek ji má na Fryštácku, Klvaňa na Vizovsku"
+msgstr "core (Štika 1973); Václavek has it in Fryštácko, Klvaňa in Vizovsko"
+
+msgid "Vizovicko, přechod: Slovácko"
+msgstr "Vizovicko, transition: Slovácko"
+
+msgid "Zádveřicko"
+msgstr "Zádveřicko"
+
+msgid "pohraniční valašská farnost (Bartoš); Slovensko (Klabusay 1892); okraj (Štika 1973)"
+msgstr "border Wallachian parish (Bartoš); “Slovensko” (Klabusay 1892); edge (Štika 1973)"
+
+msgid "okraj (Štika 1973); vně hranice z roku 2009"
+msgstr "edge (Štika 1973); outside the boundary from 2009"
+
+msgid "Hvozdensko / Vizovsko"
+msgstr "Hvozdensko / Vizovsko"
+
+msgid "na rozhraní dvou krojových okrsků (Klvaňa); okraj (Štika 1973)"
+msgstr "in the boundary zone of two costume districts (Klvaňa); edge (Štika 1973)"
+
+msgid "Severní úbočí Hostýnských vrchů nad Bystřicí pod Hostýnem. Lesnaté údolí Juhyně osídlili pasekáři, obce blíž Bystřici patří k jejímu spádu. Prameny je kladou na okraj Valašska, na Záhoří nebo k Hané."
+msgstr "The northern slopes of the Hostýnské vrchy above Bystřice pod Hostýnem. The wooded valley of the Juhyně was settled by pasekáři (settlers on forest clearings); the villages closer to Bystřice belong to its catchment. The sources place them on the edge of Valašsko, in Záhoří or in Haná."
+
+msgid "Chvalčov a Chvalčova Lhota"
+msgstr "Chvalčov and Chvalčova Lhota"
+
+msgid "Mapa L. Klabusaye (1892) má obě obce ve Valašsku."
+msgstr "The map by L. Klabusay (1892) has both villages in Valašsko."
+
+msgid "K Hané nebo Záhoří"
+msgstr "Part of Haná or Záhoří"
+
+msgid "F. Bartoš (1895) jmenuje Chvalčov mezi pohraničními hanáckými osadami."
+msgstr "F. Bartoš (1895) names Chvalčov among the border Hanak settlements."
+
+msgid "M. Václavek (1898) je mezi valašskými obcemi nemá. J. Válek (1930): dříve byly valašské, dnes tíhnou k Bystřici."
+msgstr "M. Václavek (1898) does not have them among the Wallachian villages. J. Válek (1930): they used to be Wallachian, today they gravitate towards Bystřice."
+
+msgid "Okraj, nebo přechod"
+msgstr "Edge or transition"
+
+msgid "J. Štika (1973) je v textu počítá k okraji Valašska, na mapě k přechodnému hostýnskému Záhoří."
+msgstr "J. Štika (1973) counts them as part of the edge of Valašsko in the text, and as part of the transitional Hostýn part of Záhoří on the map."
+
+msgid "Vlastní krojový okrsek"
+msgstr "A costume district of its own"
+
+msgid "A. Kubeša (Naše Valašsko 1947) doplnil ke Klvaňovým okrskům Bystřicko."
+msgstr "A. Kubeša (Naše Valašsko 1947) added Bystřicko to Klvaňa’s districts."
+
+msgid "Rajnochovice a Podhradní Lhota"
+msgstr "Rajnochovice and Podhradní Lhota"
+
+msgid "Bartoš (1886): Rajnochovice jsou pohraniční valašská farnost; B. Dudík (1873) tudy vede hranici valašského kroje."
+msgstr "Bartoš (1886): Rajnochovice is a border Wallachian parish; B. Dudík (1873) draws the boundary of Wallachian costume through here."
+
+msgid "Klabusay (1892) i Válek (1910) je mají uvnitř, Václavek (1898) v podoblasti Kelecko."
+msgstr "Both Klabusay (1892) and Válek (1910) have them inside, Václavek (1898) in the sub-area Kelecko."
+
+msgid "Štika (1973) u Rajnochovic nerozhoduje, zda patří k jádru, nebo k okraji; na mapě jsou stejně jako Podhradní Lhota na okraji."
+msgstr "Štika (1973) does not decide whether Rajnochovice belongs to the core or to the edge; on the map it is on the edge, as is Podhradní Lhota."
+
+msgid "Kelečsko jako přilehlé území"
+msgstr "Kelečsko as an adjacent area"
+
+msgid "Valašské muzeum v přírodě (2015) řadí Rajnochovice ke Kelečsku, které uvádí jako území přilehlé k Valašsku."
+msgstr "The Wallachian Open Air Museum (2015) assigns Rajnochovice to Kelečsko, which it presents as an area adjacent to Valašsko."
+
+msgid "Bystřice pod Hostýnem"
+msgstr "Bystřice pod Hostýnem"
+
+msgid "K Záhoří"
+msgstr "Part of Záhoří"
+
+msgid "Klabusay (1892) i F. Přikryl (1891) ji mají na okraji Záhoří."
+msgstr "Both Klabusay (1892) and F. Přikryl (1891) have it on the edge of Záhoří."
+
+msgid "M. Hnilicová (sborník Muzeum a identita, 2016): dotázaní přiklánějí město spíš k Valašsku a starší z nich jméno Záhoří téměř neužívají. Autorka to vysvětluje mimo jiné souborem Rusava, folklorním hnutím a polohou pod horami."
+msgstr "M. Hnilicová (in the collected volume Muzeum a identita, 2016): respondents incline towards assigning the town to Valašsko, and the older ones among them hardly use the name Záhoří. The author explains this by, among other things, the Rusava ensemble, the folklore movement and the location below the mountains."
+
+msgid "<1>Malach–Válka 2015:</1> Rajnochovice a Podhradní Lhota jsou ve Valašsku, Chvalčov a Chvalčova Lhota na jeho rozhraní se Záhořím."
+msgstr "<1>Malach–Válka 2015:</1> Rajnochovice and Podhradní Lhota are in Valašsko, Chvalčov and Chvalčova Lhota in its boundary zone with Záhoří."
+
+msgid "<1>Plocek 2002:</1> Chvalčov, Chvalčova Lhota, Rajnochovice i Podhradní Lhota jsou v barvě Valašska."
+msgstr "<1>Plocek 2002:</1> Chvalčov, Chvalčova Lhota, Rajnochovice and Podhradní Lhota are all in the colour of Valašsko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Rajnochovice jsou v ploše Valašska, Chvalčov na jejím okraji, Chvalčova Lhota a Podhradní Lhota mimo ni."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Rajnochovice is in the area of Valašsko, Chvalčov on its edge, Chvalčova Lhota and Podhradní Lhota outside it."
+
+msgid "<1>J. Válek 1910:</1> Chvalčov a Chvalčova Lhota leží vně čáry."
+msgstr "<1>J. Válek 1910:</1> Chvalčov and Chvalčova Lhota lie outside the line."
+
+msgid "Zařazení v mapě po katastrech: Hostýnské vrchy: Chvalčov a Rajnochovice"
+msgstr "Classification on the map by cadastral area: Hostýnské vrchy: Chvalčov and Rajnochovice"
+
+msgid "Podhoří, přechod: Záhoří"
+msgstr "Podhoří, transition: Záhoří"
+
+msgid "Bystřicko (Kubeša 1947)"
+msgstr "Bystřicko (Kubeša 1947)"
+
+msgid "Valašsko (Klabusay 1892); pohraniční hanácká osada (Bartoš 1895); okraj, na mapě přechod (Štika 1973)"
+msgstr "Valašsko (Klabusay 1892); border Hanak settlement (Bartoš 1895); edge, transition on the map (Štika 1973)"
+
+msgid "Valašsko (Klabusay 1892); vně (Válek 1910 a 1930); okraj, na mapě přechod (Štika 1973)"
+msgstr "Valašsko (Klabusay 1892); outside (Válek 1910 and 1930); edge, transition on the map (Štika 1973)"
+
+msgid "Kelecko"
+msgstr "Kelecko"
+
+msgid "Kelecko – Podhoří"
+msgstr "Kelecko – Podhoří"
+
+msgid "pohraniční valašská farnost (Bartoš 1886); jádro, nebo okraj (Štika 1973); Kelečsko (Valašské muzeum 2015)"
+msgstr "border Wallachian parish (Bartoš 1886); core or edge (Štika 1973); Kelečsko (Wallachian Open Air Museum 2015)"
+
+msgid "hranice valašského kroje (Dudík); okraj (Štika 1973)"
+msgstr "boundary of Wallachian costume (Dudík); edge (Štika 1973)"
+
+msgid "okraj Záhoří (Přikryl, Klabusay); dotázaní ji dnes přiklánějí k Valašsku (Hnilicová)"
+msgstr "edge of Záhoří (Přikryl, Klabusay); respondents today incline towards assigning it to Valašsko (Hnilicová)"
+
+msgid "kelecké nářečí (Bartoš 1886), hanácká osada (Bartoš 1895); Kelecko (Václavek)"
+msgstr "Kelč dialect (Bartoš 1886), Hanak settlement (Bartoš 1895); Kelecko (Václavek)"
+
+msgid "Kraj mezi Kelčí, Brankami a Hostýnskými vrchy. Obce pod horami se blíží Valašsku, okolí Kelče má vlastní nářečí a kroj s hanáckými prvky. Hranice mezi Valašskem a Záhořím se tu proto kreslí na různých místech."
+msgstr "The country between Kelč, Branky and the Hostýnské vrchy. The villages below the mountains are close to Valašsko, while the surroundings of Kelč have their own dialect and a costume with Hanak elements. The boundary between Valašsko and Záhoří is therefore drawn in different places here."
+
+msgid "Kelč, Babice, Lhota, Komárovice, Kladeruby, Němetice"
+msgstr "Kelč, Babice, Lhota, Komárovice, Kladeruby, Němetice"
+
+msgid "M. Václavek (1898) má samostatnou podoblast Kelecko s dvaceti obcemi od Rajnochovic po Těšice; J. Válek (1910 a 1930) počítá Kelečsko k Valašsku."
+msgstr "M. Václavek (1898) has a separate sub-area Kelecko with twenty municipalities from Rajnochovice to Těšice; J. Válek (1910 and 1930) counts Kelečsko as part of Valašsko."
+
+msgid "J. Klvaňa (1916) připojil Kelecko k valašským krojům, protože není hanácké ani lašské."
+msgstr "J. Klvaňa (1916) included Kelecko with the Wallachian costumes because it is neither Hanak nor Lach."
+
+msgid "Přetisk Dudíkovy práce O národních krojích moravských (1893, s. 10) počítá v dodatku Kelč mezi hlavnější města valašská. F. Bartoš (1885) ji s okolím počítá ještě k Valašsku, řečí se podle něj ale liší."
+msgstr "The reprint of Dudík’s work O národních krojích moravských (1893, p. 10) counts Kelč among the main Wallachian towns in an addendum. F. Bartoš (1885) still counts it and its surroundings as part of Valašsko, though according to him it differs in speech."
+
+msgid "E. Domluvil (Val.-Meziříčský okres, 1914): obyvatelé Kladerub, Komárovic a Němetic se od Valachů lišili krojem i nářečím."
+msgstr "E. Domluvil (Val.-Meziříčský okres, 1914): the inhabitants of Kladeruby, Komárovice and Němetice differed from the Wallachs in both costume and dialect."
+
+msgid "Přechodné nebo přilehlé území"
+msgstr "Transitional or adjacent area"
+
+msgid "F. Bartoš (1886) má kelecké jako zvláštní různořečí v kapitole o valašském nářečí."
+msgstr "F. Bartoš (1886) has the Kelč dialect as a distinct subdialect in the chapter on the Wallachian dialect."
+
+msgid "J. Štika (1973) vede Kelečsko v přechodném území."
+msgstr "J. Štika (1973) places Kelečsko in the transition area."
+
+msgid "Valašské muzeum v přírodě (2015) ho zpracovává s Valašskem jako přilehlé území."
+msgstr "The Wallachian Open Air Museum (2015) treats it together with Valašsko as an adjacent area."
+
+msgid "L. Uhlíková a kol. (Zlínský kraj v lidové písni, 2021) počítají Kelečsko k okrajovým oblastem Valašska."
+msgstr "L. Uhlíková et al. (Zlínský kraj v lidové písni, 2021) count Kelečsko among the edge areas of Valašsko."
+
+msgid "Kunovice, Police a Komárno"
+msgstr "Kunovice, Police and Komárno"
+
+msgid "B. Dudík (1873) má Police jako hraniční obec Valachů; podle Bartoše (1886) jsou valašským sousedstvím keleckého nářečí."
+msgstr "B. Dudík (1873) has Police as a boundary village of the Wallachs; according to Bartoš (1886) they are Wallachian neighbours of the Kelč dialect."
+
+msgid "Václavek (1898) řadí Kunovice a Komárno ke Kelecku, Police k Meziříčsku; všechny jsou u něj ve Valašsku."
+msgstr "Václavek (1898) assigns Kunovice and Komárno to Kelecko and Police to Meziříčsko; all of them are in Valašsko in his work."
+
+msgid "Domluvil (1914): Kunovice a Police se od Valachů lišily krojem i nářečím; kunovický kroj byl zčásti valašský a zčásti hanácký."
+msgstr "Domluvil (1914): Kunovice and Police differed from the Wallachs in both costume and dialect; the Kunovice costume was partly Wallachian and partly Hanak."
+
+msgid "L. Klabusay (1892) má Komárno na Záhoří a obec se k němu hlásí i sama."
+msgstr "L. Klabusay (1892) has Komárno in Záhoří, and the municipality itself also professes to belong there."
+
+msgid "Okraj a přechod"
+msgstr "Edge and transition"
+
+msgid "Štika (1973) má Police na okraji Valašska a Kunovice s Komárnem v přechodném území."
+msgstr "Štika (1973) has Police on the edge of Valašsko and Kunovice and Komárno in the transition area."
+
+msgid "Branky, Loučka, Podolí a Lázy"
+msgstr "Branky, Loučka, Podolí and Lázy"
+
+msgid "Bartoš (1886): Branky a Loučka jsou pohraniční valašské farnosti. Václavek (1898) je řadí k Meziříčsku."
+msgstr "Bartoš (1886): Branky and Loučka are border Wallachian parishes. Václavek (1898) assigns them to Meziříčsko."
+
+msgid "Klvaňa (1916) je má v části okrsku nazvané Podhoří, která je možná samostatným okrskem."
+msgstr "Klvaňa (1916) has them in the part of a district called Podhoří, which is possibly a separate district."
+
+msgid "Štika (1973) má na mapě všechny čtyři na okraji; v textu jmenuje Branky ještě jako krajní obec jádra."
+msgstr "Štika (1973) has all four on the edge on the map; in the text he still names Branky as an outermost village of the core."
+
+msgid "Domluvil (1914): kroj ve farnosti Loučka býval zčásti valašský a zčásti hanácký; vzhledem je Loučka podobná záhorským dědinám."
+msgstr "Domluvil (1914): the costume in Loučka parish used to be partly Wallachian and partly Hanak; in appearance Loučka resembles the villages of Záhoří."
+
+msgid "Kelečsko"
+msgstr "Kelečsko"
+
+msgid "Valašské muzeum v přírodě (2015) je počítá ke Kelečsku."
+msgstr "The Wallachian Open Air Museum (2015) counts them as part of Kelečsko."
+
+msgid "Choryně"
+msgstr "Choryně"
+
+msgid "Bartoš (1886): pohraniční valašská farnost; Václavek (1898) ji řadí k Meziříčsku, Štika (1973) na okraj Valašska."
+msgstr "Bartoš (1886): a border Wallachian parish; Václavek (1898) assigns it to Meziříčsko, Štika (1973) to the edge of Valašsko."
+
+msgid "K Záhoří a Hané"
+msgstr "Part of Záhoří and Haná"
+
+msgid "Domluvil (1914): zástavbou se podobá záhorským osadám. A. Jeřábková (2000) píše, že se v Choryni údajně nosil i hanácký kroj, možná ojediněle."
+msgstr "Domluvil (1914): in its built form it resembles the settlements of Záhoří. A. Jeřábková (2000) writes that Hanak costume was reportedly also worn in Choryně, perhaps in isolated cases."
+
+msgid "<1>Malach–Válka 2015:</1> Kunovice, Police, Branky a Loučka jsou ve Valašsku; Kelč, Babice a Němetice v regionu Kelečsko, Pobečví a Záhoří. Choryně, Kladeruby a Komárno leží na rozhraní."
+msgstr "<1>Malach–Válka 2015:</1> Kunovice, Police, Branky and Loučka are in Valašsko; Kelč, Babice and Němetice in the region Kelečsko, Pobečví and Záhoří. Choryně, Kladeruby and Komárno lie in the boundary zone."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Branky, Loučka, Podolí a Lázy jsou v ploše Valašska, Kunovice, Komárno a Kelečsko bez barvy, Police na okraji."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Branky, Loučka, Podolí and Lázy are in the area of Valašsko, Kunovice, Komárno and Kelečsko are uncoloured, Police is on the edge."
+
+msgid "<1>J. Válek 1910:</1> celé Kelečsko je uvnitř čáry Valašska."
+msgstr "<1>J. Válek 1910:</1> all of Kelečsko is inside the line of Valašsko."
+
+msgid "Zařazení v mapě po katastrech: Kelečsko a Podhoří"
+msgstr "Classification on the map by cadastral area: Kelečsko and Podhoří"
+
+msgid "Kelecko ve Valašsku (Václavek, Klvaňa, Válek); vlastní různořečí (Bartoš 1886); přechod (Štika 1973)"
+msgstr "Kelecko in Valašsko (Václavek, Klvaňa, Válek); a subdialect of its own (Bartoš 1886); transition (Štika 1973)"
+
+msgid "kroj a nářečí jiné než valašské (Domluvil 1914); Kelečsko (Valašské muzeum 2015)"
+msgstr "costume and dialect other than Wallachian (Domluvil 1914); Kelečsko (Wallachian Open Air Museum 2015)"
+
+msgid "kroj zčásti valašský, zčásti hanácký (Domluvil 1914); přechod (Štika 1973)"
+msgstr "costume partly Wallachian, partly Hanak (Domluvil 1914); transition (Štika 1973)"
+
+msgid "Meziříčsko"
+msgstr "Meziříčsko"
+
+msgid "hranice Valachů (Dudík); podhorácký kroj (Domluvil 1914); okraj (Štika 1973)"
+msgstr "boundary of the Wallachs (Dudík); podhorácký (foothill) costume (Domluvil 1914); edge (Štika 1973)"
+
+msgid "Záhoří (Klabusay 1892 i obec sama); Kelecko ve Valašsku (Václavek)"
+msgstr "Záhoří (Klabusay 1892 and the municipality itself); Kelecko in Valašsko (Václavek)"
+
+msgid "pohraniční valašská farnost (Bartoš); v textu jádro, na mapě okraj (Štika 1973)"
+msgstr "border Wallachian parish (Bartoš); core in the text, edge on the map (Štika 1973)"
+
+msgid "Podhoří (Klvaňa); okraj (Štika 1973); Kelečsko (Valašské muzeum 2015)"
+msgstr "Podhoří (Klvaňa); edge (Štika 1973); Kelečsko (Wallachian Open Air Museum 2015)"
+
+msgid "pohraniční valašská farnost (Bartoš); snad i hanácký kroj (Jeřábková 2000); okraj (Štika 1973)"
+msgstr "border Wallachian parish (Bartoš); perhaps also Hanak costume (Jeřábková 2000); edge (Štika 1973)"
+
+msgid "Meziříčsko (Václavek); Kelečsko (Valašské muzeum 2015); jádro (Štika 1973)"
+msgstr "Meziříčsko (Václavek); Kelečsko (Wallachian Open Air Museum 2015); core (Štika 1973)"
+
+msgid "Obce v Moravské bráně severně od Valašského Meziříčí, na předělu Bečvy a Odry. Vedle valašských prvků tu byly kroje a čepce z Kravařska a nářečí s lašskými rysy. Prameny proto posouvají okraj Valašska od Valašského Meziříčí až za Starý Jičín."
+msgstr "Municipalities in the Moravian Gate north of Valašské Meziříčí, on the divide between the Bečva and the Odra. Alongside Wallachian elements there were costumes and bonnets from Kravařsko and a dialect with Lach features. The sources therefore shift the edge of Valašsko from Valašské Meziříčí to beyond Starý Jičín."
+
+msgid "Lešná, Lhotka, Perná, Příluky, Vysoká, Jasenice, Mštěnovice a Bynina"
+msgstr "Lešná, Lhotka, Perná, Příluky, Vysoká, Jasenice, Mštěnovice and Bynina"
+
+msgid "F. Bartoš (1886) má Lešnou mezi pohraničními valašskými farnostmi; M. Václavek (1898) řadí Lešensko k Meziříčsku."
+msgstr "F. Bartoš (1886) has Lešná among the border Wallachian parishes; M. Václavek (1898) assigns Lešensko to Meziříčsko."
+
+msgid "J. Klvaňa (1916) má Lešnou, Lhotku, Pernou, Příluky a Vysokou v okrsku Hustopečsko a Jasenici, Mštěnovice a Byninu na Valašskomeziříčsku; obojí mezi valašskými kroji."
+msgstr "J. Klvaňa (1916) has Lešná, Lhotka, Perná, Příluky and Vysoká in the district Hustopečsko, and Jasenice, Mštěnovice and Bynina in Valašskomeziříčsko; both are among the Wallachian costumes."
+
+msgid "G. Wolny (1835) uvádí na panství Lešná valašské nářečí."
+msgstr "G. Wolny (1835) reports the Wallachian dialect on the Lešná estate."
+
+msgid "Přechod ke Kravařsku"
+msgstr "Transition to Kravařsko"
+
+msgid "E. Domluvil (Val.-Meziříčský okres, 1914): Lešná, Lhotka, Perná, Příluky a Vysoká tvoří přechod ke Kravařsku a nosily se tu kravařské čepce. Byninu má krojem i stavbami za valašskou."
+msgstr "E. Domluvil (Val.-Meziříčský okres, 1914): Lešná, Lhotka, Perná, Příluky and Vysoká form a transition to Kravařsko, and Kravařsko bonnets were worn here. He regards Bynina as Wallachian in both costume and buildings."
+
+msgid "J. Štika (1973) klade všechny do okrajového území, Vysokou jen na mapě."
+msgstr "J. Štika (1973) places all of them in the edge area, Vysoká only on the map."
+
+msgid "Hustopečsko a Pobečví"
+msgstr "Hustopečsko and Pobečví"
+
+msgid "Klvaňa (1916) má Hustopečsko mezi valašskými okrsky, Václavek (1898) je připojuje k podoblasti Jicko."
+msgstr "Klvaňa (1916) has Hustopečsko among the Wallachian districts; Václavek (1898) attaches it to the sub-area Jicko."
+
+msgid "Hranický okres (Vlastivěda moravská, 1909) uvádí valašské prvky kroje v Hustopečích a Miloticích."
+msgstr "Hranický okres (Vlastivěda moravská, 1909) reports Wallachian elements of costume in Hustopeče and Milotice."
+
+msgid "Štika (1973) má Pobečví až po Špičky v přechodném území."
+msgstr "Štika (1973) has Pobečví as far as Špičky in the transition area."
+
+msgid "Hranicko podle Klvani (1916) krojem i nářečím tíhlo k Hané."
+msgstr "According to Klvaňa (1916), Hranicko inclined towards Haná in both costume and dialect."
+
+msgid "Starojicko"
+msgstr "Starojicko"
+
+msgid "J. Válek (1910 a 1930) i Václavek (1898, Jicko) je počítají k Valašsku. Bartoš (1886) má starojické různořečí mezi valašskými."
+msgstr "Both J. Válek (1910 and 1930) and Václavek (1898, Jicko) count it as part of Valašsko. Bartoš (1886) has the Starý Jičín subdialect among the Wallachian ones."
+
+msgid "Štika (1973): asi deset obcí se kloní spíš k Valachům a označení Lach odmítá; na mapě je má v přechodném území."
+msgstr "Štika (1973): about ten villages lean rather towards the Wallachs and reject the designation Lach; on the map he has them in the transition area."
+
+msgid "R. Malach a M. Válka (2015) je mají v Kravařsku, R. Jeřábek (mapa v Národopisné encyklopedii, 2007) v ploše Kravařska a Lašska. Štika takové zařazení pokládá podle A. Turka za umělé."
+msgstr "R. Malach and M. Válka (2015) have it in Kravařsko, R. Jeřábek (map in the Národopisná encyklopedie, 2007) in the area of Kravařsko and Lašsko. Štika, following A. Turek, considers such a classification artificial."
+
+msgid "<1>Malach–Válka 2015:</1> Lešná a Perná jsou v regionu Kelečsko, Pobečví a Záhoří, Lhotka na jeho rozhraní s Valašskem; Jasenice, Vysoká a Bynina v pásu k Lašsku. Starojicko je v Kravařsku."
+msgstr "<1>Malach–Válka 2015:</1> Lešná and Perná are in the region Kelečsko, Pobečví and Záhoří, Lhotka in its boundary zone with Valašsko; Jasenice, Vysoká and Bynina in the belt towards Lašsko. Starojicko is in Kravařsko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Lešná, Lhotka, Perná a Vysoká zůstávají bez barvy, Jasenice je na okraji, Příluky, Mštěnovice a Bynina jsou ve Valašsku, Starý Jičín v Kravařsku."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Lešná, Lhotka, Perná and Vysoká remain uncoloured, Jasenice is on the edge, Příluky, Mštěnovice and Bynina are in Valašsko, Starý Jičín in Kravařsko."
+
+msgid "<1>J. Válek 1910:</1> uvnitř čáry Valašska je Lešensko, Hustopečsko i Starojicko."
+msgstr "<1>J. Válek 1910:</1> Lešensko, Hustopečsko and Starojicko are all inside the line of Valašsko."
+
+msgid "Zařazení v mapě po katastrech: Lešensko, Hustopečsko a Starojicko"
+msgstr "Classification on the map by cadastral area: Lešensko, Hustopečsko and Starojicko"
+
+msgid "Valašskomeziříčsko, přechod: Kravařsko"
+msgstr "Valašskomeziříčsko, transition: Kravařsko"
+
+msgid "Hustopečsko"
+msgstr "Hustopečsko"
+
+msgid "pohraniční valašská farnost (Bartoš); přechod ke Kravařsku (Domluvil 1914); okraj (Štika 1973)"
+msgstr "border Wallachian parish (Bartoš); transition to Kravařsko (Domluvil 1914); edge (Štika 1973)"
+
+msgid "kravařské čepce, přechod ke Kravařsku (Domluvil 1914); okraj (Štika 1973)"
+msgstr "Kravařsko bonnets, transition to Kravařsko (Domluvil 1914); edge (Štika 1973)"
+
+msgid "kravařské čepce, ještě se zelenými valašskými župicemi (Domluvil 1914)"
+msgstr "Kravařsko bonnets, still with green Wallachian župice (short coats) (Domluvil 1914)"
+
+msgid "Valašskomeziříčsko (Klvaňa); okraj (Štika 1973)"
+msgstr "Valašskomeziříčsko (Klvaňa); edge (Štika 1973)"
+
+msgid "krojem i stavbami valašská (Domluvil 1914); okraj (Štika 1973)"
+msgstr "Wallachian in both costume and buildings (Domluvil 1914); edge (Štika 1973)"
+
+msgid "Jicko"
+msgstr "Jicko"
+
+msgid "valašské prvky kroje (Vlastivěda 1909); přechod (Štika 1973)"
+msgstr "Wallachian elements of costume (Vlastivěda 1909); transition (Štika 1973)"
+
+msgid "k Valašsku (Václavek, Válek); přechod (Štika 1973)"
+msgstr "part of Valašsko (Václavek, Válek); transition (Štika 1973)"
+
+msgid "Severní úpatí Beskyd od Hostašovic po Trojanovice. Valašský kroj a pastevectví se tu setkávají s lašským nářečím. Prameny posuzují různě i jednotlivé části tohoto pásu."
+msgstr "The northern foot of the Beskydy from Hostašovice to Trojanovice. Wallachian costume and pastoralism meet the Lach dialect here. The sources also differ in how they judge the individual parts of this belt."
+
+msgid "Frenštát, Trojanovice a Bordovice"
+msgstr "Frenštát, Trojanovice and Bordovice"
+
+msgid "J. Felix (Frenštátský okres, 1908): obyvatelé Frenštátu si říkají Valaši. V celém okrese jsou zvyky stejné a kroj býval stejný jako na Rožnovsku, Meziříčsku a Vsetínsku, jen nářečí se poněkud liší."
+msgstr "J. Felix (Frenštátský okres, 1908): the inhabitants of Frenštát call themselves Wallachs. Throughout the district the customs are the same, and the costume used to be the same, as in Rožnovsko, Meziříčsko and Vsetínsko; only the dialect differs somewhat."
+
+msgid "M. Václavek (1898) má samostatnou podoblast Frenštátsko; J. Válek (1930) počítá k Valašsku celý frenštátský okres."
+msgstr "M. Václavek (1898) has a separate sub-area Frenštátsko; J. Válek (1930) counts the whole Frenštát district as part of Valašsko."
+
+msgid "Z. Jelínková (Valašsko, 1994) má Frenštátsko mezi podoblastmi severního Valašska."
+msgstr "Z. Jelínková (Valašsko, 1994) has Frenštátsko among the sub-areas of northern Valašsko."
+
+msgid "F. Bartoš (1885) počítá k Valašsku i Frenštát s okolím."
+msgstr "F. Bartoš (1885) also counts Frenštát and its surroundings as part of Valašsko."
+
+msgid "F. Bartoš (1886) má okolí Frenštátu v lašském nářečí, i když si tam lidé Laši neříkali; k Lašsku je podle Štiky (1973) výslovně zařadil až později."
+msgstr "F. Bartoš (1886) has the surroundings of Frenštát in the Lach dialect, even though people there did not call themselves Lachs; according to Štika (1973), he explicitly assigned it to Lašsko only later."
+
+msgid "J. Klvaňa (1916) kladl Frenštátsko k Lašsku a do soupisu valašských krojů ho nepojal; okrsek Frenštátsko doplnil A. Kubeša (1947)."
+msgstr "J. Klvaňa (1916) placed Frenštátsko in Lašsko and did not include it in the list of Wallachian costumes; the district Frenštátsko was added by A. Kubeša (1947)."
+
+msgid "Přednáška O lidu lašském (Moravská orlice 1903) počítá velkou část okresu k Lachům, ale přiznává, že Lach se spíš prohlásí za Valacha."
+msgstr "The lecture O lidu lašském (Moravská orlice 1903) counts a large part of the district among the Lachs, but admits that a Lach would sooner declare himself a Wallach."
+
+msgid "Pomezí a okraj"
+msgstr "Borderland and edge"
+
+msgid "Z. Jelínková (Lašsko, 1996) vymezuje valašsko-lašské pomezí od Frenštátu a Trojanovic ke Kunčicím, Kozlovicím a Hukvaldům."
+msgstr "Z. Jelínková (Lašsko, 1996) defines the Valašsko–Lašsko borderland as running from Frenštát and Trojanovice to Kunčice, Kozlovice and Hukvaldy."
+
+msgid "Štika (1973): do poloviny 19. století patřilo k základnímu území Valašska; v době výzkumu bylo valašské povědomí nejvýraznější v Trojanovicích, zřejmé v Bordovicích a Frenštátě."
+msgstr "Štika (1973): until the mid-19th century it belonged to the basic territory of Valašsko; at the time of the research, the Wallachian sense of identity was most pronounced in Trojanovice, and evident in Bordovice and Frenštát."
+
+msgid "Valašské muzeum v přírodě (2015) má Frenštátsko jako přilehlé území."
+msgstr "The Wallachian Open Air Museum (2015) has Frenštátsko as an adjacent area."
+
+msgid "D. Stránská (Naše Valašsko 1948) popisuje frenštátský kroj jako vlastní typ s vazbami na Kravařsko."
+msgstr "D. Stránská (Naše Valašsko 1948) describes the Frenštát costume as a type of its own with links to Kravařsko."
+
+msgid "Hodslavice, Hostašovice, Mořkov a Veřovice"
+msgstr "Hodslavice, Hostašovice, Mořkov and Veřovice"
+
+msgid "Bartoš (1886) řadí starojické různořečí Hodslavic, Mořkova a Veřovic k valašskému nářečí. B. Dudík (1873) vede hranici valašského kroje přes Hodslavice a Mořkov."
+msgstr "Bartoš (1886) assigns the Starý Jičín subdialect of Hodslavice, Mořkov and Veřovice to the Wallachian dialect. B. Dudík (1873) draws the boundary of Wallachian costume through Hodslavice and Mořkov."
+
+msgid "Klvaňa (1916) má mezi valašskými okrsky Hodslavsko; kroj podle něj u Hodslavic přecházel do lašského."
+msgstr "Klvaňa (1916) has Hodslavsko among the Wallachian districts; according to him, the costume near Hodslavice was passing into the Lach one."
+
+msgid "A. Jeřábková (2007) vede přes Hodslavice, Veřovice a Mořkov severní hranici valašského kroje."
+msgstr "A. Jeřábková (2007) draws the northern boundary of Wallachian costume through Hodslavice, Veřovice and Mořkov."
+
+msgid "Štika (1973) má všechny čtyři obce v okrajovém území."
+msgstr "Štika (1973) has all four villages in the edge area."
+
+msgid "Hodslavice se samy představují na rozhraní Kravařska a Valašska, Hostašovice jako kout Kravařska i vstupní brána na Valašsko."
+msgstr "Hodslavice presents itself as lying in the boundary zone of Kravařsko and Valašsko, Hostašovice as a corner of Kravařsko and also a gateway to Valašsko."
+
+msgid "Hranice Lašska"
+msgstr "Boundary of Lašsko"
+
+msgid "Jelínková (1996) vede přes Hodslavice a Veřovice hranici Lašska."
+msgstr "Jelínková (1996) draws the boundary of Lašsko through Hodslavice and Veřovice."
+
+msgid "<1>Malach–Válka 2015:</1> celý pás od Hostašovic po Trojanovice je v přechodné šrafě mezi Lašskem a Valašskem."
+msgstr "<1>Malach–Válka 2015:</1> the whole belt from Hostašovice to Trojanovice is in the transitional hatching between Lašsko and Valašsko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Valašsko a Lašsko odděluje úzký nevybarvený pás; Frenštát je na jeho valašské straně, Hodslavice zůstávají bez barvy."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Valašsko and Lašsko are separated by a narrow uncoloured belt; Frenštát is on its Valašsko side, Hodslavice remains uncoloured."
+
+msgid "<1>J. Válek 1910:</1> Frenštátsko i Hodslavsko jsou uvnitř čáry Valašska."
+msgstr "<1>J. Válek 1910:</1> both Frenštátsko and Hodslavsko are inside the line of Valašsko."
+
+msgid "Zařazení v mapě po katastrech: Frenštátsko a Hodslavsko"
+msgstr "Classification on the map by cadastral area: Frenštátsko and Hodslavsko"
+
+msgid "Frenštátsko a Hodslavsko, přechod: Lašsko"
+msgstr "Frenštátsko and Hodslavsko, transition: Lašsko"
+
+msgid "Frenštátsko"
+msgstr "Frenštátsko"
+
+msgid "Frenštátsko (Kubeša 1947)"
+msgstr "Frenštátsko (Kubeša 1947)"
+
+msgid "obyvatelé si říkají Valaši (Felix 1908); nářečím k Lachům (Bartoš); okraj (Štika 1973)"
+msgstr "the inhabitants call themselves Wallachs (Felix 1908); with the Lachs by dialect (Bartoš); edge (Štika 1973)"
+
+msgid "kroj býval jako na Rožnovsku (Felix 1908); nejvýraznější valašské povědomí (Štika 1973)"
+msgstr "the costume used to be as in Rožnovsko (Felix 1908); most pronounced Wallachian sense of identity (Štika 1973)"
+
+msgid "Frenštátsko (Václavek); zřejmé valašské povědomí (Štika 1973)"
+msgstr "Frenštátsko (Václavek); evident Wallachian sense of identity (Štika 1973)"
+
+msgid "Hodslavsko"
+msgstr "Hodslavsko"
+
+msgid "hranice kroje (Dudík, Jeřábková); starojické různořečí (Bartoš); okraj (Štika 1973)"
+msgstr "costume boundary (Dudík, Jeřábková); Starý Jičín subdialect (Bartoš); edge (Štika 1973)"
+
+msgid "starojické různořečí (Bartoš); severní hranice kroje (Jeřábková); okraj (Štika 1973)"
+msgstr "Starý Jičín subdialect (Bartoš); northern costume boundary (Jeřábková); edge (Štika 1973)"
+
+msgid "Jicko (Václavek); okraj (Štika 1973)"
+msgstr "Jicko (Václavek); edge (Štika 1973)"
+
+msgid "Frenštátsko ve Valašsku (Václavek); valašsko-lašské pomezí (Jelínková: Tichá)"
+msgstr "Frenštátsko in Valašsko (Václavek); Valašsko–Lašsko borderland (Jelínková: Tichá)"
+
+msgid "Vesnice bývalého hukvaldského panství pod Ondřejníkem a Lysou horou. Na mapě leží mimo Valašsko, v Lašsku. Starší prameny je ale k Valašsku počítaly a část obyvatel se k němu hlásí dodnes."
+msgstr "Villages of the former Hukvaldy estate below Ondřejník and Lysá hora. On the map they lie outside Valašsko, in Lašsko. Older sources, however, counted them as part of Valašsko, and some of the inhabitants still say they belong to it today."
+
+msgid "Kozlovice, Měrkovice, Kunčice, Pstruží, Lhotka"
+msgstr "Kozlovice, Měrkovice, Kunčice, Pstruží, Lhotka"
+
+msgid "V. Plotěný (Český lid 1903) popsal kroj „moravských Valachů v Kozlovicích a okolí“. Podle Frenštátského okresu (1908) se Kozlovičtí k Valachům hlásili; obec se tak představuje i dnes."
+msgstr "V. Plotěný (Český lid 1903) described the costume of the “Moravian Wallachs in Kozlovice and the surroundings”. According to Frenštátský okres (1908), the people of Kozlovice identified as Wallachs; the municipality presents itself in this way today as well."
+
+msgid "M. Václavek (1898) má Kozlovice a Kunčice na Frenštátsku, J. Válek (1910) i Pstruží uvnitř čáry Valašska."
+msgstr "M. Václavek (1898) has Kozlovice and Kunčice in Frenštátsko; J. Válek (1910) has Pstruží, too, inside the line of Valašsko."
+
+msgid "G. Wolny (1835) uvádí Valachy v horských obcích hukvaldského panství, mimo jiné v Kozlovicích, Měrkovicích, Kunčicích, Pstruží a Lhotce."
+msgstr "G. Wolny (1835) reports Wallachs in the mountain villages of the Hukvaldy estate, among others in Kozlovice, Měrkovice, Kunčice, Pstruží and Lhotka."
+
+msgid "J. Štika (1973) má Kozlovice, Měrkovice, Kunčice a Pstruží na okraji Valašska jako obce, které dříve patřily k vlastnímu Valašsku; Lhotku klade do přechodného území."
+msgstr "J. Štika (1973) has Kozlovice, Měrkovice, Kunčice and Pstruží on the edge of Valašsko, as villages that formerly belonged to Valašsko proper; he places Lhotka in the transition area."
+
+msgid "R. Malach a M. Válka (2015) i R. Jeřábek (mapa v Národopisné encyklopedii, 2007) je mají v Lašsku."
+msgstr "Both R. Malach and M. Válka (2015) and R. Jeřábek (map in the Národopisná encyklopedie, 2007) have them in Lašsko."
+
+msgid "Z. Jelínková (1996) tu má valašsko-lašské pomezí uvnitř Lašska."
+msgstr "Z. Jelínková (1996) has the Valašsko–Lašsko borderland here, within Lašsko."
+
+msgid "Čeladná, Ostravice a Staré Hamry"
+msgstr "Čeladná, Ostravice and Staré Hamry"
+
+msgid "Václavek (1898) řadí Čeladnou a Ostravici k Frenštátsku. Válek (1910) má všechny tři uvnitř čáry Valašska, Ostravici a Staré Hamry i ve Valašsku v užším smyslu."
+msgstr "Václavek (1898) assigns Čeladná and Ostravice to Frenštátsko. Válek (1910) has all three inside the line of Valašsko, and Ostravice and Staré Hamry also in Valašsko in the narrower sense."
+
+msgid "G. Wolny (1835) uvádí v Čeladné a Ostravici Valachy."
+msgstr "G. Wolny (1835) reports Wallachs in Čeladná and Ostravice."
+
+msgid "J. Štika (1973): Čeladná a Ostravice patřily k nejsilnější oblasti salašnictví a dříve k vlastnímu Valašsku. Valašské povědomí tu bylo ještě v době výzkumu zřejmé, kolem Frýdlantu žádné, odmítavé nebo mlhavé."
+msgstr "J. Štika (1973): Čeladná and Ostravice belonged to the strongest area of salašnictví (sheep farming on mountain pastures) and formerly to Valašsko proper. At the time of the research, the Wallachian sense of identity was still evident here; around Frýdlant it was absent, dismissive or vague."
+
+msgid "Jelínková (1996) počítá Ostravici a Staré Hamry k horskému Lašsku."
+msgstr "Jelínková (1996) counts Ostravice and Staré Hamry as part of mountain Lašsko."
+
+msgid "Štramberk a Příborsko"
+msgstr "Štramberk and Příborsko"
+
+msgid "Dudík (1873) vedl hranici valašského kroje přes Štramberk a Kopřivnici; Válek (1930) má Štramberk ve Valašsku, Kopřivnici jen kvůli tvaru mapy."
+msgstr "Dudík (1873) drew the boundary of Wallachian costume through Štramberk and Kopřivnice; Válek (1930) has Štramberk in Valašsko, and Kopřivnice only because of the shape of the map."
+
+msgid "A. Jeřábková (2000): Štramberk byl severní výspou valašského kroje."
+msgstr "A. Jeřábková (2000): Štramberk was the northern outpost of Wallachian costume."
+
+msgid "Příborský okres (1917): ve Větřkovicích, Mniší, Drnholci, Kopřivnici a Závišicích bylo asi před padesáti lety znát valašské nářečí."
+msgstr "Příborský okres (1917): in Větřkovice, Mniší, Drnholec, Kopřivnice and Závišice the Wallachian dialect was noticeable about fifty years earlier."
+
+msgid "F. Bartoš (1906, podle Z. Jelínkové 1996) a sama Jelínková je mají v Lašsku."
+msgstr "F. Bartoš (1906, according to Z. Jelínková 1996) and Jelínková herself have them in Lašsko."
+
+msgid "Štika (1973) má území od Štramberka po Frýdlant v přechodné oblasti valašsko-lašské."
+msgstr "Štika (1973) has the area from Štramberk to Frýdlant in the Valašsko–Lašsko transition area."
+
+msgid "<1>Malach–Válka 2015:</1> Kozlovice, Kunčice, Čeladná, Ostravice i Štramberk jsou v Lašsku, Staré Hamry v Těšínském Slezsku."
+msgstr "<1>Malach–Válka 2015:</1> Kozlovice, Kunčice, Čeladná, Ostravice and Štramberk are in Lašsko, Staré Hamry in Cieszyn Silesia."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Štramberk a Kozlovice jsou na lašské straně nevybarveného pásu."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Štramberk and Kozlovice are on the Lašsko side of the uncoloured belt."
+
+msgid "<1>J. Válek 1910:</1> čára Valašska zahrnuje Kozlovice, Pstruží, Čeladnou, Ostravici, Staré Hamry i Morávku; Štramberk s okolím má jako oddělenou plochu."
+msgstr "<1>J. Válek 1910:</1> the line of Valašsko includes Kozlovice, Pstruží, Čeladná, Ostravice, Staré Hamry and Morávka; Štramberk and its surroundings are shown as a separate patch."
+
+msgid "Zařazení v mapě po katastrech: Kozlovicko, horní Ostravice a Štramberk"
+msgstr "Classification on the map by cadastral area: Kozlovicko, the upper Ostravice and Štramberk"
+
+msgid "Kozlovice se hlásí k Valachům (Vlastivěda 1908 i dnes), Měrkovice jsou jejich částí; pomezí (Jelínková)"
+msgstr "Kozlovice professes to be Wallachian (Vlastivěda 1908 and today), Měrkovice is part of it; borderland (Jelínková)"
+
+msgid "valašsko-lašské pomezí (Jelínková); vyspělé salašnictví (Štika 1973)"
+msgstr "Valašsko–Lašsko borderland (Jelínková); advanced salašnictví (Štika 1973)"
+
+msgid "nejsilnější salašnictví, zřejmé valašské povědomí (Štika 1973); horské Lašsko (Jelínková: Ostravice)"
+msgstr "strongest salašnictví, evident Wallachian sense of identity (Štika 1973); mountain Lašsko (Jelínková: Ostravice)"
+
+msgid "Valašsko v užším smyslu (Válek 1910); horské Lašsko (Jelínková)"
+msgstr "Valašsko in the narrower sense (Válek 1910); mountain Lašsko (Jelínková)"
+
+msgid "Štrambersko (Kubeša 1947)"
+msgstr "Štrambersko (Kubeša 1947)"
+
+msgid "severní výspa valašského kroje (Jeřábková); Lašsko (Bartoš 1906, Jelínková)"
+msgstr "northern outpost of Wallachian costume (Jeřábková); Lašsko (Bartoš 1906, Jelínková)"
+
+msgid "Příborsko (Kubeša 1947)"
+msgstr "Příborsko (Kubeša 1947)"
+
+msgid "dříve znatelné valašské nářečí (Vlastivěda 1917)"
+msgstr "Wallachian dialect formerly noticeable (Vlastivěda 1917)"
+
+msgid "Pás mezi Vizovicemi, Újezdem a Luhačovicemi. Na mapě patří k luhačovskému Zálesí na Slovácku. Prameny se rozcházejí hlavně u Slopného a u staršího kroje celého Luhačovicka, který měl valašské znaky."
+msgstr "The belt between Vizovice, Újezd and Luhačovice. On the map it belongs to Luhačovské Zálesí in Slovácko. The sources differ mainly over Slopné and over the older costume of the whole of Luhačovicko, which had Wallachian features."
+
+msgid "Slopné"
+msgstr "Slopné"
+
+msgid "M. Václavek (1898) ho řadí k podoblasti Záhorsko spolu s Loučkou a Újezdem; J. Válek (1910 a 1930) ho má ve Valašsku."
+msgstr "M. Václavek (1898) assigns it to the sub-area Záhorsko together with Loučka and Újezd; J. Válek (1910 and 1930) has it in Valašsko."
+
+msgid "J. Štika (1973) ho má na okraji Valašska; nářečím je k němu podle Štikova přehledu počítal i A. Vašek (1967)."
+msgstr "J. Štika (1973) has it on the edge of Valašsko; according to Štika’s overview, A. Vašek (1967) also counted it as part of Valašsko by dialect."
+
+msgid "J. Klvaňa (1916): Slopné má kroj pozlovský, který řadil ke slováckým."
+msgstr "J. Klvaňa (1916): Slopné has the Pozlovice costume, which he placed among those of Slovácko."
+
+msgid "A. Václavík (1930) i K. Pavlištík (Zlínsko, 1995) ho mají v Zálesí; stejně O. Floriánová a kol. (2009) podle staveb."
+msgstr "Both A. Václavík (1930) and K. Pavlištík (Zlínsko, 1995) have it in Zálesí; so do O. Floriánová et al. (2009) on the basis of buildings."
+
+msgid "Mapa L. Klabusaye (1892) ho klade na Slovensko, tedy na Slovácko."
+msgstr "The map by L. Klabusay (1892) places it in “Slovensko”, that is, in Slovácko."
+
+msgid "Sehradice, Horní a Dolní Lhota"
+msgstr "Sehradice, Horní Lhota and Dolní Lhota"
+
+msgid "B. Dudík (1873) vede přes Sehradice hranici valašského kroje."
+msgstr "B. Dudík (1873) draws the boundary of Wallachian costume through Sehradice."
+
+msgid "A. Vašek (1967) počítal podle Štikova přehledu Sehradice i obě Lhoty nářečím k Valašsku."
+msgstr "According to Štika’s overview, A. Vašek (1967) counted Sehradice and both Lhotas as part of Valašsko by dialect."
+
+msgid "Klabusay (1892) i Válek (1910) je mají vně; Václavík (1930) je počítá k jádru Zálesí."
+msgstr "Both Klabusay (1892) and Válek (1910) have them outside; Václavík (1930) counts them as part of the core of Zálesí."
+
+msgid "Štika (1973) je klade do přechodné oblasti."
+msgstr "Štika (1973) places them in the transition area."
+
+msgid "Luhačovice a okolí"
+msgstr "Luhačovice and surroundings"
+
+msgid "Valašský typ kroje na počátku 19. století"
+msgstr "Wallachian type of costume at the beginning of the 19th century"
+
+msgid "A. Jeřábková (1968–69) počítá luhačovický okrsek ke starému valašskému typu oděvu; slovácké součásti sem podle ní pronikaly během 19. století. Výsledek označuje za jedno z možných řešení, ne za hranici obou oblastí."
+msgstr "A. Jeřábková (1968–69) counts the Luhačovice district as part of the old Wallachian type of dress; according to her, elements from Slovácko made their way here during the 19th century. She describes the result as one of the possible solutions, not as the boundary of the two regions."
+
+msgid "Klvaňa podle ní názor měnil: Luhačovicko připojoval jednou k valašským, nakonec k moravskoslovenským krojům."
+msgstr "According to her, Klvaňa changed his opinion: he attached Luhačovicko at one time to the Wallachian costumes and in the end to the Moravian-Slovak ones."
+
+msgid "Slovácko nebo samostatné Zálesí"
+msgstr "Slovácko or a separate Zálesí"
+
+msgid "Podrobně to popisuje sporné území 5 u mapy Slovácka. Václavík (1930) zařazení nepokládal za vyřešené."
+msgstr "This is described in detail in disputed area 5 of the map of Slovácko. Václavík (1930) did not consider the classification resolved."
+
+msgid "<1>Malach–Válka 2015:</1> Slopné leží na rozhraní Slovácka a Valašska, Sehradice, Lhoty a Luhačovice jsou ve Slovácku."
+msgstr "<1>Malach–Válka 2015:</1> Slopné lies in the boundary zone of Slovácko and Valašsko; Sehradice, the Lhotas and Luhačovice are in Slovácko."
+
+msgid "<1>Plocek 2002:</1> Slopné je v barvě Valašska, Sehradice na hranici barev, Lhoty a Luhačovice v luhačovském Zálesí."
+msgstr "<1>Plocek 2002:</1> Slopné is in the colour of Valašsko, Sehradice on the boundary between the colours, the Lhotas and Luhačovice in Luhačovské Zálesí."
+
+msgid "<1>J. Válek 1910:</1> Slopné je uvnitř čáry, Sehradice, Lhoty a Provodov vně."
+msgstr "<1>J. Válek 1910:</1> Slopné is inside the line, Sehradice, the Lhotas and Provodov outside."
+
+msgid "Zařazení v mapě po katastrech: Slopné, Lhoty a Luhačovicko"
+msgstr "Classification on the map by cadastral area: Slopné, the Lhotas and Luhačovicko"
+
+msgid "okraj Valašska (Štika 1973); Zálesí (Václavík, Pavlištík); Slovensko (Klabusay 1892)"
+msgstr "edge of Valašsko (Štika 1973); Zálesí (Václavík, Pavlištík); “Slovensko” (Klabusay 1892)"
+
+msgid "hranice valašského kroje (Dudík); první obec Zálesí (Pavlištík podle Bartoše)"
+msgstr "boundary of Wallachian costume (Dudík); first village of Zálesí (Pavlištík after Bartoš)"
+
+msgid "smíšený typ kroje (Jeřábková 2000); Zálesí (Václavík)"
+msgstr "mixed costume type (Jeřábková 2000); Zálesí (Václavík)"
+
+msgid "jádro (Štika 1973); vědomí odlišnosti od obcí na Kloboucku (Václavík)"
+msgstr "core (Štika 1973); awareness of being different from the villages in Kloboucko (Václavík)"
+
+msgid "Několik vesnic na svazích Chřibů, daleko od souvislého Valašska, založili nebo dosídlili v 17. století osadníci z valašských panství. Prameny se liší v tom, zda původ osadníků stačí k tomu, aby se obce počítaly k Valašsku."
+msgstr "Several villages on the slopes of the Chřiby, far from continuous Valašsko, were founded or further settled in the 17th century by settlers from Wallachian estates. The sources differ on whether the settlers’ origin is enough for the villages to be counted as part of Valašsko."
+
+msgid "Valašské enklávy"
+msgstr "Wallachian enclaves"
+
+msgid "Valašské muzeum v přírodě (E. Románková 2015) uvádí Halenkovice, Žlutavu, Jankovice, Košíky, Kudlovice, Novou Dědinu a Rusavu jako valašské enklávy vzniklé osídlením hraběte z Rottalu."
+msgstr "The Wallachian Open Air Museum (E. Románková 2015) lists Halenkovice, Žlutava, Jankovice, Košíky, Kudlovice, Nová Dědina and Rusava as Wallachian enclaves that arose through settlement by Count Rottal."
+
+msgid "J. Štika (1973) má Jankovice a Novou Dědinu mezi místy, kde se salašnictví ujalo jen krátkodobě."
+msgstr "J. Štika (1973) has Jankovice and Nová Dědina among the places where salašnictví (sheep farming on mountain pastures) took hold only for a short time."
+
+msgid "Zdounecký okres (Vlastivěda moravská, 1910) uvádí Novou Dědinu jako obec osadníků z Valašska."
+msgstr "Zdounecký okres (Vlastivěda moravská, 1910) gives Nová Dědina as a village of settlers from Valašsko."
+
+msgid "Podle pozdějšího kroje a nářečí ke Slovácku nebo Hané"
+msgstr "Part of Slovácko or Haná by later costume and dialect"
+
+msgid "J. Klvaňa (1918) má Jankovice, Košíky, Kudlovice a Halenkovice v krojových okrscích Slovácka; Halenkovice byly podle něj (1899) osídleny z Kopanic."
+msgstr "J. Klvaňa (1918) has Jankovice, Košíky, Kudlovice and Halenkovice in the costume districts of Slovácko; according to him (1899), Halenkovice was settled from Kopanice."
+
+msgid "F. Bartoš (1886) má Žlutavu, Halenkovice a Novou Dědinu ve slovenském nářečí."
+msgstr "F. Bartoš (1886) has Žlutava, Halenkovice and Nová Dědina in the (Moravian) Slovak dialect."
+
+msgid "Žlutava uvádí osídlení Valachy, ale dnešní nářečí má dolské; J. Kolařík (Zlínsko, 1995) ji řadí k dolským nářečím také."
+msgstr "Žlutava states that it was settled by Wallachs, but its present-day dialect is dolské; J. Kolařík (Zlínsko, 1995) also places it among the dolské dialects."
+
+msgid "Štikovo okrajové ani přechodné území k Chřibům nesahá."
+msgstr "Neither Štika’s edge area nor his transition area extends to the Chřiby."
+
+msgid "<1>Malach–Válka 2015:</1> Halenkovice, Žlutava, Košíky, Jankovice a Kudlovice jsou ve Slovácku, Nová Dědina na Hané."
+msgstr "<1>Malach–Válka 2015:</1> Halenkovice, Žlutava, Košíky, Jankovice and Kudlovice are in Slovácko, Nová Dědina in Haná."
+
+msgid "<1>Plocek 2002:</1> Halenkovice, Žlutava, Košíky, Jankovice a Nová Dědina jsou v barvě Hané, Kudlovice na Uherskohradišťsku."
+msgstr "<1>Plocek 2002:</1> Halenkovice, Žlutava, Košíky, Jankovice and Nová Dědina are in the colour of Haná, Kudlovice in Uherskohradišťsko."
+
+msgid "Zařazení v mapě po katastrech: Valašské enklávy v Chřibech"
+msgstr "Classification on the map by cadastral area: Wallachian enclaves in the Chřiby"
+
+msgid "valašská enkláva podle původu osadníků (Valašské muzeum 2015)"
+msgstr "Wallachian enclave by the settlers’ origin (Wallachian Open Air Museum 2015)"
+
+msgid "enkláva (Valašské muzeum 2015); krátkodobé salašnictví (Štika 1973)"
+msgstr "enclave (Wallachian Open Air Museum 2015); short-lived salašnictví (Štika 1973)"
+
+msgid "enkláva (Valašské muzeum 2015); dolské nářečí (Kolařík 1995)"
+msgstr "enclave (Wallachian Open Air Museum 2015); dolské dialect (Kolařík 1995)"
+
+msgid "enkláva (Valašské muzeum 2015); osadníci z Valašska (Vlastivěda 1910)"
+msgstr "enclave (Wallachian Open Air Museum 2015); settlers from Valašsko (Vlastivěda 1910)"
+
+msgid "Ustálené dělení Valašska na podoblasti neexistuje. Podle kroje a tance vycházejí dva nebo tři velké celky, soupisy obcí mají podoblastí třináct až osmnáct. Hranice mezi nimi se nejvíc rozcházejí na horní Vsetínské Bečvě, v údolí Senice a mezi Rožnovem a Valašským Meziříčím."
+msgstr "There is no settled division of Valašsko into sub-areas. Costume and dance yield two or three large units; lists of municipalities have thirteen to eighteen sub-areas. The boundaries between them diverge most on the upper Vsetínská Bečva, in the Senice valley and between Rožnov and Valašské Meziříčí."
+
+msgid "Kolik má Valašsko částí"
+msgstr "How many parts Valašsko has"
+
+msgid "Sever a jih"
+msgstr "North and south"
+
+msgid "J. Válek (1929, podle R. Jeřábka 2000) počítá k severu Valašské Meziříčí, Rožnov, Frenštát, Štramberk, Starý Jičín a Kelč, k jihu Vsetín, Vizovice, Zlín, Klobouky a Brumov."
+msgstr "J. Válek (1929, according to R. Jeřábek 2000) counts Valašské Meziříčí, Rožnov, Frenštát, Štramberk, Starý Jičín and Kelč as part of the north, and Vsetín, Vizovice, Zlín, Klobouky and Brumov as part of the south."
+
+msgid "Tři části"
+msgstr "Three parts"
+
+msgid "Z. Jelínková (1994) podle tanců: sever (Frenštátsko, Rožnovsko, Valašskomeziříčsko), střed (Vsetínsko s Vizovickem a Zlínskem, zvlášť Rusava) a jih (Valašskokloboucko)."
+msgstr "Z. Jelínková (1994), by dances: north (Frenštátsko, Rožnovsko, Valašskomeziříčsko), centre (Vsetínsko with Vizovicko and Zlínsko, Rusava separately) and south (Valašskokloboucko)."
+
+msgid "A. Jeřábková (2007) podle kroje: severní typ (Vsetínsko, Rožnovsko, Valašskomeziříčsko), jižní typ (Valašskokloboucko, Závrší) a smíšený typ na jihozápadě."
+msgstr "A. Jeřábková (2007), by costume: a northern type (Vsetínsko, Rožnovsko, Valašskomeziříčsko), a southern type (Valašskokloboucko, Závrší) and a mixed type in the south-west."
+
+msgid "Č. Kramoliš (1925) rozeznává kroj rožnovský, vsacký a valašskokloboucký."
+msgstr "Č. Kramoliš (1925) distinguishes the Rožnov, Vsacko and Valašské Klobouky costumes."
+
+msgid "Drobnější podoblasti po obcích"
+msgstr "Smaller sub-areas by municipality"
+
+msgid "M. Václavek (1898) má třináct podoblastí, podle čeho je vedl, neuvádí. J. Klvaňa (1916) popsal osmnáct krojových okrsků, A. Kubeša (1947) přidal čtyři. D. Stránská (1948) upozorňuje, že Klvaňovy okrsky sledují farnosti."
+msgstr "M. Václavek (1898) has thirteen sub-areas and does not say by what criteria he drew them. J. Klvaňa (1916) described eighteen costume districts, and A. Kubeša (1947) added four. D. Stránská (1948) points out that Klvaňa’s districts follow parishes."
+
+msgid "Valašské muzeum v přírodě (2015) dělí region na Rožnovsko, Vsetínsko, Valašskomeziříčsko, Senicko a přilehlé Kelečsko; jih nerozepisuje."
+msgstr "The Wallachian Open Air Museum (2015) divides the region into Rožnovsko, Vsetínsko, Valašskomeziříčsko, Senicko and the adjacent Kelečsko; it does not break down the south."
+
+msgid "Velké a Malé Karlovice"
+msgstr "Velké Karlovice and Malé Karlovice"
+
+msgid "K Rožnovsku"
+msgstr "Part of Rožnovsko"
+
+msgid "Václavek (1898), Klvaňa (1916) i Valašské muzeum v přírodě (2015); obec patřila k rožnovskému panství."
+msgstr "Václavek (1898), Klvaňa (1916) and the Wallachian Open Air Museum (2015); the municipality belonged to the Rožnov estate."
+
+msgid "Ke Vsetínsku"
+msgstr "Part of Vsetínsko"
+
+msgid "Dnes se počítají k Hornímu Vsacku: leží v údolí Vsetínské Bečvy a tak je uvádí i průvodce po Valašsku."
+msgstr "Today they are counted as part of Horní Vsacko: they lie in the valley of the Vsetínská Bečva, and the guide to Valašsko also presents them in this way."
+
+msgid "Zašová, Střítež, Veselá, obě Lhoty, Brňov, Malá a Valašská Bystřice"
+msgstr "Zašová, Střítež, Veselá, both Lhotas, Brňov, Malá Bystřice and Valašská Bystřice"
+
+msgid "K Valašskomeziříčsku"
+msgstr "Part of Valašskomeziříčsko"
+
+msgid "Václavek (1898) má všechny kromě Valašské Bystřice na Meziříčsku; Klvaňa (1916) kromě Zašové a Stříteže také."
+msgstr "Václavek (1898) has all of them except Valašská Bystřice in Meziříčsko; so does Klvaňa (1916), except for Zašová and Střítež."
+
+msgid "Valašské muzeum v přírodě (2015) řadí k Rožnovsku všechny, Klvaňa (1916) jen Zašovou a Střítež."
+msgstr "The Wallachian Open Air Museum (2015) assigns all of them to Rožnovsko, Klvaňa (1916) only Zašová and Střítež."
+
+msgid "E. Domluvil (1914): Veselá a Střítež se nářečím kloní k Rožnovsku."
+msgstr "E. Domluvil (1914): Veselá and Střítež lean towards Rožnovsko in dialect."
+
+msgid "Kroj Valašské Bystřice"
+msgstr "The costume of Valašská Bystřice"
+
+msgid "Václavek (1898) i Valašské muzeum (2015) ji mají na Rožnovsku, Klvaňa (1916) krojem na Valašskomeziříčsku."
+msgstr "Both Václavek (1898) and the Wallachian Open Air Museum (2015) have it in Rožnovsko; Klvaňa (1916) has it in Valašskomeziříčsko by costume."
+
+msgid "Údolí Senice a Hornolidečsko"
+msgstr "The Senice valley and Hornolidečsko"
+
+msgid "Samostatná podoblast"
+msgstr "A sub-area in its own right"
+
+msgid "Václavek (1898) má podoblast Údolí Senice od Lužné po Střelnou a Lačnov; Valašské muzeum (2015) Senicko bez Lačnova, ale s Leskovcem, Valašskou Polankou, Prlovem a Pozděchovem."
+msgstr "Václavek (1898) has a sub-area Údolí Senice (Senice valley) from Lužná to Střelná and Lačnov; the Wallachian Open Air Museum (2015) has Senicko without Lačnov, but with Leskovec, Valašská Polanka, Prlov and Pozděchov."
+
+msgid "Název Hornolidečsko je novější, užívá ho sdružení obcí založené roku 1994."
+msgstr "The name Hornolidečsko is more recent; it is used by the association of municipalities founded in 1994."
+
+msgid "Součást Vsetínska"
+msgstr "Part of Vsetínsko"
+
+msgid "Klvaňa (1916) má obce od Leskovce a Polanky po Střelnou jako jednu ze skupin okrsku Vsacko."
+msgstr "Klvaňa (1916) has the villages from Leskovec and Polanka to Střelná as one of the groups of the Vsacko district."
+
+msgid "Leskovec a Valašskou Polanku řadí ke Vsacku i Václavek, Prlov a Pozděchov k Vizovicku."
+msgstr "Václavek, too, assigns Leskovec and Valašská Polanka to Vsacko, and Prlov and Pozděchov to Vizovicko."
+
+msgid "K jihu"
+msgstr "Towards the south"
+
+msgid "J. Štika (1973): horské obce od Valašské Senice po Brumov mají hospodářstvím, nářečím i kulturou blízko k Púchovské dolině. Hornatým východním částem Kloboucka a Brumovska říkali sousedé od Vizovic a Luhačovic Horňáci."
+msgstr "J. Štika (1973): the mountain villages from Valašská Senice to Brumov are close to Púchovská dolina in their economy, dialect and culture. Neighbours from around Vizovice and Luhačovice called the people of the mountainous eastern parts of Kloboucko and Brumovsko Horňáci."
+
+msgid "Skupiny s vlastním krojem"
+msgstr "Groups with their own costume"
+
+msgid "Závrší (Nedašov, Nedašova Lhota, Návojná)"
+msgstr "Závrší (Nedašov, Nedašova Lhota, Návojná)"
+
+msgid "Jako samostatnou skupinu ho uvádějí Štika (1973), R. Jeřábek (2000) i Jeřábková (2007). F. Bartoš (1886) má zvláštní nářeční tvar v Nedašově, Nedašově Lhotě a Bylnici, Návojná se drží Klobouk."
+msgstr "It is given as a separate group by Štika (1973), R. Jeřábek (2000) and Jeřábková (2007). F. Bartoš (1886) has a distinct dialect form in Nedašov, Nedašova Lhota and Bylnice, while Návojná keeps to Klobouky."
+
+msgid "Nový Hrozenkov a okolí"
+msgstr "Nový Hrozenkov and surroundings"
+
+msgid "Klvaňa (1916) uvádí hrozenkovskou skupinu Vsacka a zvláštní orsácký kroj; Jeřábková (2007) má Nový Hrozenkov za zvláštní podobu severního typu."
+msgstr "Klvaňa (1916) gives a Hrozenkov group of Vsacko and a distinct orsácký costume; Jeřábková (2007) regards Nový Hrozenkov as a distinct form of the northern type."
+
+msgid "Pržensko (Jablůnka, Pržno, Mikulůvka, Ratiboř, Kateřinice)"
+msgstr "Pržensko (Jablůnka, Pržno, Mikulůvka, Ratiboř, Kateřinice)"
+
+msgid "Klvaňa (1916) je připojil k Valašskomeziříčsku s tím, že je to snad část Vsacka. Václavek (1898) i Valašské muzeum (2015) je mají na Vsetínsku."
+msgstr "Klvaňa (1916) attached them to Valašskomeziříčsko, noting that this is perhaps part of Vsacko. Both Václavek (1898) and the Wallachian Open Air Museum (2015) have them in Vsetínsko."
+
+msgid "<1>Malach–Válka 2015:</1> uvnitř Valašska vyznačuje jen Podřevnicko."
+msgstr "<1>Malach–Válka 2015:</1> marks only Podřevnicko within Valašsko."
+
+msgid "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Valašsko je jedna plocha se jmény Podřevnicko a (kloboucké) Závrší a se čtyřmi tmavšími plochami."
+msgstr "<1>R. Jeřábek (Národopisná encyklopedie 2007):</1> Valašsko is a single area with the names Podřevnicko and (Klobouky) Závrší and with four darker patches."
+
+msgid "<1>K. Kuča (Krojové oblasti České republiky, 2021):</1> tři oblasti – Rožnovsko-Meziříčská, Vsetínská a Jihovalašská i se Zlínem."
+msgstr "<1>K. Kuča (Krojové oblasti České republiky, 2021):</1> three areas – Rožnovsko-Meziříčská, Vsetínská and Jihovalašská, the last including Zlín."
+
+msgid "Zařazení v mapě po katastrech: Vnitřní členění Valašska"
+msgstr "Classification on the map by cadastral area: The internal division of Valašsko"
+
+msgid "rožnovské panství; dnes Horní Vsacko"
+msgstr "Rožnov estate; today Horní Vsacko"
+
+msgid "Rožnovsko (Klvaňa, Valašské muzeum 2015)"
+msgstr "Rožnovsko (Klvaňa, Wallachian Open Air Museum 2015)"
+
+msgid "Rožnovsko (Klvaňa, Valašské muzeum 2015); nářečím se kloní k Rožnovsku (Domluvil 1914)"
+msgstr "Rožnovsko (Klvaňa, Wallachian Open Air Museum 2015); leans towards Rožnovsko in dialect (Domluvil 1914)"
+
+msgid "Rožnovsko (Valašské muzeum 2015); nářečím se kloní k Rožnovsku (Domluvil 1914)"
+msgstr "Rožnovsko (Wallachian Open Air Museum 2015); leans towards Rožnovsko in dialect (Domluvil 1914)"
+
+msgid "Rožnovsko (Valašské muzeum 2015); rožnovský kroj v těchto obcích nosila jen Malá Lhota (Domluvil 1914)"
+msgstr "Rožnovsko (Wallachian Open Air Museum 2015); of these villages, only Malá Lhota wore the Rožnov costume (Domluvil 1914)"
+
+msgid "Rožnovsko (Valašské muzeum 2015)"
+msgstr "Rožnovsko (Wallachian Open Air Museum 2015)"
+
+msgid "Vsacko"
+msgstr "Vsacko"
+
+msgid "Vsacko – údolí Senice"
+msgstr "Vsacko – Senice valley"
+
+msgid "Senicko (Valašské muzeum 2015)"
+msgstr "Senicko (Wallachian Open Air Museum 2015)"
+
+msgid "Údolí Senice (Václavek, Klvaňa); v Senicku Valašského muzea chybí"
+msgstr "Údolí Senice (Václavek, Klvaňa); missing from the Wallachian Open Air Museum’s Senicko"
+
+msgid "Závrší s vlastním krojem (Jeřábková, Jeřábek)"
+msgstr "Závrší with its own costume (Jeřábková, Jeřábek)"
+
+msgid "Vsacko – Nový Hrozenkov"
+msgstr "Vsacko – Nový Hrozenkov"
+
+msgid "hrozenkovská skupina Vsacka (Klvaňa); zvláštní kroj Nového Hrozenkova (Jeřábková)"
+msgstr "Hrozenkov group of Vsacko (Klvaňa); distinct costume of Nový Hrozenkov (Jeřábková)"
+
+msgid "Valašskomeziříčsko – Pržensko"
+msgstr "Valašskomeziříčsko – Pržensko"
+
+msgid "Pržensko (Klvaňa); Vsetínsko (Valašské muzeum 2015)"
+msgstr "Pržensko (Klvaňa); Vsetínsko (Wallachian Open Air Museum 2015)"
+
+msgid "Valašská kolonizace i salašnictví zasáhly obě strany hor. Mapa končí na zemské hranici. Prameny se liší v tom, nakolik patří slovenské podhůří k témuž kulturnímu celku."
+msgstr "Both Wallachian colonisation and salašnictví (sheep farming on mountain pastures) affected both sides of the mountains. The map ends at the provincial border. The sources differ on the extent to which the Slovak foothills belong to the same cultural whole."
+
+msgid "Hranice Valašska je na zemské hranici"
+msgstr "The boundary of Valašsko is on the provincial border"
+
+msgid "F. Bartoš (1886) vede valašské nářečí po zemské hranici až k Brumovu a Štítné."
+msgstr "F. Bartoš (1886) draws the Wallachian dialect along the provincial border as far as Brumov and Štítná."
+
+msgid "J. Válek (podle Vlastivědy moravské 1914): pasekáři z obou svahů Javorníků se stýkají, ale oba kraje jsou vedle sebe skoro jako dva různé světy."
+msgstr "J. Válek (according to Vlastivěda moravská 1914): the pasekáři (settlers on forest clearings) from both slopes of the Javorníky are in contact with each other, but the two regions lie side by side almost like two different worlds."
+
+msgid "Mapy regionů Slovenska tu mají Považí, Púchovskou dolinu a Kysuce."
+msgstr "Maps of the regions of Slovakia have Považie, Púchovská dolina and Kysuce here."
+
+msgid "Společné znaky na obou stranách"
+msgstr "Shared features on both sides"
+
+msgid "J. Štika (1973): horské obce mezi Valašskou Senicí a Brumovem mají blízko k Púchovské dolině."
+msgstr "J. Štika (1973): the mountain villages between Valašská Senice and Brumov are close to Púchovská dolina."
+
+msgid "A. Jeřábková (2000): leknice (plátěné sukně s živůtkem) jihovalašského typu pokračují do Púchovské doliny a po Váhu na Trenčínsko."
+msgstr "A. Jeřábková (2000): leknice (linen skirts with a bodice) of the South Wallachian type continue into Púchovská dolina and along the Váh to Trenčiansko."
+
+msgid "M. Šimša (Slovenský národopis 2021): sukně s živůtkem je souvisle rozšířená po obou stranách Bílých Karpat, Javorníků a Beskyd."
+msgstr "M. Šimša (Slovenský národopis 2021): the skirt with a bodice is found continuously on both sides of the White Carpathians, the Javorníky and the Beskydy."
+
+msgid "Valaši na slovenské straně"
+msgstr "Wallachs on the Slovak side"
+
+msgid "V. Davídek (1968) podle urbářů uvádí valašské vojvody v Nesluši, Dlhém Poli, Papradně, Terchové, Lednici a Marikové; Povina je roku 1625 označená jako valašská dědina. Zdůrazňuje přitom, že Valaši nikde netvořili většinu."
+msgstr "V. Davídek (1968), drawing on urbaria, reports Wallachian voivodes in Nesluša, Dlhé Pole, Papradno, Terchová, Lednica and Mariková; in 1625 Povina is described as a Wallachian village. At the same time he stresses that the Wallachs nowhere formed a majority."
+
+msgid "<1>Malach–Válka 2015 a R. Jeřábek 2007:</1> obě mapy ukazují jen Moravu a Slezsko."
+msgstr "<1>Malach–Válka 2015 and R. Jeřábek 2007:</1> both maps show only Moravia and Silesia."
+
+msgid "Dnešní dělení slovenské strany ukazuje mapa Slovenska v tomto projektu."
+msgstr "The present-day division of the Slovak side is shown by the map of Slovakia in this project."
