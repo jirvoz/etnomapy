@@ -69,7 +69,7 @@ Jak jsou vedené hranice v mapě A (doklad ke každé obci s vlastním řádkem 
 - Kniha z roku 2012 vymezuje regiony slovně, většinou bývalou župou. Obce na okrajích se proto řadí podle župy při sčítání 1910;
   kde kniha vymezuje region jinak než župou, platí kniha (další bod); kde se prameny o obci rozcházejí, je v tabulce níže. Nitriansko a Trnavsko dělí převážně Váh; levobřežní obce u Piešťan jsou v Trnavsku. Zamaguří je užší území podle *Atlasu rozmanitosti Zamaguria* (s. 13).
 - Od župy se mapa záměrně liší tam, kde to říká kniha: Horehronie (gemerské obce od Polomky na východ, s. 88; Vernár s. 89), Turniansko u Gemera (s. 11),
-  Nové Mesto nad Váhom, Čachtice a 16 obcí v okolí u Trenčianska (Považí a Čachtický hrad, s. 316). Obce bývalé Ostrihomské župy
+  Nové Mesto nad Váhom, Čachtice a 16 obcí v okolí u Trenčianska (Považí a Čachtický hrad, s. 316). Obce bývalé Ostřihomské župy
   vlastní region nemají a patří k Nitriansku a Tekovu.
 - Večelkov, Studená a Slovenské Ďarmoty jsou oddělené části Novohradu: s jeho zbytkem souvisely přes území dnešního Maďarska.
 - Obec patří celá do jednoho regionu, i když její části byly v různých župách (rozhoduje větší část). Výjimkou je Vladiča:

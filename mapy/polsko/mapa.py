@@ -22,9 +22,9 @@ ZJEDNODUSENI = 60              # o kolik metrů se zjednoduší hranice gmin a v
 CESKY = {"Pomorze": "Pomoří", "Ziemia chełmińska i dobrzyńska": "Chełmińsko a Dobrzyńsko", "Kujawy": "Kujavy",
          "Wielkopolska": "Velkopolsko", "Sieradzkie i Łęczyckie": "Sieradzko a Łęczycko", "Mazowsze": "Mazovsko",
          "Podlasie i Suwalszczyzna": "Podlasí a Suwalsko", "Lubelszczyzna": "Lublinsko", "Chełmszczyzna": "Chełmsko",
-         "Małopolska": "Malopolsko", "Góralszczyzna": "goralé", "Ziemia przemyska i sanocka": "Přemyšlsko a Sanocko",
+         "Małopolska": "Malopolsko", "Góralszczyzna": "Goralé", "Ziemia przemyska i sanocka": "Přemyšlsko a Sanocko",
          "Górny Śląsk i Opolszczyzna": "Horní Slezsko a Opolsko", "Śląsk Cieszyński": "Těšínské Slezsko",
-         "Łemkowie, Bojkowie, Rusini": "Lemkové, Bojkové, Rusíni", "Warmia": "jižní Warmie", "Mazury": "Mazury",
+         "Łemkowie, Bojkowie, Rusini": "Lemkové, Bojkové, Rusíni", "Warmia": "jižní Varmie", "Mazury": "Mazury",
          "Dolny Śląsk": "Dolní Slezsko", "Ziemia Lubuska": "Lubušsko", "Pomorze Zachodnie": "Západní Pomořansko",
          "Żuławy i Gdańsk": "delta Visly a Gdaňsk", "Dawne Prusy Wschodnie": "sever bývalého Východního Pruska"}
 REGIONY = list(CESKY)

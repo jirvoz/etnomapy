@@ -53,7 +53,7 @@ KROJ = {
     "F23": ("Kyjovsko", "žeravský", ""),
     "F24": ("Kyjovsko", "bohuslavský", ""),
     "G25": ("Luhačovské Zálesí", "luhačovsko-pozlovský", ""),
-    "G26": ("Luhačovské Zálesí", "slavičsko-bojkovský", "přechod Zálesí / Valašsko (Slavičínsko, Bojkovsko)"),
+    "G26": ("Luhačovské Zálesí", "slavicko-bojkovský", "přechod Zálesí / Valašsko (Slavičínsko, Bojkovsko)"),
     "H27": ("Hanácké Slovácko", "hanáckoslovácký severní", ""),
     "H28": ("Hanácké Slovácko", "hanáckoslovácký jižní", ""),
 }
@@ -104,7 +104,7 @@ def niederle(r):
     reg, pod = k[1], k[2]
     if k[3]:
         sp.append(k[3])
-    # slavičsko-bojkovský typ: Bojkovsko (okr. UH) kreslíme k Uherskobrodsku,
+    # slavicko-bojkovský typ: Bojkovsko (okr. UH) kreslíme k Uherskobrodsku,
     # Slavičínsko (okr. Zlín) jako přechod Zálesí / Valašsko
     if k[0] == "G26" and r["OKRES"] == "Uherské Hradiště":
         reg, pod = "Uherskobrodsko", "bojkovský"
@@ -148,7 +148,7 @@ def podle_pravidel(r):
                 break
     if reg:
         if wiki_reg == "Podluží" and reg == "Hanácké Slovácko":
-            sporne.append("NÚLK (podle Jeřábka): Hanácké Slovácko × DSO Region Podluží / syntéza map (Jaborník)")
+            sporne.append("NÚLK (podle Jeřábka): Hanácké Slovácko × svazek obcí Region Podluží / syntéza map (Jaborník)")
         return reg, (pod or pod_n or ""), "; ".join(dict.fromkeys(sporne)), "NÚLK verbuňk 2000–2003"
 
     # 2) NÚLK – web Lidové tance (Jelínková)
@@ -187,7 +187,7 @@ PRAMENY_PRAVIDEL = ["Niederle1923_kroje", "Niederle1923_Klvana_zapadni_hranice",
 
 # okrsky (pro popisky a odstíny) odvozené z krojového typu; další se zadávají v ručních opravách
 OKRSEK_Z_PODOBLASTI = {("Strážnicko", "veselský"): "Veselsko", ("Uherskohradišťsko", "uherskoostrožský"): "Ostrožsko",
-                       ("Uherskobrodsko", "bojkovský"): "Bojkovsko", ("Luhačovské Zálesí", "slavičsko-bojkovský"): "Slavičínsko",
+                       ("Uherskobrodsko", "bojkovský"): "Bojkovsko", ("Luhačovské Zálesí", "slavicko-bojkovský"): "Slavičínsko",
                        ("Kyjovsko", "mutěnsko-hovoranský"): "Mutěnsko-Hovoransko",
                        ("Uherskohradišťsko", "buchlovský"): "Buchlovsko"}
 
@@ -282,7 +282,7 @@ def main():
     spatne = set(ku["region"]) - set(REGIONY) - {""}
     assert not spatne, spatne
 
-    ku.loc[(ku["region"] == "Luhačovské Zálesí") & (ku["podoblast"] == "slavičsko-bojkovský"), "prechod"] = "Valašsko"
+    ku.loc[(ku["region"] == "Luhačovské Zálesí") & (ku["podoblast"] == "slavicko-bojkovský"), "prechod"] = "Valašsko"
     for (reg, pod), okr in OKRSEK_Z_PODOBLASTI.items():
         ku.loc[(ku["region"] == reg) & (ku["podoblast"] == pod), "okrsek"] = okr
     nulk = ku["NULK_verbunk_2000-2003"]

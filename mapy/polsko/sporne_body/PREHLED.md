@@ -10,21 +10,21 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 |---|---|---|
 | 1 | Sieradzko a Łęczycko | Samostatné kraje · K Mazovsku · K Velkopolsku · K Malopolsku · Přechod |
 | 2 | Piotrkowsko, Opočinsko, Wieluńsko a Radomszczańsko | **Piotrkowsko:** Součást sieradzko-łęczyckého celku · Okraj Velkopolska · K Malopolsku<br>**Wieluńsko a Radomszczańsko:** Malopolské podle nářečí · Přechod k Sieradzku a Łęczycku<br>**Opočinsko:** Severní Malopolsko · Region sieradzko-łęczyckého celku |
-| 3 | Rawsko, levý břeh Pilice, okolí Radomi a Kozienice | **Levý břeh Pilice:** K Rawsku · K Opočinsku podle kroje · Přechodné území<br>**Rawsko:** Samostatná mazovská skupina<br>**Okolí Radomi a Kozienice:** Hranice Malopolska a Mazovska v nářečí · Malopolsko s vlivem Mazovska · Kozienice jako zvláštní okolí |
+| 3 | Rawsko, levý břeh Pilice, okolí Radomi a Kozienic | **Levý břeh Pilice:** K Rawsku · K Opočinsku podle kroje · Přechodné území<br>**Rawsko:** Samostatná mazovská skupina<br>**Okolí Radomi a Kozienic:** Hranice Malopolska a Mazovska v nářečí · Malopolsko s vlivem Mazovska · Kozienice jako zvláštní okolí |
 | 4 | Kujavy a jejich okraje | **Kujavy jako celek:** Samostatná skupina · Větev Velkopolanů<br>**Jižní hranice:** Po čáru Gostynin – Krośniewice – Kłodawa – Konin · Přechod k Łęczycku<br>**Lesní Kujavy:** Obyvatelé se za Kujavany téměř nepokládali · Část Kujav<br>**Mogilno a Pakość:** Styk několika krajů · K Pałukám podle nářečí |
 | 5 | Chełmińsko, Dobrzyńsko a Lubawsko | **Celé území:** Pokračování Kujav · Kujavsko-mazovské pomezí<br>**Dobrzyńsko:** Uvnitř rozdělené · K Mazovsku · Vlastní země<br>**Lubawsko:** K mazovským nářečím · K velkopolským nářečím · Nejednotný kraj<br>**Chełmińsko:** Bez vědomí odlišnosti |
-| 6 | Kališsko a hranice na Prosně | **Kališsko:** K Velkopolsku · V oddílu Malopolska<br>**Ostrzeszowsko na levém břehu:** Starší spojení s Wieluńskem<br>**Řeka jako hranice:** Vesnice rozdělily až zábory |
+| 6 | Kališsko a hranice na Prosně | **Kališsko:** K Velkopolsku · V oddílu Malopolska<br>**Ostrzeszowsko na levém břehu:** Starší spojení s Wieluńskem<br>**Řeka jako hranice:** Vesnice rozdělilo až dělení Polska |
 | 7 | Kašubové a Slovinci | **Slovinci:** Zvláštní skupina s vlastním jménem · Kašubové, jméno rozšířili badatelé · Samostatná řeč, stejné jméno mluvčích<br>**Povaha Kašubů:** Společenství s regionálním jazykem · Národ · Etnická či regionální skupina<br>**Západní okraj:** Rozšířený až po roce 1945 · Bytowští Kašubové jako zvláštní část |
 | 8 | Kociewie | **Zařazení:** Ke Kujavám podle nářečí · K Pomoří podle tradiční kultury<br>**Rozsah:** Užší · Širší, i s okolím Świecie a Tczewa |
 | 9 | Bory Tucholské | **Zařazení:** Ke Kujavám podle nářečí · Mezi Kašuby a Kociewiaky<br>**Zabory:** Vlastní kraj mezi Brdou a Czarnou Wodou · Část Kašub<br>**Rozsah Kosznajderie:** Sedm, deset, nebo až dvacet vesnic<br>**Jihovýchodní okraj:** Borowiacký |
-| 10 | Krajna a Pałuky | **Krajna:** Velkopolská · Přechodná · Východní hranice podle nakielského powiatu<br>**Pałuky:** Mogilno zčásti · Bez Mogilna |
-| 11 | Warmie a Mazury | **Jeden, nebo dva kraje:** Dva kraje · Jeden historický celek<br>**Okolí Ostródy:** Přechod k Lubawsku · Mimo Mazury podle obyvatel · Mazury jen na jihu<br>**Warmie:** Polsky mluvící jih |
-| 12 | Powiśle, Malborsko a Żuławy | **Rozsah Powiśle:** Mezi Vislou, Nogatem, Dzierzgoní a Liwou · Od Elblągu po hranici Warmie · Malbork, Sztum, Kwidzyn a okolí Prabut · Souvislé polské osídlení jen na Sztumsku<br>**Malbork:** K Żuławám · K Powiśli |
+| 10 | Krajna a Pałuky | **Krajna:** Velkopolská · Přechodná · Východní hranice podle nakielského powiatu (okresu)<br>**Pałuky:** Mogilno zčásti · Bez Mogilna |
+| 11 | Varmie a Mazury | **Jeden, nebo dva kraje:** Dva kraje · Jeden historický celek<br>**Okolí Ostródy:** Přechod k Lubawsku · Mimo Mazury podle obyvatel · Mazury jen na jihu<br>**Varmie:** Polsky mluvící jih |
+| 12 | Powiśle, Malborsko a Żuławy | **Rozsah Powiśle:** Mezi Vislou, Nogatem, Dzierzgoní a Liwou · Od Elblągu po hranici Varmie · Malbork, Sztum, Kwidzyn a okolí Prabut · Souvislé polské osídlení jen na Sztumsku<br>**Malbork:** K Żuławám · K Powiśli |
 | 13 | Západní Pomořansko | Předválečné skupiny · Přerušená tradice · Směs osadníků · Obnovené dědictví |
 | 14 | Dąbrowská pánev a Horní Slezsko | **Dąbrowská pánev:** Malopolská bez slezského vlivu · Malopolská se slezskými prvky · Čtyři různě široká vymezení<br>**Východ Slezska:** Původně malopolské pomezí · Slezské<br>**Siewierz:** Mezi oběma zeměmi |
-| 15 | Členění Horního Slezska a Moravci | **Kroje a nářečí:** Krojové oblasti · Nářeční skupiny<br>**Moravci:** Podle vlastního vědomí · Podle laského nářečí · Podle sčítání a jazyka |
+| 15 | Členění Horního Slezska a Moravci | **Kroje a nářečí:** Krojové oblasti · Nářeční skupiny<br>**Moravci:** Podle vlastního vědomí · Podle lašského nářečí · Podle sčítání a jazyka |
 | 16 | Západní okraj slezského nářečí, Barycz a Chazáci | **Chazáci:** Slezští osadníci ve Velkopolsku · Střední a okrajové vesnice · Chojno k nim nepatří · Jméno od sousedů<br>**Barycz:** Hranice nářečí<br>**Dosah polštiny:** Ústup během 19. století · Slezské nářečí až po Chwalim |
-| 17 | Těšínské Slezsko | **Valaši:** Obyvatelé pahorkatiny, odlišní od goralů · Pojmenování od sousedů<br>**Jackové:** Samostatní měšťané Jablunkova · Goralský rod<br>**Brenna:** Goralská<br>**Kroj za řekou Białou:** Pozdější rozšíření těšínského kroje |
+| 17 | Těšínské Slezsko | **Valaši:** Obyvatelé pahorkatiny, odlišní od Goralů · Pojmenování od sousedů<br>**Jackové:** Samostatní měšťané Jablunkova · Goralský rod<br>**Brenna:** Goralská<br>**Kroj za řekou Białou:** Pozdější rozšíření těšínského kroje |
 | 18 | Babimojsko a Lubušsko | **Jméno a příslušnost:** Součást historického Velkopolska · Nové jméno pro různá území · Region Kozła<br>**Původ obyvatel:** Slezané v Chwalimi · Evangeličtí „Wendové“ · Možný dolnolužický podíl |
 | 19 | Dolní Slezsko | **Před rokem 1945:** Členění podle německých nářečí · Pozvolný přechod mezi horami a nížinou · Krojové oblasti · České vesnice<br>**Po roce 1945:** Přerušená tradice a nový kroj · Přivezené tradice |
 | 20 | Lublinsko | **Zařazení:** Část Malopolska · Styk nářečí · Čistá polština u Milejowa<br>**Kroje:** Více místních krojů |
@@ -33,11 +33,11 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 | 23 | Suwalsko a Sejnensko | **Litevské vesnice:** Podle řeči a národnosti · Dnešní většina jen v Puńsku<br>**Polská nářečí:** Východ severokresový, západ mazurský · Východní větev Mazurů<br>**Lipsk:** Bělorusky mluvící |
 | 24 | Jihozápadní hranice Kurpí | Po Orzyc · Rozdělené šlechtickým pruhem · Jen část gmin na západě · Až k Makowu a Różanu |
 | 25 | Okolí Garwolina a Kołbielska | **Zařazení:** K Mazovsku · Podlasané<br>**Rozsah Kołbielska a jeho kroje:** Mezi Otwockem, Mińskem Mazowieckým a Garwolinem · Kraj kolem Kołbiele a Siennice |
-| 26 | Severní hranice goralů | **Kde goralé na severu končí:** Hranice od Szczyrku po Łącko, severně od ní přechodný pás · Dál na sever · Podle toho, za koho se lidé mají<br>**Kliščáci a Babohorci:** Kliščáků 14 vesnic · Kliščáků 22 vesnic · Jméno přijímá jen část obyvatel<br>**Zagórzané a Lachové od Dobré:** Zagórzané i s Dobrou a Tymbarkem · Zagórzané jen kolem Mszany Dolne · Dobra k Lachům<br>**Lachové sądečtí:** Mimo goraly · Goralé od Sącze<br>**Goralé u Dunajce:** Dvě skupiny, různá jména · Ochotnica zvlášť, nebo u Łącka |
-| 27 | Spiš, Orava a goralské obce na Kysucích | **Nářečí:** Polské · Goralské, pomezní nebo přechodné<br>**Kroj na okrajích:** Oravský i ve vesnicích na Podhalí · Spišský i za Dunajcem<br>**Vědomí obyvatel:** Na polské Spiši · Na polské Oravě · Na slovenské straně<br>**Slovo „goralé“:** Nadřazené odborné jméno · Označení sousedů |
-| 28 | Lemkové, Bojkové a Szlachtowská Rus | **Severní hranice Lemků:** Po krajních vesnicích · Až k Rzeszowu<br>**Východní hranice k Bojkům:** Přechod mezi Osławou a Solinkou · Podle soupisu bojkovských sídel<br>**Čtyři vesnice u Szczawnice:** Lemkové · Blíž spišským Rusínům · Vlastní jméno Rusnaci<br>**Vztah k Ukrajincům:** Samostatní Lemkové, nebo část Ukrajinců |
+| 26 | Severní hranice Goralů | **Kde Goralé na severu končí:** Hranice od Szczyrku po Łącko, severně od ní přechodný pás · Dál na sever · Podle toho, za koho se lidé mají<br>**Kliščáci a Babohorci:** Kliščáků 14 vesnic · Kliščáků 22 vesnic · Jméno přijímá jen část obyvatel<br>**Zagórzané a Lachové od Dobré:** Zagórzané i s Dobrou a Tymbarkem · Zagórzané jen kolem Mszany Dolne · Dobra k Lachům<br>**Lachové sądečtí:** Mimo Goraly · Goralé od Sącze<br>**Goralé u Dunajce:** Dvě skupiny, různá jména · Ochotnica zvlášť, nebo u Łącka |
+| 27 | Spiš, Orava a goralské obce na Kysucích | **Nářečí:** Polské · Goralské, pomezní nebo přechodné<br>**Kroj na okrajích:** Oravský i ve vesnicích na Podhalí · Spišský i za Dunajcem<br>**Vědomí obyvatel:** Na polské Spiši · Na polské Oravě · Na slovenské straně<br>**Slovo „Goralé“:** Nadřazené odborné jméno · Označení sousedů |
+| 28 | Lemkové, Bojkové a Szlachtowská Rus | **Severní hranice Lemků:** Po krajních vesnicích · Až k Řešovu<br>**Východní hranice k Bojkům:** Přechod mezi Osławou a Solinkou · Podle soupisu bojkovských sídel<br>**Čtyři vesnice u Szczawnice:** Lemkové · Blíž spišským Rusínům · Vlastní jméno Rusnaci<br>**Vztah k Ukrajincům:** Samostatní Lemkové, nebo část Ukrajinců |
 | 29 | Rusíni od Krosna a Dolinané | **Rusíni od Krosna: jméno:** Zamiešanci · Rusíni<br>**Rusíni od Krosna: rozsah:** Deset vesnic · Jedenáct vesnic · Šestnáct vesnic<br>**Vztah k Lemkům:** Část Lemků · Samostatní<br>**Dolinané:** Smíšená skupina u Leska a Sanoku · Obyvatelé nížiny Sanu |
-| 30 | Rzeszowiaci a Lasowiaci | **Rzeszowiaci:** Tři skupiny podle kroje · Osa Rzeszów – Łańcut – Przeworsk · I k Ropczycím a Jarosławi · Jméno z odborné literatury<br>**Lasowiaci:** Mezi Vislou a Sanem · Vesnice pod vlivem łańcuckého kroje |
+| 30 | Rzeszowiaci a Lasowiaci | **Rzeszowiaci:** Tři skupiny podle kroje · Osa Řešov – Łańcut – Przeworsk · I k Ropczycím a Jarosławi · Jméno z odborné literatury<br>**Lasowiaci:** Mezi Vislou a Sanem · Vesnice pod vlivem łańcuckého kroje |
 | 31 | Pogórzané a východní Krakované | **Pogórzané:** Západní a východní část · Stará politická hranice<br>**Hranice s Krakovany:** Jen podle krajiny |
 
 ## 1. Sieradzko a Łęczycko
@@ -58,7 +58,7 @@ Dvě stará vojvodství leží mezi Velkopolskem, Malopolskem a Mazovskem. Prame
 **K Velkopolsku**
 
 - A. Zakrzewski (podle časopisu Wisła 1902, s. 111–112) řadí Kališany, Kujavany i Łęczycany do velkopolské skupiny.
-- O. Kolberg (sv. 23, 1890, s. 36 a 42) píše, že domy na Sieradzku připomínají poznaňské a mazuření je tu vzácné.
+- O. Kolberg (sv. 23, 1890, s. 36 a 42) píše, že domy na Sieradzku připomínají poznaňské a mazuření (výslovnost s, c, z místo š, č, ž) je tu vzácné.
 - K. Dejna a M. Kamińska (podle přehledu nářečí) počítají sieradzké nářečí k velkopolským.
 
 **K Malopolsku**
@@ -149,7 +149,7 @@ Jih a východ dnešního Lodžského vojvodství popisují prameny jako části 
 | Klwów | Małopolska | východní okraj Opočinska |
 | Przysucha | Małopolska | východní okraj Opočinska |
 
-## 3. Rawsko, levý břeh Pilice, okolí Radomi a Kozienice
+## 3. Rawsko, levý břeh Pilice, okolí Radomi a Kozienic
 
 Řeka Pilica odděluje Rawsko od Opočinska, podobný kroj se ale nosil na obou březích. Dál na východě jde o hranici Malopolska a Mazovska u Radomi a o to, zda je okolí bývalého kozienického pralesa vlastním krajem.
 
@@ -158,13 +158,13 @@ Jih a východ dnešního Lodžského vojvodství popisují prameny jako části 
 **K Rawsku**
 
 - Průzkum souborů, D. Kasprzyk a A. Kurpiel (2015, s. 265): soubor z vesnice Królowa Wola se k Opočinsku nehlásí a mluví o Rawsku.
-- Stránka powiatu Tomaszów Mazowiecki řadí Rzeczycu a Królowu Woli k Rawsku; za přirozenou hranici pokládá Pilici.
+- Stránka powiatu Tomaszów Mazowiecki řadí Rzeczycu a Królowu Wolu k Rawsku; za přirozenou hranici pokládá Pilici.
 - J. P. Dekowski (podle I. Jaros 2001, s. 3) končí Opočinsko na západě a severu na Pilici.
 
 **K Opočinsku podle kroje**
 
 - Přehled krojů strojeludowe.net uvádí opočinský kroj i na levém břehu až po Rawu Mazowieckou, se středisky Rzeczyca a Sierzchowy.
-- O. Kolberg (sv. 20, 1887, s. 54) popisuje společný kroj Inowłódze a okolí Opočna.
+- O. Kolberg (sv. 20, 1887, s. 54) popisuje společný kroj Inowłódze a okolí Opoczna.
 
 **Přechodné území**
 
@@ -176,7 +176,7 @@ Jih a východ dnešního Lodžského vojvodství popisují prameny jako části 
 
 - J. Kamocki (2021, s. 103) má Mazury rawské jako jednu ze tří menších skupin na jihu Mazovska.
 
-### Okolí Radomi a Kozienice
+### Okolí Radomi a Kozienic
 
 **Hranice Malopolska a Mazovska v nářečí**
 
@@ -202,7 +202,7 @@ Jih a východ dnešního Lodžského vojvodství popisují prameny jako části 
 |---|---|---|
 | Rzeczyca | Mazowsze (Rawskie), přechod: Opoczyńskie | Rawsko podle powiatu, Opočinsko podle kroje |
 | Królowa Wola | Mazowsze (Rawskie), přechod: Opoczyńskie | soubor se hlásí k Rawsku (2015) |
-| Inowłódz | Małopolska (Opoczyńskie), přechod: Rawskie | společný kroj s okolím Opočna (Kolberg 1887) |
+| Inowłódz | Małopolska (Opoczyńskie), přechod: Rawskie | společný kroj s okolím Opoczna (Kolberg 1887) |
 | Cielądz | Mazowsze (Rawskie), přechod: Opoczyńskie | levý břeh Pilice v dosahu opočinského kroje |
 | Lubochnia | Mazowsze (Rawskie), přechod: Opoczyńskie | levý břeh Pilice v dosahu opočinského kroje |
 | Radom | Małopolska | hranice mazovské výslovnosti (Nitsch 1911) |
@@ -295,7 +295,7 @@ Tři země na pravém břehu Visly řadí prameny ke Kujavám, k Mazovsku, k Pom
 
 **K Mazovsku**
 
-- A. Zakrzewski (podle časopisu Wisła 1902, s. 111–112) má Dobrzyniaky v mazurské skupině.
+- A. Zakrzewski (podle časopisu Wisła 1902, s. 111–112) má Dobrzyniaky v mazurské (mazovské) skupině.
 - Mapa makroregionů Národního institutu kultury a dědictví venkova je řadí k Mazovsku (podle Portalu Kujawského 2026).
 
 **Vlastní země**
@@ -338,8 +338,8 @@ Tři země na pravém břehu Visly řadí prameny ke Kujavám, k Mazovsku, k Pom
 | Chełmno | Ziemia chełmińska i dobrzyńska | Chełmińsko |
 | Toruń | Ziemia chełmińska i dobrzyńska | Chełmińsko |
 | Wąbrzeźno | Ziemia chełmińska i dobrzyńska | Chełmińsko |
-| Lubawa | Ziemia chełmińska i dobrzyńska | Lubawsko; u Nového Města Lubawského prvky warmijské a mazurské kultury (Kamocki 2021, s. 138) |
-| Nowe Miasto Lubawskie | Ziemia chełmińska i dobrzyńska | Lubawsko; u Nového Města Lubawského prvky warmijské a mazurské kultury (Kamocki 2021, s. 138) |
+| Lubawa | Ziemia chełmińska i dobrzyńska | Lubawsko; u Nového Města Lubawského prvky varmijské a mazurské kultury (Kamocki 2021, s. 138) |
+| Nowe Miasto Lubawskie | Ziemia chełmińska i dobrzyńska | Lubawsko; u Nového Města Lubawského prvky varmijské a mazurské kultury (Kamocki 2021, s. 138) |
 
 ## 6. Kališsko a hranice na Prosně
 
@@ -366,7 +366,7 @@ Kališ patří dějinami k Velkopolsku, leží ale u Sieradzka. V letech 1815–
 
 ### Řeka jako hranice
 
-**Vesnice rozdělily až zábory**
+**Vesnice rozdělilo až dělení Polska**
 
 - Esej místního autora S. Jeziorného (2021) píše, že oba břehy byly dřív jedním společenstvím. Zároveň uvádí, že řeka byla hranicí už od 10. století.
 
@@ -391,7 +391,7 @@ Kališ patří dějinami k Velkopolsku, leží ale u Sieradzka. V letech 1815–
 
 ## 7. Kašubové a Slovinci
 
-Prameny se liší ve třech věcech: kam až Kašubové sahají, zda jde o národopisnou skupinu, nebo národ, a zda byli Slovinci samostatní. Slovinci byli evangelíci u jezer Łebsko a Gardno; po roce 1945 většinou odešli do Německa.
+Prameny se liší ve třech věcech: kam až Kašubové sahají, zda jde o národopisnou skupinu, nebo národ, a zda byli Slovinci samostatní. Slovinci byli evangelíci u jezer Łebsko a Gardno; po roce 1945 většinou odešli nebo byli vysídleni do Německa.
 
 ### Slovinci
 
@@ -492,7 +492,7 @@ Kociewie se vymezuje v různých rozsazích a řadí se k Pomoří, nebo ke Kuja
 
 **K Pomoří podle tradiční kultury**
 
-- Přehled krojů strojeludowe.net klade Kociewí na Pomoří a tradiční kulturu oblasti spojuje s pomořskou.
+- Přehled krojů strojeludowe.net klade Kociewie na Pomoří a tradiční kulturu oblasti spojuje s pomořskou.
 
 ### Rozsah
 
@@ -503,7 +503,7 @@ Kociewie se vymezuje v různých rozsazích a řadí se k Pomoří, nebo ke Kuja
 **Širší, i s okolím Świecie a Tczewa**
 
 - B. Ocieczek a Z. Gierczyk (s. 33) je vymezují na jihu obcemi Łążek, Drzycim a Gruczno, na severu čarou Pszczółki – Trąbki Wielkie, na západě obcemi Nowy Wiec, Wysin, Liniewo, Stare Polaszki, Konarzyny, Czarna Woda, Szlachta a Linówek.
-- Přehled krojů strojeludowe.net uvádí powiaty Tczew, Starogard Gdański a Świecie a rozsah kroje ztotožňuje s hranicemi Kociewí.
+- Přehled krojů strojeludowe.net uvádí powiaty Tczew, Starogard Gdański a Świecie a rozsah kroje ztotožňuje s hranicemi Kociewie.
 - Ankety mezi mladými lidmi (A. Łucarz 2013, s. 186): vztah ke Kociewiu uvedlo 25 % dotázaných ve Świeci, podle staršího šetření (K. Chamska a J. Radzewicz 2011) 68 % ve Starogardu a 36 % v Tczewě.
 
 ### Co ukazují mapy
@@ -542,7 +542,7 @@ Obyvatele borů, Borowiaky, řadí prameny k Pomoří, ke Kujavám i k okraji Ve
 
 **Vlastní kraj mezi Brdou a Czarnou Wodou**
 
-- Starší dějepisné práce (Karasiewicz 1920) tak popisují středověkou správní oblast Zaborze.
+- K. Karasiewicz (1920) tak popisuje středověkou správní oblast Zaborze.
 
 **Část Kašub**
 
@@ -592,7 +592,7 @@ U Krajny se prameny liší v tom, zda patří k Velkopolsku, nebo k Pomoří, a 
 - K. Kołatka (s. 191) klade Krajnu na styk Velkopolska a Pomoří.
 - Popis polských zemí (1904, s. 205 a 358) píše, že se jejich řeč blíží západopruské.
 
-**Východní hranice podle nakielského powiatu**
+**Východní hranice podle nakielského powiatu (okresu)**
 
 - Kołatka (s. 190–191, podle E. Calliera 1886) ji vede po Brdě, koronowských jezerech a dál přes jmenované vesnice.
 
@@ -625,15 +625,15 @@ U Krajny se prameny liší v tom, zda patří k Velkopolsku, nebo k Pomoří, a 
 | Barcin | Wielkopolska | okraj Pałuk a Kujav |
 | Mogilno | Wielkopolska, přechod: Pałuki | okraj Pałuk a Kujav |
 
-## 11. Warmie a Mazury
+## 11. Varmie a Mazury
 
-Dnes se Warmie a Mazury uvádějí jako jeden celek, dějinami, vyznáním i nářečím jde o dvě území. Nejasné je zařazení okolí Ostródy. Po roce 1945 se velká část obyvatel vyměnila.
+Dnes se Varmie a Mazury uvádějí jako jeden celek, dějinami, vyznáním i nářečím jde o dvě území. Nejasné je zařazení okolí Ostródy. Po roce 1945 se velká část obyvatel vyměnila.
 
 ### Jeden, nebo dva kraje
 
 **Dva kraje**
 
-- K. Nitsch (podle W. Szulowské 2009, s. 239) kreslí hranici warmijské mluvy shodně s historickou hranicí biskupství.
+- K. Nitsch (podle W. Szulowské 2009, s. 239) kreslí hranici varmijské mluvy shodně s historickou hranicí biskupství.
 - J. Jasiński (podle Komunikatů Mazursko-Warmińských 1992, s. 397) vidí víc rozdílů než podobností.
 - F. Krosta (1875, s. 5) hledá Mazury jen tam, kde nářečím mluví evangelíci.
 
@@ -645,7 +645,7 @@ Dnes se Warmie a Mazury uvádějí jako jeden celek, dějinami, vyznáním i ná
 
 **Přechod k Lubawsku**
 
-- K. Nitsch (1932, podle Szulowské, s. 241–242) popisuje část bez mazuření jako přechod od warmijského nářečí k lubawskému.
+- K. Nitsch (1932, podle Szulowské, s. 241–242) popisuje část bez mazuření jako přechod od varmijského nářečí k lubawskému.
 
 **Mimo Mazury podle obyvatel**
 
@@ -655,7 +655,7 @@ Dnes se Warmie a Mazury uvádějí jako jeden celek, dějinami, vyznáním i ná
 
 - Krosta (1875, s. 5) má za mazurský jen jih tohoto okresu.
 
-### Warmie
+### Varmie
 
 **Polsky mluvící jih**
 
@@ -663,20 +663,20 @@ Dnes se Warmie a Mazury uvádějí jako jeden celek, dějinami, vyznáním i ná
 
 ### Co ukazují mapy
 
-- **Mapa J. Kamockého a M. Skawińského (2021)** má Warmii a Mazury šrafou jako smíšené území.
-- **Tato mapa** má jižní Warmii a Mazury jako dva kraje se šrafou, sever bývalého Východního Pruska jako další.
+- **Mapa J. Kamockého a M. Skawińského (2021)** má Varmii a Mazury šrafou jako smíšené území.
+- **Tato mapa** má jižní Varmii a Mazury jako dva kraje se šrafou, sever bývalého Východního Pruska jako další.
 
 ### Po obcích
 
 | obec | v mapě | co uvádějí prameny |
 |---|---|---|
-| Gietrzwałd | Warmia | jižní Warmie (Barczewski 1918) |
-| Olsztyn | Warmia | jižní Warmie (Barczewski 1918) |
-| Purda | Warmia | jižní Warmie (Barczewski 1918) |
+| Gietrzwałd | Warmia | jižní Varmie (Barczewski 1918) |
+| Olsztyn | Warmia | jižní Varmie (Barczewski 1918) |
+| Purda | Warmia | jižní Varmie (Barczewski 1918) |
 | Dąbrówno | Mazury | Ostródsko: Mazury, přechod k Lubawsku, nebo zvlášť |
 | Grunwald | Mazury | Ostródsko: Mazury, přechod k Lubawsku, nebo zvlášť |
 | Ostróda | Mazury | Ostródsko: Mazury, přechod k Lubawsku, nebo zvlášť |
-| Olsztynek | Mazury | pomezí Warmie a Mazur |
+| Olsztynek | Mazury | pomezí Varmie a Mazur |
 | Mrągowo | Mazury | Mazury |
 | Szczytno | Mazury | Mazury |
 | Działdowo | Mazury | okraj Mazur podle W. Kętrzyńského (1872) |
@@ -691,13 +691,13 @@ Jméno Powiśle se pro kraj na pravém břehu Visly rozšířilo po plebiscitu r
 
 - W. Łęga (1933, podle A. Paprot-Wielopolské 2018, s. 314) tak vymezuje malborskou zemi.
 
-**Od Elblągu po hranici Warmie**
+**Od Elblągu po hranici Varmie**
 
 - R. Galon (1953, podle téže práce, s. 315) užívá zeměpisné vymezení.
 
 **Malbork, Sztum, Kwidzyn a okolí Prabut**
 
-- H. Górnowicz (1980, podle téže práce, s. 315) mluví o gdaňském Powiśle.
+- H. Górnowicz (1980, podle téže práce, s. 315) mluví o gdaňském Powiśli.
 
 **Souvislé polské osídlení jen na Sztumsku**
 
@@ -788,7 +788,7 @@ Hranice Slezska a Malopolska vede po řekách Brynici a Přemši. Prameny se li�
 
 **Původně malopolské pomezí**
 
-- Přehled nářečí gwarypolskie.uw.edu.pl uvádí u Mysłowic, Pszczyny, Katovic, Chorzowa a Tarnowských Hor původní malopolské znaky; vysvětluje je připojením ke Slezsku kolem roku 1188 a krakovskou diecézí do roku 1821.
+- Přehled nářečí gwarypolskie.uw.edu.pl uvádí u Mysłowic, Pszczyny, Katovic, Chorzowa a Tarnovských Hor původní malopolské znaky; vysvětluje je připojením ke Slezsku kolem roku 1188 a krakovskou diecézí do roku 1821.
 
 **Slezské**
 
@@ -798,7 +798,7 @@ Hranice Slezska a Malopolska vede po řekách Brynici a Přemši. Prameny se li�
 
 **Mezi oběma zeměmi**
 
-- Zeměpisný slovník (sv. 10, 1889) popisuje kraj od roku 1337 jako těšínský, od 15. století jako statek krakovských biskupů a roku 1790 připojený ke Koruně.
+- Zeměpisný slovník (sv. 10, 1889) popisuje kraj od roku 1337 jako těšínský, od 15. století jako statek krakovských biskupů a roku 1790 připojený k Polské koruně.
 
 ### Co ukazují mapy
 
@@ -831,8 +831,8 @@ Horní Slezsko dělí prameny podle kroje a podle nářečí a tato členění s
 
 **Krojové oblasti**
 
-- I. Kaczmarzyk (2023, s. 219–221) uvádí mimo jiné kroj rozbarský, pszczyński, raciborský, opolský a oleský.
-- Přehled krojů strojeludowe.net popisuje raciborský kroj i na Hlubčicku a v části Rybnicka.
+- I. Kaczmarzyk (2023, s. 219–221) uvádí mimo jiné kroj rozbarský, pszczynský, ratibořský, opolský a oleský.
+- Přehled krojů strojeludowe.net popisuje ratibořský kroj i na Hlubčicku a v části Rybnicka.
 
 **Nářeční skupiny**
 
@@ -844,14 +844,14 @@ Horní Slezsko dělí prameny podle kroje a podle nářečí a tato členění s
 
 - M. Kowalski (2016, s. 121) má v tabulce 37 moravských vesnic; jsou v ní i Tworków a Bieńkowice, jejichž obyvatelé se podle K. Dejny k Moravcům nehlásili (s. 118). Raków, Tłustomosty, Sułków a Dzielów mluvily slezsky, za Moravce se ale měly (s. 117).
 
-**Podle laského nářečí**
+**Podle lašského nářečí**
 
-- K. Dejna (1949, podle Kowalského, s. 118) počítá k laskému nářečí i Tworków a Bieńkowice, které se s Moravci neztotožňovaly.
+- K. Dejna (1949, podle Kowalského, s. 118) počítá k lašskému nářečí i Tworków a Bieńkowice, které se s Moravci neztotožňovaly.
 
 **Podle sčítání a jazyka**
 
 - J. Partsch (1896, s. 365) vede hranici moravštiny a polštiny podél Cyny k Bohumínu.
-- J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se ještě mluví česky.
+- J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se tehdy ještě mluvilo česky.
 
 ### Co ukazují mapy
 
@@ -870,13 +870,13 @@ Horní Slezsko dělí prameny podle kroje a podle nářečí a tato členění s
 | Pietraszyn | Górny Śląsk i Opolszczyzna (Morawcy) | moravské vesnice (Kowalski 2016) |
 | Pietrowice Wielkie | Górny Śląsk i Opolszczyzna (Morawcy) | moravské vesnice (Kowalski 2016) |
 | Samborowice | Górny Śląsk i Opolszczyzna (Morawcy) | moravské vesnice (Kowalski 2016) |
-| Bieńkowice | Górny Śląsk i Opolszczyzna, přechod: Morawcy | laské nářečí, s Moravci se neztotožňovaly |
-| Tworków | Górny Śląsk i Opolszczyzna, přechod: Morawcy | laské nářečí, s Moravci se neztotožňovaly |
+| Bieńkowice | Górny Śląsk i Opolszczyzna, přechod: Morawcy | lašské nářečí, s Moravci se neztotožňovaly |
+| Tworków | Górny Śląsk i Opolszczyzna, přechod: Morawcy | lašské nářečí, s Moravci se neztotožňovaly |
 | Dzielów | Górny Śląsk i Opolszczyzna (Morawcy (do 1945)) | slezské nářečí, za Moravce se měly |
 | Raków | Górny Śląsk i Opolszczyzna (Morawcy (do 1945)) | slezské nářečí, za Moravce se měly |
 | Sułków | Górny Śląsk i Opolszczyzna (Morawcy (do 1945)) | slezské nářečí, za Moravce se měly |
 | Tłustomosty | Górny Śląsk i Opolszczyzna (Morawcy (do 1945)) | slezské nářečí, za Moravce se měly |
-| Baborów | Górny Śląsk i Opolszczyzna (Morawcy (do 1945)) | laské nářečí (Dejna 1949) |
+| Baborów | Górny Śląsk i Opolszczyzna (Morawcy (do 1945)) | lašské nářečí (Dejna 1949) |
 
 ## 16. Západní okraj slezského nářečí, Barycz a Chazáci
 
@@ -950,14 +950,14 @@ Slezské nářečí se v Dolním Slezsku stahovalo k východu a jeho zbytky zůs
 
 ## 17. Těšínské Slezsko
 
-Prameny tu rozlišují Lachy, Valachy, Jacky a goraly. Neshodují se v tom, zda jsou Valaši goralé a zda Jackové tvoří samostatnou skupinu. Od roku 1920 území dělí státní hranice.
+Prameny tu rozlišují Lachy, Valachy, Jacky a Goraly. Neshodují se v tom, zda jsou Valaši Goralé a zda Jackové tvoří samostatnou skupinu. Od roku 1920 území dělí státní hranice.
 
 ### Valaši
 
-**Obyvatelé pahorkatiny, odlišní od goralů**
+**Obyvatelé pahorkatiny, odlišní od Goralů**
 
-- Zeměpisný slovník (sv. 1, 1880, s. 699–700) dělí lid na goraly, Valachy a Lachy a píše, že goralské vesnice přejímají valašské zvyky.
-- M. Lipok-Bierwiaczonek (2018) uvádí Lachy, Valachy a slezské goraly.
+- Zeměpisný slovník (sv. 1, 1880, s. 699–700) dělí lid na Goraly, Valachy a Lachy a píše, že goralské vesnice přejímají valašské zvyky.
+- M. Lipok-Bierwiaczonek (2018) uvádí Lachy, Valachy a slezské Goraly.
 
 **Pojmenování od sousedů**
 
@@ -977,7 +977,7 @@ Prameny tu rozlišují Lachy, Valachy, Jacky a goraly. Neshodují se v tom, zda 
 
 **Goralská**
 
-- R. Reinfuss (1946, s. 250) ji má na severní hranici goralů. Ke goralům ji počítá i zeměpisný slovník (sv. 3, 1882, s. 345–346, podle W. Pola 1851).
+- R. Reinfuss (1946, s. 250) ji má na severní hranici Goralů. Ke Goralům ji počítá i zeměpisný slovník (sv. 3, 1882, s. 345–346, podle W. Pola 1851).
 
 ### Kroj za řekou Białou
 
@@ -987,16 +987,16 @@ Prameny tu rozlišují Lachy, Valachy, Jacky a goraly. Neshodují se v tom, zda 
 
 ### Co ukazují mapy
 
-- **Tato mapa** má polskou část Těšínska jako kraj a v ní slezské goraly (Wisła, Istebna, Brenna). Českou část popisují mapy Moravy a Česka.
+- **Tato mapa** má polskou část Těšínska jako kraj a v ní slezské Goraly (Wisła, Istebna, Brenna). Českou část popisují mapy Moravy a Česka.
 
 ### Po obcích
 
 | obec | v mapě | co uvádějí prameny |
 |---|---|---|
-| Istebna | Śląsk Cieszyński (Górale śląscy) | slezští goralé |
-| Wisła | Śląsk Cieszyński (Górale śląscy) | slezští goralé |
-| Brenna | Śląsk Cieszyński (Górale śląscy) | goralé (Pol 1851, Reinfuss 1946), u Valachů |
-| Ustroń | Śląsk Cieszyński | pomezí goralů a Valachů |
+| Istebna | Śląsk Cieszyński (Górale śląscy) | slezští Goralé |
+| Wisła | Śląsk Cieszyński (Górale śląscy) | slezští Goralé |
+| Brenna | Śląsk Cieszyński (Górale śląscy) | Goralé (Pol 1851, Reinfuss 1946), u Valachů |
+| Ustroń | Śląsk Cieszyński | pomezí Goralů a Valachů |
 | Cieszyn | Śląsk Cieszyński | Valaši a těšínský kroj |
 | Skoczów | Śląsk Cieszyński | Valaši a těšínský kroj |
 | Bestwina | Małopolska | těšínský kroj za Białou (Król 2024) |
@@ -1017,7 +1017,7 @@ V dnešním Lubušském vojvodství zůstalo po roce 1945 několik domácích po
 
 **Region Kozła**
 
-- Sdružení obcí (podle K. Zielińské 2021, s. 37) mluví o kulturně celistvém území, které roku 1920 rozdělila hranice.
+- Sdružení obcí tohoto jména (podle K. Zielińské 2021, s. 37) mluví o kulturně celistvém území, které roku 1920 rozdělila hranice.
 
 ### Původ obyvatel
 
@@ -1055,7 +1055,7 @@ V dnešním Lubušském vojvodství zůstalo po roce 1945 několik domácích po
 
 ## 19. Dolní Slezsko
 
-Německé obyvatelstvo po roce 1945 odešlo a s ním zanikly krajové kroje a nářečí. Prameny proto popisují buď předválečné členění, nebo osadníky a nově vytvořený kroj.
+Německé obyvatelstvo po roce 1945 odešlo nebo bylo vysídleno a s ním zanikly krajové kroje a nářečí. Prameny proto popisují buď předválečné členění, nebo osadníky a nově vytvořený kroj.
 
 ### Před rokem 1945
 
@@ -1107,7 +1107,7 @@ Prameny řadí Lublinsko k Malopolsku, nebo ho popisují jako přechod mezi Malo
 
 **Část Malopolska**
 
-- O. Kolberg (Lubelskie I, 1883, s. 1 a 21) ho popisuje jako část Malopolska; rolníci bývalých okresů Lublin a Zamość a části Krasnystawska se podle něj tělesnými rysy málo liší od Sandoměřska a Krakovska.
+- O. Kolberg (Lubelskie I, 1883, s. 1 a 21) ho popisuje jako část Malopolska; rolníci bývalých okresů Lublin a Zamość a části Krasnystawska se podle něj tělesnými rysy málo liší od rolníků na Sandoměřsku a Krakovsku.
 
 **Styk nářečí**
 
@@ -1152,13 +1152,13 @@ Do let 1944–1947 tu vedle sebe žili Poláci a východní Slované, kterým pr
 **Smíšený pás bez ostré hranice**
 
 - Kolberg (1890, s. 42) popisuje pás smíšených vesnic u Radzynia, Krasnegostawu a Turobina.
-- A. Zakrzewski (Wisła 1888, s. 188) píše, že u východních okresů je těžké rozhodnout, zda patří k polskému, nebo ruskému území.
+- A. Zakrzewski (Wisła 1888, s. 188) píše, že u východních okresů je těžké rozhodnout, zda patří k polskému, nebo rusínskému národopisnému území.
 
 ### Západní mez východoslovanské řeči
 
 **Po Lublin a Szczebrzeszyn**
 
-- P. J. Šafařík (1842, podle A. Sobolevského 1910, s. 9) ji vede přes Drohiczyn, Łosice, Radzyń a poblíž Lublinu.
+- P. J. Šafařík (1842, podle A. Sobolevského 1910, s. 9) ji vede přes Drohiczyn, Łosice, Radzyń a poblíž Lublinu k Szczebrzeszynu.
 
 **Východně od Zamośće a Krasnegostawu**
 
@@ -1264,14 +1264,14 @@ Mazovské osídlení od západu se tu setkalo s východoslovanským. Prameny se 
 
 ## 23. Suwalsko a Sejnensko
 
-Od západu sem přicházeli Mazuři, od severovýchodu Litevci a od jihovýchodu Bělorusové. Litevské vesnice leží kolem Puńska a Sejn.
+Od západu sem přicházeli Mazuři (z Mazovska), od severovýchodu Litevci a od jihovýchodu Bělorusové. Litevské vesnice leží kolem Puńska a Sejn.
 
 ### Litevské vesnice
 
 **Podle řeči a národnosti**
 
 - E. Volter (1901, s. 32–93) uvádí řeč a národnost po obcích; v Romanowcích mluvili litevsky i lidé vedení jako Poláci.
-- Sčítání 1921 (Skorowidz miejscowości, díl 5): Litevců bylo v gmině Krasnowo 1931 a v gmině Sejwy 1689.
+- Sčítání 1921 (Skorowidz miejscowości, díl 5): v gmině Krasnowo žilo 1 931 Litevců a v gmině Sejwy 1 689.
 
 **Dnešní většina jen v Puńsku**
 
@@ -1285,7 +1285,7 @@ Od západu sem přicházeli Mazuři, od severovýchodu Litevci a od jihovýchodu
 
 **Východní větev Mazurů**
 
-- A. Zakrzewski (Wisła 1888, s. 190) tak zařazuje augustowský lid.
+- A. Zakrzewski (Wisła 1888, s. 190) tak zařazuje augustovský lid.
 
 ### Lipsk
 
@@ -1307,7 +1307,7 @@ Od západu sem přicházeli Mazuři, od severovýchodu Litevci a od jihovýchodu
 | Sejny | Podlasie i Suwalszczyzna | litevské vesnice vedle polských |
 | Sejny (gmina wiejska) | Podlasie i Suwalszczyzna | litevské vesnice vedle polských |
 | Szypliszki | Podlasie i Suwalszczyzna | litevské vesnice vedle polských |
-| Giby | Podlasie i Suwalszczyzna | severokresová polská nářečí |
+| Giby | Podlasie i Suwalszczyzna | severokresová polská nářečí (z bývalého severovýchodu Polska) |
 | Lipsk | Podlasie i Suwalszczyzna | běloruská řeč kolem roku 1900 |
 
 ## 24. Jihozápadní hranice Kurpí
@@ -1389,11 +1389,11 @@ Kraj jihovýchodně od Varšavy řadí prameny k Mazovsku i k Podlasí. Rozsah k
 | Garwolin | Mazowsze | sami se nazývali Podlasany (Ulanowska 1884) |
 | Parysów | Mazowsze | sami se nazývali Podlasany (Ulanowska 1884) |
 
-## 26. Severní hranice goralů
+## 26. Severní hranice Goralů
 
-Mezi goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzané a několik skupin Lachů. Prameny se liší v tom, které vesnice jsou ještě goralské. Část jmen zavedli až badatelé nebo vznikla jako přezdívka.
+Mezi Goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzané a několik skupin Lachů. Prameny se liší v tom, které vesnice jsou ještě goralské. Část jmen zavedli až badatelé nebo vznikla jako přezdívka.
 
-### Kde goralé na severu končí
+### Kde Goralé na severu končí
 
 **Hranice od Szczyrku po Łącko, severně od ní přechodný pás**
 
@@ -1402,17 +1402,17 @@ Mezi goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzan
 
 **Dál na sever**
 
-- W. Pol (1851) a S. Udziela (podle Reinfusse) počítají ke goralům i velkou část tohoto pásu a Lachy sądecké.
+- W. Pol (1851) a S. Udziela (podle Reinfusse) počítají ke Goralům i velkou část tohoto pásu a Lachy sądecké.
 
 **Podle toho, za koho se lidé mají**
 
-- R. Reinfuss (1946, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům.
+- R. Reinfuss (1946, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke Goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům.
 
 ### Kliščáci a Babohorci
 
 **Kliščáků 14 vesnic**
 
-- W. Pol (1851, s. 123) je jmenuje a dodává, že se sami nazývají goraly.
+- W. Pol (1851, s. 123) je jmenuje a dodává, že se sami nazývají Goraly.
 
 **Kliščáků 22 vesnic**
 
@@ -1441,20 +1441,20 @@ Mezi goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzan
 
 ### Lachové sądečtí
 
-**Mimo goraly**
+**Mimo Goraly**
 
 - Portál Etnozagroda a J. Kamocki (2021, s. 19–20) užívají jméno Lachy Sądeckie.
 
 **Goralé od Sącze**
 
-- W. Pol (1851, s. 117–118) je popisuje jako goraly z roviny, Równiaky.
+- W. Pol (1851, s. 117–118) je popisuje jako Goraly z roviny, Równiaky.
 
 ### Goralé u Dunajce
 
 **Dvě skupiny, různá jména**
 
-- W. Pol (1851, s. 116–117) má goraly od Łącka a od Krościenka a píše, že společné jméno nemají.
-- Portál Etnozagroda odlišuje goraly sądecké a szczawnické; szczawničtí se podle něj dnes spojují s obyvateli obou vesnic Sromowce pod jménem pieninští goralé.
+- W. Pol (1851, s. 116–117) má Goraly od Łącka a od Krościenka a píše, že společné jméno nemají.
+- Portál Etnozagroda odlišuje Goraly sądecké a szczawnické; szczawničtí se podle něj dnes spojují s obyvateli obou vesnic Sromowce pod jménem pieninští Goralé.
 
 **Ochotnica zvlášť, nebo u Łącka**
 
@@ -1462,7 +1462,7 @@ Mezi goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzan
 
 ### Co ukazují mapy
 
-- **Tato mapa** vyznačuje skupiny po vesnicích podle novějších soupisů; osm vesnic mezi Babohorci a Kliščáky a okolí Rabky, Tymbarku a Jordanowa má jako přechod. Szczyrk má u goralů, Reinfussův přechodný pás vyznačuje šrafou přechodu.
+- **Tato mapa** vyznačuje skupiny po vesnicích podle novějších soupisů; osm vesnic mezi Babohorci a Kliščáky a okolí Rabky, Tymbarku a Jordanowa má jako přechod. Szczyrk má u Goralů, Reinfussův přechodný pás vyznačuje šrafou přechodu.
 
 ### Po obcích
 
@@ -1491,7 +1491,7 @@ Mezi goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzan
 | Targanice | Małopolska, přechod: Góralszczyzna | přechodný pás (Reinfuss 1946) |
 | Wilkowice | Małopolska, přechod: Góralszczyzna | přechodný pás (Reinfuss 1946) |
 | Podegrodzie | Małopolska (Lachy Sądeckie) | středisko Lachů sądeckých |
-| Ochotnica Dolna | Góralszczyzna (Górale łąccy) | goralé od Łącka, nebo zvláštní skupina |
+| Ochotnica Dolna | Góralszczyzna (Górale łąccy) | Goralé od Łącka, nebo zvláštní skupina |
 
 ## 27. Spiš, Orava a goralské obce na Kysucích
 
@@ -1501,7 +1501,7 @@ Hranice z let 1920–1924 rozdělila vesnice se stejným nářečím mezi dva st
 
 **Polské**
 
-- M. Małecki (1938, s. 38–39, 56–57 a 72–73) uvádí na Spiši 46 a na Oravě 23 polských vesnic a k nim čtyři na Kysucích. Psal v době, kdy Polsko část území zabralo.
+- M. Małecki (1938, s. 38–39, 56–57 a 72–73) uvádí na Spiši 46 a na Oravě 23 polských vesnic a k nim čtyři na Kysucích. Psal v době, kdy Polsko část území připojilo.
 
 **Goralské, pomezní nebo přechodné**
 
@@ -1521,7 +1521,7 @@ Hranice z let 1920–1924 rozdělila vesnice se stejným nářečím mezi dva st
 
 **Na polské Spiši**
 
-- I. Kulak (2023, s. 33): 77 % dotázaných uvedlo Poláky, 15 % Slováky, část jen Spišany. Podíl Slováků je podle autorky nadsazený, protože přes polovinu rozhovorů vedla se staršími lidmi a ti se za Slováky pokládají častěji.
+- I. Kulak (2023, s. 33): 77 % dotázaných se označilo za Poláky, 15 % za Slováky, část jen za Spišany. Podíl Slováků je podle autorky nadsazený, protože přes polovinu rozhovorů vedla se staršími lidmi a ti se za Slováky pokládají častěji.
 
 **Na polské Oravě**
 
@@ -1532,11 +1532,11 @@ Hranice z let 1920–1924 rozdělila vesnice se stejným nářečím mezi dva st
 - B. Sekerášová (2022, s. 53–55): v Novoti a Oravské Polhoře převažuje slovenské vědomí nad goralským, obojí se nevylučuje.
 - K. Nowak (2025, s. 9–10): obyvatelé Čadecka se hlásí ke Slovákům.
 
-### Slovo „goralé“
+### Slovo „Goralé“
 
 **Nadřazené odborné jméno**
 
-- Polští odborníci píšou o oravských a spišských goralech.
+- Polští odborníci píšou o oravských a spišských Goralech.
 
 **Označení sousedů**
 
@@ -1583,7 +1583,7 @@ Severní hranice Lemků proti Polákům byla poměrně ostrá, proti Bojkům na 
 - J. Šemlej (podle J. Tarnovyče 1936) vede hranici nářečí přes Łabowou, Florynku, Bednarku, Hyrowou a Besko.
 - Encyclopedia of Ukraine uvádí linii Ptaszkowa – Szymbark – Żmigród – Dukla – Rymanów.
 
-**Až k Rzeszowu**
+**Až k Řešovu**
 
 - J. Tarnovyč (1936) popisuje mnohem širší území; Encyclopedia of Ukraine část tohoto rozšíření u Dynowa odmítá.
 
@@ -1685,7 +1685,7 @@ Severně od Krosna ležel do roku 1945 ostrůvek rusínských vesnic. V literatu
 
 **Obyvatelé nížiny Sanu**
 
-- M. Hluško (2017, s. 9, podle A. Fischera) užívá jméno pro okolí Przemyśle a Jarosławi.
+- M. Hluško (2017, s. 9, podle A. Fischera) užívá jméno pro okolí Přemyšle a Jarosławi.
 
 ### Co ukazují mapy
 
@@ -1719,7 +1719,7 @@ Obě skupiny vymezili národopisci až ve 20. století. Hranice mezi nimi vede p
 - F. Kotula (1951, s. 9–11) rozlišuje kroj řešovský, łańcucký a przeworský. Na severu vede hranici po Wisłoku a říčce Czarna, na východě mezi Przeworskem a Jarosławí.
 - Kotula (1951 a 1955) jmenuje vesnice obou prvních krojů a kolem nich přechodné pásmo; przeworský kroj po vesnicích nevymezuje.
 
-**Osa Rzeszów – Łańcut – Przeworsk**
+**Osa Řešov – Łańcut – Przeworsk**
 
 - P. Olbert (2016, s. 453) je klade do tohoto pásu.
 
@@ -1729,7 +1729,7 @@ Obě skupiny vymezili národopisci až ve 20. století. Hranice mezi nimi vede p
 
 **Jméno z odborné literatury**
 
-- Podle Tomaszka (s. 48) ho roku 1925 zavedl J. S. Bystroń kvůli třídění.
+- Podle Tomaszka (s. 48) ho roku 1925 zavedl J. S. Bystroń pro potřeby třídění.
 - Kotula (1951) píše, že společné vědomí skupina nemá a že jménem Rzeszowiaci lidé rozumějí měšťany z Řešova.
 
 ### Lasowiaci
@@ -1778,7 +1778,7 @@ Obě skupiny vymezili národopisci až ve 20. století. Hranice mezi nimi vede p
 
 ## 31. Pogórzané a východní Krakované
 
-Jméno Pogórzané je novodobé. Hranici proti Krakovanům na severu udávají prameny jen podle krajiny, západní a východní část dělí stará polsko-ruská hranice.
+Jméno Pogórzané je novodobé. Hranici proti Krakovanům na severu udávají prameny jen podle krajiny, západní a východní část dělí stará hranice Polska a Rusi.
 
 ### Pogórzané
 
@@ -1788,7 +1788,7 @@ Jméno Pogórzané je novodobé. Hranici proti Krakovanům na severu udávají p
 
 **Stará politická hranice**
 
-- S. Nabywaniec (1995, s. 89, podle M. Parczewského) ji pro 11.–14. století vede přes Dukelský průsmyk, Jasiołku a Babici pod Rzeszowem.
+- S. Nabywaniec (1995, s. 89, podle M. Parczewského) ji pro 11.–14. století vede přes Dukelský průsmyk, Jasiołku a Babici u Řešova.
 
 ### Hranice s Krakovany
 

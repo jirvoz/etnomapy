@@ -50,19 +50,19 @@ CESKY = {"Dunántúl": "Zadunají", "Felföld": "Horní země", "Alföld": "Velk
          "Északkelet-Alföld": "severovýchod Alföldu, přechod k Sedmihradsku a Podkarpatí"}
 
 POPIS_REGIONU = {
-    "Kisalföld és Nyugat-Dunántúl": "Malá uherská nížina u Győru a západ Zadunají v župách Vas, Zala a na západě župy Veszprém, až po hranici se Slovinskem "
+    "Kisalföld és Nyugat-Dunántúl": "Malá uherská nížina u Győru a západ Zadunají v župách Vas a Zala a na západě župy Veszprém, až po hranici se Slovinskem "
                                     "a Rakouskem.",
-    "Közép- és Kelet-Dunántúl": "Bakoňský les a severní břeh Balatonu, Vértes, Gerecse a Pilis u Dunajského ohbí, Mezőföld mezi Balatonem "
+    "Közép- és Kelet-Dunántúl": "Bakoňský les a severní břeh Balatonu, Vértes, Gerecse a Pilis u ohybu Dunaje, Mezőföld mezi Balatonem "
                                 "a Dunajem.",
     "Dél-Dunántúl": "Somogy, Baranya a západ Tolny: pahorkatiny kolem Mecseku a podél Drávy.",
     "Észak-alföldi peremvidék": "Jižní úpatí Mátry a Bükku a údolí Galgy a Zagyvy, přechod hor do nížiny; L. Kósa sem řadí i okolí Pešti.",
-    "Nyugat- és Közép-Felföld": "Kotliny Nógrádu a severního Hevesu, údolí Ipoly, Cserhát a severní svahy Mátry a Bükku až k Ózdu; "
+    "Nyugat- és Közép-Felföld": "Kotliny Nógrádu a severního Hevesu, údolí Ipľa, Cserhát a severní svahy Mátry a Bükku až k Ózdu; "
                                 "kraj Palóců.",
     "Kelet-Felföld": "Miskolc a dolní Sajó, údolí Bódvy a Hernádu, Cserehát, kras u Aggteleku a Zemplínské vrchy.",
     "Jászság és Közép-Tisza mente": "Jászság kolem Jászberény a střední Potisí kolem Szolnoku, s okolím Ceglédu.",
-    "Kiskunság és Duna mente": "Kiskunság mezi Dunajem a Tisou s Kecskemétem a dunajská niva od ostrova Csepel po Kalocsu a tolnai Sárköz.",
+    "Kiskunság és Duna mente": "Kiskunság mezi Dunajem a Tisou s Kecskemétem a dunajská niva od ostrova Csepel po Kalocsu a tolnaský Sárköz.",
     "Nagykunság, Hajdúság és Körösök vidéke": "Nagykunság, Hajdúság s Debrecínem a Hortobágy, na jihu Sárrét a povodí Körösů.",
-    "Dél-Tiszántúl": "Jih Zátiszí mezi Tisou, Marošem a Körösy a okolí Szegedu na obou březích Tisy, Hódmezővásárhely, Békés a Csanád.",
+    "Dél-Tiszántúl": "Jih Zátisí mezi Tisou, Marošem a Körösy a okolí Szegedu na obou březích Tisy, Hódmezővásárhely, Békés a Csanád.",
     "Nyírség és környéke": "Písčitá vyvýšenina Nyírség s Nyíregyházou a nížiny kolem ní: Rétköz, Bodrogköz a Taktaköz.",
     "Szatmár és Bereg": "Horní Potisí na obou březích řeky: maďarské části bývalých žup Szatmár a Bereg.",
 }
@@ -75,7 +75,7 @@ DELENI = [
      "Velké kraje Alföld, Zadunají, Horní země a Sedmihradsko, 26 středních a 90 malých krajů na celém maďarském jazykovém území; "
      "okolí Pešti a předhůří Mátry a Bükku počítá k okraji Alföldu."),
     ("B. Borsos: Národní atlas Maďarska (2024)",
-     "Pět velkých regionů: k tradičním čtyřem přidává přechodný severovýchod Alföldu podél linie Nagyvárad – Debrecín – Miškovec. "
+     "Pět velkých regionů: k tradičním čtyřem přidává přechodný severovýchod Alföldu podél linie Nagyvárad (Oradea) – Debrecín – Miskolc. "
      "Uvnitř 18 středních a 103 malých regionů; okolí Pešti a předhůří Mátry a Bükku řadí k Horní zemi. Ze středních regionů vychází mapa."),
     ("Magyar Néprajzi Lexikon (1977–1982)",
      "Popisuje jednotlivé kraje a skupiny většinou slovně (řekami, pohořími, bývalými župami) a jmenuje jen některé obce. "
@@ -89,7 +89,7 @@ PRAMENY = [
      ATLAS_EN),
     ("B. Borsos: [A Magyar Néprajzi Atlasz virtuális 11. kötete] (ročenka Néprajzi Kutatóintézet 2009) – členění L. Kósy na velké, "
      "střední a malé kraje", BORSOS_2009),
-    ("Gy. Ortutay (főszerk.): [Magyar Néprajzi Lexikon I–V] (Akadémiai Kiadó, Budapest 1977–1982) – vymezení krajů a skupin", MNL),
+    ("Gy. Ortutay (hlavní red.): [Magyar Néprajzi Lexikon I–V] (Akadémiai Kiadó, Budapest 1977–1982) – vymezení krajů a skupin", MNL),
     ("I. Balassa, Gy. Ortutay: [Magyar néprajz] (Corvina, Budapest 1979) – kapitola o národopisných skupinách a krajích",
      "https://mek.oszk.hu/02700/02789/html/6.html"),
     ("A. Paládi-Kovács: [Kistáj, járás, kistérség – egy etnográfus szemével] (Tér és Társadalom 25, 2011, č. 3)",
@@ -146,7 +146,7 @@ Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na n
 <p class="pozn">Počty platí pro hranice na mapě; Budapešť se počítá jako jedna obec.</p>"""),
 
         ("deleni", "Různá dělení", "Jak Maďarsko dělí prameny", f"""<p>Maďarská etnografie dělí území na velké, střední a malé kraje
-a vedle nich rozlišuje skupiny, které se od okolí liší krojem, výsadami, vyznáním nebo nářečím. Na velkých a malých krajích se prameny
+a vedle nich rozlišuje skupiny, které se od okolí liší krojem, výsadami, vyznáním nebo nářečím. Na jménech velkých a malých krajů se prameny
 většinou shodnou, střední úroveň a průběh hranic se liší. Pořadí nevyjadřuje jejich váhu.</p>
 {W.tabulka(["Pramen", "Dělení"], [(f"<strong>{e(p)}</strong>", e(t)) for p, t in DELENI])}
 <p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
@@ -156,7 +156,7 @@ Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 
         ("postup", "Jak mapa vznikla", "Jak mapa vznikla", f"""<ul class="fakta">
 <li>Regiony se skládají z <strong>obcí</strong> (Maďarsko katastry v českém smyslu nemá). Hranice obcí jsou z OpenStreetMap, názvy,
-župy, okresy a počty obyvatel z helységnévtáru KSH; Budapešť je jedna obec.</li>
+župy, okresy a počty obyvatel z helységnévtáru, úředního seznamu obcí maďarského statistického úřadu KSH; Budapešť je jedna obec.</li>
 <li><strong>Střední regiony</strong> vycházejí z mapy B. Borsose v Národním atlase Maďarska (2024). Na ní každý
 region k okraji bledne a hranice vede po obcích; podle ní jsou obce zařazené po okresech (járás) a tam, kde hranice vede jinudy, po
 jednotlivých obcích. Skupiny a malé kraje zůstávají vcelku, i když jimi hranice na Borsosově mapě prochází.

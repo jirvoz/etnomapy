@@ -50,7 +50,7 @@ msgid "velký náhled"
 msgstr "large preview"
 
 msgid "Mapa je kreslená z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Smíte ji šířit a upravovat, i komerčně, pod licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <1>Licence a podkladová data</1>."
-msgstr "The map is drawn from open data by ČÚZK, OpenStreetMap and Copernicus. You may share and adapt it, even commercially, under the CC BY 4.0 licence (please credit the source); see the section <1>Licence and base data</1> for details."
+msgstr "The map is drawn from open data by ČÚZK, OpenStreetMap and Copernicus. You may share and adapt it, even commercially, under the CC BY 4.0 licence (you must credit the source); see the section <1>Licence and base data</1> for details."
 
 msgid "Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0. Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte."
 msgstr "The vector PDF is ready for printing at A3. For a larger poster you can choose any size from A1 to B0. Only the terrain shading is embedded as a raster image. Click the preview to enlarge the map."
@@ -70,8 +70,8 @@ msgstr "Source"
 msgid "Dělení"
 msgstr "Division"
 
-msgid "Lidové tance z Čech, Moravy a Slezska (NÚLK, 1994–1997)"
-msgstr "Lidové tance z Čech, Moravy a Slezska (NÚLK, 1994–1997)"
+msgid "Lidové tance z Čech, Moravy a Slezska (Národní ústav lidové kultury – NÚLK, 1994–1997)"
+msgstr "Lidové tance z Čech, Moravy a Slezska (National Institute of Folk Culture – NÚLK, 1994–1997)"
 
 msgid "Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí? Napište mi na <1>etnomapy@kosarky.cz</1>."
 msgstr "Do you know more about a particular municipality – which region it belongs to by costume, dialect or customs? Write to me at <1>etnomapy@kosarky.cz</1>."
@@ -107,7 +107,7 @@ msgid "Licence a podkladová data"
 msgstr "Licence and base data"
 
 msgid "<1>Vlastní mapy, texty a tabulky:</1> © 2026 Etnomapy Kosárky.cz, licence <2>CC BY 4.0</2> (uveďte zdroj; užít je smíte i komerčně)."
-msgstr "<1>Original maps, texts and tables:</1> © 2026 Etnomapy Kosárky.cz, <2>CC BY 4.0</2> licence (please credit the source; commercial use is allowed)."
+msgstr "<1>Original maps, texts and tables:</1> © 2026 Etnomapy Kosárky.cz, <2>CC BY 4.0</2> licence (you must credit the source; commercial use is allowed)."
 
 msgid "Jak mapu citovat"
 msgstr "How to cite the map"
@@ -227,7 +227,7 @@ msgid "9 podregionů, 12 podob mapy, formát A3 a A5"
 msgstr "9 subregions, 12 versions of the map, A3 and A5"
 
 msgid "Devět podregionů od Podluží po Luhačovské Zálesí v podrobnosti jednotlivých obcí a katastrů. Dvanáct podob mapy od podrobné po uměleckou, zajímavosti a sporná území s přehledem různých názorů."
-msgstr "Nine subregions of Moravian Slovakia, from Podluží to Luhačovské Zálesí, down to individual municipalities and cadastral areas. Twelve versions of the map, from detailed to artistic, points of interest, and disputed areas with an overview of the differing views."
+msgstr "Nine subregions of Moravian Slovakia, from Podluží to Luhačovské Zálesí, down to individual municipalities and cadastral areas. Twelve versions of the map, from detailed to artistic, interesting facts, and disputed areas with an overview of the differing views."
 
 msgid "Podoby mapy: <1>A podrobná</1>, <2>B atlasová s reliéfem</2>, <3>C s rejstříkem</3>, <4>D úsporná</4>, <5>E úsporná s reliéfem</5>, <6>F černobílá</6>, <7>G jednoduchá</7>, <8>H nástěnná</8>, <9>I moderní plakát</9>, <10>J stará mapa</10>, <11>K ze jmen</11>, <12>L řezy krajinou</12>."
 msgstr "Versions of the map: <1>A detailed</1>, <2>B atlas style with relief</2>, <3>C with index</3>, <4>D economical</4>, <5>E economical with relief</5>, <6>F black and white</6>, <7>G simple</7>, <8>H wall map</8>, <9>I modern poster</9>, <10>J old map</10>, <11>K made of names</11>, <12>L landscape sections</12>."
@@ -271,7 +271,7 @@ msgstr "12 regions in four large areas, from Kisalföld to Nyírség, and within
 msgid "Náhled mapy Polska"
 msgstr "Preview of the map of Poland"
 
-msgid "22 krajů od Pomoří po Karpaty a uvnitř nich skupiny jako Kašubové, Kurpie nebo goralé z Podhalí. Texty na mapě jsou polsky."
+msgid "22 krajů od Pomoří po Karpaty a uvnitř nich skupiny jako Kašubové, Kurpie nebo Goralé z Podhalí. Texty na mapě jsou polsky."
 msgstr "22 regions from Pomerania to the Carpathians, and within them groups such as the Kashubians, Kurpie and the Gorals of Podhale. The map is labelled in Polish."
 
 msgid "Hranice jsou pásma"
@@ -320,7 +320,7 @@ msgid "Vlastní mapy, texty a tabulky"
 msgstr "Original maps, texts and tables"
 
 msgid "© 2026 Etnomapy Kosárky.cz, licence <1>CC BY 4.0</1> (uveďte zdroj; užít je smíte i komerčně)."
-msgstr "© 2026 Etnomapy Kosárky.cz, <1>CC BY 4.0</1> licence (please credit the source; commercial use is allowed)."
+msgstr "© 2026 Etnomapy Kosárky.cz, <1>CC BY 4.0</1> licence (you must credit the source; commercial use is allowed)."
 
 msgid "Podkladová data mají vlastní licence a jejich podmínky platí dál. Každá mapa má jejich seznam, povinná uvedení zdrojů a data odvozená z OpenStreetMap na své stránce: <1>Slovácko</1>, <2>Valašsko</2>, <3>Morava a Slezsko</3>, <4>Česko</4>, <5>Slovensko</5>, <6>Maďarsko</6> a <7>Polsko</7>."
 msgstr "The base data have their own licences, whose terms continue to apply. The page of each map lists them, together with the mandatory credits and the data derived from OpenStreetMap: <1>Slovácko</1>, <2>Valašsko</2>, <3>Moravia and Silesia</3>, <4>Czech Republic</4>, <5>Slovakia</5>, <6>Hungary</6> and <7>Poland</7>."
@@ -464,7 +464,7 @@ msgid "O mapě"
 msgstr "About the map"
 
 msgid "Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Mapy a texty smíte šířit a upravovat, i komerčně, pod licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <1>Licence a podkladová data</1>."
-msgstr "The maps are drawn from open data by ČÚZK, OpenStreetMap and Copernicus. You may share and adapt the maps and texts, even commercially, under the CC BY 4.0 licence (please credit the source); see the section <1>Licence and base data</1> for details."
+msgstr "The maps are drawn from open data by ČÚZK, OpenStreetMap and Copernicus. You may share and adapt the maps and texts, even commercially, under the CC BY 4.0 licence (you must credit the source); see the section <1>Licence and base data</1> for details."
 
 msgid "{1}–{2} m"
 msgstr "{1}–{2} m"

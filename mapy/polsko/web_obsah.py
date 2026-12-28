@@ -33,12 +33,12 @@ PODTITUL = "etnografická mapa Polska"
 POPIS = (f"Mapa {len(MAPA.REGIONY)} národopisných krajů Polska kolem roku 1900 a jejich skupin – Kašuby, Kurpie, Łowicko, Podhalí, Lemkové "
          "a další – volně ke stažení a k tisku jako plakát. Přehled krajů, sporná území, prameny a postup.")
 POPIS_KRATCE = f"Mapa {len(MAPA.REGIONY)} národopisných krajů Polska volně ke stažení a k tisku."
-ROZCESTNIK = (f"{len(MAPA.REGIONY)} krajů od Pomoří po Karpaty a uvnitř nich skupiny jako Kašubové, Kurpie nebo goralé z Podhalí. "
+ROZCESTNIK = (f"{len(MAPA.REGIONY)} krajů od Pomoří po Karpaty a uvnitř nich skupiny jako Kašubové, Kurpie nebo Goralé z Podhalí. "
               "Texty na mapě jsou polsky.")
 NAHLED = "koncept_A_prehledna"
 OKRAJ = "1 : 2 500 000"
 UVOD = f"""<p class="lead">Mapa národopisných krajů Polska kolem roku 1900 – od Kašub u Baltu přes Velkopolsko, Mazovsko a Malopolsko
-po goraly v Karpatech – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech.
+po Goraly v Karpatech – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech.
 Texty na mapě jsou polsky.</p>
 <p class="uvod">Polsko nemá jedno uznávané národopisné členění. Mapa má proto vlastní velké kraje podle historických správních hranic
 a uvnitř nich skupiny a malé kraje, jejichž obce prameny vyjmenovávají nebo vymezují. Kdo chce Polsko rozdělit jinak, najde
@@ -46,7 +46,7 @@ v <a href="{W.REPO}">repozitáři projektu</a> data, skripty i návod (soubor <a
 <p class="pozn">Mapa je kreslená z otevřených dat GUGiK, OpenStreetMap, Atlas Fontium a Copernicus. Smíte ji šířit a upravovat,
 i komerčně, pod licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>"""
 
-OSIDLENO = "Původní obyvatelé po roce 1945 většinou odešli a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
+OSIDLENO = "Původní obyvatelé v roce 1945 a po něm většinou odešli nebo byli vysídleni a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
 POPIS_REGIONU = {
     "Pomorze": "Od Kašub u Baltu přes Kociewie po Bory Tucholské, na západě s Bytowskem, na pravém břehu Visly s Powiślem.",
     "Ziemia chełmińska i dobrzyńska": "Pravý břeh Visly mezi Grudziądzem, Toruní a Rypinem: chełmińská, lubawská a dobrzyńská země.",
@@ -56,7 +56,7 @@ POPIS_REGIONU = {
     "Mazowsze": "Kraj kolem Varšavy a střední Visly, na severu po Kurpie a okolí Łomży, na jihozápadě s Łowickem a Rawskem.",
     "Podlasie i Suwalszczyzna": "Východ země od Suwałk přes Białystok po Białou Podlaskou; na východním okraji pásmo, kde vedle sebe "
                                 "žili Poláci a východní Slované.",
-    "Lubelszczyzna": "Kraj kolem Lublinu, na severu po Łuków, na jihu po Zamość a Janów Lubelski.",
+    "Lubelszczyzna": "Kraj kolem Lublinu, na severu po Siedlce, na jihu po Zamość a Janów Lubelski.",
     "Chełmszczyzna": "Pás podél Bugu od Włodawy přes Chełm a Hrubieszów po Tomaszów Lubelski, na jihozápadě po Biłgoraj. Do let 1944–1947 tu "
                      "vedle sebe žili Poláci a východní Slované.",
     "Małopolska": "Od Krakova a Tarnowa přes Kielce po Radom a Sandoměř, na západě s Čenstochovou a Dąbrowskou pánví.",
@@ -64,11 +64,11 @@ POPIS_REGIONU = {
     "Ziemia przemyska i sanocka": "Povodí Sanu od Sanoku přes Přemyšl po Leżajsk, na východě s Lubaczówem, na západě s Řešovem a větší částí Rzeszowiaků.",
     "Górny Śląsk i Opolszczyzna": "Kraj podél horní Odry kolem Opolí, Ratiboře a hornoslezských průmyslových měst; u Ratiboře a Hlubčic "
                                   "i vesnice Moravců.",
-    "Śląsk Cieszyński": "Polská část Těšínska mezi Olzou a Białou, na jihu se slezskými goraly.",
+    "Śląsk Cieszyński": "Polská část Těšínska mezi Olzou a Białou, na jihu se slezskými Goraly.",
     "Łemkowie, Bojkowie, Rusini": "Nízké Beskydy a Bieszczady, čtyři vesnice u Szczawnice a ostrůvek u Krosna. Mapa ukazuje stav do vysídlení "
                                   "v letech 1944–1947.",
-    "Warmia": "Okolí Olsztyna, kde před válkou žili vedle Němců i polsky mluvící Warmijci. Velká část obyvatel po roce 1945 odešla.",
-    "Mazury": "Jezerní kraj od Ostródy po Ełk, do roku 1945 jih Východního Pruska. Velká část domácích Mazurů po válce odešla.",
+    "Warmia": "Okolí Olsztyna, kde před válkou žili vedle Němců i polsky mluvící Varmijci. Velká část obyvatel po roce 1945 odešla nebo byla vysídlena.",
+    "Mazury": "Jezerní kraj od Ostródy po Ełk, do roku 1945 jih Východního Pruska. Velká část domácích Mazurů po válce odešla nebo byla vysídlena.",
     "Dolny Śląsk": f"Kraj kolem Vratislavi od Krkonoš a Kladska po Hlohov. {OSIDLENO}",
     "Ziemia Lubuska": f"Západ země kolem Zielone Góry a Gorzowa; u Babimostu několik domácích polských vesnic. {OSIDLENO}",
     "Pomorze Zachodnie": f"Kraj od Štětína po Słupsk a Piłu. {OSIDLENO}",
@@ -78,11 +78,11 @@ POPIS_REGIONU = {
 
 DELENI = [
     ("J. Karłowicz: Lud (1904)",
-     "Popisuje lid podle historických zemí a podle záborů a vypisuje místní jména skupin. Sieradzko a okolí Kalisze uvádí v oddílu "
+     "Popisuje lid podle historických zemí a podle území připadlých Rusku, Prusku a Rakousku a vypisuje místní jména skupin. Sieradzko a okolí Kališe uvádí v oddílu "
      "o Malopolsku."),
     ("A. Fischer: Lud polski (1926)",
-     "Osm skupin hlavně podle nářečí: Velkopolané, Łęczycané, Sieradzané, Kujavané, Pomořané, Slezané, Malopolané a Mazuři. Kociewie, Bory "
-     "Tucholské, chełmińskou a dobrzyńskou zemi i Warmii řadí ke Kujavám. Popisuje jen meziválečné Polsko."),
+     "Osm skupin hlavně podle nářečí: Velkopolané, Łęczycané, Sieradzané, Kujavané, Pomořané, Slezané, Malopolané a Mazuři (obyvatelé Mazovska). Kociewie, Bory "
+     "Tucholské, chełmińskou a dobrzyńskou zemi i Varmii řadí ke Kujavám. Popisuje jen meziválečné Polsko."),
     ("Atlas polských lidových krojů (od roku 1949)",
      "Sešity po jednotlivých krojích v pěti oblastech: Pomoří, Velkopolsko, Slezsko, Mazovsko se Sieradzkem a Malopolsko. Hranice "
      "po obcích neuvádí a na jeho přehledové mapě zůstávají velká bílá místa."),
@@ -101,14 +101,14 @@ PRAMENY = [
     ("A. W. Brzezińska, M. Tymochowicz: [Atlas Polskich Strojów Ludowych 1949–2019] (Nauka 1/2019)",
      "https://nauka-pan.pl/index.php/nauka/article/download/799/833/823"),
     ("Z. Kłodnicki: [Etnograficzne atlasy Polski] (Łódzkie Studia Etnograficzne 60, 2021)", "https://apcz.umk.pl/LSE/article/view/35986"),
-    ("O. Kolberg: Lud a Mazowsze, zvlášť svazky Velké knížectví poznaňské (1876, 1877), Mazowsze (1887, 1888), Lubelskie (1883) a Chełmskie (1890)", ""),
-    ("W. Pol: [Rzut oka na północne stoki Karpat] (Kraków 1851) – Podhalí, goralé a sousední skupiny",
+    ("O. Kolberg: Lud a Mazowsze, zvlášť svazky W. Ks. Poznańskie (1876, 1877), Mazowsze (1887, 1888), Lubelskie (1883) a Chełmskie (1890)", ""),
+    ("W. Pol: [Rzut oka na północne stoki Karpat] (Kraków 1851) – Podhalí, Goralé a sousední skupiny",
      "https://archive.org/details/rcin.org.pl.WA51_6854_PAN13984_r1854_Rzut-na-stoki_3796"),
     ("Małopolskie Centrum Kultury Sokół: [Etnozagroda] – karpatské skupiny", "https://www.etnozagroda.pl/"),
     ("M. Rak a další: [Kliszczacy – gwara i kultura] (Kraków 2022)", "https://doi.org/10.12797/9788381387187"),
     ("Ł. P. Zapała: [Kosa w gwarze i kulturze Zagórzan] (Gwary Dziś 9, 2017)", "https://doi.org/10.14746/gd.2017.9.11"),
     ("S. Flizak: [Strój Zagórzan] (Atlas Polskich Strojów Ludowych, 1956)", "https://cyfrowaetnografia.pl/s/cyfrowa-etnografia/item/37220"),
-    ("R. Reinfuss: [Pogranicze krakowsko-góralskie] (Lud 36, 1946) – severní hranice goralů", "https://cyfrowaetnografia.pl/s/cyfrowa-etnografia/item/32990"),
+    ("R. Reinfuss: [Pogranicze krakowsko-góralskie] (Lud 36, 1946) – severní hranice Goralů", "https://cyfrowaetnografia.pl/s/cyfrowa-etnografia/item/32990"),
     ("R. Reinfuss: [Próba charakterystyki etnograficznej Rusi Szlachtowskiej] (Lud 37, 1947)", "https://cyfrowaetnografia.pl/s/cyfrowa-etnografia/item/30703"),
     ("R. Reinfuss: [Strój Górali szczawnickich] (Atlas Polskich Strojów Ludowych, 1949)", "https://cyfrowaetnografia.pl/s/cyfrowa-etnografia/item/35793"),
     ("E. Starek: [Strój spiski] (Atlas Polskich Strojów Ludowych, 1954)", "https://cyfrowaetnografia.pl/s/cyfrowa-etnografia/item/4181"),
@@ -219,13 +219,13 @@ skupině a v tabulce je to napsané.</li>
 <li>Lasowiaci, Pogórzané, Dolinané ani oblast krzczonowského kroje a krojů Horního Slezska <strong>vyznačené nejsou</strong>,
 protože k nim chybí použitelný výčet obcí.</li>
 <li>Rzeszowiaci jsou podle krojových sešitů F. Kotuly (1951 a 1955), u Przeworska jen podle jeho slovního vymezení. Leží po obou stranách hranice
-dvou velkých krajů. Severní okraj goralů a přechodný pás před ním vychází z R. Reinfusse (1946).</li>
+dvou velkých krajů. Severní okraj Goralů a přechodný pás před ním vychází z R. Reinfusse (1946).</li>
 <li><strong>Šedá šrafa</strong> označuje stav před rokem 1945, v Karpatech do roku 1947. Tamní obyvatelé pak většinou odešli nebo byli vysídleni.
-Horní Slezsko a Opolsko šrafu nemají, protože tam velká část domácích zůstala.</li>
+Horní Slezsko a Opolsko šrafu kromě Hlubčicka nemají, protože tam velká část domácích zůstala.</li>
 <li><strong>Bílá šrafa</strong> označuje přechodná pásma a obce, které prameny řadí ke dvěma sousedům.</li>
 <li>Vymezení Moravců se řídí tím, za koho se lidé měli, ne nářečím, a stojí hlavně na jedné práci (M. Kowalski 2016). Že se Slovinci sami tak nazývali,
 dokládá hlavně A. Hilferding (1856).</li>
-<li>Mapa J. Kamockého a M. Skawińského (2021) sloužila jen k porovnání. Z textu Kamockého knihy pochází vymezení slezských goralů a Rawska
+<li>Mapa J. Kamockého a M. Skawińského (2021) sloužila jen k porovnání. Z textu Kamockého knihy pochází vymezení slezských Goralů a Rawska
 a čára, na východ od níž je na Podlasí vyznačené smíšené pásmo.</li>
 </ul>"""),
 

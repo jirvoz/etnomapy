@@ -36,7 +36,7 @@ Jihozápad Moravy od Kunštátu a Tišnova přes Velké Meziříčí a Třebíč
 
 **Horácko s Podhoráckem dohromady**
 
-- Z. Jelínková (NÚLK, Horácko, s. 3) popisuje moravské Horácko jako jednu velkou oblast, která však není jednotná. Poslední jmenované části, Velkomeziříčsko s Velkobítešskem, Nedvědicko s Tišnovskem a Třebíčsko s Moravskobudějovickem, Hrotovickem a Náměšťskem, se podle ní v literatuře označují i jako Podhorácko.
+- Z. Jelínková (NÚLK, Horácko, s. 3) popisuje moravské Horácko jako jednu velkou oblast, která však není jednotná. Velkomeziříčsko s Velkobítešskem, Nedvědicko s Tišnovskem a Třebíčsko s Moravskobudějovickem, Hrotovickem a Náměšťskem se podle ní v literatuře označují i jako Podhorácko.
 - R. Jeřábek popisuje Horácko s Podhoráckem společně a Svobodovu hranici označuje za umělou; upozorňuje, že sám Svoboda v monografii o Horácku zpracoval i doklady z Podhorácka.
 - K. J. Jurende (1815) uvádí Horáky a Podhoráky společně a připisuje jim víc než třetinu země.
 
@@ -59,7 +59,7 @@ Jihozápad Moravy od Kunštátu a Tišnova přes Velké Meziříčí a Třebíč
 
 ### Co ukazují mapy
 
-- **Malach–Válka 2015:** hranice vede východněji než na této mapě. 70 katastrů západně od Třebíče a Moravských Budějovic, které jsou tady v Podhorácku, má v Horácku.
+- **Malach–Válka 2015:** hranice vede východněji než na této mapě. 70 katastrů západně od Třebíče a Moravských Budějovic, které jsou tady v Podhorácku, řadí k Horácku.
 - **R. Jeřábek (Národopisná encyklopedie 2007):** plochu má jen Horácko a sahá v ní na východ přes Třebíč a Velkou Bíteš; Podhorácko je napsané jménem bez vymezení.
 
 ### Po katastrech
@@ -189,7 +189,7 @@ Mezi Svitavou a hanáckou rovinou leží nížina od Boskovic k Jevíčku a nad 
 
 ### Co ukazují mapy
 
-- **Malach–Válka 2015:** 31 katastrů Letovicka a okolí Boskovic, které jsou tady v Malé Hané, a 15 katastrů Blanenska má v Posvitaví.
+- **Malach–Válka 2015:** 31 katastrů Letovicka a okolí Boskovic, které jsou tady v Malé Hané, a 15 katastrů Blanenska řadí k Posvitaví.
 - **R. Jeřábek (Národopisná encyklopedie 2007):** Malá Haná je na mapě jen jménem, Jevíčko a Konice leží v ploše Hané. Drahanská vrchovina vybarvená není, je na ní nápis Horáci.
 - **Mapa Hané z počátku 19. století:** na vrchovině rozlišuje Lopatáře u Protivanova a Kolomazníky u Plumlova, k západu až po Svitavu Slaměnkáře.
 
@@ -313,7 +313,7 @@ Hřebečsko bylo do poválečného vysídlení německý jazykový ostrov kolem 
 **K Hřebečsku**
 
 - Místopis spolku Hřebečsko je uvádí v heslech Líšnice, Vyšehorky, Svinov se Zavadilkou a Vacetín.
-- Soupis krajanského sdružení Schönhengstgau má v okrese Hohenstadt vsi Lexen, Allerheiligen a Schweine; k poslední počítá i Dwazetin a Vierhöfen.
+- Soupis krajanského sdružení Schönhengstgau má v okrese Hohenstadt vsi Lexen (Líšnice), Allerheiligen (Vyšehorky) a Schweine (Svinov); k poslední počítá i Dwazetin (Vacetín) a Vierhöfen (Zavadilka).
 - Na mapě J. Bayera z první poloviny 19. století sahá Hřebečsko k Líšnici a Mohelnici (Národopisná encyklopedie, s. 288–289).
 
 **K Horní Hané**
@@ -445,7 +445,7 @@ Podrobné prameny: [../cesko/okraje.md](../../cesko/okraje.md), oddíly Přechod
 
 ## 7. Zlínsko (Podřevnicko)
 
-Okolí Zlína na horním a středním toku Dřevnice leží na styku Valašska, Hané a Slovácka. Někdy se vyčleňuje jako Podřevnicko. Rozhraní Slovácka a Valašska na Luhačovicku, Slavičínsku a Bojkovsku popisují sporná území u mapy Slovácka.
+Povodí Dřevnice se Zlínem a Vizovicemi leží na styku Valašska, Hané a Slovácka. Někdy se vyčleňuje jako Podřevnicko. Rozhraní Slovácka a Valašska na Luhačovicku, Slavičínsku a Bojkovsku popisují sporná území u mapy Slovácka.
 
 **Součást Valašska**
 
@@ -581,7 +581,7 @@ Kravařsko (Kuhländchen) byla oblast po obou stranách Moravské brány s přev
 - K. J. Jurende (1809) počítá Odry mezi místa, která ke Kravařsku patří „zcela jistě“.
 - H. Schulig (1908) počítá ke Kravařsku Odry, Jakubčovice, Loučky a Tošovice však ne.
 - J. Ullrich k němu řadí většinu Oderska (L. Kučerová 2016, s. 27).
-- Podle Z. Vachové (1980) rozšířil o Odry s nejbližším okolím Beckovo vymezení z roku 1854 i J. Mňuk.
+- Podle Z. Vachové (1980) rozšířil Beckovo vymezení z roku 1854 o Odry s nejbližším okolím i J. Mňuk.
 - R. Jeřábek popisuje Kravařsko kolem Oder, Nového Jičína a Příbora.
 - Krajanský spolek pokládá za nejzápadnější obec Kravařska Heřmánky, podle hranice bývalého soudního okresu Odry; Lipnou řadí jen k širšímu pojetí a Vítkov uvádí jako sousední město.
 
@@ -650,11 +650,11 @@ Podrobné prameny: [kravarsko_a_lassko.md](../kravarsko_a_lassko.md), oddíly Od
 **K Lašsku**
 
 - Z. Jelínková (NÚLK, Lašsko, s. 3–4) vede hranici Lašska kolem Morávky, Pražma a Dobré k Frýdku-Místku a Sedlištím.
-- R. Jeřábek (Vlastivěda moravská 2000, s. 25–26) k Lašsku počítá Frýdecko-Místecko a přilehlou část těšínského Slezska.
+- R. Jeřábek (Vlastivěda moravská 2000, s. 25–26) k Lašsku počítá Frýdecko-Místecko a přilehlou část Těšínského Slezska.
 
 **K Těšínskému Slezsku**
 
-- Tance těšínského Slezska popisuje NÚLK (Slezsko) na území mezi Odrou, Ostravicí a státní hranicí, tedy včetně pravého břehu Ostravice.
+- Tance Těšínského Slezska popisuje NÚLK (Slezsko) na území mezi Odrou, Ostravicí a státní hranicí, tedy včetně pravého břehu Ostravice.
 - R. Malach a M. Válka (2015) vedou hranici regionů po zemské hranici na Ostravici.
 
 ### Co je Lašsko
@@ -686,8 +686,8 @@ Podrobné prameny: [kravarsko_a_lassko.md](../kravarsko_a_lassko.md), oddíly Od
 
 ### Co ukazují mapy
 
-- **Malach–Válka 2015:** 25 katastrů, které jsou tady v Lašsku, má v Těšínském Slezsku: Frýdek, Dobrou, Sedliště, Morávku, Pražmo a Raškovice, ale i Bašku, Pržno a Staré Hamry. Mezi obyvateli Těšínského Slezska jmenuje legenda i Lachy a Vodopoláky.
-- **R. Jeřábek (Národopisná encyklopedie 2007):** Lašsko má plochu po obou stranách Ostravice, těšínské Slezsko je jen jménem.
+- **Malach–Válka 2015:** 25 katastrů, které jsou tady v Lašsku, řadí k Těšínskému Slezsku: Frýdek, Dobrou, Sedliště, Morávku, Pražmo a Raškovice, ale i Bašku, Pržno a Staré Hamry. Mezi obyvateli Těšínského Slezska jmenuje legenda i Lachy a Vodopoláky (Vasrpoláky).
+- **R. Jeřábek (Národopisná encyklopedie 2007):** Lašsko má plochu po obou stranách Ostravice, Těšínské Slezsko je jen jménem.
 
 ### Po katastrech
 
@@ -695,11 +695,11 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 
 | katastr | obec | v mapě | Malach–Válka | co uvádějí prameny |
 |---|---|---|---|---|
-| Dobrá u Frýdku-Místku | Dobrá | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u těšínského Slezska |
-| Frýdek | Frýdek-Místek | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u těšínského Slezska |
-| Morávka | Morávka | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u těšínského Slezska |
-| Pražmo | Pražmo | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u těšínského Slezska |
-| Sedliště ve Slezsku | Sedliště | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u těšínského Slezska |
+| Dobrá u Frýdku-Místku | Dobrá | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u Těšínského Slezska |
+| Frýdek | Frýdek-Místek | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u Těšínského Slezska |
+| Morávka | Morávka | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u Těšínského Slezska |
+| Pražmo | Pražmo | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u Těšínského Slezska |
+| Sedliště ve Slezsku | Sedliště | Lašsko | Těšínské Slezsko | na hranici Lašska u Jelínkové; pravý břeh Ostravice, NÚLK i u Těšínského Slezska |
 | Krásná pod Lysou Horou | Krásná | Lašsko | Těšínské Slezsko | podle polohy uvnitř přibližné hranice Jelínkové |
 | Nošovice | Nošovice | Lašsko | Těšínské Slezsko | podle polohy uvnitř přibližné hranice Jelínkové |
 | Raškovice | Raškovice | Lašsko | Těšínské Slezsko | podle polohy uvnitř přibližné hranice Jelínkové |
@@ -738,13 +738,13 @@ Opavské Slezsko prameny berou jako jednu oblast se třemi částmi, nebo z něj
 
 **Krnovsko a Vítkovsko bez zařazení**
 
-- Bývalé okresy Krnov a Vítkov označuje H. Podešvová za etnograficky neidentifikovatelné. Po válce byly nově osídlené.
+- Bývalé okresy Krnov a Vítkov označuje H. Podešvová za „etnograficky neidentifikovatelné“ území. Po válce byly nově osídlené.
 - Na mapě Malacha a Války patří Krnovsko k regionu Krnovsko – Osoblažsko a Vítkovsko k Jesenicku.
 
 ### Co ukazují mapy
 
 - **Malach–Válka 2015:** Hlučínsko má stejný rozsah jako na této mapě, Opavské Slezsko se liší u osmi okrajových katastrů.
-- **R. Jeřábek (Národopisná encyklopedie 2007):** opavské Slezsko je na mapě jen jménem, bez plochy.
+- **R. Jeřábek (Národopisná encyklopedie 2007):** Opavské Slezsko je na mapě jen jménem, bez plochy.
 
 ### Po katastrech
 
@@ -758,8 +758,8 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Pustějov | Pustějov | Kravařsko, přechod: Opavské Slezsko | Kravařsko | opavská lidová kultura (Podešvová) |
 | Studénka nad Odrou | Studénka | Kravařsko, přechod: Opavské Slezsko | Kravařsko | opavská lidová kultura (Podešvová) |
 | Spálov | Spálov | Jesenicko | Jesenicko | blíží se severohanácké kultuře (Podešvová) |
-| Vítkov | Vítkov | Jesenicko | Jesenicko | etnograficky neidentifikovatelné okresy (Podešvová) |
-| Krnov-Horní Předměstí | Krnov | Krnovsko – Osoblažsko | Krnovsko – Osoblažsko | etnograficky neidentifikovatelné okresy (Podešvová) |
+| Vítkov | Vítkov | Jesenicko | Jesenicko | „etnograficky neidentifikovatelné“ okresy (Podešvová) |
+| Krnov-Horní Předměstí | Krnov | Krnovsko – Osoblažsko | Krnovsko – Osoblažsko | „etnograficky neidentifikovatelné“ okresy (Podešvová) |
 | Holasovice | Holasovice | Opavské Slezsko | Opavské Slezsko | krajní body Opavska (Podešvová) |
 | Polanka nad Odrou | Ostrava | Opavské Slezsko | Opavské Slezsko | krajní body Opavska (Podešvová) |
 
@@ -776,7 +776,7 @@ Horské obce kolem Jablunkova na pomezí Slezska, Polska a Slovenska obývají G
 
 **Část Těšínského Slezska**
 
-- Tatáž práce zahrnuje Jablunkovsko do tanců těšínského Slezska jako jeho horskou část, vedle užšího Těšínska, Třinecka a Orlovska.
+- Tatáž práce zahrnuje Jablunkovsko do tanců Těšínského Slezska jako jeho horskou část, vedle užšího Těšínska, Třinecka a Orlovska.
 - R. Malach a M. Válka (2015) mají na mapě jen region Těšínské Slezsko, Goraly ale v legendě jmenují mezi jeho obyvateli.
 
 ### Co ukazují mapy
@@ -807,7 +807,7 @@ Pás podél rakouské hranice od Slavonic přes Znojmo po Mikulov měl do roku 1
 
 **Území bez vlastního jména**
 
-- R. Jeřábek (Vlastivěda moravská 2000, s. 15) píše o německém osídlení v úzkém pruhu od Slavonic ke Znojmu a v širším pásu v Dyjskosvrateckém úvalu téměř k Brnu a Břeclavi; jako národopisnou oblast ho nepojmenovává.
+- R. Jeřábek (Vlastivěda moravská 2000, s. 15) píše o německém osídlení v úzkém pruhu od Slavonic ke Znojmu a v širším pásu v Dyjsko-svrateckém úvalu téměř k Brnu a Břeclavi; jako národopisnou oblast ho nepojmenovává.
 
 ### Dačicko a Jemnicko
 
@@ -831,7 +831,7 @@ Pás podél rakouské hranice od Slavonic přes Znojmo po Mikulov měl do roku 1
 ### Co ukazují mapy
 
 - **Malach–Válka 2015:** Valticko, Lednice, Hustopeče a Popice (10 katastrů, které jsou tady ve Slovácku) jsou v Podyjí. Velké Němčice, Vranovice, Přibice a Smolín leží v přechodném pásu mezi Slováckem a Podhoráckem, čtyři katastry u Dačic v Horácku.
-- **R. Jeřábek (Národopisná encyklopedie 2007):** Podyjí na mapě plochu nemá, jsou v něm jen německá jména obyvatel (Thayaner, Südmährer). Horácko sahá přes Dačicko a Jemnicko až ke Slavonicím.
+- **R. Jeřábek (Národopisná encyklopedie 2007):** Podyjí na mapě plochu nemá, jsou v něm jen německá jména skupin obyvatel (Thayaner, Südmährer). Horácko sahá přes Dačicko a Jemnicko až ke Slavonicím.
 
 ### Po katastrech
 

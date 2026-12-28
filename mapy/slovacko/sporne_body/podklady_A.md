@@ -232,7 +232,7 @@ Prameny dělí Dolňácko různě podrobně:
 - Klvaňových 28 typů (1899, přeskupeno 1918) je jediné členění se seznamem obcí pro celé Slovácko a Slovácké muzeum ho
   používá dodnes (Kondrová 2004).
 - Jména okrsků v tabulce výše mají oporu aspoň ve dvou pramenech, s výjimkou „Hlucka“.
-- Naproti tomu: část okrsků je dnes historická (žeravský, bohuslavský, slavičsko-bojkovský kroj zanikl), několik má jedinou obec.
+- Naproti tomu: část okrsků je dnes historická (žeravský, bohuslavský, slavicko-bojkovský kroj zanikl), několik má jedinou obec.
 
 **d) 28 rovnocenných okrsků**
 

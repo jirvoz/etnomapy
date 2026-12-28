@@ -37,8 +37,8 @@ BODY = [
               "spíš hanácky.",
               "R. Malach a M. Válka (2015) mají na mapě obě oblasti."]),
             ("Horácko s Podhoráckem dohromady",
-             ["Z. Jelínková (NÚLK, Horácko, s. 3) popisuje moravské Horácko jako jednu velkou oblast, která však není jednotná. Poslední jmenované části, Velkomeziříčsko "
-              "s Velkobítešskem, Nedvědicko s Tišnovskem a Třebíčsko s Moravskobudějovickem, Hrotovickem a Náměšťskem, se podle ní "
+             ["Z. Jelínková (NÚLK, Horácko, s. 3) popisuje moravské Horácko jako jednu velkou oblast, která však není jednotná. Velkomeziříčsko "
+              "s Velkobítešskem, Nedvědicko s Tišnovskem a Třebíčsko s Moravskobudějovickem, Hrotovickem a Náměšťskem se podle ní "
               "v literatuře označují i jako Podhorácko.",
               "R. Jeřábek popisuje Horácko s Podhoráckem společně a Svobodovu hranici označuje za umělou; upozorňuje, že sám Svoboda "
               "v monografii o Horácku zpracoval i doklady z Podhorácka.",
@@ -56,7 +56,7 @@ BODY = [
                  ["Z. Jelínková ho popisuje jako „kraj skřipáků“, který přesahuje do Čech ke Štokům a Havlíčkovu Brodu.",
                   "Na mapce z roku 1940 je Jihlavsko z Horácka vyčleněné jako německý jazykový ostrov."])])],
         mapy=["**Malach–Válka 2015:** hranice vede východněji než na této mapě. 70 katastrů západně od Třebíče a Moravských Budějovic, "
-              "které jsou tady v Podhorácku, má v Horácku.",
+              "které jsou tady v Podhorácku, řadí k Horácku.",
               "**R. Jeřábek (Národopisná encyklopedie 2007):** plochu má jen Horácko a sahá v ní na východ přes Třebíč "
               "a Velkou Bíteš; Podhorácko je napsané jménem bez vymezení."],
         vyrez=(["@Podhorácko", "Jihlava", "k:Bítov"], 6),
@@ -135,7 +135,7 @@ BODY = [
                  ["Podle R. Jeřábka ho tam řadí někteří badatelé; úzké pojetí Hané ho vynechává."]),
                 ("Plumlovsko k Hané",
                  ["K. J. Jurende (1815) vede Plumlovem severní hranici Hané."])])],
-        mapy=["**Malach–Válka 2015:** 31 katastrů Letovicka a okolí Boskovic, které jsou tady v Malé Hané, a 15 katastrů Blanenska má v Posvitaví.",
+        mapy=["**Malach–Válka 2015:** 31 katastrů Letovicka a okolí Boskovic, které jsou tady v Malé Hané, a 15 katastrů Blanenska řadí k Posvitaví.",
               "**R. Jeřábek (Národopisná encyklopedie 2007):** Malá Haná je na mapě jen jménem, Jevíčko a Konice leží v ploše Hané. "
               "Drahanská vrchovina vybarvená není, je na ní nápis Horáci.",
               "**Mapa Hané z počátku 19. století:** na vrchovině rozlišuje Lopatáře u Protivanova a Kolomazníky u Plumlova, k západu "
@@ -213,8 +213,8 @@ BODY = [
         nazory=[("Vsi u Mohelnice (Líšnice, Vyšehorky, Svinov, Vacetín, Zavadilka)", [
             ("K Hřebečsku",
              ["Místopis spolku Hřebečsko je uvádí v heslech Líšnice, Vyšehorky, Svinov se Zavadilkou a Vacetín.",
-              "Soupis krajanského sdružení Schönhengstgau má v okrese Hohenstadt vsi Lexen, Allerheiligen a Schweine; k poslední "
-              "počítá i Dwazetin a Vierhöfen.",
+              "Soupis krajanského sdružení Schönhengstgau má v okrese Hohenstadt vsi Lexen (Líšnice), Allerheiligen (Vyšehorky) "
+              "a Schweine (Svinov); k poslední počítá i Dwazetin (Vacetín) a Vierhöfen (Zavadilka).",
               "Na mapě J. Bayera z první poloviny 19. století sahá Hřebečsko k Líšnici a Mohelnici (Národopisná encyklopedie, s. 288–289)."]),
             ("K Horní Hané",
              ["R. Malach a M. Válka (2015) mají Svinov, Vacetín a Zavadilku v Horní Hané, Líšnici v přechodném pásu mezi ní a Hřebečskem.",
@@ -293,7 +293,7 @@ BODY = [
             (["k:Rusava", "k:Rajnochovice", "k:Podhradní Lhota"], "na Dudíkově hranici Valašska")]),
     dict(
         kod="07_zlinsko", cislo="7", nazev="Zlínsko (Podřevnicko)",
-        uvod="Okolí Zlína na horním a středním toku Dřevnice leží na styku Valašska, Hané a Slovácka. Někdy se vyčleňuje jako Podřevnicko. "
+        uvod="Povodí Dřevnice se Zlínem a Vizovicemi leží na styku Valašska, Hané a Slovácka. Někdy se vyčleňuje jako Podřevnicko. "
              "Rozhraní Slovácka a Valašska na Luhačovicku, Slavičínsku a Bojkovsku popisují sporná území u mapy Slovácka.",
         nazory=[("", [
             ("Součást Valašska",
@@ -380,7 +380,7 @@ BODY = [
                  ["K. J. Jurende (1809) počítá Odry mezi místa, která ke Kravařsku patří „zcela jistě“.",
                   "H. Schulig (1908) počítá ke Kravařsku Odry, Jakubčovice, Loučky a Tošovice však ne.",
                   "J. Ullrich k němu řadí většinu Oderska (L. Kučerová 2016, s. 27).",
-                  "Podle Z. Vachové (1980) rozšířil o Odry s nejbližším okolím Beckovo vymezení z roku 1854 i J. Mňuk.",
+                  "Podle Z. Vachové (1980) rozšířil Beckovo vymezení z roku 1854 o Odry s nejbližším okolím i J. Mňuk.",
                   "R. Jeřábek popisuje Kravařsko kolem Oder, Nového Jičína a Příbora.",
                   "Krajanský spolek pokládá za nejzápadnější obec Kravařska Heřmánky, podle hranice bývalého soudního okresu Odry; Lipnou řadí "
                   "jen k širšímu pojetí a Vítkov uvádí jako sousední město."]),
@@ -421,9 +421,9 @@ BODY = [
         nazory=[("Frýdek, Dobrá, Morávka a okolí", [
             ("K Lašsku",
              ["Z. Jelínková (NÚLK, Lašsko, s. 3–4) vede hranici Lašska kolem Morávky, Pražma a Dobré k Frýdku-Místku a Sedlištím.",
-              "R. Jeřábek (Vlastivěda moravská 2000, s. 25–26) k Lašsku počítá Frýdecko-Místecko a přilehlou část těšínského Slezska."]),
+              "R. Jeřábek (Vlastivěda moravská 2000, s. 25–26) k Lašsku počítá Frýdecko-Místecko a přilehlou část Těšínského Slezska."]),
             ("K Těšínskému Slezsku",
-             ["Tance těšínského Slezska popisuje NÚLK (Slezsko) na území mezi Odrou, Ostravicí a státní hranicí, tedy včetně pravého "
+             ["Tance Těšínského Slezska popisuje NÚLK (Slezsko) na území mezi Odrou, Ostravicí a státní hranicí, tedy včetně pravého "
               "břehu Ostravice.",
               "R. Malach a M. Válka (2015) vedou hranici regionů po zemské hranici na Ostravici."])]),
             ("Co je Lašsko", [
@@ -444,12 +444,12 @@ BODY = [
                 ("Smíšené obyvatelstvo na česko-polsko-německém pomezí",
                  ["Mapa J. Bayera z první poloviny 19. století je kreslí od podhůří Jeseníků za Ostravici.",
                   "R. Jeřábek je pokládá spíš za jazykovou skupinu, která z národopisné mapy zmizela."])])],
-        mapy=["**Malach–Válka 2015:** 25 katastrů, které jsou tady v Lašsku, má v Těšínském Slezsku: Frýdek, Dobrou, Sedliště, Morávku, "
-              "Pražmo a Raškovice, ale i Bašku, Pržno a Staré Hamry. Mezi obyvateli Těšínského Slezska jmenuje legenda i Lachy a Vodopoláky.",
-              "**R. Jeřábek (Národopisná encyklopedie 2007):** Lašsko má plochu po obou stranách Ostravice, těšínské Slezsko je jen jménem."],
+        mapy=["**Malach–Válka 2015:** 25 katastrů, které jsou tady v Lašsku, řadí k Těšínskému Slezsku: Frýdek, Dobrou, Sedliště, Morávku, "
+              "Pražmo a Raškovice, ale i Bašku, Pržno a Staré Hamry. Mezi obyvateli Těšínského Slezska jmenuje legenda i Lachy a Vodopoláky (Vasrpoláky).",
+              "**R. Jeřábek (Národopisná encyklopedie 2007):** Lašsko má plochu po obou stranách Ostravice, Těšínské Slezsko je jen jménem."],
         vyrez=(["k:Frýdek", "k:Morávka", "k:Staré Hamry 1", "k:Vratimov", "k:Sedliště ve Slezsku", "k:Příbor", "k:Horní Těrlicko"], 4),
         ku=[(["k:Frýdek", "k:Sedliště ve Slezsku", "k:Dobrá u Frýdku-Místku", "k:Morávka", "k:Pražmo"], "na hranici Lašska u Jelínkové; "
-             "pravý břeh Ostravice, NÚLK i u těšínského Slezska"),
+             "pravý břeh Ostravice, NÚLK i u Těšínského Slezska"),
             (["k:Raškovice", "k:Nošovice", "k:Krásná pod Lysou Horou"], "podle polohy uvnitř přibližné hranice Jelínkové"),
             (["k:Vyšní Lhoty"], "uvnitř hranice Lašska jen podle polohy; zápis tance v užším Těšínsku (NÚLK, Slezsko, s. 76)"),
             (["k:Místek", "k:Příbor", "k:Frýdlant nad Ostravicí"], "Lašsko (Bartoš, Jeřábek, Jelínková)"),
@@ -474,17 +474,17 @@ BODY = [
                 ("Spálovsko k severní Hané",
                  ["H. Podešvová píše, že ostrov českých obcí kolem Spálova se blíží severohanácké kultuře."]),
                 ("Krnovsko a Vítkovsko bez zařazení",
-                 ["Bývalé okresy Krnov a Vítkov označuje H. Podešvová za etnograficky neidentifikovatelné. Po válce "
+                 ["Bývalé okresy Krnov a Vítkov označuje H. Podešvová za „etnograficky neidentifikovatelné“ území. Po válce "
                   "byly nově osídlené.",
                   "Na mapě Malacha a Války patří Krnovsko k regionu Krnovsko – Osoblažsko a Vítkovsko k Jesenicku."])])],
         mapy=["**Malach–Válka 2015:** Hlučínsko má stejný rozsah jako na této mapě, Opavské Slezsko se liší u osmi okrajových katastrů.",
-              "**R. Jeřábek (Národopisná encyklopedie 2007):** opavské Slezsko je na mapě jen jménem, bez plochy."],
+              "**R. Jeřábek (Národopisná encyklopedie 2007):** Opavské Slezsko je na mapě jen jménem, bez plochy."],
         vyrez=(["@Opavské Slezsko", "@Hlučínsko", "k:Studénka nad Odrou", "k:Spálov"], 4),
         ku=[(["k:Klimkovice"], "Klimkovsko (Podešvová)"),
             (["k:Hlučín", "k:Bolatice"], "Hlučínsko (Podešvová; Malach–Válka)"),
             (["k:Studénka nad Odrou", "k:Pustějov"], "opavská lidová kultura (Podešvová)"),
             (["k:Spálov"], "blíží se severohanácké kultuře (Podešvová)"),
-            (["k:Vítkov", "k:Krnov-Horní Předměstí"], "etnograficky neidentifikovatelné okresy (Podešvová)"),
+            (["k:Vítkov", "k:Krnov-Horní Předměstí"], "„etnograficky neidentifikovatelné“ okresy (Podešvová)"),
             (["k:Holasovice", "k:Polanka nad Odrou"], "krajní body Opavska (Podešvová)")]),
     dict(
         kod="12_jablunkovsko", cislo="12", nazev="Jablunkovsko a Goralé",
@@ -496,7 +496,7 @@ BODY = [
               "Z. Jelínková (NÚLK, Slezsko) popisuje goralskou oblast zvlášť podle tance ověnžok, který se tančil v Hrčavě, v dalších "
               "obcích na Jablunkovsku a u polských Goralů."]),
             ("Část Těšínského Slezska",
-             ["Tatáž práce zahrnuje Jablunkovsko do tanců těšínského Slezska jako jeho horskou část, vedle užšího Těšínska, Třinecka "
+             ["Tatáž práce zahrnuje Jablunkovsko do tanců Těšínského Slezska jako jeho horskou část, vedle užšího Těšínska, Třinecka "
               "a Orlovska.",
               "R. Malach a M. Válka (2015) mají na mapě jen region Těšínské Slezsko, Goraly ale v legendě jmenují mezi jeho obyvateli."])])],
         mapy=["**Malach–Válka 2015:** celé Jablunkovsko má v Těšínském Slezsku.",
@@ -516,7 +516,7 @@ BODY = [
               "J. Pešta (Plošný průzkum lidové architektury, NPÚ 2014, s. 79) popisuje Podyjí jako celek ze Znojemska, Vranovska a Mikulovska."]),
             ("Území bez vlastního jména",
              ["R. Jeřábek (Vlastivěda moravská 2000, s. 15) píše o německém osídlení v úzkém pruhu od Slavonic ke Znojmu a v širším pásu "
-              "v Dyjskosvrateckém úvalu téměř k Brnu a Břeclavi; jako národopisnou oblast ho nepojmenovává."])]),
+              "v Dyjsko-svrateckém úvalu téměř k Brnu a Břeclavi; jako národopisnou oblast ho nepojmenovává."])]),
             ("Dačicko a Jemnicko", [
                 ("K Horácku",
                  ["Z. Jelínková (NÚLK, Horácko, s. 4) spojuje Telečsko, Dačicko a Jemnicko do jednoho celku se silnými jihočeskými vlivy.",
@@ -531,7 +531,7 @@ BODY = [
                   "R. Malach a M. Válka (2015) mají Přímětice, dnes část Znojma, v Podhorácku; na této mapě jsou v Podyjí."])])],
         mapy=["**Malach–Válka 2015:** Valticko, Lednice, Hustopeče a Popice (10 katastrů, které jsou tady ve Slovácku) jsou v Podyjí. Velké Němčice, "
               "Vranovice, Přibice a Smolín leží v přechodném pásu mezi Slováckem a Podhoráckem, čtyři katastry u Dačic v Horácku.",
-              "**R. Jeřábek (Národopisná encyklopedie 2007):** Podyjí na mapě plochu nemá, jsou v něm jen německá jména obyvatel (Thayaner, Südmährer). "
+              "**R. Jeřábek (Národopisná encyklopedie 2007):** Podyjí na mapě plochu nemá, jsou v něm jen německá jména skupin obyvatel (Thayaner, Südmährer). "
               "Horácko sahá přes Dačicko a Jemnicko až ke Slavonicím."],
         vyrez=(["@Podyjí"], 6),
         ku=[(["k:Dačice", "k:Jemnice"], "s Telečskem jeden celek (Jelínková)"),

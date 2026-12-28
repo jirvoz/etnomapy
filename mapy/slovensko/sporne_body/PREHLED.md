@@ -14,10 +14,10 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 | 4 | Myjavsko a Pováží | **Stará Turá, Lubina a Bzince pod Javorinou:** K Myjavsku · K Novému Mestu nad Váhom<br>**Hrachovište a Vaďovce:** Dva směry podle vyznání nebo podle doby<br>**Čachtice a Višňové:** K Pováží<br>**Bošáca a Horná Súča:** K myjavským kopanicím · K Trenčiansku<br>**Hranice se Záhorím:** Přibližná čára Jablonica – Prietrž – Turá Lúka – Vrbovce |
 | 5 | Trenčiansko, Žilinsko, Kysuce a Pováží | Trenčiansko a vedle něj Žilinsko s Kysucemi · Stredné Považie, Horné Považie a Kysuce<br>**Bánovce nad Bebravou:** K Trenčiansku · K Ponitří |
 | 6 | Tekov a Ponitří | **Oslany a okolí:** K Tekovu · K Ponitří<br>**Kostoľany pod Tribečom:** Hranice stolic uvnitř obce · K Nitriansku · K Tekovu<br>**Partizánske:** Různá minulost částí města |
-| 7 | Dolní Hron, Hont a Podunajsko | **Obce Ostrihomské župy:** K Nitriansku a Tekovu · K Podunajsku<br>**Bajtava, Chľaba, Salka a okolí:** K Hontu · K Podunajsku<br>**Podle kroje:** Oblast krátkých sukní na dolním Hronu |
+| 7 | Dolní Hron, Hont a Podunajsko | **Obce Ostřihomské župy:** K Nitriansku a Tekovu · K Podunajsku<br>**Bajtava, Chľaba, Salka a okolí:** K Hontu · K Podunajsku<br>**Podle kroje:** Oblast krátkých sukní na dolním Hronu |
 | 8 | Hont a Novohrad | Podle kroje i přes hranici · Podle žup<br>**Plachtince a Veľká Čalomija:** K Hontu · Spojované s Novohradem<br>**Záhorce:** K Hontu · K Novohradu<br>**Opatovská Nová Ves:** K Hontu · K Novohradu |
 | 9 | Hont, Tekov a Pliešovce | **Pliešovce, Sása, Babiná, Bzovská Lehôtka a Zaježová:** Ke Zvolensku · K Hontu · Podle oděvu spolu s Dobrou Nivou<br>**Podhorie:** K Tekovu · K Hontu |
-| 10 | Zvolensko, Podpoľanie a Stredné Pohronie | Jeden region Zvolensko · Podpoľanie a Stredné Pohronie zvlášť<br>**Podkriváň a Stará Huta:** K Novohradu · K Podpoľaniu<br>**Horný Tisovník:** K Novohradu |
+| 10 | Zvolensko, Podpoľanie a Stredné Pohronie | Jeden region Zvolensko · Podpoľanie a Stredné Pohronie zvlášť<br>**Podkriváň a Stará Huta:** K Novohradu · K Podpoľaní<br>**Horný Tisovník:** K Novohradu |
 | 11 | Gemer, Malohont a východ Novohradu | **Malohont:** Západní část Gemera · Samostatný region<br>**Obce mezi Fiľakovem a Rimavskou Sečí:** Ke Gemeru · K Novohradu<br>**Horehronie:** Od Polomky na východ zvlášť<br>**Lom nad Rimavicou:** K Horehroní · Ke Gemeru |
 | 12 | Turniansko, Úhorná, Hnilec a Medzev | **Západ Turnianska:** Ke Gemeru podle kultury · K Abovu<br>**Úhorná:** Ke Gemeru · Ke Spiši<br>**Hnilec:** Rozdělený řekou · Ke Gemeru · Ke Spiši<br>**Medzev a Vyšný Medzev:** K Abovu · Ke Spiši |
 | 13 | Orava, Liptov a Spiš | **Valaská Dubová:** K Oravě · K Liptovu<br>**Šuňava:** Ke Spiši · K Liptovu · Každá část jinam podle nářečí<br>**Stankovany:** K Liptovu · K dolní Oravě podle oděvu |
@@ -105,24 +105,24 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Malé Karpaty, Záhorie a okraj Br
 
 **Horní a dolní ostrov**
 
-- Studie ve sborníku Slovenského národního muzea (2001, s. 111) popisuje předválečné rozlišení západní části v Bratislavské župě a východní v Komárňanské.
+- Studie ve sborníku Slovenského národního muzea (2001, s. 111) popisuje předválečné rozlišení západní části v Bratislavské župě a východní v Komárenské.
 
 ### Csilizköz
 
 **Zvláštní část ostrova**
 
 - J. Liszka (heslo Csilizköz) jmenuje sedm vsí mezi Dunajem a říčkou Čiliž, které obchodovaly s Győrem a Komárnem.
-- Je to týchž sedm obcí, které při sčítání 1910 patřily k Rábské župě.
+- Je to týchž sedm obcí, které při sčítání 1910 patřily k Rábské župě (Győr).
 
 ### Hlohovec
 
 **K Nitriansku**
 
-- Roku 1910 byl v Nitrianské župě (J. Majo, s. 792).
+- Roku 1910 byl v Nitranské župě (J. Majo, s. 792).
 
 **K Trnavsku**
 
-- Pátková (Slovenský národopis 1954, s. 94) počítá k trnavskému kroji některé obce Hlohovského okresu; město samo nejmenuje.
+- Pátková (Slovenský národopis 1954, s. 94) počítá k trnavskému kroji některé obce hlohovského okresu; město samo nejmenuje.
 
 **K dolnímu Považí**
 
@@ -140,14 +140,14 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Malé Karpaty, Záhorie a okraj Br
 | Kvetoslavov | Kvetoslavov | Trnavsko | Žitný ostrov | německé osídlení západu ostrova (2012) |
 | Dunajská Streda | Dunajská Streda | Trnavsko | Žitný ostrov | Žitný ostrov podle maďarského lexikonu |
 | Komárno | Komárno | Trnavsko | Žitný ostrov | Žitný ostrov podle maďarského lexikonu |
-| Baloň | Baloň | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa |
-| Kľúčovec | Kľúčovec | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa |
-| Medveďov | Medveďov | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa |
-| Pataš | Pataš | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa |
-| Sap | Sap | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa |
-| Čiližská Radvaň | Čiližská Radvaň | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa |
-| Ňárad | Ňárad | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa |
-| Hlohovec | Hlohovec | Nitriansko | Dolné Považie | roku 1910 Nitrianská župa; dolní Považie (Tradícia v slove, 2025) |
+| Baloň | Baloň | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa (Győr) |
+| Kľúčovec | Kľúčovec | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa (Győr) |
+| Medveďov | Medveďov | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa (Győr) |
+| Pataš | Pataš | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa (Győr) |
+| Sap | Sap | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa (Győr) |
+| Čiližská Radvaň | Čiližská Radvaň | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa (Győr) |
+| Ňárad | Ňárad | Trnavsko | Žitný ostrov | Csilizköz; roku 1910 Rábská župa (Győr) |
+| Hlohovec | Hlohovec | Nitriansko | Dolné Považie | roku 1910 Nitranská župa; dolní Považie (Tradícia v slove, 2025) |
 
 Podrobné prameny: [pomezi.md](../pomezi.md), Žitný ostrov a Trnavsko.
 
@@ -175,7 +175,7 @@ Piešťanský kroj se nosil po obou stranách rozhraní Trnavska a Trenčianska.
 
 ### Co ukazují mapy
 
-- **Mapa podle členění z roku 2025** vede hranici Stredného Považia až za Piešťany, tedy jižněji než mapa tradičních regionů.
+- **Mapa podle členění z roku 2025** vede hranici Stredného Považí až za Piešťany, tedy jižněji než mapa tradičních regionů.
 
 ### Po katastrech
 
@@ -225,7 +225,7 @@ Myjavské kopanice leží mezi Záhorím a Pováží. Rozhraní u Staré Turé a
 
 **K Novému Mestu nad Váhom**
 
-- Při sčítání 1910 patřily k tamnímu okresu (J. Majo, s. 802–803); Hrubá Strana, dnes část Bzinců, patřila k Moravskému Lieskovému v Trenčianské župě.
+- Při sčítání 1910 patřily k tamnímu okresu (J. Majo, s. 802–803); Hrubá Strana, dnes část Bzinců, patřila k Moravskému Lieskovému v Trenčínské župě.
 - Katalog krojů řadí lubinský kroj s Bzincemi k Považí.
 
 ### Hrachovište a Vaďovce
@@ -249,7 +249,7 @@ Myjavské kopanice leží mezi Záhorím a Pováží. Rozhraní u Staré Turé a
 
 **K Trenčiansku**
 
-- Tatáž kniha (s. 316) je uvádí i u Trenčianska a *Kultúrne regióny Slovenska* (2025) u Stredného Považia.
+- Tatáž kniha (s. 316) je uvádí i u Trenčianska a *Kultúrne regióny Slovenska* (2025) u Stredného Považí.
 
 ### Hranice se Záhorím
 
@@ -270,7 +270,7 @@ Myjavské kopanice leží mezi Záhorím a Pováží. Rozhraní u Staré Turé a
 | Horné Bzince | Bzince pod Javorinou | Myjavsko | Kopanice | roku 1910 okres Nové Mesto nad Váhom |
 | Hrušové | Bzince pod Javorinou | Myjavsko | Kopanice | roku 1910 okres Nové Mesto nad Váhom |
 | Lubina | Lubina | Myjavsko | Kopanice | roku 1910 okres Nové Mesto nad Váhom |
-| Hrubá Strana | Bzince pod Javorinou | Myjavsko | Kopanice | dříve část Moravského Lieskového, Trenčianská župa |
+| Hrubá Strana | Bzince pod Javorinou | Myjavsko | Kopanice | dříve část Moravského Lieskového, Trenčínská župa |
 | Hrachovište | Hrachovište | Myjavsko | Kopanice | roku 1910 okres Myjava; dva kroje podle vyznání |
 | Vaďovce | Vaďovce | Myjavsko | Kopanice | roku 1910 okres Myjava; kroj myjavský, později lubinský |
 | Višňové | Višňové | Trenčiansko | Stredné Považie | roku 1910 okres Myjava |
@@ -287,7 +287,7 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Myjavsko a Pováží.
 
 ## 5. Trenčiansko, Žilinsko, Kysuce a Pováží
 
-Údolí středního a horního Váhu patřilo k jedné velké Trenčianské župě. Prameny ho dělí buď podle ní, nebo podle řek a měst.
+Údolí středního a horního Váhu patřilo k jedné velké Trenčínské župě. Prameny ho dělí buď podle ní, nebo podle řek a měst.
 
 **Trenčiansko a vedle něj Žilinsko s Kysucemi**
 
@@ -301,12 +301,12 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Myjavsko a Pováží.
 
 **K Trenčiansku**
 
-- Roku 1910 patřily do Trenčianské župy (Majo, s. 838), podle které se na mapě tradičních regionů řadí okrajové obce.
+- Roku 1910 patřily do Trenčínské župy (Majo, s. 838), podle které se na mapě tradičních regionů řadí okrajové obce.
 - Kniha z roku 2012 (s. 317) je jmenuje mezi řemeslnými středisky středního Pováží.
 
 **K Ponitří**
 
-- *Kultúrne regióny Slovenska* (2025) je řadí ke Strednému Ponitriu; členění se opírá i o povodí a Bebrava teče do Nitry.
+- *Kultúrne regióny Slovenska* (2025) je řadí ke Strednému Ponitrí; členění se opírá i o povodí a Bebrava teče do Nitry.
 
 ### Co ukazují mapy
 
@@ -321,7 +321,7 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Myjavsko a Pováží.
 | Kysucké Nové Mesto | Kysucké Nové Mesto | Žilinsko a Kysuce | Kysuce | společná kapitola Žilinsko a Kysuce (2012) |
 | Čadca | Čadca | Žilinsko a Kysuce | Kysuce | společná kapitola Žilinsko a Kysuce (2012) |
 | Žilina | Žilina | Žilinsko a Kysuce | Horné Považie | společná kapitola Žilinsko a Kysuce (2012) |
-| Bánovce nad Bebravou | Bánovce nad Bebravou | Trenčiansko | Stredné Ponitrie | roku 1910 Trenčianská župa, dnes Stredné Ponitrie |
+| Bánovce nad Bebravou | Bánovce nad Bebravou | Trenčiansko | Stredné Ponitrie | roku 1910 Trenčínská župa, dnes Stredné Ponitrie |
 
 Podrobné prameny: [srovnani.md](../srovnani.md), celý.
 
@@ -338,17 +338,17 @@ Na rozhraní Tekova a Nitrianska vedla hranice dvou stolic. Podle ní dělí kra
 
 **K Ponitří**
 
-- *Kultúrne regióny Slovenska* (2025) řadí část obcí někdejšího okresu k Hornej Nitre a část ke Strednému Ponitriu.
+- *Kultúrne regióny Slovenska* (2025) řadí část obcí někdejšího okresu k Horné Nitře a část ke Strednému Ponitrí.
 
 ### Kostoľany pod Tribečom
 
 **Hranice stolic uvnitř obce**
 
-- Podle obecního dokumentu (s. 10) vedla potokem Drevenica: levý břeh s kostelem sv. Jiří patřil k Tekovu, pravý s hradem Gýmeš k Nitře. Platilo to do 19. století, části se spojily roku 1873.
+- Podle obecního dokumentu (s. 10) vedla potokem Drevenica: levý břeh s kostelem sv. Jiří patřil k Tekovu, pravý s hradem Gýmeš k Nitranské stolici. Platilo to do 19. století, části se spojily roku 1873.
 
 **K Nitriansku**
 
-- Roku 1910 má obec jediný záznam v Nitrianské župě (Majo, s. 795) a kniha z roku 2012 ji zmiňuje v kapitole o Nitriansku (s. 192 a 197).
+- Roku 1910 má obec jediný záznam v Nitranské župě (Majo, s. 795) a kniha z roku 2012 ji zmiňuje v kapitole o Nitriansku (s. 192 a 197).
 
 **K Tekovu**
 
@@ -358,7 +358,7 @@ Na rozhraní Tekova a Nitrianska vedla hranice dvou stolic. Podle ní dělí kra
 
 **Různá minulost částí města**
 
-- Malé a Veľké Bielice byly roku 1910 v Nitrianské župě (Majo, s. 797). Šimonovany, další z obcí, ze kterých město vzniklo, patřily k okresu Oslany v Tekovské župě (s. 835).
+- Malé a Veľké Bielice byly roku 1910 v Nitranské župě (Majo, s. 797). Šimonovany, další z obcí, ze kterých město vzniklo, patřily k okresu Oslany v Tekovské župě (s. 835).
 
 ### Co ukazují mapy
 
@@ -381,21 +381,21 @@ Na rozhraní Tekova a Nitrianska vedla hranice dvou stolic. Podle ní dělí kra
 | Veľké Kršteňany | Veľké Kršteňany | Tekov | Stredné Ponitrie | roku 1910 okres Oslany v Tekovské župě |
 | Veľké Uherce | Veľké Uherce | Tekov | Stredné Ponitrie | roku 1910 okres Oslany v Tekovské župě |
 | Kostoľany pod Tribečom | Kostoľany pod Tribečom | Nitriansko | Tekov | hranice stolic přímo v obci |
-| Malé Bielice | Partizánske | Nitriansko | Stredné Ponitrie | roku 1910 Nitrianská župa |
-| Veľké Bielice | Partizánske | Nitriansko | Stredné Ponitrie | roku 1910 Nitrianská župa |
+| Malé Bielice | Partizánske | Nitriansko | Stredné Ponitrie | roku 1910 Nitranská župa |
+| Veľké Bielice | Partizánske | Nitriansko | Stredné Ponitrie | roku 1910 Nitranská župa |
 | Vráble | Vráble | Tekov | Dolná Nitra | tradičně Tekov, dnes Dolná Nitra |
 
 Podrobné prameny: [pomezi.md](../pomezi.md), Tekov a Ponitří.
 
 ## 7. Dolní Hron, Hont a Podunajsko
 
-Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nemá pro obce někdejší Ostrihomské župy vlastní region, dnešní tu vyčleňuje Podunajsko.
+Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nemá pro obce někdejší Ostřihomské župy vlastní region, dnešní tu vyčleňuje Podunajsko.
 
-### Obce Ostrihomské župy (Štúrovo a okolí)
+### Obce Ostřihomské župy (Štúrovo a okolí)
 
 **K Nitriansku a Tekovu**
 
-- Kniha *Kulinárna kultúra regiónov Slovenska* (2012, s. 192) vymezuje Nitriansko na západě a jihu Váhem a státní hranicí, na východě ale bývalou Nitrianskou župou. O Tekovu píše, že ho od státní hranice dělí jen úzký pás (s. 293). Obce Ostrihomské župy výslovně nezařazuje.
+- Kniha *Kulinárna kultúra regiónov Slovenska* (2012, s. 192) vymezuje Nitriansko na západě a jihu Váhem a státní hranicí, na východě ale bývalou Nitranskou župou. O Tekovu píše, že ho od státní hranice dělí jen úzký pás (s. 293). Obce Ostřihomské župy výslovně nezařazuje.
 - Farná, Keť, Kuraľany a Veľké Ludince se na obou mapách řadí k Tekovu.
 
 **K Podunajsku**
@@ -406,7 +406,7 @@ Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nem�
 
 **K Hontu**
 
-- Roku 1910 patřily k okresům Szob a Vámosmikola v Hontianské župě (J. Majo, s. 783).
+- Roku 1910 patřily k okresům Szob a Vámosmikola v Hontské župě (J. Majo, s. 783).
 
 **K Podunajsku**
 
@@ -416,7 +416,7 @@ Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nem�
 
 **Oblast krátkých sukní na dolním Hronu**
 
-- Program obce Bruty (s. 8) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostrihomské župy.
+- Program obce Bruty (s. 8) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostřihomské župy.
 
 ### Co ukazují mapy
 
@@ -426,25 +426,25 @@ Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nem�
 
 | katastr | obec | mapa A (tradiční) | mapa B (dnešní) | co uvádějí prameny |
 |---|---|---|---|---|
-| Bajtava | Bajtava | Hont | Podunajsko | roku 1910 Hontianská župa |
-| Chľaba | Chľaba | Hont | Podunajsko | roku 1910 Hontianská župa |
-| Kamenica nad Hronom | Kamenica nad Hronom | Hont | Podunajsko | roku 1910 Hontianská župa |
-| Leľa | Leľa | Hont | Podunajsko | roku 1910 Hontianská župa |
-| Malé Kosihy | Malé Kosihy | Hont | Podunajsko | roku 1910 Hontianská župa |
-| Salka | Salka | Hont | Podunajsko | roku 1910 Hontianská župa |
-| Pavlová | Pavlová | Hont | Podunajsko | roku 1910 Hontianská župa; oblast krátkých sukní |
-| Sikenička | Sikenička | Hont | Podunajsko | roku 1910 Hontianská župa; oblast krátkých sukní |
-| Bruty | Bruty | Nitriansko | Podunajsko | roku 1910 Ostrihomská župa; oblast krátkých sukní |
-| Bíňa | Bíňa | Nitriansko | Podunajsko | roku 1910 Ostrihomská župa; oblast krátkých sukní |
-| Kamenný Most | Kamenný Most | Nitriansko | Podunajsko | roku 1910 Ostrihomská župa; oblast krátkých sukní |
-| Kamenín | Kamenín | Nitriansko | Podunajsko | roku 1910 Ostrihomská župa; oblast krátkých sukní |
-| Štúrovo | Štúrovo | Nitriansko | Podunajsko | roku 1910 Ostrihomská župa |
-| Farná | Farná | Tekov | Tekov | roku 1910 Ostrihomská župa; na obou mapách Tekov |
-| Keť | Keť | Tekov | Tekov | roku 1910 Ostrihomská župa; na obou mapách Tekov |
-| Kuraľany | Kuraľany | Tekov | Tekov | roku 1910 Ostrihomská župa; na obou mapách Tekov |
-| Veľké Ludince | Veľké Ludince | Tekov | Tekov | roku 1910 Ostrihomská župa; na obou mapách Tekov |
+| Bajtava | Bajtava | Hont | Podunajsko | roku 1910 Hontská župa |
+| Chľaba | Chľaba | Hont | Podunajsko | roku 1910 Hontská župa |
+| Kamenica nad Hronom | Kamenica nad Hronom | Hont | Podunajsko | roku 1910 Hontská župa |
+| Leľa | Leľa | Hont | Podunajsko | roku 1910 Hontská župa |
+| Malé Kosihy | Malé Kosihy | Hont | Podunajsko | roku 1910 Hontská župa |
+| Salka | Salka | Hont | Podunajsko | roku 1910 Hontská župa |
+| Pavlová | Pavlová | Hont | Podunajsko | roku 1910 Hontská župa; oblast krátkých sukní |
+| Sikenička | Sikenička | Hont | Podunajsko | roku 1910 Hontská župa; oblast krátkých sukní |
+| Bruty | Bruty | Nitriansko | Podunajsko | roku 1910 Ostřihomská župa; oblast krátkých sukní |
+| Bíňa | Bíňa | Nitriansko | Podunajsko | roku 1910 Ostřihomská župa; oblast krátkých sukní |
+| Kamenný Most | Kamenný Most | Nitriansko | Podunajsko | roku 1910 Ostřihomská župa; oblast krátkých sukní |
+| Kamenín | Kamenín | Nitriansko | Podunajsko | roku 1910 Ostřihomská župa; oblast krátkých sukní |
+| Štúrovo | Štúrovo | Nitriansko | Podunajsko | roku 1910 Ostřihomská župa |
+| Farná | Farná | Tekov | Tekov | roku 1910 Ostřihomská župa; na obou mapách Tekov |
+| Keť | Keť | Tekov | Tekov | roku 1910 Ostřihomská župa; na obou mapách Tekov |
+| Kuraľany | Kuraľany | Tekov | Tekov | roku 1910 Ostřihomská župa; na obou mapách Tekov |
+| Veľké Ludince | Veľké Ludince | Tekov | Tekov | roku 1910 Ostřihomská župa; na obou mapách Tekov |
 
-Podrobné prameny: [pomezi.md](../pomezi.md), Dolní Hron, Hont a někdejší Ostrihomská župa.
+Podrobné prameny: [pomezi.md](../pomezi.md), Dolní Hron, Hont a někdejší Ostřihomská župa.
 
 ## 8. Hont a Novohrad
 
@@ -456,13 +456,13 @@ U Veľkého Krtíša se stýkal Hont s Novohradem. Kroj, jaký se nosil v Placht
 
 **Podle žup**
 
-- Při sčítání 1910 patřily Záhorce do Hontianské župy (J. Majo, s. 780), Obeckov a Sklabiná do Novohradské (s. 804).
+- Při sčítání 1910 patřily Záhorce do Hontské župy (J. Majo, s. 780), Obeckov a Sklabiná do Novohradské (s. 804).
 
 ### Plachtince a Veľká Čalomija
 
 **K Hontu**
 
-- Dokládá to kroj (Nosáľová) i župa; u Veľké Čalomije župa podle obecních dějin.
+- U Plachtinců to dokládá kroj (Nosáľová) i župa, u Veľké Čalomije župa podle obecních dějin.
 - Kniha z roku 2012 (s. 68) uvádí v kapitole o Hontu místní název strapaček z Plachtinců.
 
 **Spojované s Novohradem**
@@ -474,7 +474,7 @@ U Veľkého Krtíša se stýkal Hont s Novohradem. Kroj, jaký se nosil v Placht
 **K Hontu**
 
 - Župa i kroj, viz výše.
-- Historie Selešťan, dnes části obce, popisuje polohu na styku obou regionů a příslušnost k Hontianské stolici.
+- Historie Selešťan, dnes části obce, popisuje polohu na styku obou regionů a příslušnost k Hontské stolici.
 
 **K Novohradu**
 
@@ -484,12 +484,12 @@ U Veľkého Krtíša se stýkal Hont s Novohradem. Kroj, jaký se nosil v Placht
 
 **K Hontu**
 
-- Roku 1910 patřila k Hontianské župě (J. Majo, s. 780).
+- Roku 1910 patřila k Hontské župě (J. Majo, s. 780).
 - K Hontu ji řadí i *Kultúrne regióny Slovenska* (2025).
 
 **K Novohradu**
 
-- E. Jóna (Novohradské nárečia, 2009, s. 73) má její nářečí mezi novohradskými; příslušnost k Hontianské stolici připomíná (s. 18).
+- E. Jóna (Novohradské nárečia, 2009, s. 73) má její nářečí mezi novohradskými; příslušnost k Hontské stolici připomíná (s. 18).
 
 ### Co ukazují mapy
 
@@ -504,11 +504,11 @@ U Veľkého Krtíša se stýkal Hont s Novohradem. Kroj, jaký se nosil v Placht
 | Horné Plachtince | Horné Plachtince | Hont | Hont | hontský kroj, varianta IX |
 | Horné Príbelce | Príbelce | Hont | Hont | hontský kroj, varianta IX |
 | Stredné Plachtince | Stredné Plachtince | Hont | Hont | hontský kroj, varianta IX |
-| Záhorce | Záhorce | Hont | Novohrad | hontský kroj, varianta IX; roku 1910 Hontianská župa |
+| Záhorce | Záhorce | Hont | Novohrad | hontský kroj, varianta IX; roku 1910 Hontská župa |
 | Obeckov | Obeckov | Novohrad | Novohrad | hontský kroj, varianta IX; roku 1910 Novohradská župa |
 | Sklabiná | Sklabiná | Novohrad | Novohrad | hontský kroj, varianta IX; roku 1910 Novohradská župa |
-| Veľká Čalomija | Veľká Čalomija | Hont | Hont | Hontianská stolica; v literatuře i u Novohradu |
-| Opatovská Nová Ves | Opatovská Nová Ves | Hont | Hont | roku 1910 Hontianská župa; novohradské nářečí (Jóna) |
+| Veľká Čalomija | Veľká Čalomija | Hont | Hont | Hontská stolice; v literatuře i u Novohradu |
+| Opatovská Nová Ves | Opatovská Nová Ves | Hont | Hont | roku 1910 Hontská župa; novohradské nářečí (Jóna) |
 
 Podrobné prameny: [pomezi.md](../pomezi.md), Hont a Novohrad.
 
@@ -528,7 +528,7 @@ U Banské Štiavnice a Pliešovců se setkávaly tři stolice. Prameny vycházej
 
 **Podle oděvu spolu s Dobrou Nivou**
 
-- Popis výšivky z Pliešovců v soukromé sbírce uvádí první čtyři vsi mezi obcemi s podobným oděvem a přidává Dobrou Nivu, kterou dnešní členění nechává ve Strednom Pohroní.
+- Popis výšivky z Pliešovců v soukromé sbírce uvádí první čtyři vsi mezi obcemi s podobným oděvem a přidává Dobrou Nivu, kterou dnešní členění nechává ve Stredném Pohroní.
 
 ### Podhorie (Teplá a Žakýl)
 
@@ -570,16 +570,16 @@ Bývalá Zvolenská župa spojovala hornickou Banskou Bystrici s pastýřskou De
 
 **Podpoľanie a Stredné Pohronie zvlášť**
 
-- *Kultúrne regióny Slovenska* (2025) mají Podpoľanie s Detvou samostatně. Zvolen a Banskou Bystrici spojují se severem Tekova do Stredného Pohronia.
+- *Kultúrne regióny Slovenska* (2025) mají Podpoľanie s Detvou samostatně. Zvolen a Banskou Bystrici spojují se severem Tekova do Stredného Pohroní.
 
 ### Podkriváň a Stará Huta
 
 **K Novohradu**
 
-- Studie o stravě Podpoľania (s. 10) jmenuje Starou Hutu a Trhanovou (dnes část Podkriváně) jako historické výjimky, které patřily k Novohradu.
+- Studie o stravě Podpoľaní (s. 10) jmenuje Starou Hutu a Trhanovou (dnes část Podkriváně) jako historické výjimky, které patřily k Novohradu.
 - Roku 1910 byly v Novohradské župě (J. Majo, s. 805–806).
 
-**K Podpoľaniu**
+**K Podpoľaní**
 
 - Tak je řadí *Kultúrne regióny Slovenska* (2025).
 - Tatáž studie popisuje, že lazové osídlení z Detvy sahalo až sem.
@@ -593,7 +593,7 @@ Bývalá Zvolenská župa spojovala hornickou Banskou Bystrici s pastýřskou De
 
 ### Co ukazují mapy
 
-- **Mapa podle členění z roku 2025** nemá Zvolensko vůbec; jeho území dělí mezi Stredné Pohronie, Podpoľanie a okrajem i Hont.
+- **Mapa podle členění z roku 2025** nemá Zvolensko vůbec; jeho území dělí mezi Stredné Pohronie a Podpoľanie, okrajově i Hont.
 
 ### Po katastrech
 
@@ -601,7 +601,7 @@ Bývalá Zvolenská župa spojovala hornickou Banskou Bystrici s pastýřskou De
 |---|---|---|---|---|
 | Banská Bystrica | Banská Bystrica | Zvolensko | Stredné Pohronie | střediska Zvolenska (2012) |
 | Zvolen | Zvolen | Zvolensko | Stredné Pohronie | střediska Zvolenska (2012) |
-| Detva | Detva | Zvolensko | Podpoľanie | střed Podpoľania |
+| Detva | Detva | Zvolensko | Podpoľanie | střed Podpoľaní |
 | Podkriváň | Podkriváň | Novohrad | Podpoľanie | roku 1910 Novohradská župa; lazy osídlené z Detvy |
 | Stará Huta | Stará Huta | Novohrad | Podpoľanie | roku 1910 Novohradská župa; lazy osídlené z Detvy |
 | Horný Tisovník | Horný Tisovník | Novohrad | Novohrad | historicky Novohrad |
@@ -616,12 +616,12 @@ Gemer byl velká župa, ke které se v roce 1803 připojil Malohont. Prameny se 
 
 **Západní část Gemera**
 
-- Kniha *Kulinárna kultúra regiónov Slovenska* (2012, s. 46) ho popisuje uvnitř Gemera a připomíná, že původně patřil k Hontianské župě.
+- Kniha *Kulinárna kultúra regiónov Slovenska* (2012, s. 46) ho popisuje uvnitř Gemera a připomíná, že původně patřil k Hontské župě.
 
 **Samostatný region**
 
 - *Kultúrne regióny Slovenska* (2025) ho vyčleňují i s Rimavskou Sobotou.
-- Sdružení MAS Malohont má jiný rozsah, patří k němu například i Drienčany a Teplý Vrch.
+- Místní akční skupina (MAS) Malohont má jiný rozsah, patří k němu například i Drienčany a Teplý Vrch.
 
 ### Obce mezi Fiľakovem a Rimavskou Sečí
 
@@ -644,7 +644,7 @@ Gemer byl velká župa, ke které se v roce 1803 připojil Malohont. Prameny se 
 
 **K Horehroní**
 
-- Kniha z roku 2012 (s. 88) ho jmenuje u Horehronia.
+- Kniha z roku 2012 (s. 88) ho jmenuje u Horehroní.
 - Stejně ho řadí *Kultúrne regióny Slovenska* (2025).
 
 **Ke Gemeru**

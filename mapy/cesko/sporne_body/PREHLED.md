@@ -15,7 +15,7 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 | 5 | Podkrkonoší, Jičínsko a Hořicko | **Jižní mez Podkrkonoší:** Po linii Lomnice nad Popelkou – Nová Paka – Dvůr Králové – Úpice · Podkrkonoší spolu s Českým rájem<br>**Jičínsko a Hořicko:** Vlastní taneční oblasti · Sobotecko k Pojizeří podle tance |
 | 6 | Hradecké Polabí | Hradecké Polabí jako součást Polabí · Západ Pardubicka a Přeloučsko s jedním typem tanců<br>**Smidary:** Na rozhraní dvou oblastí<br>**Jaroměř a Smiřice:** K Hradecku a Pardubicku |
 | 7 | Kozácko a severní okraj Blat | **Kudy vedl okraj kozáckého kroje:** Přes Radimovice, Malšice, Hlavatce a Želeč k Doubí · Přes Roudnou, Brandlín a Budislav k Psárovu · Podle dochovaných oděvů, i uvnitř jedné obce · Souhrn sedmnácti okrajových vsí<br>**Roudná a Klenovice:** Kozácký kroj, tance z obou stran |
-| 8 | Rozsah jihočeských Blat | Soběslavsko-veselská Blata · I třeboňská a zbudovsko-hlubocká Blata · Široká Blata od Hradce po Netolice · Více blatských okruhů podle staveb<br>**Zbudovská blata:** Devět vsí · Širší území stavebního vlivu<br>**Jindřichohradecko:** K Blatům podle kroje · K jižnímu pohraničí podle staveb |
+| 8 | Rozsah jihočeských Blat | Soběslavsko-veselská blata · I Třeboňská a Zbudovsko-hlubocká blata · Široká Blata od Jindřichova Hradce po Netolice · Více blatských okruhů podle staveb<br>**Zbudovská blata:** Devět vsí · Širší území stavebního vlivu<br>**Jindřichohradecko:** K Blatům podle kroje · K jižnímu pohraničí podle staveb |
 | 9 | Doudlebsko | **Západ a sever:** Okraj mezi Vrábčí a Brlohem · Kroj až k Netolicím a Lomnici nad Lužnicí · I Křemžsko a okolí Zlaté Koruny<br>**Jih:** Po Kaplici · Za Pořešín a Besednici · Podle růžičkové koledy na Trhovosvinensko<br>**Podle staveb:** Kraj mezi Vltavou a Malší |
 | 10 | Hřebečsko v Čechách | Obecně okolí Lanškrouna a území východně od Poličky · Po jednotlivých vsích<br>**Poličsko:** Část okresu k Hřebečsku · K Českému Horácku · Podle staveb vlastní oblast<br>**Vsi se smíšeným obyvatelstvem:** Sčítání a osídlení jednotlivých vsí |
 | 11 | Chrudimsko, Nasavrcko a Hlinecko | **Chrudimsko a Nasavrcko:** K Českému Horácku · Samostatná taneční oblast<br>**Horní Bradlo:** Dvě jména v jedné obci<br>**Hlinecko:** Severní část Horácka · Přechod k Chrudimsku · Hlinecko podle masopustních obchůzek |
@@ -291,7 +291,7 @@ Severní okraj Podkrkonoší přechází do Krkonoš, jižní do Českého ráje
 
 **Sobotecko k Pojizeří podle tance**
 
-- Svazek Lidových tanců ze středních Čech řadí mazurku ze Sobotky a Staňkovy Lhoty do oddílu Podještědí a Pojizeří (E.5, s. 105).
+- Svazek Lidových tanců věnovaný středním Čechám řadí mazurku ze Sobotky a Staňkovy Lhoty do oddílu Podještědí a Pojizeří (E.5, s. 105).
 - Pešta (s. 69) k tamním patrovým domům přirovnává i dům na Sobotecku, samo Sobotecko ale řadí k Českému ráji (s. 70).
 
 ### Co ukazují mapy
@@ -447,23 +447,23 @@ Podrobné prameny: [jizni_cechy.md](../jizni_cechy.md), Kozácko a severní okra
 
 Jádrem Blat jsou podle encyklopedie vsi u Soběslavi a Veselí nad Lužnicí. Prameny se liší v tom, jak široké okolí k nim připojují; nejširší vymezení sahá od Jindřichova Hradce po Netolice.
 
-**Soběslavsko-veselská Blata**
+**Soběslavsko-veselská blata**
 
 - Národopisná encyklopedie (heslo jihočeská Blata) jmenuje jedenáct hlavních vsí, mezi nimi Borkovice, Komárov, Mažice, Vlastiboř a Zálší.
 - Tance z Komárova, Mažic, Vlastiboře a Zálší tvoří většinu oddílu Blata v Lidových tancích (II).
 
-**I třeboňská a zbudovsko-hlubocká Blata**
+**I Třeboňská a Zbudovsko-hlubocká blata**
 
-- Encyklopedie uvádí jako další části třeboňská Blata v okolí Třeboně a Lomnice nad Lužnicí a zbudovsko-hlubocká, zvaná malá.
+- Encyklopedie uvádí jako další části Třeboňská blata v okolí Třeboně a Lomnice nad Lužnicí a Zbudovsko-hlubocká, zvaná malá.
 - Přechod blatského kroje k sousedním označuje mimo severní okraj za spíše pozvolný. Také podle E. Fryšové (Český lid IX, s. 292) se hranice k třeboňskému kroji určuje hůř.
 
-**Široká Blata od Hradce po Netolice**
+**Široká Blata od Jindřichova Hradce po Netolice**
 
 - Podle vymezení, které encyklopedie připisuje E. Fryšové, sahají na východ za Kardašovu Řečici k Deštné a Jindřichovu Hradci, na jih k Lutové a Domanínu a na západ k Netolicím.
 
 **Více blatských okruhů podle staveb**
 
-- J. Pešta (2014, s. 52) dělí kraj podle zednických mistrů na Soběslavsko-veselská, Pšeničná, Hlubocká a Zbudovská blata, Třeboňsko, Lomnicko, Českobudějovicko a Vodňansko. V encyklopedii jsou Pšeničná Blata jen jiné jméno pro soběslavsko-veselská.
+- J. Pešta (2014, s. 52) dělí kraj podle zednických mistrů na Soběslavsko-veselská, Pšeničná, Hlubocká a Zbudovská blata, Třeboňsko, Lomnicko, Českobudějovicko a Vodňansko. V encyklopedii jsou Pšeničná blata jen jiné jméno pro Soběslavsko-veselská.
 
 ### Zbudovská blata
 
@@ -496,18 +496,18 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 
 | katastr | obec | v mapě | J. Vařeka | co uvádějí prameny |
 |---|---|---|---|---|
-| Borkovice | Borkovice | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Hodětín | Hodětín | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Klečaty | Zálší | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Komárov u Soběslavi | Komárov | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Mažice | Mažice | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Svinky | Vlastiboř | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Sviny | Sviny | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Vesce u Soběslavi | Vesce | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Vlastiboř u Soběslavi | Vlastiboř | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Záluží u Vlastiboře | Vlastiboř | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Zálší | Zálší | Povltaví (Blata) | Blata | jádro soběslavsko-veselských Blat |
-| Lomnice nad Lužnicí | Lomnice nad Lužnicí | Povltaví (Blata) | Blata | třeboňská Blata |
+| Borkovice | Borkovice | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Hodětín | Hodětín | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Klečaty | Zálší | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Komárov u Soběslavi | Komárov | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Mažice | Mažice | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Svinky | Vlastiboř | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Sviny | Sviny | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Vesce u Soběslavi | Vesce | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Vlastiboř u Soběslavi | Vlastiboř | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Záluží u Vlastiboře | Vlastiboř | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Zálší | Zálší | Povltaví (Blata) | Blata | jádro Soběslavsko-veselských blat |
+| Lomnice nad Lužnicí | Lomnice nad Lužnicí | Povltaví (Blata) | Blata | Třeboňská blata |
 | Domanín u Třeboně | Domanín | Povltaví (Blata) | mimo vybarvení (0.52) | jižní okraj širokého vymezení |
 | Lutová | Chlum u Třeboně | Povltaví (Blata) | mimo vybarvení | jižní okraj širokého vymezení |
 | Deštná u Jindřichova Hradce | Deštná | — | Blata | východní dosah širokého vymezení |
@@ -527,7 +527,7 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Vlhlavy | Sedlec | Povltaví | mimo vybarvení | stavby podle zbudovských vzorů |
 | Zaliny | Ledenice | Povltaví (Doudlebsko) | mimo vybarvení | stavby podle zbudovských vzorů |
 
-Podrobné prameny: [jizni_cechy.md](../jizni_cechy.md), Soběslavsko-veselská a třeboňská Blata, Zbudovská Blata.
+Podrobné prameny: [jizni_cechy.md](../jizni_cechy.md), Soběslavsko-veselská a Třeboňská blata, Zbudovská Blata.
 
 ## 9. Doudlebsko
 
@@ -795,7 +795,7 @@ Z Vitorazska, které patřilo k Dolním Rakousům, připadl Čechám po první s
 
 **Jmenované zvlášť**
 
-- H. Laudová (Lidové tance II) uvádí Vitorazsko jako málo známý příhraniční kraj, ze kterého Čechám připadlo asi jedenáct vesnic; česko-německé obyvatelstvo tu bylo smíšené.
+- H. Laudová (Lidové tance II) uvádí Vitorazsko jako málo známý příhraniční kraj, ze kterého Čechám připadlo asi jedenáct vesnic; obyvatelstvo tu bylo smíšené, české a německé.
 - Podle ní Č. Holas otiskl osm písní z Vitorazska v doplňku ke své sbírce.
 
 **Území připojené roku 1920**

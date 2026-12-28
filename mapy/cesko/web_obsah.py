@@ -50,7 +50,7 @@ DELENI = [
     ("Česko – národopisné oblasti (Kartografie Praha)",
      "Schematická mapa širších oblastí: Západní Čechy s Podkrušnohořím, Pošumaví, Povltaví, Kraj pražský, Posázaví, Horácko, Polabí, "
      "Pojizeří a Podkrkonoší s Podorlickem. Zbytek Čech je bez barvy."),
-    ("Lidové tance z Čech, Moravy a Slezska (NÚLK, 1994–1997)",
+    ("Lidové tance z Čech, Moravy a Slezska (Národní ústav lidové kultury – NÚLK, 1994–1997)",
      "Podle krajů z let 1749–1849 a v nich podle vžitých oblastí, například Chodsko, Plzeňsko, Klatovsko, Doudlebsko, Blata, "
      "Táborsko, Prácheňsko, Podkrkonoší, Podorlicko nebo Hlinecko."),
 ]
@@ -89,7 +89,7 @@ PRAMENY = [
 SPORNE_UVOD = f"""<p>Národopisné oblasti Čech nemají ustálené hranice. Jedny prameny je vymezují krojem nebo tancem, jiné starými výsadami, panstvími
 či kraji a některé oblasti jen jmenují. Tady je {len(SP.BODY)} území, na jejichž zařazení nebo rozsahu se prameny neshodnou, a u každého
 jednotlivé názory: kdo je zastává a o co se opírají. Moravu a Slezsko popisují stejným způsobem mapy <a href="/morava/sporna/">Moravy
-a Slezska</a> a <a href="/slovacko/sporna/">Slovácka</a>.</p>
+a Slezska</a>, <a href="/slovacko/sporna/">Slovácka</a> a <a href="/valassko/sporna/">Valašska</a>.</p>
 <p>Pořadí názorů nevyjadřuje jejich váhu. Kam mapa katastr řadí, ukazuje u každého území detail a sloupec „v mapě“. O správnosti ostatních
 názorů to nic neříká.</p>"""
 

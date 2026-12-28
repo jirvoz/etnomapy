@@ -96,7 +96,7 @@ KOD;NAZEV;OBEC;OKRES;region;podoblast;okrsek;prechod;poznamka
 757471;Střelná na Moravě;Střelná;Vsetín;Údolí Senice;;;;
 776271;Valašská Polanka;Valašská Polanka;Vsetín;Údolí Senice;;;;"Václavek 1898 Vsacko; Klvaňa 1916 údolí Senice; muzeum v Rožnově Senicko"
 776297;Valašská Senice;Valašská Senice;Vsetín;Údolí Senice;;;;
-684082;Křekov;Křekov;Zlín;Valašskokloboucko;;;;"Václavek 1898 Klobucko; Klvaňa 1918 okrsek slavičínsko-bojkovský"
+684082;Křekov;Křekov;Zlín;Valašskokloboucko;;;;"Václavek 1898 Klobucko; Klvaňa 1918 okrsek slavicko-bojkovský"
 726371;Poteč;Poteč;Zlín;Valašskokloboucko;;;;
 767034;Tichov;Tichov;Zlín;Valašskokloboucko;;;;
 684091;Lipina;Valašské Klobouky;Zlín;Valašskokloboucko;;;;
@@ -114,9 +114,9 @@ KOD;NAZEV;OBEC;OKRES;region;podoblast;okrsek;prechod;poznamka
 702196;Nedašova Lhota;Nedašova Lhota;Zlín;Brumovsko;;Závrší;;
 701670;Návojná;Návojná;Zlín;Brumovsko;;Závrší;;
 658995;Kochavec;Rokytnice;Zlín;Brumovsko;;;;část obce Rokytnice, katastr na jihu u Štítné
-783269;Vlachova Lhota;Vlachova Lhota;Zlín;Brumovsko;;Vlachovsko;;"Václavek 1898 Brumovsko; Klvaňa 1918 okrsek slavičínsko-bojkovský"
-783277;Vlachovice;Vlachovice;Zlín;Brumovsko;;Vlachovsko;;"Václavek 1898 Brumovsko; Klvaňa 1918 okrsek slavičínsko-bojkovský"
-783285;Vrbětice;Vlachovice;Zlín;Brumovsko;;Vlachovsko;;"Václavek 1898 Brumovsko; Klvaňa 1918 okrsek slavičínsko-bojkovský"
+783269;Vlachova Lhota;Vlachova Lhota;Zlín;Brumovsko;;Vlachovsko;;"Václavek 1898 Brumovsko; Klvaňa 1918 okrsek slavicko-bojkovský"
+783277;Vlachovice;Vlachovice;Zlín;Brumovsko;;Vlachovsko;;"Václavek 1898 Brumovsko; Klvaňa 1918 okrsek slavicko-bojkovský"
+783285;Vrbětice;Vlachovice;Zlín;Brumovsko;;Vlachovsko;;"Václavek 1898 Brumovsko; Klvaňa 1918 okrsek slavicko-bojkovský"
 763934;Popov nad Vláří;Štítná nad Vláří-Popov;Zlín;Brumovsko;;;;
 763942;Štítná nad Vláří;Štítná nad Vláří-Popov;Zlín;Brumovsko;;;;
 632546;Drnovice u Valašských Klobouk;Drnovice;Zlín;Újezdsko;;;;

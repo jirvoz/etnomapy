@@ -32,7 +32,7 @@ CC BY 4.0, uvádět „Forrás: KSH“). Maďarsko nemá katastry v českém smy
   2024, s. 94–101; `literatura/madarsko_borsos_regiony/`). Pět velkých, 18 středních a 103 malých regionů maďarské lidové kultury
   kolem roku 1900, syntéza prací L. Kósy a shlukové analýzy dat Magyar Néprajzi Atlasz. Mapa na s. 100 vybarvuje jen obce, kde
   v letech 1880–1910 mluvilo maďarsky trvale přes 20 % obyvatel; střední regiony rozlišuje jen odstínem barvy a barva
-  k okraji regionu bledne. Jména středních regionů mapa neuvádí, na etnomapě jsou podle textu kapitoly, Kósových
+  k okraji regionu bledne. Jména středních regionů mapa neuvádí, na mapě Etnomap jsou podle textu kapitoly, Kósových
   středních krajů a malých regionů, které do nich patří.
 - **L. Kósa** (1990/1998; v přehledu B. Borsose 2009, `literatura/madarsko_borsos_regiony/`): 4 velké, 26 středních a 90
   malých krajů. Od Borsose se liší hlavně tím, že okolí Pešti a předhůří Mátry a Bükku řadí k Alföldu.

@@ -123,8 +123,8 @@ def oddil(su, uvod, dal):
 def podstranky(su, uvod):
     jeden = len(su.cteni) == 1
     pozn = (("Sloupec " if jeden else "Sloupce ") + " a ".join(f"„{n}“" for _, n in su.cteni) +
-            (" je strojově přečtený z georeferencované mapy a je orientační;" if jeden else
-             " jsou strojově přečtené z georeferencovaných map a jsou orientační;") +
+            (" vznikl strojovým čtením mapy usazené do souřadnic a je jen orientační;" if jeden else
+             " vznikly strojovým čtením map usazených do souřadnic a jsou jen orientační;") +
             " číslo v závorce je podíl převažující barvy, pokud je pod 0,6" + su.cteni_pozn + ".") if su.cteni else ""
     pozn = " ".join(t for t in (su.matice_pozn, pozn) if t)
     souhrn = f"{su.jednotka[2][0].upper()}{su.jednotka[2][1:]}: zařazení v mapě a co uvádějí prameny"

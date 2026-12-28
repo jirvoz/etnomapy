@@ -42,7 +42,7 @@ BODY = [
               "O. Kolberg (sv. 22, 1889, s. 12–13) píše, že se kroj Łęczycka téměř shoduje s krojem u Łowicze."]),
             ("K Velkopolsku",
              ["A. Zakrzewski (podle časopisu Wisła 1902, s. 111–112) řadí Kališany, Kujavany i Łęczycany do velkopolské skupiny.",
-              "O. Kolberg (sv. 23, 1890, s. 36 a 42) píše, že domy na Sieradzku připomínají poznaňské a mazuření je tu vzácné.",
+              "O. Kolberg (sv. 23, 1890, s. 36 a 42) píše, že domy na Sieradzku připomínají poznaňské a mazuření (výslovnost s, c, z místo š, č, ž) je tu vzácné.",
               "K. Dejna a M. Kamińska (podle přehledu nářečí) počítají sieradzké nářečí k velkopolským."]),
             ("K Malopolsku",
              ["K. Nitsch a S. Urbańczyk (podle přehledu nářečí) řadí nářečí Sieradzka a Łęczycka k malopolským."]),
@@ -84,21 +84,21 @@ BODY = [
             (["Opoczno", "Drzewica", "Żarnów"], "Opočinsko"),
             (["Klwów", "Przysucha"], "východní okraj Opočinska")]),
     dict(
-        kod="03_rawsko_radomsko_kozienice", cislo="3", nazev="Rawsko, levý břeh Pilice, okolí Radomi a Kozienice",
+        kod="03_rawsko_radomsko_kozienice", cislo="3", nazev="Rawsko, levý břeh Pilice, okolí Radomi a Kozienic",
         uvod="Řeka Pilica odděluje Rawsko od Opočinska, podobný kroj se ale nosil na obou březích. Dál na východě jde o hranici Malopolska a Mazovska u Radomi "
              "a o to, zda je okolí bývalého kozienického pralesa vlastním krajem.",
         nazory=[
             ("Levý břeh Pilice", [
                 ("K Rawsku",
                  [f"{KASPRZYK}, s. 265): soubor z vesnice Królowa Wola se k Opočinsku nehlásí a mluví o Rawsku.",
-                  "Stránka powiatu Tomaszów Mazowiecki řadí Rzeczycu a Królowu Woli k Rawsku; za přirozenou hranici pokládá Pilici.",
+                  "Stránka powiatu Tomaszów Mazowiecki řadí Rzeczycu a Królowu Wolu k Rawsku; za přirozenou hranici pokládá Pilici.",
                   "J. P. Dekowski (podle I. Jaros 2001, s. 3) končí Opočinsko na západě a severu na Pilici."]),
                 ("K Opočinsku podle kroje",
                  [f"{STROJE} uvádí opočinský kroj i na levém břehu až po Rawu Mazowieckou, se středisky Rzeczyca a Sierzchowy.",
-                  "O. Kolberg (sv. 20, 1887, s. 54) popisuje společný kroj Inowłódze a okolí Opočna."]),
+                  "O. Kolberg (sv. 20, 1887, s. 54) popisuje společný kroj Inowłódze a okolí Opoczna."]),
                 ("Přechodné území", ["W. Paprocka (1970, s. 320) ho popisuje jako přechodné, které ale tvořilo určitý celek."])]),
             ("Rawsko", [("Samostatná mazovská skupina", [f"{KAM}, s. 103) má Mazury rawské jako jednu ze tří menších skupin na jihu Mazovska."])]),
-            ("Okolí Radomi a Kozienice", [
+            ("Okolí Radomi a Kozienic", [
                 ("Hranice Malopolska a Mazovska v nářečí",
                  [f"{NITSCH}, s. 59) vede přes Radom hranici mazovské výslovnosti.",
                   "Týž autor (1960, podle přehledu nářečí) vymezuje severně od čáry Zwoleń – Opoczno pomezní pás."]),
@@ -110,7 +110,7 @@ BODY = [
         vyrez=(["#Rawskie", "Opoczno", "Radom", "Kozienice", "Zwoleń"], 6),
         ku=[(["Rzeczyca"], "Rawsko podle powiatu, Opočinsko podle kroje"),
             (["k:Królowa Wola"], "soubor se hlásí k Rawsku (2015)"),
-            (["k:Inowłódz"], "společný kroj s okolím Opočna (Kolberg 1887)"),
+            (["k:Inowłódz"], "společný kroj s okolím Opoczna (Kolberg 1887)"),
             (["Cielądz", "Lubochnia"], "levý břeh Pilice v dosahu opočinského kroje"),
             (["Radom"], "hranice mazovské výslovnosti (Nitsch 1911)"),
             (["Kozienice"], "zvláštní kroj okolí (Kolberg 1887)")]),
@@ -158,7 +158,7 @@ BODY = [
                  ["Szeliga (1857, podle Kolberga 1882) má na sever od čáry Lubicz – Kikół – Skrwilno – Okalewo vlastní Dobrzyniaky, na jih lid podobný Mazurům, "
                   "který se ale za Dobrzyniaky pokládá také."]),
                 ("K Mazovsku",
-                 ["A. Zakrzewski (podle časopisu Wisła 1902, s. 111–112) má Dobrzyniaky v mazurské skupině.",
+                 ["A. Zakrzewski (podle časopisu Wisła 1902, s. 111–112) má Dobrzyniaky v mazurské (mazovské) skupině.",
                   "Mapa makroregionů Národního institutu kultury a dědictví venkova je řadí k Mazovsku (podle Portalu Kujawského 2026)."]),
                 ("Vlastní země", [f"{KASPRZYK}, s. 265): soubor z Nasiegniewa odmítá Kujavy a hlásí se k dobrzyńské zemi."])]),
             ("Lubawsko", [
@@ -173,7 +173,7 @@ BODY = [
         ku=[(["Kikół", "Skrwilno"], "vnitřní hranice Dobrzyńska (Szeliga 1857)"),
             ([("Lipno", "lipnowski"), "Rypin"], "Dobrzyńsko"),
             (["Chełmno", "Wąbrzeźno", "Toruń"], "Chełmińsko"),
-            (["Lubawa", "Nowe Miasto Lubawskie"], "Lubawsko; u Nového Města Lubawského prvky warmijské a mazurské kultury (Kamocki 2021, s. 138)")]),
+            (["Lubawa", "Nowe Miasto Lubawskie"], "Lubawsko; u Nového Města Lubawského prvky varmijské a mazurské kultury (Kamocki 2021, s. 138)")]),
     dict(
         kod="06_kalisko_prosna", cislo="6", nazev="Kališsko a hranice na Prosně",
         uvod="Kališ patří dějinami k Velkopolsku, leží ale u Sieradzka. V letech 1815–1918 oddělovala řeka Prosna Rusko od Pruska a prameny se liší v tom, "
@@ -190,7 +190,7 @@ BODY = [
                  ["O. Kolberg (sv. 23, 1890, s. 22) připomíná, že Kępno, Grabów a Mikstat patřily k wieluńské zemi.",
                   "Z. Stieber (1933, podle přehledu nářečí) nachází na celém Ostrzeszowsku malopolský znak výslovnosti."])]),
             ("Řeka jako hranice", [
-                ("Vesnice rozdělily až zábory",
+                ("Vesnice rozdělilo až dělení Polska",
                  ["Esej místního autora S. Jeziorného (2021) píše, že oba břehy byly dřív jedním společenstvím. Zároveň uvádí, že řeka byla hranicí už od 10. století."])])],
         mapy=["**Tato mapa** má Kališsko ve Velkopolsku. Hranice se Sieradzkem vede podle vojvodství 16. století."],
         vyrez=(["Kalisz", "Turek", "Błaszki", "Ostrzeszów", "Kępno", "Grabów nad Prosną"], 10),
@@ -202,7 +202,7 @@ BODY = [
     dict(
         kod="07_kasuby_slovinci", cislo="7", nazev="Kašubové a Slovinci",
         uvod="Prameny se liší ve třech věcech: kam až Kašubové sahají, zda jde o národopisnou skupinu, nebo národ, a zda byli Slovinci samostatní. "
-             "Slovinci byli evangelíci u jezer Łebsko a Gardno; po roce 1945 většinou odešli do Německa.",
+             "Slovinci byli evangelíci u jezer Łebsko a Gardno; po roce 1945 většinou odešli nebo byli vysídleni do Německa.",
         nazory=[
             ("Slovinci", [
                 ("Zvláštní skupina s vlastním jménem", ["A. Hilferding (cesta 1856) píše, že se tak sami nazývali obyvatelé dvanácti vesnic a několika rybářských osad u jezer Łebsko a Gardno. Jejich řeč a kašubštinu má za jedno nářečí."]),
@@ -233,13 +233,13 @@ BODY = [
         uvod="Kociewie se vymezuje v různých rozsazích a řadí se k Pomoří, nebo ke Kujavám. Neshoda je hlavně o jihu kolem Świecie a o západním okraji u Borů.",
         nazory=[("Zařazení", [
             ("Ke Kujavám podle nářečí", [f"{FIS}, s. 14) je uvádí u Kujav, protože tamní nářečí podle něj vytlačilo kašubské."]),
-            ("K Pomoří podle tradiční kultury", [f"{STROJE} klade Kociewí na Pomoří a tradiční kulturu oblasti spojuje s pomořskou."])]),
+            ("K Pomoří podle tradiční kultury", [f"{STROJE} klade Kociewie na Pomoří a tradiční kulturu oblasti spojuje s pomořskou."])]),
             ("Rozsah", [
                 ("Užší", [f"{FIS}, s. 14) jmenuje jen powiat Starogard a část kwidzyńského."]),
                 ("Širší, i s okolím Świecie a Tczewa",
                  ["B. Ocieczek a Z. Gierczyk (s. 33) je vymezují na jihu obcemi Łążek, Drzycim a Gruczno, na severu čarou Pszczółki – Trąbki Wielkie, "
                   "na západě obcemi Nowy Wiec, Wysin, Liniewo, Stare Polaszki, Konarzyny, Czarna Woda, Szlachta a Linówek.",
-                  f"{STROJE} uvádí powiaty Tczew, Starogard Gdański a Świecie a rozsah kroje ztotožňuje s hranicemi Kociewí.",
+                  f"{STROJE} uvádí powiaty Tczew, Starogard Gdański a Świecie a rozsah kroje ztotožňuje s hranicemi Kociewie.",
                   "Ankety mezi mladými lidmi (A. Łucarz 2013, s. 186): vztah ke Kociewiu uvedlo 25 % dotázaných ve Świeci, podle staršího šetření (K. Chamska a J. Radzewicz 2011) 68 % ve Starogardu a 36 % v Tczewě."])])],
         mapy=["**Tato mapa** má Kociewie v širším rozsahu jako skupinu Pomoří, s přechody ke Kašubám a Borům Tucholským."],
         vyrez=(["#Kociewie"], 10),
@@ -256,7 +256,7 @@ BODY = [
             ("Ke Kujavám podle nářečí", [f"{FIS}, s. 14) je uvádí u Kujav a vymezuje čtyřúhelníkem Tuchola – Koronowo – Świecie – Starogard."]),
             ("Mezi Kašuby a Kociewiaky", ["M. Dombrowicz a R. Gotowski (2016, s. 877–878) připomínají, že byli dříve pokládáni za Kašuby nebo Kociewiaky."])]),
             ("Zabory", [
-                ("Vlastní kraj mezi Brdou a Czarnou Wodou", ["Starší dějepisné práce (Karasiewicz 1920) tak popisují středověkou správní oblast Zaborze."]),
+                ("Vlastní kraj mezi Brdou a Czarnou Wodou", ["K. Karasiewicz (1920) tak popisuje středověkou správní oblast Zaborze."]),
                 ("Část Kašub", ["Přehledy kašubštiny (J. Treder) počítají Zaboraky ke Kašubům."])]),
             ("Rozsah Kosznajderie", [
                 ("Sedm, deset, nebo až dvacet vesnic", ["T. Marcysiak (2025, s. 127 a 134) ji klade mezi Tucholu, Kamień Krajeński a Chojnice. P. Panske počítal sedm vesnic, M. Semrau "
@@ -279,7 +279,7 @@ BODY = [
                 ("Přechodná",
                  ["K. Kołatka (s. 191) klade Krajnu na styk Velkopolska a Pomoří.",
                   "Popis polských zemí (1904, s. 205 a 358) píše, že se jejich řeč blíží západopruské."]),
-                ("Východní hranice podle nakielského powiatu",
+                ("Východní hranice podle nakielského powiatu (okresu)",
                  ["Kołatka (s. 190–191, podle E. Calliera 1886) ji vede po Brdě, koronowských jezerech a dál přes jmenované vesnice."])]),
             ("Pałuky", [
                 ("Mogilno zčásti", ["Popis polských zemí (1904, s. 155–157) počítá mogilenský powiat k Pałukám jen zčásti."]),
@@ -292,28 +292,28 @@ BODY = [
             (["Wągrowiec", "Żnin"], "jádro Pałuk"),
             (["Mogilno", "Barcin"], "okraj Pałuk a Kujav")]),
     dict(
-        kod="11_warmie_mazury", cislo="11", nazev="Warmie a Mazury",
-        uvod="Dnes se Warmie a Mazury uvádějí jako jeden celek, dějinami, vyznáním i nářečím jde o dvě území. Nejasné je zařazení okolí Ostródy. "
+        kod="11_warmie_mazury", cislo="11", nazev="Varmie a Mazury",
+        uvod="Dnes se Varmie a Mazury uvádějí jako jeden celek, dějinami, vyznáním i nářečím jde o dvě území. Nejasné je zařazení okolí Ostródy. "
              "Po roce 1945 se velká část obyvatel vyměnila.",
         nazory=[
             ("Jeden, nebo dva kraje", [
                 ("Dva kraje",
-                 ["K. Nitsch (podle W. Szulowské 2009, s. 239) kreslí hranici warmijské mluvy shodně s historickou hranicí biskupství.",
+                 ["K. Nitsch (podle W. Szulowské 2009, s. 239) kreslí hranici varmijské mluvy shodně s historickou hranicí biskupství.",
                   "J. Jasiński (podle Komunikatů Mazursko-Warmińských 1992, s. 397) vidí víc rozdílů než podobností.",
                   "F. Krosta (1875, s. 5) hledá Mazury jen tam, kde nářečím mluví evangelíci."]),
                 ("Jeden historický celek", ["S. Achremczyk (tamtéž, s. 398) mluví o jednom historicky uzavřeném regionu."])]),
             ("Okolí Ostródy", [
-                ("Přechod k Lubawsku", ["K. Nitsch (1932, podle Szulowské, s. 241–242) popisuje část bez mazuření jako přechod od warmijského nářečí k lubawskému."]),
+                ("Přechod k Lubawsku", ["K. Nitsch (1932, podle Szulowské, s. 241–242) popisuje část bez mazuření jako přechod od varmijského nářečí k lubawskému."]),
                 ("Mimo Mazury podle obyvatel", ["M. Toeppen (1870, s. V–VII) píše, že se obyvatelé tehdejšího okresu Osterode k Mazurům nepočítali."]),
                 ("Mazury jen na jihu", ["Krosta (1875, s. 5) má za mazurský jen jih tohoto okresu."])]),
-            ("Warmie", [
+            ("Varmie", [
                 ("Polsky mluvící jih", ["W. Barczewski (1918, podle B. Wolaka 2022, s. 497–502) vyjmenovává 27 farností u Olsztyna a Reszelu."])])],
-        mapy=[f"{KAM_MAPA} má Warmii a Mazury šrafou jako smíšené území.",
-              "**Tato mapa** má jižní Warmii a Mazury jako dva kraje se šrafou, sever bývalého Východního Pruska jako další."],
+        mapy=[f"{KAM_MAPA} má Varmii a Mazury šrafou jako smíšené území.",
+              "**Tato mapa** má jižní Varmii a Mazury jako dva kraje se šrafou, sever bývalého Východního Pruska jako další."],
         vyrez=(["@Warmia", "@Mazury"], 6),
-        ku=[([("Olsztyn", "Olsztyn"), "Gietrzwałd", "Purda"], "jižní Warmie (Barczewski 1918)"),
+        ku=[([("Olsztyn", "Olsztyn"), "Gietrzwałd", "Purda"], "jižní Varmie (Barczewski 1918)"),
             (["Ostróda", "Dąbrówno", "Grunwald"], "Ostródsko: Mazury, přechod k Lubawsku, nebo zvlášť"),
-            (["Olsztynek"], "pomezí Warmie a Mazur"),
+            (["Olsztynek"], "pomezí Varmie a Mazur"),
             (["Szczytno", "Mrągowo"], "Mazury"),
             (["Działdowo"], "okraj Mazur podle W. Kętrzyńského (1872)")]),
     dict(
@@ -323,8 +323,8 @@ BODY = [
         nazory=[
             ("Rozsah Powiśle", [
                 ("Mezi Vislou, Nogatem, Dzierzgoní a Liwou", ["W. Łęga (1933, podle A. Paprot-Wielopolské 2018, s. 314) tak vymezuje malborskou zemi."]),
-                ("Od Elblągu po hranici Warmie", ["R. Galon (1953, podle téže práce, s. 315) užívá zeměpisné vymezení."]),
-                ("Malbork, Sztum, Kwidzyn a okolí Prabut", ["H. Górnowicz (1980, podle téže práce, s. 315) mluví o gdaňském Powiśle."]),
+                ("Od Elblągu po hranici Varmie", ["R. Galon (1953, podle téže práce, s. 315) užívá zeměpisné vymezení."]),
+                ("Malbork, Sztum, Kwidzyn a okolí Prabut", ["H. Górnowicz (1980, podle téže práce, s. 315) mluví o gdaňském Powiśli."]),
                 ("Souvislé polské osídlení jen na Sztumsku", ["Popis polských zemí (1904, s. 317) klade polské obyvatele až za Liwu; Kwidzyn a Susz popisuje jako skoro německé."])]),
             ("Malbork", [
                 ("K Żuławám", ["A. Paprot-Wielopolska (2018, s. 322): tak odpovědělo 70 % dotázaných na Żuławách."]),
@@ -368,11 +368,11 @@ BODY = [
                 ("Čtyři různě široká vymezení", ["Walancik (s. 125–126, podle Kaczmarka 2015) rozlišuje nejužší až velmi široké pojetí."])]),
             ("Východ Slezska", [
                 ("Původně malopolské pomezí",
-                 [f"{GWARY} uvádí u Mysłowic, Pszczyny, Katovic, Chorzowa a Tarnowských Hor původní malopolské znaky; vysvětluje je připojením ke Slezsku kolem roku 1188 "
+                 [f"{GWARY} uvádí u Mysłowic, Pszczyny, Katovic, Chorzowa a Tarnovských Hor původní malopolské znaky; vysvětluje je připojením ke Slezsku kolem roku 1188 "
                   "a krakovskou diecézí do roku 1821."]),
                 ("Slezské", ["Týž přehled píše, že dnes na tomto území převládají slezské znaky."])]),
             ("Siewierz", [
-                ("Mezi oběma zeměmi", ["Zeměpisný slovník (sv. 10, 1889) popisuje kraj od roku 1337 jako těšínský, od 15. století jako statek krakovských biskupů a roku 1790 připojený ke Koruně."])])],
+                ("Mezi oběma zeměmi", ["Zeměpisný slovník (sv. 10, 1889) popisuje kraj od roku 1337 jako těšínský, od 15. století jako statek krakovských biskupů a roku 1790 připojený k Polské koruně."])])],
         mapy=["**Tato mapa** má Dąbrowskou pánev jako skupinu Malopolska, hranice vede po Brynici."],
         vyrez=(["#Zagłębie Dąbrowskie", "Katowice", "Tarnowskie Góry", "Pszczyna", "Mikołów", "Woźniki"], 4),
         ku=[(["Sosnowiec", "Będzin", "Dąbrowa Górnicza"], "nejužší pojetí pánve"),
@@ -386,24 +386,24 @@ BODY = [
         nazory=[
             ("Kroje a nářečí", [
                 ("Krojové oblasti",
-                 ["I. Kaczmarzyk (2023, s. 219–221) uvádí mimo jiné kroj rozbarský, pszczyński, raciborský, opolský a oleský.",
-                  f"{STROJE} popisuje raciborský kroj i na Hlubčicku a v části Rybnicka."]),
+                 ["I. Kaczmarzyk (2023, s. 219–221) uvádí mimo jiné kroj rozbarský, pszczynský, ratibořský, opolský a oleský.",
+                  f"{STROJE} popisuje ratibořský kroj i na Hlubčicku a v části Rybnicka."]),
                 ("Nářeční skupiny", [f"{GWARY} jmenuje Goloky na Prudnicku, Bojoky na Kozielsku a Kobylorze na Strzelecku."])]),
             ("Moravci", [
                 ("Podle vlastního vědomí",
                  ["M. Kowalski (2016, s. 121) má v tabulce 37 moravských vesnic; jsou v ní i Tworków a Bieńkowice, jejichž obyvatelé se podle K. Dejny k Moravcům nehlásili (s. 118). Raków, Tłustomosty, Sułków a Dzielów mluvily slezsky, za Moravce se ale měly (s. 117)."]),
-                ("Podle laského nářečí",
-                 ["K. Dejna (1949, podle Kowalského, s. 118) počítá k laskému nářečí i Tworków a Bieńkowice, které se s Moravci neztotožňovaly."]),
+                ("Podle lašského nářečí",
+                 ["K. Dejna (1949, podle Kowalského, s. 118) počítá k lašskému nářečí i Tworków a Bieńkowice, které se s Moravci neztotožňovaly."]),
                 ("Podle sčítání a jazyka",
                  ["J. Partsch (1896, s. 365) vede hranici moravštiny a polštiny podél Cyny k Bohumínu.",
-                  "J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se ještě mluví česky."])])],
+                  "J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se tehdy ještě mluvilo česky."])])],
         mapy=["**Tato mapa** vyznačuje Moravce po vesnicích podle Kowalského; na Hlubčicku jako stav do roku 1945. Tworków a Bieńkowice mají šrafu přechodu. "
               "Krojové oblasti nekreslí, protože k nim chybí výčty obcí."],
         vyrez=(["#Morawcy", "#Morawcy (do 1945)", "#Głubczyckie", "k:Tworków"], 6),
         ku=[(["#Morawcy"], "moravské vesnice (Kowalski 2016)"),
-            (["k:Tworków", "k:Bieńkowice"], "laské nářečí, s Moravci se neztotožňovaly"),
+            (["k:Tworków", "k:Bieńkowice"], "lašské nářečí, s Moravci se neztotožňovaly"),
             (["k:Raków|głubczycki", "k:Tłustomosty", "k:Sułków", "k:Dzielów"], "slezské nářečí, za Moravce se měly"),
-            (["k:Baborów"], "laské nářečí (Dejna 1949)")]),
+            (["k:Baborów"], "lašské nářečí (Dejna 1949)")]),
     dict(
         kod="16_barycz_chazaci", cislo="16", nazev="Západní okraj slezského nářečí, Barycz a Chazáci",
         uvod="Slezské nářečí se v Dolním Slezsku stahovalo k východu a jeho zbytky zůstaly i na velkopolské straně. Chazáci u Rawicze pocházejí ze Slezska, "
@@ -439,26 +439,26 @@ BODY = [
             (["Syców", "Międzybórz"], "polsky mluvící okolí ještě roku 1890 (Partsch 1896)")]),
     dict(
         kod="17_tesinske_slezsko", cislo="17", nazev="Těšínské Slezsko",
-        uvod="Prameny tu rozlišují Lachy, Valachy, Jacky a goraly. Neshodují se v tom, zda jsou Valaši goralé a zda Jackové tvoří samostatnou skupinu. "
+        uvod="Prameny tu rozlišují Lachy, Valachy, Jacky a Goraly. Neshodují se v tom, zda jsou Valaši Goralé a zda Jackové tvoří samostatnou skupinu. "
              "Od roku 1920 území dělí státní hranice.",
         nazory=[
             ("Valaši", [
-                ("Obyvatelé pahorkatiny, odlišní od goralů",
-                 ["Zeměpisný slovník (sv. 1, 1880, s. 699–700) dělí lid na goraly, Valachy a Lachy a píše, že goralské vesnice přejímají valašské zvyky.",
-                  "M. Lipok-Bierwiaczonek (2018) uvádí Lachy, Valachy a slezské goraly."]),
+                ("Obyvatelé pahorkatiny, odlišní od Goralů",
+                 ["Zeměpisný slovník (sv. 1, 1880, s. 699–700) dělí lid na Goraly, Valachy a Lachy a píše, že goralské vesnice přejímají valašské zvyky.",
+                  "M. Lipok-Bierwiaczonek (2018) uvádí Lachy, Valachy a slezské Goraly."]),
                 ("Pojmenování od sousedů", ["J. Vyhlídal (1900, s. 30) píše, že si Lach a Valach tak říkají navzájem."])]),
             ("Jackové", [
                 ("Samostatní měšťané Jablunkova", ["Zeměpisný slovník (sv. 1, 1880) je odlišuje od sousedů a dodává, že jméno berou jako urážku."]),
                 ("Goralský rod", ["Týž slovník (sv. 3, 1882, s. 345–346, podle W. Pola 1851) je nazývá goralským rodem, který obývá městečko Jablunkov; mezi čtyřmi hlavními rody je nejmenuje."])]),
             ("Brenna", [
-                ("Goralská", [f"{REIN}, s. 250) ji má na severní hranici goralů. Ke goralům ji počítá i zeměpisný slovník (sv. 3, 1882, s. 345–346, podle W. Pola 1851)."])]),
+                ("Goralská", [f"{REIN}, s. 250) ji má na severní hranici Goralů. Ke Goralům ji počítá i zeměpisný slovník (sv. 3, 1882, s. 345–346, podle W. Pola 1851)."])]),
             ("Kroj za řekou Białou", [
                 ("Pozdější rozšíření těšínského kroje", ["T. Król (2024, s. 248–250) ho dokládá v Dankowicích až po první světové válce; v Bestwině ho vedoucí souboru pokládá za cizí."])])],
-        mapy=["**Tato mapa** má polskou část Těšínska jako kraj a v ní slezské goraly (Wisła, Istebna, Brenna). Českou část popisují mapy Moravy a Česka."],
+        mapy=["**Tato mapa** má polskou část Těšínska jako kraj a v ní slezské Goraly (Wisła, Istebna, Brenna). Českou část popisují mapy Moravy a Česka."],
         vyrez=(["@Śląsk Cieszyński", "Bestwina"], 5),
-        ku=[(["Istebna", "Wisła"], "slezští goralé"),
-            (["Brenna"], "goralé (Pol 1851, Reinfuss 1946), u Valachů"),
-            (["Ustroń"], "pomezí goralů a Valachů"),
+        ku=[(["Istebna", "Wisła"], "slezští Goralé"),
+            (["Brenna"], "Goralé (Pol 1851, Reinfuss 1946), u Valachů"),
+            (["Ustroń"], "pomezí Goralů a Valachů"),
             (["Cieszyn", "Skoczów"], "Valaši a těšínský kroj"),
             (["Bestwina"], "těšínský kroj za Białou (Król 2024)")]),
     dict(
@@ -469,7 +469,7 @@ BODY = [
             ("Jméno a příslušnost", [
                 ("Součást historického Velkopolska", ["A. Słabig (2023, s. 171) tak popisuje kulturu Babimojska a Międzyrzecka; jejich kroj byl v atlasu nazván lubuský."]),
                 ("Nové jméno pro různá území", ["Týž autor (s. 165) píše, že historické jméno lubuské země patří jen malé části dnešního kraje."]),
-                ("Region Kozła", ["Sdružení obcí (podle K. Zielińské 2021, s. 37) mluví o kulturně celistvém území, které roku 1920 rozdělila hranice."])]),
+                ("Region Kozła", ["Sdružení obcí tohoto jména (podle K. Zielińské 2021, s. 37) mluví o kulturně celistvém území, které roku 1920 rozdělila hranice."])]),
             ("Původ obyvatel", [
                 ("Slezané v Chwalimi", ["T. Lewaszkiewicz (2019, s. 92) uvádí, že tu odedávna mluvili slezsky; osadníci přišli v polovině 17. století ze Slezska nebo z Lužice."]),
                 ("Evangeličtí „Wendové“", ["O. Kolberg (1876, s. 8–9) píše, že se tu usadili po švédských válkách a drželi se odděleně od Němců; jejich vlastní nářečí bylo blízké polštině."]),
@@ -482,7 +482,7 @@ BODY = [
             (["Siedlec", "Zbąszyń", "Trzciel"], "Region Kozła")]),
     dict(
         kod="19_dolni_slezsko", cislo="19", nazev="Dolní Slezsko",
-        uvod="Německé obyvatelstvo po roce 1945 odešlo a s ním zanikly krajové kroje a nářečí. Prameny proto popisují buď předválečné členění, nebo osadníky a nově "
+        uvod="Německé obyvatelstvo po roce 1945 odešlo nebo bylo vysídleno a s ním zanikly krajové kroje a nářečí. Prameny proto popisují buď předválečné členění, nebo osadníky a nově "
              "vytvořený kroj.",
         nazory=[
             ("Před rokem 1945", [
@@ -508,7 +508,7 @@ BODY = [
         nazory=[
             ("Zařazení", [
                 ("Část Malopolska",
-                 ["O. Kolberg (Lubelskie I, 1883, s. 1 a 21) ho popisuje jako část Malopolska; rolníci bývalých okresů Lublin a Zamość a části Krasnystawska se podle něj tělesnými rysy málo liší od Sandoměřska a Krakovska."]),
+                 ["O. Kolberg (Lubelskie I, 1883, s. 1 a 21) ho popisuje jako část Malopolska; rolníci bývalých okresů Lublin a Zamość a části Krasnystawska se podle něj tělesnými rysy málo liší od rolníků na Sandoměřsku a Krakovsku."]),
                 ("Styk nářečí",
                  ["M. Łesiów (1994, s. 33) mluví o styku malopolských a mazovských nářečí s ukrajinskými."]),
                 ("Čistá polština u Milejowa", ["Kolberg (1883, s. 23, podle E. Chłopického 1880) tu chválí vzorně čistou polštinu; jen protažený přízvuk připomíná Rusíny za Wieprzem."])]),
@@ -529,9 +529,9 @@ BODY = [
                 ("Chełmská Rus", ["O. Kolberg (Chełmskie I, 1890, s. 1) tak kraj nazývá a uvádí v něm hustě rozseté polské osady."]),
                 ("Smíšený pás bez ostré hranice",
                  ["Kolberg (1890, s. 42) popisuje pás smíšených vesnic u Radzynia, Krasnegostawu a Turobina.",
-                  "A. Zakrzewski (Wisła 1888, s. 188) píše, že u východních okresů je těžké rozhodnout, zda patří k polskému, nebo ruskému území."])]),
+                  "A. Zakrzewski (Wisła 1888, s. 188) píše, že u východních okresů je těžké rozhodnout, zda patří k polskému, nebo rusínskému národopisnému území."])]),
             ("Západní mez východoslovanské řeči", [
-                ("Po Lublin a Szczebrzeszyn", ["P. J. Šafařík (1842, podle A. Sobolevského 1910, s. 9) ji vede přes Drohiczyn, Łosice, Radzyń a poblíž Lublinu."]),
+                ("Po Lublin a Szczebrzeszyn", ["P. J. Šafařík (1842, podle A. Sobolevského 1910, s. 9) ji vede přes Drohiczyn, Łosice, Radzyń a poblíž Lublinu k Szczebrzeszynu."]),
                 ("Východně od Zamośće a Krasnegostawu", ["W. Kuraszkiewicz (1932, podle Łesiówa 1994, s. 34) ji klade dál na východ."])]),
             ("Vyznání a národnost", [
                 ("Podle vyznání",
@@ -572,16 +572,16 @@ BODY = [
             (["Rudka"], "roku 1921 skoro bez pravoslavných")]),
     dict(
         kod="23_suwalsko_sejnensko", cislo="23", nazev="Suwalsko a Sejnensko",
-        uvod="Od západu sem přicházeli Mazuři, od severovýchodu Litevci a od jihovýchodu Bělorusové. Litevské vesnice leží kolem Puńska a Sejn.",
+        uvod="Od západu sem přicházeli Mazuři (z Mazovska), od severovýchodu Litevci a od jihovýchodu Bělorusové. Litevské vesnice leží kolem Puńska a Sejn.",
         nazory=[
             ("Litevské vesnice", [
                 ("Podle řeči a národnosti",
                  ["E. Volter (1901, s. 32–93) uvádí řeč a národnost po obcích; v Romanowcích mluvili litevsky i lidé vedení jako Poláci.",
-                  f"{SCITANI} 5): Litevců bylo v gmině Krasnowo 1931 a v gmině Sejwy 1689."]),
+                  f"{SCITANI} 5): v gmině Krasnowo žilo 1 931 Litevců a v gmině Sejwy 1 689."]),
                 ("Dnešní většina jen v Puńsku", ["Sčítání 2002 (D. Górecki 2014, s. 574–575): v gmině Puńsk 75 % Litevců, v gmině Sejny 19 %."])]),
             ("Polská nářečí", [
                 ("Východ severokresový, západ mazurský", ["T. Zdancewicz (podle L. Bednarczuka 2017, s. 101–102) vede hranici přes Rutku-Tartak, Szypliszki a Giby."]),
-                ("Východní větev Mazurů", ["A. Zakrzewski (Wisła 1888, s. 190) tak zařazuje augustowský lid."])]),
+                ("Východní větev Mazurů", ["A. Zakrzewski (Wisła 1888, s. 190) tak zařazuje augustovský lid."])]),
             ("Lipsk", [
                 ("Bělorusky mluvící", ["Volter (1901, s. 92–93) uvádí bělorusky mluvící obyvatele vedené jako Poláci.",
                                        "J. Karskij (1903, s. 9) vede hranici běloruštiny Augustovským kanálem."])])],
@@ -589,7 +589,7 @@ BODY = [
         vyrez=(["Puńsk", "Sejny", ("Suwałki", "Suwałki"), "Augustów", "Lipsk", "Rutka-Tartak"], 6),
         ku=[(["Puńsk"], "litevská většina (1901–2002)"),
             (["Sejny", "Sejny (gmina wiejska)", "Szypliszki", "Krasnopol"], "litevské vesnice vedle polských"),
-            (["Giby"], "severokresová polská nářečí"),
+            (["Giby"], "severokresová polská nářečí (z bývalého severovýchodu Polska)"),
             (["Lipsk"], "běloruská řeč kolem roku 1900")]),
     dict(
         kod="24_kurpie_jihozapad", cislo="24", nazev="Jihozápadní hranice Kurpí",
@@ -627,18 +627,18 @@ BODY = [
             (["Garwolin", "Parysów"], "sami se nazývali Podlasany (Ulanowska 1884)")]),
     # --- Karpaty
     dict(
-        kod="26_gorale_severni_hranice", cislo="26", nazev="Severní hranice goralů",
-        uvod="Mezi goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzané a několik skupin Lachů. Prameny se liší v tom, které vesnice jsou ještě "
+        kod="26_gorale_severni_hranice", cislo="26", nazev="Severní hranice Goralů",
+        uvod="Mezi Goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzané a několik skupin Lachů. Prameny se liší v tom, které vesnice jsou ještě "
              "goralské. Část jmen zavedli až badatelé nebo vznikla jako přezdívka.",
         nazory=[
-            ("Kde goralé na severu končí", [
+            ("Kde Goralé na severu končí", [
                 ("Hranice od Szczyrku po Łącko, severně od ní přechodný pás",
                  [f"{REIN}, s. 250–251) vede hranici pro konec 19. století mimo jiné přes Szczyrk, Pietrzykowice, Krzeszów, Suchou, Maków, Trzebunii, Pcim, Kasinu Wielkou, Jurków a Łącko.",
                   "Severně od ní má přechodný pás, například Wilkowice, Łodygowice, Targanice, Ponikiew, Mucharz, Stryszów, Harbutowice, Dobrou a Słopnice. Domnívá se, že byl původně goralský."]),
-                ("Dál na sever", [f"{POL}) a S. Udziela (podle Reinfusse) počítají ke goralům i velkou část tohoto pásu a Lachy sądecké."]),
-                ("Podle toho, za koho se lidé mají", [f"{REIN}, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům."])]),
+                ("Dál na sever", [f"{POL}) a S. Udziela (podle Reinfusse) počítají ke Goralům i velkou část tohoto pásu a Lachy sądecké."]),
+                ("Podle toho, za koho se lidé mají", [f"{REIN}, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke Goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům."])]),
             ("Kliščáci a Babohorci", [
-                ("Kliščáků 14 vesnic", [f"{POL}, s. 123) je jmenuje a dodává, že se sami nazývají goraly."]),
+                ("Kliščáků 14 vesnic", [f"{POL}, s. 123) je jmenuje a dodává, že se sami nazývají Goraly."]),
                 ("Kliščáků 22 vesnic", ["K. Ceklarz a J. Masłowiec (2015, podle M. Raka 2022, s. 84) k nim přidávají osm vesnic, které má Pol u Babohorců."]),
                 ("Jméno přijímá jen část obyvatel", ["J. Skałka (2022, s. 171): z 29 dotázaných se ke Kliščákům hlásilo 13, 13 ne a 3 jméno neznali.",
                                                       f"{REIN}, s. 254–255): při výzkumu v terénu jméno Kliščáci neznal nikdo z dotázaných."])]),
@@ -648,14 +648,14 @@ BODY = [
                                                        "S. Flizak (1956, s. 12–14) jmenuje podle kroje 14 vesnic."]),
                 ("Dobra k Lachům", ["Flizak (1956) má Dobrou, Jurków, Półrzeczki, Chyszówki, Wilczyce a Gruszowiec za sousední Lachy.", "Stránka powiatu Limanowa uvádí Lachy od Dobré v jedenácti vesnicích."])]),
             ("Lachové sądečtí", [
-                ("Mimo goraly", [f"{ETNO} a {KAM}, s. 19–20) užívají jméno Lachy Sądeckie."]),
-                ("Goralé od Sącze", [f"{POL}, s. 117–118) je popisuje jako goraly z roviny, Równiaky."])]),
+                ("Mimo Goraly", [f"{ETNO} a {KAM}, s. 19–20) užívají jméno Lachy Sądeckie."]),
+                ("Goralé od Sącze", [f"{POL}, s. 117–118) je popisuje jako Goraly z roviny, Równiaky."])]),
             ("Goralé u Dunajce", [
                 ("Dvě skupiny, různá jména",
-                 [f"{POL}, s. 116–117) má goraly od Łącka a od Krościenka a píše, že společné jméno nemají.",
-                  f"{ETNO} odlišuje goraly sądecké a szczawnické; szczawničtí se podle něj dnes spojují s obyvateli obou vesnic Sromowce pod jménem pieninští goralé."]),
+                 [f"{POL}, s. 116–117) má Goraly od Łącka a od Krościenka a píše, že společné jméno nemají.",
+                  f"{ETNO} odlišuje Goraly sądecké a szczawnické; szczawničtí se podle něj dnes spojují s obyvateli obou vesnic Sromowce pod jménem pieninští Goralé."]),
                 ("Ochotnica zvlášť, nebo u Łącka", [f"{POL}) ji počítá k Łącku, {ETNO} ji uvádí jako samostatnou skupinu."])])],
-        mapy=["**Tato mapa** vyznačuje skupiny po vesnicích podle novějších soupisů; osm vesnic mezi Babohorci a Kliščáky a okolí Rabky, Tymbarku a Jordanowa má jako přechod. Szczyrk má u goralů, Reinfussův přechodný pás vyznačuje šrafou přechodu."],
+        mapy=["**Tato mapa** vyznačuje skupiny po vesnicích podle novějších soupisů; osm vesnic mezi Babohorci a Kliščáky a okolí Rabky, Tymbarku a Jordanowa má jako přechod. Szczyrk má u Goralů, Reinfussův přechodný pás vyznačuje šrafou přechodu."],
         vyrez=(["#Górale babiogórscy", "#Kliszczacy", "#Zagórzanie", "#Lachy od Dobrej", "#Lachy Sądeckie", "#Górale łąccy", "Szczyrk", "Wilkowice", "Stryszów"], 4),
         ku=[(["k:Bieńkówka", "k:Jachówka", "k:Baczyn", "k:Zachełmna", "k:Osielec", "k:Wieprzec", "k:Kojszówka", "k:Żarnówka"],
              "Babohorci (Pol 1851), Kliščáci (2015)"),
@@ -664,7 +664,7 @@ BODY = [
             (["Szczyrk"], "krajní goralská obec (Reinfuss 1946)"),
             (["Wilkowice", "Buczkowice", "Mucharz", "Stryszów", "Słopnice", "k:Łodygowice|żywiecki", "k:Targanice", "k:Ponikiew", "k:Harbutowice"], "přechodný pás (Reinfuss 1946)"),
             (["Podegrodzie"], "středisko Lachů sądeckých"),
-            (["Ochotnica Dolna"], "goralé od Łącka, nebo zvláštní skupina")]),
+            (["Ochotnica Dolna"], "Goralé od Łącka, nebo zvláštní skupina")]),
     dict(
         kod="27_spis_orava_kysuce", cislo="27", nazev="Spiš, Orava a goralské obce na Kysucích",
         uvod="Hranice z let 1920–1924 rozdělila vesnice se stejným nářečím mezi dva státy. Polské práce řadí nářečí k polským, slovenské ho pokládají za pomezní "
@@ -672,19 +672,19 @@ BODY = [
         nazory=[
             ("Nářečí", [
                 ("Polské",
-                 ["M. Małecki (1938, s. 38–39, 56–57 a 72–73) uvádí na Spiši 46 a na Oravě 23 polských vesnic a k nim čtyři na Kysucích. Psal v době, kdy Polsko část území zabralo."]),
+                 ["M. Małecki (1938, s. 38–39, 56–57 a 72–73) uvádí na Spiši 46 a na Oravě 23 polských vesnic a k nim čtyři na Kysucích. Psal v době, kdy Polsko část území připojilo."]),
                 ("Goralské, pomezní nebo přechodné", ["J. Dudášová-Kriššáková (2016, s. 17–28) vymezuje goralské obce na Spiši, v povodí Popradu a na Oravě, tam 11 na Slovensku a 13 v Polsku."])]),
             ("Kroj na okrajích", [
                 ("Oravský i ve vesnicích na Podhalí", ["E. Starek (1966, s. 5 a mapa 2) k oravskému kroji počítá i Załuczne a Odrowąż."]),
                 ("Spišský i za Dunajcem", ["E. Starek (1954, s. 10) pokládá za spišský i kroj obou vesnic Sromowce; v Harklowé, Dębnu, Maniowech a Czorsztyně se spišský kroj mísí s novotarským."])]),
             ("Vědomí obyvatel", [
-                ("Na polské Spiši", ["I. Kulak (2023, s. 33): 77 % dotázaných uvedlo Poláky, 15 % Slováky, část jen Spišany. Podíl Slováků je podle autorky nadsazený, protože přes polovinu rozhovorů vedla se staršími lidmi a ti se za Slováky pokládají častěji."]),
+                ("Na polské Spiši", ["I. Kulak (2023, s. 33): 77 % dotázaných se označilo za Poláky, 15 % za Slováky, část jen za Spišany. Podíl Slováků je podle autorky nadsazený, protože přes polovinu rozhovorů vedla se staršími lidmi a ti se za Slováky pokládají častěji."]),
                 ("Na polské Oravě", ["R. Kantor (1997, s. 152) odhaduje 60 % Poláků, 30 % jen Oravanů a nejvýš 10 % Slováků."]),
                 ("Na slovenské straně",
                  ["B. Sekerášová (2022, s. 53–55): v Novoti a Oravské Polhoře převažuje slovenské vědomí nad goralským, obojí se nevylučuje.",
                   "K. Nowak (2025, s. 9–10): obyvatelé Čadecka se hlásí ke Slovákům."])]),
-            ("Slovo „goralé“", [
-                ("Nadřazené odborné jméno", ["Polští odborníci píšou o oravských a spišských goralech."]),
+            ("Slovo „Goralé“", [
+                ("Nadřazené odborné jméno", ["Polští odborníci píšou o oravských a spišských Goralech."]),
                 ("Označení sousedů", ["Kulak (2023, s. 34): na polské Spiši znamená goral obyvatele Podhalí, místní jsou Spišané."])])],
         mapy=["**Tato mapa** má Oravany a Spišany jako skupiny goralské oblasti po státní hranici; tato hranice není hranicí kroje ani řeči. Załuczne, Odrowąż, Sromowce, Harklowa a Dębno mají šrafu přechodu. Slovenskou stranu popisuje mapa Slovenska."],
         vyrez=(["#Orawiacy", "#Spiszacy", "Nowy Targ", "Zawoja"], 6),
@@ -703,7 +703,7 @@ BODY = [
                  ["R. Słabczyński (2023, s. 54) jmenuje mimo jiné Wawrzku, Bednarku, Pielgrzymku, Hyrowou a Deszno.",
                   "J. Šemlej (podle J. Tarnovyče 1936) vede hranici nářečí přes Łabowou, Florynku, Bednarku, Hyrowou a Besko.",
                   "Encyclopedia of Ukraine uvádí linii Ptaszkowa – Szymbark – Żmigród – Dukla – Rymanów."]),
-                ("Až k Rzeszowu", ["J. Tarnovyč (1936) popisuje mnohem širší území; Encyclopedia of Ukraine část tohoto rozšíření u Dynowa odmítá."])]),
+                ("Až k Řešovu", ["J. Tarnovyč (1936) popisuje mnohem širší území; Encyclopedia of Ukraine část tohoto rozšíření u Dynowa odmítá."])]),
             ("Východní hranice k Bojkům", [
                 ("Přechod mezi Osławou a Solinkou",
                  ["Encyclopedia of Ukraine uvádí přechodný pás mezi Osławou a Solinkou, S. Nabywaniec (1995, s. 85) smíšené obyvatelstvo mezi Osławou a Sanem.",
@@ -741,7 +741,7 @@ BODY = [
                 ("Samostatní", ["J. Czajkowski (podle téhož sborníku, s. 11) i článek na s. 69 je k Lemkům nepočítají."])]),
             ("Dolinané", [
                 ("Smíšená skupina u Leska a Sanoku", ["P. Olbert (2016, s. 446) popisuje polsko-rusínskou skupinu s malou německou příměsí."]),
-                ("Obyvatelé nížiny Sanu", ["M. Hluško (2017, s. 9, podle A. Fischera) užívá jméno pro okolí Przemyśle a Jarosławi."])])],
+                ("Obyvatelé nížiny Sanu", ["M. Hluško (2017, s. 9, podle A. Fischera) užívá jméno pro okolí Přemyšle a Jarosławi."])])],
         mapy=["**Tato mapa** má Rusíny od Krosna po vesnicích se šrafou, stav do roku 1945. Dolinany nevyznačuje, protože chybí výčet obcí; okolí Sanoku je v kraji Ziemia przemyska i sanocka."],
         vyrez=(["#Rusini od Krosna", "Krosno", "Sanok", "Lesko"], 5),
         ku=[(["#Rusini od Krosna"], "rusínské vesnice do roku 1945"),
@@ -754,9 +754,9 @@ BODY = [
                 ("Tři skupiny podle kroje",
                  ["F. Kotula (1951, s. 9–11) rozlišuje kroj řešovský, łańcucký a przeworský. Na severu vede hranici po Wisłoku a říčce Czarna, na východě mezi Przeworskem a Jarosławí.",
                   "Kotula (1951 a 1955) jmenuje vesnice obou prvních krojů a kolem nich přechodné pásmo; przeworský kroj po vesnicích nevymezuje."]),
-                ("Osa Rzeszów – Łańcut – Przeworsk", ["P. Olbert (2016, s. 453) je klade do tohoto pásu."]),
+                ("Osa Řešov – Łańcut – Przeworsk", ["P. Olbert (2016, s. 453) je klade do tohoto pásu."]),
                 ("I k Ropczycím a Jarosławi", ["T. Tomaszek (2021, s. 47–49) připomíná autory se širším vymezením a tři podskupiny."]),
-                ("Jméno z odborné literatury", ["Podle Tomaszka (s. 48) ho roku 1925 zavedl J. S. Bystroń kvůli třídění.",
+                ("Jméno z odborné literatury", ["Podle Tomaszka (s. 48) ho roku 1925 zavedl J. S. Bystroń pro potřeby třídění.",
                                                  "Kotula (1951) píše, že společné vědomí skupina nemá a že jménem Rzeszowiaci lidé rozumějí měšťany z Řešova."])]),
             ("Lasowiaci", [
                 ("Mezi Vislou a Sanem", ["Olbert (2016, s. 447) je klade mezi Vislu a San a na část levého břehu Sanu."]),
@@ -773,12 +773,12 @@ BODY = [
             (["Leżajsk", "Sokołów Małopolski"], "pomezí obou skupin")]),
     dict(
         kod="31_pogorzane_krakovane", cislo="31", nazev="Pogórzané a východní Krakované",
-        uvod="Jméno Pogórzané je novodobé. Hranici proti Krakovanům na severu udávají prameny jen podle krajiny, západní a východní část dělí stará polsko-ruská hranice.",
+        uvod="Jméno Pogórzané je novodobé. Hranici proti Krakovanům na severu udávají prameny jen podle krajiny, západní a východní část dělí stará hranice Polska a Rusi.",
         nazory=[
             ("Pogórzané", [
                 ("Západní a východní část",
                  ["P. Olbert (2016, s. 446) klade západní část od Białé po Jasiołku a Wisłok, východní od Wisłoku po střední San."]),
-                ("Stará politická hranice", ["S. Nabywaniec (1995, s. 89, podle M. Parczewského) ji pro 11.–14. století vede přes Dukelský průsmyk, Jasiołku a Babici pod Rzeszowem."])]),
+                ("Stará politická hranice", ["S. Nabywaniec (1995, s. 89, podle M. Parczewského) ji pro 11.–14. století vede přes Dukelský průsmyk, Jasiołku a Babici u Řešova."])]),
             ("Hranice s Krakovany", [
                 ("Jen podle krajiny", ["Prameny jmenují okolí Tarnowa, Tuchowa, Ryglic, Pilzna a Brzostku, výčet obcí ale neuvádějí."])])],
         mapy=["**Tato mapa** Pogórzany ani východní Krakovany nevyznačuje; území je v Malopolsku a východní část v kraji Ziemia przemyska i sanocka."],

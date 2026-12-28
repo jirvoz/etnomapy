@@ -31,14 +31,14 @@ msgstr "The whole of Poland on one sheet, with no blank areas. Hatching distingu
 msgid "Hranice velkých krajů jsou přibližné. Skupiny jsou vyznačené jen tam, kde prameny vyjmenovávají nebo vymezují jejich obce, některé známé proto chybějí."
 msgstr "The boundaries of the large regions are approximate. Groups are marked only where the sources list or delimit their municipalities, so some well-known ones are missing."
 
-msgid "Mapa národopisných krajů Polska kolem roku 1900 – od Kašub u Baltu přes Velkopolsko, Mazovsko a Malopolsko po goraly v Karpatech – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Texty na mapě jsou polsky."
+msgid "Mapa národopisných krajů Polska kolem roku 1900 – od Kašub u Baltu přes Velkopolsko, Mazovsko a Malopolsko po Goraly v Karpatech – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Texty na mapě jsou polsky."
 msgstr "A map of the ethnographic regions of Poland around 1900 – from the Kashubians on the Baltic through Wielkopolska, Mazowsze and Małopolska to the Gorals in the Carpathians – free to download for anyone who wants to print it as a poster or use it in other materials. The texts on the map are in Polish."
 
 msgid "Polsko nemá jedno uznávané národopisné členění. Mapa má proto vlastní velké kraje podle historických správních hranic a uvnitř nich skupiny a malé kraje, jejichž obce prameny vyjmenovávají nebo vymezují. Kdo chce Polsko rozdělit jinak, najde v <1>repozitáři projektu</1> data, skripty i návod (soubor <2>AGENTS.md</2>)."
 msgstr "Poland has no single recognised ethnographic division. The map therefore has its own large regions based on historical administrative boundaries and, within them, groups and small regions whose municipalities are listed or delimited in the sources. Anyone who wants to divide Poland differently will find data, scripts and instructions (the file <2>AGENTS.md</2>) in the <1>project repository</1>."
 
 msgid "Mapa je kreslená z otevřených dat GUGiK, OpenStreetMap, Atlas Fontium a Copernicus. Smíte ji šířit a upravovat, i komerčně, pod licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <1>Licence a podkladová data</1>."
-msgstr "The map is drawn from open data from GUGiK, OpenStreetMap, Atlas Fontium and Copernicus. You may share and adapt it, even commercially, under the CC BY 4.0 licence (please credit the source); details are in the section <1>Licence and base data</1>."
+msgstr "The map is drawn from open data from GUGiK, OpenStreetMap, Atlas Fontium and Copernicus. You may share and adapt it, even commercially, under the CC BY 4.0 licence (you must credit the source); details are in the section <1>Licence and base data</1>."
 
 msgid "Kraje na mapě"
 msgstr "Regions on the map"
@@ -85,8 +85,8 @@ msgstr "{1} municipalities, {2} km². Groups and small regions: Kołbielskie, Ku
 msgid "<1>Podlasí a Suwalsko.</1> Východ země od Suwałk přes Białystok po Białou Podlaskou; na východním okraji pásmo, kde vedle sebe žili Poláci a východní Slované."
 msgstr "<1>Podlasie and Suwalszczyzna.</1> The east of the country from Suwałki through Białystok to Biała Podlaska; on the eastern edge, a zone where Poles and East Slavs lived side by side."
 
-msgid "<1>Lublinsko.</1> Kraj kolem Lublinu, na severu po Łuków, na jihu po Zamość a Janów Lubelski."
-msgstr "<1>Lubelszczyzna.</1> The region around Lublin, reaching Łuków in the north and Zamość and Janów Lubelski in the south."
+msgid "<1>Lublinsko.</1> Kraj kolem Lublinu, na severu po Siedlce, na jihu po Zamość a Janów Lubelski."
+msgstr "<1>Lubelszczyzna.</1> The region around Lublin, reaching Siedlce in the north and Zamość and Janów Lubelski in the south."
 
 msgid "<1>Chełmsko.</1> Pás podél Bugu od Włodawy přes Chełm a Hrubieszów po Tomaszów Lubelski, na jihozápadě po Biłgoraj. Do let 1944–1947 tu vedle sebe žili Poláci a východní Slované."
 msgstr "<1>Chełmszczyzna.</1> A strip along the Bug from Włodawa through Chełm and Hrubieszów to Tomaszów Lubelski, reaching Biłgoraj in the south-west. Until 1944–1947 Poles and East Slavs lived here side by side."
@@ -115,7 +115,7 @@ msgstr "<1>Upper Silesia and Opolszczyzna.</1> The region along the upper Oder a
 msgid "{1} obcí, {2} km². Skupiny a malé kraje: Głubczyckie, Morawcy, Morawcy (do 1945)."
 msgstr "{1} municipalities, {2} km². Groups and small regions: Głubczyckie, Morawcy, Morawcy (until 1945)."
 
-msgid "<1>Těšínské Slezsko.</1> Polská část Těšínska mezi Olzou a Białou, na jihu se slezskými goraly."
+msgid "<1>Těšínské Slezsko.</1> Polská část Těšínska mezi Olzou a Białou, na jihu se slezskými Goraly."
 msgstr "<1>Cieszyn Silesia.</1> The Polish part of the Cieszyn area between the Olza and the Biała, with the Silesian Gorals in the south."
 
 msgid "{1} obcí, {2} km². Skupiny a malé kraje: Górale śląscy."
@@ -127,29 +127,29 @@ msgstr "<1>Lemkos, Boykos, Rusyns.</1> The Low Beskids and the Bieszczady, four 
 msgid "{1} obcí, {2} km². Skupiny a malé kraje: Bojkowie, Rusini Szlachtowscy, Rusini od Krosna, Łemkowie."
 msgstr "{1} municipalities, {2} km². Groups and small regions: Bojkowie, Rusini Szlachtowscy, Rusini od Krosna, Łemkowie."
 
-msgid "<1>Jižní Warmie.</1> Okolí Olsztyna, kde před válkou žili vedle Němců i polsky mluvící Warmijci. Velká část obyvatel po roce 1945 odešla."
-msgstr "<1>Southern Warmia.</1> The Olsztyn area, where Polish-speaking Warmians lived alongside Germans before the war. A large part of the population left after 1945."
+msgid "<1>Jižní Varmie.</1> Okolí Olsztyna, kde před válkou žili vedle Němců i polsky mluvící Varmijci. Velká část obyvatel po roce 1945 odešla nebo byla vysídlena."
+msgstr "<1>Southern Warmia.</1> The Olsztyn area, where Polish-speaking Warmians lived alongside Germans before the war. A large part of the population left or was expelled after 1945."
 
-msgid "Jezerní kraj od Ostródy po Ełk, do roku 1945 jih Východního Pruska. Velká část domácích Mazurů po válce odešla."
-msgstr "The lake district from Ostróda to Ełk, until 1945 the south of East Prussia. A large part of the native Masurians left after the war."
+msgid "Jezerní kraj od Ostródy po Ełk, do roku 1945 jih Východního Pruska. Velká část domácích Mazurů po válce odešla nebo byla vysídlena."
+msgstr "The lake district from Ostróda to Ełk, until 1945 the south of East Prussia. A large part of the native Masurians left or were expelled after the war."
 
-msgid "<1>Dolní Slezsko.</1> Kraj kolem Vratislavi od Krkonoš a Kladska po Hlohov. Původní obyvatelé po roce 1945 většinou odešli a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
-msgstr "<1>Lower Silesia.</1> The region around Wrocław, from the Karkonosze and the Kłodzko area to Głogów. After 1945 most of the original inhabitants left and the region was settled by people from other parts of Poland and from the territories annexed to the Soviet Union."
+msgid "<1>Dolní Slezsko.</1> Kraj kolem Vratislavi od Krkonoš a Kladska po Hlohov. Původní obyvatelé v roce 1945 a po něm většinou odešli nebo byli vysídleni a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
+msgstr "<1>Lower Silesia.</1> The region around Wrocław, from the Karkonosze and the Kłodzko area to Głogów. In 1945 and the years that followed most of the original inhabitants left or were expelled, and the region was settled by people from other parts of Poland and from the territories annexed by the Soviet Union."
 
-msgid "<1>Lubušsko.</1> Západ země kolem Zielone Góry a Gorzowa; u Babimostu několik domácích polských vesnic. Původní obyvatelé po roce 1945 většinou odešli a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
-msgstr "<1>Ziemia Lubuska.</1> The west of the country around Zielona Góra and Gorzów; near Babimost several native Polish villages. After 1945 most of the original inhabitants left and the region was settled by people from other parts of Poland and from the territories annexed to the Soviet Union."
+msgid "<1>Lubušsko.</1> Západ země kolem Zielone Góry a Gorzowa; u Babimostu několik domácích polských vesnic. Původní obyvatelé v roce 1945 a po něm většinou odešli nebo byli vysídleni a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
+msgstr "<1>Ziemia Lubuska.</1> The west of the country around Zielona Góra and Gorzów; near Babimost several native Polish villages. In 1945 and the years that followed most of the original inhabitants left or were expelled, and the region was settled by people from other parts of Poland and from the territories annexed by the Soviet Union."
 
 msgid "{1} obcí, {2} km². Skupiny a malé kraje: Babimojszczyzna."
 msgstr "{1} municipalities, {2} km². Groups and small regions: Babimojszczyzna."
 
-msgid "<1>Západní Pomořansko.</1> Kraj od Štětína po Słupsk a Piłu. Původní obyvatelé po roce 1945 většinou odešli a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
-msgstr "<1>West Pomerania.</1> The region from Szczecin to Słupsk and Piła. After 1945 most of the original inhabitants left and the region was settled by people from other parts of Poland and from the territories annexed to the Soviet Union."
+msgid "<1>Západní Pomořansko.</1> Kraj od Štětína po Słupsk a Piłu. Původní obyvatelé v roce 1945 a po něm většinou odešli nebo byli vysídleni a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
+msgstr "<1>West Pomerania.</1> The region from Szczecin to Słupsk and Piła. In 1945 and the years that followed most of the original inhabitants left or were expelled, and the region was settled by people from other parts of Poland and from the territories annexed by the Soviet Union."
 
-msgid "<1>Delta Visly a Gdaňsk.</1> Nížina mezi Gdaňskem, Malborkem a Elblągem. Původní obyvatelé po roce 1945 většinou odešli a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
-msgstr "<1>The Vistula delta and Gdańsk.</1> The lowland between Gdańsk, Malbork and Elbląg. After 1945 most of the original inhabitants left and the region was settled by people from other parts of Poland and from the territories annexed to the Soviet Union."
+msgid "<1>Delta Visly a Gdaňsk.</1> Nížina mezi Gdaňskem, Malborkem a Elblągem. Původní obyvatelé v roce 1945 a po něm většinou odešli nebo byli vysídleni a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
+msgstr "<1>The Vistula delta and Gdańsk.</1> The lowland between Gdańsk, Malbork and Elbląg. In 1945 and the years that followed most of the original inhabitants left or were expelled, and the region was settled by people from other parts of Poland and from the territories annexed by the Soviet Union."
 
-msgid "<1>Sever bývalého Východního Pruska.</1> Okolí Bartoszyc, Lidzbarku Warmińského a Kętrzyna, odděleně okolí Iławy. Původní obyvatelé po roce 1945 většinou odešli a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
-msgstr "<1>The north of former East Prussia.</1> The area of Bartoszyce, Lidzbark Warmiński and Kętrzyn and, separately, the Iława area. After 1945 most of the original inhabitants left and the region was settled by people from other parts of Poland and from the territories annexed to the Soviet Union."
+msgid "<1>Sever bývalého Východního Pruska.</1> Okolí Bartoszyc, Lidzbarku Warmińského a Kętrzyna, odděleně okolí Iławy. Původní obyvatelé v roce 1945 a po něm většinou odešli nebo byli vysídleni a kraj osídlili lidé z jiných částí Polska a z území připojených k Sovětskému svazu."
+msgstr "<1>The north of former East Prussia.</1> The area of Bartoszyce, Lidzbark Warmiński and Kętrzyn and, separately, the Iława area. In 1945 and the years that followed most of the original inhabitants left or were expelled, and the region was settled by people from other parts of Poland and from the territories annexed by the Soviet Union."
 
 msgid "Počty platí pro hranice na mapě. Obec znamená gminu, která mívá víc vesnic; gmina rozdělená mezi víc krajů se počítá k tomu, ve kterém má největší část."
 msgstr "The counts apply to the boundaries on the map. A municipality here means a gmina, which usually has several villages; a gmina divided between several regions is counted in the one that contains its largest part."
@@ -163,14 +163,14 @@ msgstr "Works covering the whole country agree on the cores of Wielkopolska, Ma�
 msgid "J. Karłowicz: Lud (1904)"
 msgstr "J. Karłowicz: Lud (1904)"
 
-msgid "Popisuje lid podle historických zemí a podle záborů a vypisuje místní jména skupin. Sieradzko a okolí Kalisze uvádí v oddílu o Malopolsku."
-msgstr "Describes the people by historical lands and by the partitions, and lists local names of groups. It covers Sieradzkie and the Kalisz area in the section on Małopolska."
+msgid "Popisuje lid podle historických zemí a podle území připadlých Rusku, Prusku a Rakousku a vypisuje místní jména skupin. Sieradzko a okolí Kališe uvádí v oddílu o Malopolsku."
+msgstr "Describes the people by historical lands and by the parts of partitioned Poland that fell to Russia, Prussia and Austria, and lists local names of groups. It covers Sieradzkie and the Kalisz area in the section on Małopolska."
 
 msgid "A. Fischer: Lud polski (1926)"
 msgstr "A. Fischer: Lud polski (1926)"
 
-msgid "Osm skupin hlavně podle nářečí: Velkopolané, Łęczycané, Sieradzané, Kujavané, Pomořané, Slezané, Malopolané a Mazuři. Kociewie, Bory Tucholské, chełmińskou a dobrzyńskou zemi i Warmii řadí ke Kujavám. Popisuje jen meziválečné Polsko."
-msgstr "Eight groups, mainly by dialect: Wielkopolanie, Łęczycanie, Sieradzanie, Kujawiacy, Pomorzanie, Ślązacy, Małopolanie and Mazurzy. It assigns Kociewie, Bory Tucholskie, the Chełmno and Dobrzyń lands and Warmia to Kujawy. It describes interwar Poland only."
+msgid "Osm skupin hlavně podle nářečí: Velkopolané, Łęczycané, Sieradzané, Kujavané, Pomořané, Slezané, Malopolané a Mazuři (obyvatelé Mazovska). Kociewie, Bory Tucholské, chełmińskou a dobrzyńskou zemi i Varmii řadí ke Kujavám. Popisuje jen meziválečné Polsko."
+msgstr "Eight groups, mainly by dialect: Wielkopolanie, Łęczycanie, Sieradzanie, Kujawiacy, Pomorzanie, Ślązacy, Małopolanie and Mazurzy (Masovians). It assigns Kociewie, Bory Tucholskie, the Chełmno and Dobrzyń lands and Warmia to Kujawy. It describes interwar Poland only."
 
 msgid "Atlas polských lidových krojů (od roku 1949)"
 msgstr "Atlas of Polish Folk Costumes (Atlas Polskich Strojów Ludowych, since 1949)"
@@ -206,15 +206,15 @@ msgid "Piotrkowsko, Opočinsko, Wieluńsko a Radomszczańsko"
 msgstr "Piotrkowskie, Opoczyńskie, Wieluńskie and Radomszczańskie"
 
 msgid "<1>Piotrkowsko:</1> Součást sieradzko-łęczyckého celku · Okraj Velkopolska · K Malopolsku"
-msgstr "<1>Piotrkowskie:</1> Part of the Sieradz-Łęczyca whole · Edge of Wielkopolska · Part of Małopolska"
+msgstr "<1>Piotrkowskie:</1> Part of the Sieradz-Łęczyca area · Edge of Wielkopolska · Part of Małopolska"
 
 msgid "<1>Wieluńsko a Radomszczańsko:</1> Malopolské podle nářečí · Přechod k Sieradzku a Łęczycku"
 msgstr "<1>Wieluńskie and Radomszczańskie:</1> Part of Małopolska by dialect · Transition to Sieradzkie and Łęczyckie"
 
 msgid "<1>Opočinsko:</1> Severní Malopolsko · Region sieradzko-łęczyckého celku"
-msgstr "<1>Opoczyńskie:</1> Northern Małopolska · A region of the Sieradz-Łęczyca whole"
+msgstr "<1>Opoczyńskie:</1> Northern Małopolska · A region of the Sieradz-Łęczyca area"
 
-msgid "Rawsko, levý břeh Pilice, okolí Radomi a Kozienice"
+msgid "Rawsko, levý břeh Pilice, okolí Radomi a Kozienic"
 msgstr "Rawskie, the left bank of the Pilica, the Radom area and Kozienice"
 
 msgid "<1>Levý břeh Pilice:</1> K Rawsku · K Opočinsku podle kroje · Přechodné území"
@@ -223,7 +223,7 @@ msgstr "<1>Left bank of the Pilica:</1> Part of Rawskie · Part of Opoczyńskie 
 msgid "<1>Rawsko:</1> Samostatná mazovská skupina"
 msgstr "<1>Rawskie:</1> A separate Masovian group"
 
-msgid "<1>Okolí Radomi a Kozienice:</1> Hranice Malopolska a Mazovska v nářečí · Malopolsko s vlivem Mazovska · Kozienice jako zvláštní okolí"
+msgid "<1>Okolí Radomi a Kozienic:</1> Hranice Malopolska a Mazovska v nářečí · Malopolsko s vlivem Mazovska · Kozienice jako zvláštní okolí"
 msgstr "<1>The Radom area and Kozienice:</1> Boundary between Małopolska and Mazowsze in dialect · Małopolska with Masovian influence · Kozienice as a distinct area"
 
 msgid "Kujavy a jejich okraje"
@@ -265,14 +265,14 @@ msgstr "<1>Kaliskie:</1> Part of Wielkopolska · In the section on Małopolska"
 msgid "<1>Ostrzeszowsko na levém břehu:</1> Starší spojení s Wieluńskem"
 msgstr "<1>Ostrzeszowskie on the left bank:</1> An older link with Wieluńskie"
 
-msgid "<1>Řeka jako hranice:</1> Vesnice rozdělily až zábory"
-msgstr "<1>The river as a boundary:</1> The villages were divided only by the partitions"
+msgid "<1>Řeka jako hranice:</1> Vesnice rozdělilo až dělení Polska"
+msgstr "<1>The river as a boundary:</1> The villages were not divided until the partitions"
 
 msgid "Kašubové a Slovinci"
 msgstr "Kashubians and Slovincians"
 
 msgid "<1>Slovinci:</1> Zvláštní skupina s vlastním jménem · Kašubové, jméno rozšířili badatelé · Samostatná řeč, stejné jméno mluvčích"
-msgstr "<1>Slovincians:</1> A distinct group with its own name · Kashubians, the name spread by scholars · A separate language, speakers with the same name"
+msgstr "<1>Slovincians:</1> A distinct group with its own name · Kashubians, the name spread by scholars · A separate language, whose speakers also called themselves Kashubians"
 
 msgid "<1>Povaha Kašubů:</1> Společenství s regionálním jazykem · Národ · Etnická či regionální skupina"
 msgstr "<1>The nature of the Kashubians:</1> A community with a regional language · A nation · An ethnic or regional group"
@@ -302,18 +302,18 @@ msgid "<1>Rozsah Kosznajderie:</1> Sedm, deset, nebo až dvacet vesnic"
 msgstr "<1>Extent of Kosznajderia:</1> Seven, ten or up to twenty villages"
 
 msgid "<1>Jihovýchodní okraj:</1> Borowiacký"
-msgstr "<1>South-eastern edge:</1> Borowiak"
+msgstr "<1>South-eastern edge:</1> Part of Bory Tucholskie"
 
 msgid "Krajna a Pałuky"
 msgstr "Krajna and Pałuki"
 
-msgid "<1>Krajna:</1> Velkopolská · Přechodná · Východní hranice podle nakielského powiatu"
-msgstr "<1>Krajna:</1> Part of Wielkopolska · Transitional · Eastern boundary following the Nakło powiat"
+msgid "<1>Krajna:</1> Velkopolská · Přechodná · Východní hranice podle nakielského powiatu (okresu)"
+msgstr "<1>Krajna:</1> Part of Wielkopolska · Transitional · Eastern boundary following the Nakło powiat (district)"
 
 msgid "<1>Pałuky:</1> Mogilno zčásti · Bez Mogilna"
 msgstr "<1>Pałuki:</1> Mogilno in part · Without Mogilno"
 
-msgid "Warmie a Mazury"
+msgid "Varmie a Mazury"
 msgstr "Warmia and Masuria"
 
 msgid "<1>Jeden, nebo dva kraje:</1> Dva kraje · Jeden historický celek"
@@ -322,13 +322,13 @@ msgstr "<1>One region or two:</1> Two regions · One historical whole"
 msgid "<1>Okolí Ostródy:</1> Přechod k Lubawsku · Mimo Mazury podle obyvatel · Mazury jen na jihu"
 msgstr "<1>The Ostróda area:</1> Transition to ziemia lubawska · Outside Masuria according to the inhabitants · Masuria only in the south"
 
-msgid "<1>Warmie:</1> Polsky mluvící jih"
+msgid "<1>Varmie:</1> Polsky mluvící jih"
 msgstr "<1>Warmia:</1> The Polish-speaking south"
 
 msgid "Powiśle, Malborsko a Żuławy"
 msgstr "Powiśle, Malborskie and Żuławy"
 
-msgid "<1>Rozsah Powiśle:</1> Mezi Vislou, Nogatem, Dzierzgoní a Liwou · Od Elblągu po hranici Warmie · Malbork, Sztum, Kwidzyn a okolí Prabut · Souvislé polské osídlení jen na Sztumsku"
+msgid "<1>Rozsah Powiśle:</1> Mezi Vislou, Nogatem, Dzierzgoní a Liwou · Od Elblągu po hranici Varmie · Malbork, Sztum, Kwidzyn a okolí Prabut · Souvislé polské osídlení jen na Sztumsku"
 msgstr "<1>Extent of Powiśle:</1> Between the Vistula, Nogat, Dzierzgoń and Liwa · From Elbląg to the boundary of Warmia · Malbork, Sztum, Kwidzyn and the Prabuty area · Continuous Polish settlement only in the Sztum area"
 
 msgid "<1>Malbork:</1> K Żuławám · K Powiśli"
@@ -358,7 +358,7 @@ msgstr "The division of Upper Silesia and the Morawcy"
 msgid "<1>Kroje a nářečí:</1> Krojové oblasti · Nářeční skupiny"
 msgstr "<1>Costumes and dialects:</1> Costume areas · Dialect groups"
 
-msgid "<1>Moravci:</1> Podle vlastního vědomí · Podle laského nářečí · Podle sčítání a jazyka"
+msgid "<1>Moravci:</1> Podle vlastního vědomí · Podle lašského nářečí · Podle sčítání a jazyka"
 msgstr "<1>Morawcy:</1> By their own identity · By the Lach dialect · By census and language"
 
 msgid "Západní okraj slezského nářečí, Barycz a Chazáci"
@@ -373,7 +373,7 @@ msgstr "<1>Barycz:</1> A dialect boundary"
 msgid "<1>Dosah polštiny:</1> Ústup během 19. století · Slezské nářečí až po Chwalim"
 msgstr "<1>Reach of Polish:</1> Retreat during the 19th century · The Silesian dialect as far as Chwalim"
 
-msgid "<1>Valaši:</1> Obyvatelé pahorkatiny, odlišní od goralů · Pojmenování od sousedů"
+msgid "<1>Valaši:</1> Obyvatelé pahorkatiny, odlišní od Goralů · Pojmenování od sousedů"
 msgstr "<1>Wallachs:</1> Inhabitants of the hill country, distinct from the Gorals · A name given by neighbours"
 
 msgid "<1>Jackové:</1> Samostatní měšťané Jablunkova · Goralský rod"
@@ -407,7 +407,7 @@ msgid "Lublinsko"
 msgstr "Lubelszczyzna"
 
 msgid "<1>Zařazení:</1> Část Malopolska · Styk nářečí · Čistá polština u Milejowa"
-msgstr "<1>Classification:</1> Part of Małopolska · Meeting point of dialects · Pure Polish near Milejów"
+msgstr "<1>Classification:</1> Part of Małopolska · Meeting point of dialects · “Pure” Polish near Milejów"
 
 msgid "<1>Kroje:</1> Více místních krojů"
 msgstr "<1>Costumes:</1> Several local costumes"
@@ -443,7 +443,7 @@ msgid "<1>Litevské vesnice:</1> Podle řeči a národnosti · Dnešní většin
 msgstr "<1>Lithuanian villages:</1> By language and nationality · Today a majority only in Puńsk"
 
 msgid "<1>Polská nářečí:</1> Východ severokresový, západ mazurský · Východní větev Mazurů"
-msgstr "<1>Polish dialects:</1> Northern Borderland dialect in the east, Masurian in the west · An eastern branch of the Mazurzy"
+msgstr "<1>Polish dialects:</1> Northern Borderlands (Kresy) dialect in the east, Masurian in the west · An eastern branch of the Mazurzy"
 
 msgid "<1>Lipsk:</1> Bělorusky mluvící"
 msgstr "<1>Lipsk:</1> Belarusian-speaking"
@@ -463,11 +463,11 @@ msgstr "<1>Classification:</1> Part of Mazowsze · Podlasianie"
 msgid "<1>Rozsah Kołbielska a jeho kroje:</1> Mezi Otwockem, Mińskem Mazowieckým a Garwolinem · Kraj kolem Kołbiele a Siennice"
 msgstr "<1>Extent of Kołbielskie and its costume:</1> Between Otwock, Mińsk Mazowiecki and Garwolin · The region around Kołbiel and Siennica"
 
-msgid "Severní hranice goralů"
+msgid "Severní hranice Goralů"
 msgstr "The northern boundary of the Gorals"
 
-msgid "<1>Kde goralé na severu končí:</1> Hranice od Szczyrku po Łącko, severně od ní přechodný pás · Dál na sever · Podle toho, za koho se lidé mají"
-msgstr "<1>Where the Gorals end in the north:</1> A boundary from Szczyrk to Łącko, with a transitional belt north of it · Further north · By what people consider themselves to be"
+msgid "<1>Kde Goralé na severu končí:</1> Hranice od Szczyrku po Łącko, severně od ní přechodný pás · Dál na sever · Podle toho, za koho se lidé mají"
+msgstr "<1>Where the Gorals end in the north:</1> A boundary from Szczyrk to Łącko, with a transitional belt north of it · Further north · By self-identification"
 
 msgid "<1>Kliščáci a Babohorci:</1> Kliščáků 14 vesnic · Kliščáků 22 vesnic · Jméno přijímá jen část obyvatel"
 msgstr "<1>Kliszczacy and Babiogórcy:</1> 14 villages of the Kliszczacy · 22 villages of the Kliszczacy · Only some of the inhabitants accept the name"
@@ -475,7 +475,7 @@ msgstr "<1>Kliszczacy and Babiogórcy:</1> 14 villages of the Kliszczacy · 22 v
 msgid "<1>Zagórzané a Lachové od Dobré:</1> Zagórzané i s Dobrou a Tymbarkem · Zagórzané jen kolem Mszany Dolne · Dobra k Lachům"
 msgstr "<1>Zagórzanie and Lachy od Dobrej:</1> Zagórzanie including Dobra and Tymbark · Zagórzanie only around Mszana Dolna · Dobra with the Lachy"
 
-msgid "<1>Lachové sądečtí:</1> Mimo goraly · Goralé od Sącze"
+msgid "<1>Lachové sądečtí:</1> Mimo Goraly · Goralé od Sącze"
 msgstr "<1>Lachy Sądeckie:</1> Outside the Gorals · Gorals of Sącz"
 
 msgid "<1>Goralé u Dunajce:</1> Dvě skupiny, různá jména · Ochotnica zvlášť, nebo u Łącka"
@@ -493,13 +493,13 @@ msgstr "<1>Costume at the edges:</1> The Orawa costume also in villages in Podha
 msgid "<1>Vědomí obyvatel:</1> Na polské Spiši · Na polské Oravě · Na slovenské straně"
 msgstr "<1>Identity of the inhabitants:</1> In Polish Spisz · In Polish Orawa · On the Slovak side"
 
-msgid "<1>Slovo „goralé“:</1> Nadřazené odborné jméno · Označení sousedů"
+msgid "<1>Slovo „Goralé“:</1> Nadřazené odborné jméno · Označení sousedů"
 msgstr "<1>The word “Gorals”:</1> A scholarly umbrella term · A name for neighbours"
 
 msgid "Lemkové, Bojkové a Szlachtowská Rus"
 msgstr "Lemkos, Boykos and Ruś Szlachtowska"
 
-msgid "<1>Severní hranice Lemků:</1> Po krajních vesnicích · Až k Rzeszowu"
+msgid "<1>Severní hranice Lemků:</1> Po krajních vesnicích · Až k Řešovu"
 msgstr "<1>Northern boundary of the Lemkos:</1> Along the outermost villages · As far as Rzeszów"
 
 msgid "<1>Východní hranice k Bojkům:</1> Přechod mezi Osławou a Solinkou · Podle soupisu bojkovských sídel"
@@ -529,7 +529,7 @@ msgstr "<1>Dolinianie:</1> A mixed group near Lesko and Sanok · Inhabitants of 
 msgid "Rzeszowiaci a Lasowiaci"
 msgstr "Rzeszowiacy and Lasowiacy"
 
-msgid "<1>Rzeszowiaci:</1> Tři skupiny podle kroje · Osa Rzeszów – Łańcut – Przeworsk · I k Ropczycím a Jarosławi · Jméno z odborné literatury"
+msgid "<1>Rzeszowiaci:</1> Tři skupiny podle kroje · Osa Řešov – Łańcut – Przeworsk · I k Ropczycím a Jarosławi · Jméno z odborné literatury"
 msgstr "<1>Rzeszowiacy:</1> Three groups by costume · The Rzeszów – Łańcut – Przeworsk axis · Also towards Ropczyce and Jarosław · A name from scholarly literature"
 
 msgid "<1>Lasowiaci:</1> Mezi Vislou a Sanem · Vesnice pod vlivem łańcuckého kroje"
@@ -559,11 +559,11 @@ msgstr "<1>Groups and small regions</1> (thin dashed line) are marked only where
 msgid "Lasowiaci, Pogórzané, Dolinané ani oblast krzczonowského kroje a krojů Horního Slezska <1>vyznačené nejsou</1>, protože k nim chybí použitelný výčet obcí."
 msgstr "The Lasowiacy, the Pogórzanie, the Dolinianie and the areas of the Krzczonów costume and of the Upper Silesian costumes are <1>not marked</1>, because there is no usable list of municipalities for them."
 
-msgid "Rzeszowiaci jsou podle krojových sešitů F. Kotuly (1951 a 1955), u Przeworska jen podle jeho slovního vymezení. Leží po obou stranách hranice dvou velkých krajů. Severní okraj goralů a přechodný pás před ním vychází z R. Reinfusse (1946)."
+msgid "Rzeszowiaci jsou podle krojových sešitů F. Kotuly (1951 a 1955), u Przeworska jen podle jeho slovního vymezení. Leží po obou stranách hranice dvou velkých krajů. Severní okraj Goralů a přechodný pás před ním vychází z R. Reinfusse (1946)."
 msgstr "The Rzeszowiacy follow the costume volumes by F. Kotula (1951 and 1955), near Przeworsk only his verbal definition. They lie on both sides of the boundary between two large regions. The northern edge of the Gorals and the transitional belt in front of it are based on R. Reinfuss (1946)."
 
-msgid "<1>Šedá šrafa</1> označuje stav před rokem 1945, v Karpatech do roku 1947. Tamní obyvatelé pak většinou odešli nebo byli vysídleni. Horní Slezsko a Opolsko šrafu nemají, protože tam velká část domácích zůstala."
-msgstr "<1>Grey hatching</1> marks the situation before 1945, in the Carpathians before 1947. Most of the inhabitants of these areas then left or were displaced. Upper Silesia and Opolszczyzna have no hatching, because a large part of the native population remained there."
+msgid "<1>Šedá šrafa</1> označuje stav před rokem 1945, v Karpatech do roku 1947. Tamní obyvatelé pak většinou odešli nebo byli vysídleni. Horní Slezsko a Opolsko šrafu kromě Hlubčicka nemají, protože tam velká část domácích zůstala."
+msgstr "<1>Grey hatching</1> marks the situation before 1945, in the Carpathians before 1947. Most of the inhabitants of these areas then left or were displaced. Upper Silesia and Opolszczyzna, except for Głubczyckie, have no hatching, because a large part of the native population remained there."
 
 msgid "<1>Bílá šrafa</1> označuje přechodná pásma a obce, které prameny řadí ke dvěma sousedům."
 msgstr "<1>White hatching</1> marks transition zones and municipalities that the sources assign to two neighbours."
@@ -571,8 +571,8 @@ msgstr "<1>White hatching</1> marks transition zones and municipalities that the
 msgid "Vymezení Moravců se řídí tím, za koho se lidé měli, ne nářečím, a stojí hlavně na jedné práci (M. Kowalski 2016). Že se Slovinci sami tak nazývali, dokládá hlavně A. Hilferding (1856)."
 msgstr "The delimitation of the Morawcy follows what people considered themselves to be, not dialect, and rests mainly on one work (M. Kowalski 2016). That the Slovincians called themselves by that name is documented mainly by A. Hilferding (1856)."
 
-msgid "Mapa J. Kamockého a M. Skawińského (2021) sloužila jen k porovnání. Z textu Kamockého knihy pochází vymezení slezských goralů a Rawska a čára, na východ od níž je na Podlasí vyznačené smíšené pásmo."
-msgstr "The map by J. Kamocki and M. Skawiński (2021) served only for comparison. The text of Kamocki's book is the source of the delimitation of the Silesian Gorals and of Rawskie, and of the line east of which the mixed zone is marked in Podlasie."
+msgid "Mapa J. Kamockého a M. Skawińského (2021) sloužila jen k porovnání. Z textu Kamockého knihy pochází vymezení slezských Goralů a Rawska a čára, na východ od níž je na Podlasí vyznačené smíšené pásmo."
+msgstr "The map by J. Kamocki and M. Skawiński (2021) served only for comparison. The text of Kamocki’s book is the source of the delimitation of the Silesian Gorals and of Rawskie, and of the line east of which the mixed zone is marked in Podlasie."
 
 msgid "J. Kamocki: <1>Zasięgi polskich grup etnograficznych</1> (Księgarnia Akademicka, Kraków 2021)"
 msgstr "J. Kamocki: <1>Zasięgi polskich grup etnograficznych</1> (Księgarnia Akademicka, Kraków 2021)"
@@ -589,10 +589,10 @@ msgstr "A. W. Brzezińska, M. Tymochowicz: <1>Atlas Polskich Strojów Ludowych 1
 msgid "Z. Kłodnicki: <1>Etnograficzne atlasy Polski</1> (Łódzkie Studia Etnograficzne 60, 2021)"
 msgstr "Z. Kłodnicki: <1>Etnograficzne atlasy Polski</1> (Łódzkie Studia Etnograficzne 60, 2021)"
 
-msgid "O. Kolberg: Lud a Mazowsze, zvlášť svazky Velké knížectví poznaňské (1876, 1877), Mazowsze (1887, 1888), Lubelskie (1883) a Chełmskie (1890)"
+msgid "O. Kolberg: Lud a Mazowsze, zvlášť svazky W. Ks. Poznańskie (1876, 1877), Mazowsze (1887, 1888), Lubelskie (1883) a Chełmskie (1890)"
 msgstr "O. Kolberg: Lud and Mazowsze, especially the volumes on the Grand Duchy of Poznań (1876, 1877), Mazowsze (1887, 1888), Lubelskie (1883) and Chełmskie (1890)"
 
-msgid "W. Pol: <1>Rzut oka na północne stoki Karpat</1> (Kraków 1851) – Podhalí, goralé a sousední skupiny"
+msgid "W. Pol: <1>Rzut oka na północne stoki Karpat</1> (Kraków 1851) – Podhalí, Goralé a sousední skupiny"
 msgstr "W. Pol: <1>Rzut oka na północne stoki Karpat</1> (Kraków 1851) – Podhale, the Gorals and neighbouring groups"
 
 msgid "Małopolskie Centrum Kultury Sokół: <1>Etnozagroda</1> – karpatské skupiny"
@@ -607,7 +607,7 @@ msgstr "Ł. P. Zapała: <1>Kosa w gwarze i kulturze Zagórzan</1> (Gwary Dziś 9
 msgid "S. Flizak: <1>Strój Zagórzan</1> (Atlas Polskich Strojów Ludowych, 1956)"
 msgstr "S. Flizak: <1>Strój Zagórzan</1> (Atlas Polskich Strojów Ludowych, 1956)"
 
-msgid "R. Reinfuss: <1>Pogranicze krakowsko-góralskie</1> (Lud 36, 1946) – severní hranice goralů"
+msgid "R. Reinfuss: <1>Pogranicze krakowsko-góralskie</1> (Lud 36, 1946) – severní hranice Goralů"
 msgstr "R. Reinfuss: <1>Pogranicze krakowsko-góralskie</1> (Lud 36, 1946) – the northern boundary of the Gorals"
 
 msgid "R. Reinfuss: <1>Próba charakterystyki etnograficznej Rusi Szlachtowskiej</1> (Lud 37, 1947)"
@@ -772,7 +772,7 @@ msgstr "Part of Wielkopolska"
 msgid "A. Zakrzewski (podle časopisu Wisła 1902, s. 111–112) řadí Kališany, Kujavany i Łęczycany do velkopolské skupiny."
 msgstr "A. Zakrzewski (according to the journal Wisła 1902, pp. 111–112) places the Kaliszanie, the Kujawiacy and the Łęczycanie in the Wielkopolska group."
 
-msgid "O. Kolberg (sv. 23, 1890, s. 36 a 42) píše, že domy na Sieradzku připomínají poznaňské a mazuření je tu vzácné."
+msgid "O. Kolberg (sv. 23, 1890, s. 36 a 42) píše, že domy na Sieradzku připomínají poznaňské a mazuření (výslovnost s, c, z místo š, č, ž) je tu vzácné."
 msgstr "O. Kolberg (vol. 23, 1890, pp. 36 and 42) writes that the houses in Sieradzkie resemble those of the Poznań area and that mazurzenie (pronouncing sz, cz as s, c) is rare here."
 
 msgid "K. Dejna a M. Kamińska (podle přehledu nářečí) počítají sieradzké nářečí k velkopolským."
@@ -812,16 +812,16 @@ msgid "město v łęczyckém vojvodství"
 msgstr "town in the Łęczyca voivodeship"
 
 msgid "Jih a východ dnešního Lodžského vojvodství popisují prameny jako části Sieradzka a Łęczycka, jako Malopolsko, nebo jako přechod. Opočinsko má výrazný kroj a leží na staré hranici sandoměřské země."
-msgstr "The sources describe the south and east of today's Łódź Voivodeship as parts of Sieradzkie and Łęczyckie, as Małopolska, or as a transition. Opoczyńskie has a distinctive costume and lies on the old border of the Sandomierz land."
+msgstr "The sources describe the south and east of today’s Łódź Voivodeship as parts of Sieradzkie and Łęczyckie, as Małopolska, or as a transition. Opoczyńskie has a distinctive costume and lies on the old border of the Sandomierz land."
 
 msgid "Piotrkowsko"
 msgstr "Piotrkowskie"
 
 msgid "Součást sieradzko-łęczyckého celku"
-msgstr "Part of the Sieradz-Łęczyca whole"
+msgstr "Part of the Sieradz-Łęczyca area"
 
 msgid "J. Kamocki (2021, s. 98) ho uvádí jako málo odlišený region tohoto celku."
-msgstr "J. Kamocki (2021, p. 98) gives it as a not very distinct region of this whole."
+msgstr "J. Kamocki (2021, p. 98) gives it as a not very distinct region of this area."
 
 msgid "O. Kolberg (sv. 23, 1890, s. 38) popisuje jeho kroj společně se sieradzkým."
 msgstr "O. Kolberg (vol. 23, 1890, p. 38) describes its costume together with that of Sieradzkie."
@@ -863,10 +863,10 @@ msgid "I. Jaros (2001, s. 3 a 6) popisuje nářečí mezi Pilicí a Czarnou jako
 msgstr "I. Jaros (2001, pp. 3 and 6) describes the dialects between the Pilica and the Czarna as those of northern Małopolska. According to her, the wider area she studied never formed a single whole."
 
 msgid "O. Kolberg (sv. 20, 1887, s. 48–49) píše o sandoměřské mluvě, která se trochu blíží velkopolské."
-msgstr "O. Kolberg (vol. 20, 1887, pp. 48–49) writes of Sandomierz speech that is slightly closer to that of Wielkopolska."
+msgstr "O. Kolberg (vol. 20, 1887, pp. 48–49) writes of Sandomierz speech that comes somewhat close to that of Wielkopolska."
 
 msgid "Region sieradzko-łęczyckého celku"
-msgstr "A region of the Sieradz-Łęczyca whole"
+msgstr "A region of the Sieradz-Łęczyca area"
 
 msgid "J. Kamocki (2021, s. 97) ho řadí k sieradzkým regionům a pokládá ho mezi nimi za nejvýraznější."
 msgstr "J. Kamocki (2021, p. 97) places it among the Sieradz regions and considers it the most distinctive of them."
@@ -904,7 +904,7 @@ msgstr "Part of Rawskie"
 msgid "Průzkum souborů, D. Kasprzyk a A. Kurpiel (2015, s. 265): soubor z vesnice Królowa Wola se k Opočinsku nehlásí a mluví o Rawsku."
 msgstr "Survey of ensembles, D. Kasprzyk and A. Kurpiel (2015, p. 265): the ensemble from the village of Królowa Wola does not identify with Opoczyńskie and speaks of Rawskie."
 
-msgid "Stránka powiatu Tomaszów Mazowiecki řadí Rzeczycu a Królowu Woli k Rawsku; za přirozenou hranici pokládá Pilici."
+msgid "Stránka powiatu Tomaszów Mazowiecki řadí Rzeczycu a Królowu Wolu k Rawsku; za přirozenou hranici pokládá Pilici."
 msgstr "The website of the Tomaszów Mazowiecki powiat assigns Rzeczyca and Królowa Wola to Rawskie; it regards the Pilica as the natural boundary."
 
 msgid "J. P. Dekowski (podle I. Jaros 2001, s. 3) končí Opočinsko na západě a severu na Pilici."
@@ -916,7 +916,7 @@ msgstr "Part of Opoczyńskie by costume"
 msgid "Přehled krojů strojeludowe.net uvádí opočinský kroj i na levém břehu až po Rawu Mazowieckou, se středisky Rzeczyca a Sierzchowy."
 msgstr "The costume overview strojeludowe.net gives the Opoczno costume on the left bank as well, as far as Rawa Mazowiecka, with centres in Rzeczyca and Sierzchowy."
 
-msgid "O. Kolberg (sv. 20, 1887, s. 54) popisuje společný kroj Inowłódze a okolí Opočna."
+msgid "O. Kolberg (sv. 20, 1887, s. 54) popisuje společný kroj Inowłódze a okolí Opoczna."
 msgstr "O. Kolberg (vol. 20, 1887, p. 54) describes a common costume of Inowłódz and the Opoczno area."
 
 msgid "W. Paprocka (1970, s. 320) ho popisuje jako přechodné, které ale tvořilo určitý celek."
@@ -931,7 +931,7 @@ msgstr "A separate Masovian group"
 msgid "J. Kamocki (2021, s. 103) má Mazury rawské jako jednu ze tří menších skupin na jihu Mazovska."
 msgstr "J. Kamocki (2021, p. 103) has the Mazurzy rawscy as one of three smaller groups in the south of Mazowsze."
 
-msgid "Okolí Radomi a Kozienice"
+msgid "Okolí Radomi a Kozienic"
 msgstr "The Radom area and Kozienice"
 
 msgid "Hranice Malopolska a Mazovska v nářečí"
@@ -956,12 +956,12 @@ msgid "O. Kolberg (sv. 20, 1887, s. 57) popisuje kroj okolí Kozienic zvlášť,
 msgstr "O. Kolberg (vol. 20, 1887, p. 57) describes the costume of the Kozienice area separately, in the section Radomskie."
 
 msgid "Průvodce D. Delekty a K. Zające (2010, s. 48) jmenuje osm vesnic, kde se zkoumal slavnostní ženský kroj okolí Kozienic."
-msgstr "The guide by D. Delekta and K. Zając (2010, p. 48) names eight villages where the festive women's costume of the Kozienice area was studied."
+msgstr "The guide by D. Delekta and K. Zając (2010, p. 48) names eight villages where the festive women’s costume of the Kozienice area was studied."
 
 msgid "<1>Tato mapa</1> má Rawsko jako skupinu Mazovska. Gminy Rzeczyca, Cielądz, Lubochnia a sever gminy Inowłódz jsou v ní vyznačené šrafou jako přechod k Opočinsku."
 msgstr "<1>This map</1> has Rawskie as a group of Mazowsze. The gminas of Rzeczyca, Cielądz and Lubochnia and the north of the gmina of Inowłódz are hatched within it as a transition to Opoczyńskie."
 
-msgid "Zařazení v mapě po obcích: Rawsko, levý břeh Pilice, okolí Radomi a Kozienice"
+msgid "Zařazení v mapě po obcích: Rawsko, levý břeh Pilice, okolí Radomi a Kozienic"
 msgstr "Classification on the map by municipality: Rawskie, the left bank of the Pilica, the Radom area and Kozienice"
 
 msgid "Mazowsze (Rawskie), přechod: Opoczyńskie"
@@ -976,7 +976,7 @@ msgstr "the ensemble identifies with Rawskie (2015)"
 msgid "Małopolska (Opoczyńskie), přechod: Rawskie"
 msgstr "Małopolska (Opoczyńskie), transition: Rawskie"
 
-msgid "společný kroj s okolím Opočna (Kolberg 1887)"
+msgid "společný kroj s okolím Opoczna (Kolberg 1887)"
 msgstr "costume shared with the Opoczno area (Kolberg 1887)"
 
 msgid "levý břeh Pilice v dosahu opočinského kroje"
@@ -1117,8 +1117,8 @@ msgstr "Internally divided"
 msgid "Szeliga (1857, podle Kolberga 1882) má na sever od čáry Lubicz – Kikół – Skrwilno – Okalewo vlastní Dobrzyniaky, na jih lid podobný Mazurům, který se ale za Dobrzyniaky pokládá také."
 msgstr "Szeliga (1857, according to Kolberg 1882) has the Dobrzyniacy proper north of the line Lubicz – Kikół – Skrwilno – Okalewo and, to the south, people similar to the Mazurzy who nevertheless also consider themselves Dobrzyniacy."
 
-msgid "A. Zakrzewski (podle časopisu Wisła 1902, s. 111–112) má Dobrzyniaky v mazurské skupině."
-msgstr "A. Zakrzewski (according to the journal Wisła 1902, pp. 111–112) has the Dobrzyniacy in the Mazurzy group."
+msgid "A. Zakrzewski (podle časopisu Wisła 1902, s. 111–112) má Dobrzyniaky v mazurské (mazovské) skupině."
+msgstr "A. Zakrzewski (according to the journal Wisła 1902, pp. 111–112) has the Dobrzyniacy in the Mazurzy (Masovian) group."
 
 msgid "Mapa makroregionů Národního institutu kultury a dědictví venkova je řadí k Mazovsku (podle Portalu Kujawského 2026)."
 msgstr "The map of macro-regions of the National Institute of Rural Culture and Heritage assigns it to Mazowsze (according to Portal Kujawski 2026)."
@@ -1174,7 +1174,7 @@ msgstr "Ziemia chełmińska i dobrzyńska"
 msgid "vnitřní hranice Dobrzyńska (Szeliga 1857)"
 msgstr "internal boundary of ziemia dobrzyńska (Szeliga 1857)"
 
-msgid "Lubawsko; u Nového Města Lubawského prvky warmijské a mazurské kultury (Kamocki 2021, s. 138)"
+msgid "Lubawsko; u Nového Města Lubawského prvky varmijské a mazurské kultury (Kamocki 2021, s. 138)"
 msgstr "ziemia lubawska; near Nowe Miasto Lubawskie elements of Warmian and Masurian culture (Kamocki 2021, p. 138)"
 
 msgid "Kališ patří dějinami k Velkopolsku, leží ale u Sieradzka. V letech 1815–1918 oddělovala řeka Prosna Rusko od Pruska a prameny se liší v tom, nakolik rozdělila i lidovou kulturu."
@@ -1213,8 +1213,8 @@ msgstr "Z. Stieber (1933, according to the dialect overview) finds a feature of 
 msgid "Řeka jako hranice"
 msgstr "The river as a boundary"
 
-msgid "Vesnice rozdělily až zábory"
-msgstr "The villages were divided only by the partitions"
+msgid "Vesnice rozdělilo až dělení Polska"
+msgstr "The villages were not divided until the partitions"
 
 msgid "Esej místního autora S. Jeziorného (2021) píše, že oba břehy byly dřív jedním společenstvím. Zároveň uvádí, že řeka byla hranicí už od 10. století."
 msgstr "An essay by the local author S. Jeziorny (2021) says that the two banks used to be one community. It also states that the river had been a border since as early as the 10th century."
@@ -1232,7 +1232,7 @@ msgid "Kališsko; velkopolská čapka u Stawiszyna (Ciszewski 1889)"
 msgstr "Kaliskie; Wielkopolska cap near Stawiszyn (Ciszewski 1889)"
 
 msgid "v Kolbergově oddílu Kaliskie, v 16. století vojvodství sieradzké"
-msgstr "in Kolberg's section Kaliskie, in the 16th century the Sieradz voivodeship"
+msgstr "in Kolberg’s section Kaliskie, in the 16th century the Sieradz voivodeship"
 
 msgid "levý břeh, dříve wieluńská země"
 msgstr "left bank, formerly the Wieluń land"
@@ -1240,8 +1240,8 @@ msgstr "left bank, formerly the Wieluń land"
 msgid "pravý břeh Prosny"
 msgstr "right bank of the Prosna"
 
-msgid "Prameny se liší ve třech věcech: kam až Kašubové sahají, zda jde o národopisnou skupinu, nebo národ, a zda byli Slovinci samostatní. Slovinci byli evangelíci u jezer Łebsko a Gardno; po roce 1945 většinou odešli do Německa."
-msgstr "The sources differ on three points: how far the Kashubians extend, whether they are an ethnographic group or a nation, and whether the Slovincians were separate. The Slovincians were Protestants living by lakes Łebsko and Gardno; after 1945 most of them left for Germany."
+msgid "Prameny se liší ve třech věcech: kam až Kašubové sahají, zda jde o národopisnou skupinu, nebo národ, a zda byli Slovinci samostatní. Slovinci byli evangelíci u jezer Łebsko a Gardno; po roce 1945 většinou odešli nebo byli vysídleni do Německa."
+msgstr "The sources differ on three points: how far the Kashubians extend, whether they are an ethnographic group or a nation, and whether the Slovincians were separate. The Slovincians were Protestants living by lakes Łebsko and Gardno; after 1945 most of them left or were expelled to Germany."
 
 msgid "Slovinci"
 msgstr "Slovincians"
@@ -1265,7 +1265,7 @@ msgid "Z. Szultka (2003, s. 11) pokládá jméno Slovinci, ať už pro lid, nebo
 msgstr "Z. Szultka (2003, p. 11) considers the name Slovincians, whether for the people or for the language, an invention of linguists."
 
 msgid "Samostatná řeč, stejné jméno mluvčích"
-msgstr "A separate language, speakers with the same name"
+msgstr "A separate language, whose speakers also called themselves Kashubians"
 
 msgid "F. Lorentz (1903, s. 2 a 8–9) odděluje slovinštinu od kašubštiny; mluvčí se podle něj nazývali Kašuby."
 msgstr "F. Lorentz (1903, pp. 2 and 8–9) separates Slovincian from Kashubian; according to him, its speakers called themselves Kashubians."
@@ -1354,7 +1354,7 @@ msgstr "A. Fischer (1926, p. 14) lists it with Kujawy because, according to him,
 msgid "K Pomoří podle tradiční kultury"
 msgstr "Part of Pomerania by traditional culture"
 
-msgid "Přehled krojů strojeludowe.net klade Kociewí na Pomoří a tradiční kulturu oblasti spojuje s pomořskou."
+msgid "Přehled krojů strojeludowe.net klade Kociewie na Pomoří a tradiční kulturu oblasti spojuje s pomořskou."
 msgstr "The costume overview strojeludowe.net places Kociewie in Pomerania and links the traditional culture of the area with that of Pomerania."
 
 msgid "Užší"
@@ -1369,7 +1369,7 @@ msgstr "Broader, including the Świecie and Tczew areas"
 msgid "B. Ocieczek a Z. Gierczyk (s. 33) je vymezují na jihu obcemi Łążek, Drzycim a Gruczno, na severu čarou Pszczółki – Trąbki Wielkie, na západě obcemi Nowy Wiec, Wysin, Liniewo, Stare Polaszki, Konarzyny, Czarna Woda, Szlachta a Linówek."
 msgstr "B. Ocieczek and Z. Gierczyk (p. 33) delimit it in the south by the villages of Łążek, Drzycim and Gruczno, in the north by the line Pszczółki – Trąbki Wielkie, and in the west by the villages of Nowy Wiec, Wysin, Liniewo, Stare Polaszki, Konarzyny, Czarna Woda, Szlachta and Linówek."
 
-msgid "Přehled krojů strojeludowe.net uvádí powiaty Tczew, Starogard Gdański a Świecie a rozsah kroje ztotožňuje s hranicemi Kociewí."
+msgid "Přehled krojů strojeludowe.net uvádí powiaty Tczew, Starogard Gdański a Świecie a rozsah kroje ztotožňuje s hranicemi Kociewie."
 msgstr "The costume overview strojeludowe.net gives the powiats of Tczew, Starogard Gdański and Świecie and equates the extent of the costume with the boundaries of Kociewie."
 
 msgid "Ankety mezi mladými lidmi (A. Łucarz 2013, s. 186): vztah ke Kociewiu uvedlo 25 % dotázaných ve Świeci, podle staršího šetření (K. Chamska a J. Radzewicz 2011) 68 % ve Starogardu a 36 % v Tczewě."
@@ -1423,8 +1423,8 @@ msgstr "Zabory"
 msgid "Vlastní kraj mezi Brdou a Czarnou Wodou"
 msgstr "A region in its own right between the Brda and the Czarna Woda"
 
-msgid "Starší dějepisné práce (Karasiewicz 1920) tak popisují středověkou správní oblast Zaborze."
-msgstr "This is how older historical works (Karasiewicz 1920) describe the medieval administrative area of Zaborze."
+msgid "K. Karasiewicz (1920) tak popisuje středověkou správní oblast Zaborze."
+msgstr "This is how K. Karasiewicz (1920) describes the medieval administrative area of Zaborze."
 
 msgid "Část Kašub"
 msgstr "Part of Kashubia"
@@ -1445,7 +1445,7 @@ msgid "Jihovýchodní okraj"
 msgstr "South-eastern edge"
 
 msgid "Borowiacký"
-msgstr "Borowiak"
+msgstr "Part of Bory Tucholskie"
 
 msgid "Dombrowicz a Gotowski (2016) řadí k borům Zalesie Królewskie v gmině Świekatowo."
 msgstr "Dombrowicz and Gotowski (2016) count Zalesie Królewskie in the gmina of Świekatowo as part of Bory Tucholskie."
@@ -1475,10 +1475,10 @@ msgid "Kosznajderia a okolí"
 msgstr "Kosznajderia and its surroundings"
 
 msgid "Zalesie Królewskie borowiacké (2016)"
-msgstr "Zalesie Królewskie is Borowiak (2016)"
+msgstr "Zalesie Królewskie is part of Bory Tucholskie (2016)"
 
 msgid "roh Fischerova čtyřúhelníku; u Krajny viz území 10"
-msgstr "corner of Fischer's quadrilateral; for Krajna see area 10"
+msgstr "corner of Fischer’s quadrilateral; for Krajna see area 10"
 
 msgid "U Krajny se prameny liší v tom, zda patří k Velkopolsku, nebo k Pomoří, a kde u Koronowa končí. U Pałuk jde hlavně o Mogilno."
 msgstr "For Krajna the sources differ on whether it belongs to Wielkopolska or to Pomerania, and on where it ends near Koronowo. For Pałuki the main question is Mogilno."
@@ -1501,11 +1501,11 @@ msgstr "K. Kołatka (p. 191) places Krajna where Wielkopolska and Pomerania meet
 msgid "Popis polských zemí (1904, s. 205 a 358) píše, že se jejich řeč blíží západopruské."
 msgstr "The description of the Polish lands (1904, pp. 205 and 358) says that their speech is close to that of West Prussia."
 
-msgid "Východní hranice podle nakielského powiatu"
+msgid "Východní hranice podle nakielského powiatu (okresu)"
 msgstr "Eastern boundary following the Nakło powiat"
 
 msgid "Kołatka (s. 190–191, podle E. Calliera 1886) ji vede po Brdě, koronowských jezerech a dál přes jmenované vesnice."
-msgstr "Kołatka (pp. 190–191, according to E. Callier 1886) runs it along the Brda and the Koronowo lakes and on through the villages named."
+msgstr "Kołatka (pp. 190–191, according to E. Callier 1886) runs it along the Brda and the Koronowo lakes and on through a series of villages that are named."
 
 msgid "Pałuky"
 msgstr "Pałuki"
@@ -1552,7 +1552,7 @@ msgstr "core of Pałuki"
 msgid "okraj Pałuk a Kujav"
 msgstr "edge of Pałuki and Kujawy"
 
-msgid "Dnes se Warmie a Mazury uvádějí jako jeden celek, dějinami, vyznáním i nářečím jde o dvě území. Nejasné je zařazení okolí Ostródy. Po roce 1945 se velká část obyvatel vyměnila."
+msgid "Dnes se Varmie a Mazury uvádějí jako jeden celek, dějinami, vyznáním i nářečím jde o dvě území. Nejasné je zařazení okolí Ostródy. Po roce 1945 se velká část obyvatel vyměnila."
 msgstr "Today Warmia and Masuria are given as one whole; by history, religion and dialect they are two areas. The classification of the Ostróda area is unclear. After 1945 a large part of the population was replaced."
 
 msgid "Jeden, nebo dva kraje"
@@ -1561,7 +1561,7 @@ msgstr "One region or two"
 msgid "Dva kraje"
 msgstr "Two regions"
 
-msgid "K. Nitsch (podle W. Szulowské 2009, s. 239) kreslí hranici warmijské mluvy shodně s historickou hranicí biskupství."
+msgid "K. Nitsch (podle W. Szulowské 2009, s. 239) kreslí hranici varmijské mluvy shodně s historickou hranicí biskupství."
 msgstr "K. Nitsch (according to W. Szulowska 2009, p. 239) draws the boundary of Warmian speech along the historical boundary of the bishopric."
 
 msgid "J. Jasiński (podle Komunikatů Mazursko-Warmińských 1992, s. 397) vidí víc rozdílů než podobností."
@@ -1582,14 +1582,14 @@ msgstr "The Ostróda area"
 msgid "Přechod k Lubawsku"
 msgstr "Transition to ziemia lubawska"
 
-msgid "K. Nitsch (1932, podle Szulowské, s. 241–242) popisuje část bez mazuření jako přechod od warmijského nářečí k lubawskému."
+msgid "K. Nitsch (1932, podle Szulowské, s. 241–242) popisuje část bez mazuření jako přechod od varmijského nářečí k lubawskému."
 msgstr "K. Nitsch (1932, according to Szulowska, pp. 241–242) describes the part without mazurzenie as a transition from the Warmian dialect to that of Lubawa."
 
 msgid "Mimo Mazury podle obyvatel"
 msgstr "Outside Masuria according to the inhabitants"
 
 msgid "M. Toeppen (1870, s. V–VII) píše, že se obyvatelé tehdejšího okresu Osterode k Mazurům nepočítali."
-msgstr "M. Toeppen (1870, pp. V–VII) writes that the inhabitants of the then district of Osterode did not count themselves as Masurians."
+msgstr "M. Toeppen (1870, pp. V–VII) writes that the inhabitants of the then district of Osterode (Ostróda) did not count themselves as Masurians."
 
 msgid "Mazury jen na jihu"
 msgstr "Masuria only in the south"
@@ -1597,7 +1597,7 @@ msgstr "Masuria only in the south"
 msgid "Krosta (1875, s. 5) má za mazurský jen jih tohoto okresu."
 msgstr "Krosta (1875, p. 5) regards only the south of this district as Masurian."
 
-msgid "Warmie"
+msgid "Varmie"
 msgstr "Warmia"
 
 msgid "Polsky mluvící jih"
@@ -1606,19 +1606,19 @@ msgstr "The Polish-speaking south"
 msgid "W. Barczewski (1918, podle B. Wolaka 2022, s. 497–502) vyjmenovává 27 farností u Olsztyna a Reszelu."
 msgstr "W. Barczewski (1918, according to B. Wolak 2022, pp. 497–502) lists 27 parishes near Olsztyn and Reszel."
 
-msgid "<1>Mapa J. Kamockého a M. Skawińského (2021)</1> má Warmii a Mazury šrafou jako smíšené území."
+msgid "<1>Mapa J. Kamockého a M. Skawińského (2021)</1> má Varmii a Mazury šrafou jako smíšené území."
 msgstr "<1>The map by J. Kamocki and M. Skawiński (2021)</1> hatches Warmia and Masuria as a mixed area."
 
-msgid "<1>Tato mapa</1> má jižní Warmii a Mazury jako dva kraje se šrafou, sever bývalého Východního Pruska jako další."
+msgid "<1>Tato mapa</1> má jižní Varmii a Mazury jako dva kraje se šrafou, sever bývalého Východního Pruska jako další."
 msgstr "<1>This map</1> has southern Warmia and Masuria as two hatched regions, and the north of former East Prussia as another."
 
-msgid "Zařazení v mapě po obcích: Warmie a Mazury"
+msgid "Zařazení v mapě po obcích: Varmie a Mazury"
 msgstr "Classification on the map by municipality: Warmia and Masuria"
 
 msgid "Warmia"
 msgstr "Warmia"
 
-msgid "jižní Warmie (Barczewski 1918)"
+msgid "jižní Varmie (Barczewski 1918)"
 msgstr "southern Warmia (Barczewski 1918)"
 
 msgid "Mazury"
@@ -1627,7 +1627,7 @@ msgstr "Mazury"
 msgid "Ostródsko: Mazury, přechod k Lubawsku, nebo zvlášť"
 msgstr "The Ostróda area: Masuria, a transition to ziemia lubawska, or separate"
 
-msgid "pomezí Warmie a Mazur"
+msgid "pomezí Varmie a Mazur"
 msgstr "borderland of Warmia and Masuria"
 
 msgid "okraj Mazur podle W. Kętrzyńského (1872)"
@@ -1645,7 +1645,7 @@ msgstr "Between the Vistula, Nogat, Dzierzgoń and Liwa"
 msgid "W. Łęga (1933, podle A. Paprot-Wielopolské 2018, s. 314) tak vymezuje malborskou zemi."
 msgstr "This is how W. Łęga (1933, according to A. Paprot-Wielopolska 2018, p. 314) delimits the Malbork land."
 
-msgid "Od Elblągu po hranici Warmie"
+msgid "Od Elblągu po hranici Varmie"
 msgstr "From Elbląg to the boundary of Warmia"
 
 msgid "R. Galon (1953, podle téže práce, s. 315) užívá zeměpisné vymezení."
@@ -1654,7 +1654,7 @@ msgstr "R. Galon (1953, according to the same work, p. 315) uses a geographical 
 msgid "Malbork, Sztum, Kwidzyn a okolí Prabut"
 msgstr "Malbork, Sztum, Kwidzyn and the Prabuty area"
 
-msgid "H. Górnowicz (1980, podle téže práce, s. 315) mluví o gdaňském Powiśle."
+msgid "H. Górnowicz (1980, podle téže práce, s. 315) mluví o gdaňském Powiśli."
 msgstr "H. Górnowicz (1980, according to the same work, p. 315) speaks of a Gdańsk Powiśle."
 
 msgid "Souvislé polské osídlení jen na Sztumsku"
@@ -1739,7 +1739,7 @@ msgid "Kwaśniewska (2023, s. 422 a 439–440) popisuje, jak soubory a muzea už
 msgstr "Kwaśniewska (2023, pp. 422 and 439–440) describes how ensembles and museums use the Pyrzyce costume and the Jamno heritage."
 
 msgid "<1>Mapa J. Kamockého a M. Skawińského (2021)</1> má kraje osadníků jednou barvou a pojmenovává je podle krajů."
-msgstr "<1>The map by J. Kamocki and M. Skawiński (2021)</1> has the settlers' regions in a single colour and names them by region."
+msgstr "<1>The map by J. Kamocki and M. Skawiński (2021)</1> has the settlers’ regions in a single colour and names them by region."
 
 msgid "<1>Mapa Atlasu polských lidových krojů (2018)</1> nechává většinu západu a severu prázdnou."
 msgstr "<1>The map of the Atlas of Polish Folk Costumes (2018)</1> leaves most of the west and north blank."
@@ -1789,8 +1789,8 @@ msgstr "Eastern Silesia"
 msgid "Původně malopolské pomezí"
 msgstr "Originally a borderland of Małopolska"
 
-msgid "Přehled nářečí gwarypolskie.uw.edu.pl uvádí u Mysłowic, Pszczyny, Katovic, Chorzowa a Tarnowských Hor původní malopolské znaky; vysvětluje je připojením ke Slezsku kolem roku 1188 a krakovskou diecézí do roku 1821."
-msgstr "The dialect overview gwarypolskie.uw.edu.pl notes original Małopolska features near Mysłowice, Pszczyna, Katowice, Chorzów and Tarnowskie Góry; it explains them by the annexation to Silesia around 1188 and by the Kraków diocese until 1821."
+msgid "Přehled nářečí gwarypolskie.uw.edu.pl uvádí u Mysłowic, Pszczyny, Katovic, Chorzowa a Tarnovských Hor původní malopolské znaky; vysvětluje je připojením ke Slezsku kolem roku 1188 a krakovskou diecézí do roku 1821."
+msgstr "The dialect overview gwarypolskie.uw.edu.pl notes original Małopolska features near Mysłowice, Pszczyna, Katowice, Chorzów and Tarnowskie Góry; it explains them by the area’s incorporation into Silesia around 1188 and by its belonging to the diocese of Kraków until 1821."
 
 msgid "Slezské"
 msgstr "Silesian"
@@ -1804,8 +1804,8 @@ msgstr "Siewierz"
 msgid "Mezi oběma zeměmi"
 msgstr "Between the two lands"
 
-msgid "Zeměpisný slovník (sv. 10, 1889) popisuje kraj od roku 1337 jako těšínský, od 15. století jako statek krakovských biskupů a roku 1790 připojený ke Koruně."
-msgstr "The geographical dictionary (Słownik geograficzny, vol. 10, 1889) describes the region as belonging to Cieszyn from 1337, as an estate of the bishops of Kraków from the 15th century, and as annexed to the Crown in 1790."
+msgid "Zeměpisný slovník (sv. 10, 1889) popisuje kraj od roku 1337 jako těšínský, od 15. století jako statek krakovských biskupů a roku 1790 připojený k Polské koruně."
+msgstr "The geographical dictionary (Słownik geograficzny, vol. 10, 1889) describes the region as belonging to Cieszyn from 1337, as an estate of the bishops of Kraków from the 15th century, and as incorporated into the Crown lands of the Kingdom of Poland in 1790."
 
 msgid "<1>Tato mapa</1> má Dąbrowskou pánev jako skupinu Malopolska, hranice vede po Brynici."
 msgstr "<1>This map</1> has Zagłębie Dąbrowskie as a group of Małopolska; the boundary runs along the Brynica."
@@ -1820,7 +1820,7 @@ msgid "nejužší pojetí pánve"
 msgstr "narrowest conception of Zagłębie"
 
 msgid "biskupský statek do roku 1790"
-msgstr "bishops' estate until 1790"
+msgstr "bishops’ estate until 1790"
 
 msgid "jen v širších pojetích"
 msgstr "only in the broader conceptions"
@@ -1840,10 +1840,10 @@ msgstr "Costumes and dialects"
 msgid "Krojové oblasti"
 msgstr "Costume areas"
 
-msgid "I. Kaczmarzyk (2023, s. 219–221) uvádí mimo jiné kroj rozbarský, pszczyński, raciborský, opolský a oleský."
+msgid "I. Kaczmarzyk (2023, s. 219–221) uvádí mimo jiné kroj rozbarský, pszczynský, ratibořský, opolský a oleský."
 msgstr "I. Kaczmarzyk (2023, pp. 219–221) lists, among others, the costumes of Rozbark, Pszczyna, Racibórz, Opole and Olesno."
 
-msgid "Přehled krojů strojeludowe.net popisuje raciborský kroj i na Hlubčicku a v části Rybnicka."
+msgid "Přehled krojů strojeludowe.net popisuje ratibořský kroj i na Hlubčicku a v části Rybnicka."
 msgstr "The costume overview strojeludowe.net describes the Racibórz costume also in Głubczyckie and in part of the Rybnik area."
 
 msgid "Nářeční skupiny"
@@ -1861,10 +1861,10 @@ msgstr "By their own identity"
 msgid "M. Kowalski (2016, s. 121) má v tabulce 37 moravských vesnic; jsou v ní i Tworków a Bieńkowice, jejichž obyvatelé se podle K. Dejny k Moravcům nehlásili (s. 118). Raków, Tłustomosty, Sułków a Dzielów mluvily slezsky, za Moravce se ale měly (s. 117)."
 msgstr "M. Kowalski (2016, p. 121) has 37 villages of the Morawcy in his table; they include Tworków and Bieńkowice, whose inhabitants, according to K. Dejna, did not identify as Morawcy (p. 118). Raków, Tłustomosty, Sułków and Dzielów spoke Silesian but considered themselves Morawcy (p. 117)."
 
-msgid "Podle laského nářečí"
+msgid "Podle lašského nářečí"
 msgstr "By the Lach dialect"
 
-msgid "K. Dejna (1949, podle Kowalského, s. 118) počítá k laskému nářečí i Tworków a Bieńkowice, které se s Moravci neztotožňovaly."
+msgid "K. Dejna (1949, podle Kowalského, s. 118) počítá k lašskému nářečí i Tworków a Bieńkowice, které se s Moravci neztotožňovaly."
 msgstr "K. Dejna (1949, according to Kowalski, p. 118) also counts Tworków and Bieńkowice, which did not identify with the Morawcy, as part of the Lach dialect."
 
 msgid "Podle sčítání a jazyka"
@@ -1873,8 +1873,8 @@ msgstr "By census and language"
 msgid "J. Partsch (1896, s. 365) vede hranici moravštiny a polštiny podél Cyny k Bohumínu."
 msgstr "J. Partsch (1896, p. 365) runs the boundary between Moravian and Polish along the Cyna towards Bohumín."
 
-msgid "J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se ještě mluví česky."
-msgstr "J. Vyhlídal (1900, pp. 22–23) lists 25 villages near Kietrz where Czech is still spoken."
+msgid "J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se tehdy ještě mluvilo česky."
+msgstr "J. Vyhlídal (1900, pp. 22–23) lists 25 villages near Kietrz where Czech was still spoken at that time."
 
 msgid "<1>Tato mapa</1> vyznačuje Moravce po vesnicích podle Kowalského; na Hlubčicku jako stav do roku 1945. Tworków a Bieńkowice mají šrafu přechodu. Krojové oblasti nekreslí, protože k nim chybí výčty obcí."
 msgstr "<1>This map</1> marks the Morawcy by village according to Kowalski; in Głubczyckie as the situation until 1945. Tworków and Bieńkowice are hatched as a transition. It does not draw the costume areas, because there are no lists of municipalities for them."
@@ -1891,7 +1891,7 @@ msgstr "villages of the Morawcy (Kowalski 2016)"
 msgid "Górny Śląsk i Opolszczyzna, přechod: Morawcy"
 msgstr "Górny Śląsk i Opolszczyzna, transition: Morawcy"
 
-msgid "laské nářečí, s Moravci se neztotožňovaly"
+msgid "lašské nářečí, s Moravci se neztotožňovaly"
 msgstr "Lach dialect, did not identify with the Morawcy"
 
 msgid "Górny Śląsk i Opolszczyzna (Morawcy (do 1945))"
@@ -1900,7 +1900,7 @@ msgstr "Górny Śląsk i Opolszczyzna (Morawcy (until 1945))"
 msgid "slezské nářečí, za Moravce se měly"
 msgstr "Silesian dialect, considered themselves Morawcy"
 
-msgid "laské nářečí (Dejna 1949)"
+msgid "lašské nářečí (Dejna 1949)"
 msgstr "Lach dialect (Dejna 1949)"
 
 msgid "Slezské nářečí se v Dolním Slezsku stahovalo k východu a jeho zbytky zůstaly i na velkopolské straně. Chazáci u Rawicze pocházejí ze Slezska, žijí ale ve Velkopolsku. O údolí Baryczy prameny píšou jako o hranici, nebo jako o samostatném území."
@@ -2002,19 +2002,19 @@ msgstr "Barycz valley, a German-speaking district in 1890"
 msgid "polsky mluvící okolí ještě roku 1890 (Partsch 1896)"
 msgstr "surroundings still Polish-speaking in 1890 (Partsch 1896)"
 
-msgid "Prameny tu rozlišují Lachy, Valachy, Jacky a goraly. Neshodují se v tom, zda jsou Valaši goralé a zda Jackové tvoří samostatnou skupinu. Od roku 1920 území dělí státní hranice."
+msgid "Prameny tu rozlišují Lachy, Valachy, Jacky a Goraly. Neshodují se v tom, zda jsou Valaši Goralé a zda Jackové tvoří samostatnou skupinu. Od roku 1920 území dělí státní hranice."
 msgstr "Here the sources distinguish Lachs, Wallachs, Jackowie and Gorals. They disagree on whether the Wallachs are Gorals and whether the Jackowie form a separate group. Since 1920 the area has been divided by a state border."
 
 msgid "Valaši"
 msgstr "Wallachs"
 
-msgid "Obyvatelé pahorkatiny, odlišní od goralů"
+msgid "Obyvatelé pahorkatiny, odlišní od Goralů"
 msgstr "Inhabitants of the hill country, distinct from the Gorals"
 
-msgid "Zeměpisný slovník (sv. 1, 1880, s. 699–700) dělí lid na goraly, Valachy a Lachy a píše, že goralské vesnice přejímají valašské zvyky."
+msgid "Zeměpisný slovník (sv. 1, 1880, s. 699–700) dělí lid na Goraly, Valachy a Lachy a píše, že goralské vesnice přejímají valašské zvyky."
 msgstr "The geographical dictionary (vol. 1, 1880, pp. 699–700) divides the people into Gorals, Wallachs and Lachs and says that the Goral villages are adopting Wallachian customs."
 
-msgid "M. Lipok-Bierwiaczonek (2018) uvádí Lachy, Valachy a slezské goraly."
+msgid "M. Lipok-Bierwiaczonek (2018) uvádí Lachy, Valachy a slezské Goraly."
 msgstr "M. Lipok-Bierwiaczonek (2018) lists Lachs, Wallachs and Silesian Gorals."
 
 msgid "Pojmenování od sousedů"
@@ -2044,7 +2044,7 @@ msgstr "Brenna"
 msgid "Goralská"
 msgstr "Goral"
 
-msgid "R. Reinfuss (1946, s. 250) ji má na severní hranici goralů. Ke goralům ji počítá i zeměpisný slovník (sv. 3, 1882, s. 345–346, podle W. Pola 1851)."
+msgid "R. Reinfuss (1946, s. 250) ji má na severní hranici Goralů. Ke Goralům ji počítá i zeměpisný slovník (sv. 3, 1882, s. 345–346, podle W. Pola 1851)."
 msgstr "R. Reinfuss (1946, p. 250) has it on the northern boundary of the Gorals. The geographical dictionary (vol. 3, 1882, pp. 345–346, according to W. Pol 1851) also counts it among the Gorals."
 
 msgid "Kroj za řekou Białou"
@@ -2056,7 +2056,7 @@ msgstr "A later spread of the Cieszyn costume"
 msgid "T. Król (2024, s. 248–250) ho dokládá v Dankowicích až po první světové válce; v Bestwině ho vedoucí souboru pokládá za cizí."
 msgstr "T. Król (2024, pp. 248–250) documents it in Dankowice only after the First World War; in Bestwina the leader of the ensemble considers it foreign."
 
-msgid "<1>Tato mapa</1> má polskou část Těšínska jako kraj a v ní slezské goraly (Wisła, Istebna, Brenna). Českou část popisují mapy Moravy a Česka."
+msgid "<1>Tato mapa</1> má polskou část Těšínska jako kraj a v ní slezské Goraly (Wisła, Istebna, Brenna). Českou část popisují mapy Moravy a Česka."
 msgstr "<1>This map</1> has the Polish part of the Cieszyn area as a region and, within it, the Silesian Gorals (Wisła, Istebna, Brenna). The Czech part is covered by the maps of Moravia and the Czech Republic."
 
 msgid "Zařazení v mapě po obcích: Těšínské Slezsko"
@@ -2065,16 +2065,16 @@ msgstr "Classification on the map by municipality: Cieszyn Silesia"
 msgid "Śląsk Cieszyński (Górale śląscy)"
 msgstr "Śląsk Cieszyński (Górale śląscy)"
 
-msgid "slezští goralé"
+msgid "slezští Goralé"
 msgstr "Silesian Gorals"
 
-msgid "goralé (Pol 1851, Reinfuss 1946), u Valachů"
+msgid "Goralé (Pol 1851, Reinfuss 1946), u Valachů"
 msgstr "Gorals (Pol 1851, Reinfuss 1946), near the Wallachs"
 
 msgid "Śląsk Cieszyński"
 msgstr "Śląsk Cieszyński"
 
-msgid "pomezí goralů a Valachů"
+msgid "pomezí Goralů a Valachů"
 msgstr "borderland of the Gorals and the Wallachs"
 
 msgid "Valaši a těšínský kroj"
@@ -2084,7 +2084,7 @@ msgid "těšínský kroj za Białou (Król 2024)"
 msgstr "Cieszyn costume beyond the Biała (Król 2024)"
 
 msgid "V dnešním Lubušském vojvodství zůstalo po roce 1945 několik domácích polských vesnic. Prameny se liší v tom, zda měly jeden kroj a odkud jejich obyvatelé přišli. Sporné je i samo jméno Lubušsko."
-msgstr "In today's Lubusz Voivodeship several native Polish villages remained after 1945. The sources differ on whether they shared one costume and where their inhabitants came from. The very name Ziemia Lubuska is also disputed."
+msgstr "In today’s Lubusz Voivodeship several native Polish villages remained after 1945. The sources differ on whether they shared one costume and where their inhabitants came from. The very name Ziemia Lubuska is also disputed."
 
 msgid "Jméno a příslušnost"
 msgstr "Name and affiliation"
@@ -2099,13 +2099,13 @@ msgid "Nové jméno pro různá území"
 msgstr "A new name for various areas"
 
 msgid "Týž autor (s. 165) píše, že historické jméno lubuské země patří jen malé části dnešního kraje."
-msgstr "The same author (p. 165) writes that the historical name of the Lubusz land belongs to only a small part of today's region."
+msgstr "The same author (p. 165) writes that the historical name of the Lubusz land belongs to only a small part of today’s region."
 
 msgid "Region Kozła"
 msgstr "Region Kozła"
 
-msgid "Sdružení obcí (podle K. Zielińské 2021, s. 37) mluví o kulturně celistvém území, které roku 1920 rozdělila hranice."
-msgstr "The association of municipalities (according to K. Zielińska 2021, p. 37) speaks of a culturally coherent area that was divided by the border in 1920."
+msgid "Sdružení obcí tohoto jména (podle K. Zielińské 2021, s. 37) mluví o kulturně celistvém území, které roku 1920 rozdělila hranice."
+msgstr "The association of municipalities of that name (according to K. Zielińska 2021, p. 37) speaks of a culturally coherent area that was divided by the border in 1920."
 
 msgid "Původ obyvatel"
 msgstr "Origin of the inhabitants"
@@ -2114,7 +2114,7 @@ msgid "Slezané v Chwalimi"
 msgstr "Silesians in Chwalim"
 
 msgid "T. Lewaszkiewicz (2019, s. 92) uvádí, že tu odedávna mluvili slezsky; osadníci přišli v polovině 17. století ze Slezska nebo z Lužice."
-msgstr "T. Lewaszkiewicz (2019, p. 92) states that Silesian had been spoken here from time immemorial; the settlers came in the middle of the 17th century from Silesia or from Lusatia."
+msgstr "T. Lewaszkiewicz (2019, p. 92) states that Silesian had long been spoken here; the settlers came in the middle of the 17th century from Silesia or from Lusatia."
 
 msgid "Evangeličtí „Wendové“"
 msgstr "Protestant “Wends”"
@@ -2149,8 +2149,8 @@ msgstr "Ziemia Lubuska"
 msgid "obec Chwalim: slezské, nebo vlastní nářečí"
 msgstr "village of Chwalim: Silesian or its own dialect"
 
-msgid "Německé obyvatelstvo po roce 1945 odešlo a s ním zanikly krajové kroje a nářečí. Prameny proto popisují buď předválečné členění, nebo osadníky a nově vytvořený kroj."
-msgstr "The German population left after 1945, and the regional costumes and dialects disappeared with it. The sources therefore describe either the pre-war division or the settlers and a newly created costume."
+msgid "Německé obyvatelstvo po roce 1945 odešlo nebo bylo vysídleno a s ním zanikly krajové kroje a nářečí. Prameny proto popisují buď předválečné členění, nebo osadníky a nově vytvořený kroj."
+msgstr "The German population left or was expelled after 1945, and the regional costumes and dialects disappeared with it. The sources therefore describe either the pre-war division or the settlers and a newly created costume."
 
 msgid "Před rokem 1945"
 msgstr "Before 1945"
@@ -2192,7 +2192,7 @@ msgid "Průzkum souborů, D. Kasprzyk a A. Kurpiel (2015, s. 266) mluví o regio
 msgstr "Survey of ensembles, D. Kasprzyk and A. Kurpiel (2015, p. 266) speaks of a regionalism that the settlers brought with them."
 
 msgid "<1>Mapa J. Kamockého a M. Skawińského (2021)</1> má kraj mezi oblastmi osadníků."
-msgstr "<1>The map by J. Kamocki and M. Skawiński (2021)</1> has the region among the settlers' areas."
+msgstr "<1>The map by J. Kamocki and M. Skawiński (2021)</1> has the region among the settlers’ areas."
 
 msgid "<1>Tato mapa</1> má Dolní Slezsko jako kraj se šrafou bez vnitřního členění."
 msgstr "<1>This map</1> has Lower Silesia as a hatched region without internal division."
@@ -2218,7 +2218,7 @@ msgstr "The sources assign Lubelszczyzna to Małopolska or describe it as a tran
 msgid "Část Malopolska"
 msgstr "Part of Małopolska"
 
-msgid "O. Kolberg (Lubelskie I, 1883, s. 1 a 21) ho popisuje jako část Malopolska; rolníci bývalých okresů Lublin a Zamość a části Krasnystawska se podle něj tělesnými rysy málo liší od Sandoměřska a Krakovska."
+msgid "O. Kolberg (Lubelskie I, 1883, s. 1 a 21) ho popisuje jako část Malopolska; rolníci bývalých okresů Lublin a Zamość a části Krasnystawska se podle něj tělesnými rysy málo liší od rolníků na Sandoměřsku a Krakovsku."
 msgstr "O. Kolberg (Lubelskie I, 1883, pp. 1 and 21) describes it as part of Małopolska; according to him, the peasants of the former districts of Lublin and Zamość and of parts of the Krasnystaw area differ little in physical features from those of Sandomierskie and Krakowskie."
 
 msgid "Styk nářečí"
@@ -2228,7 +2228,7 @@ msgid "M. Łesiów (1994, s. 33) mluví o styku malopolských a mazovských ná�
 msgstr "M. Łesiów (1994, p. 33) speaks of the meeting of the Małopolska and Masovian dialects with Ukrainian ones."
 
 msgid "Čistá polština u Milejowa"
-msgstr "Pure Polish near Milejów"
+msgstr "“Pure” Polish near Milejów"
 
 msgid "Kolberg (1883, s. 23, podle E. Chłopického 1880) tu chválí vzorně čistou polštinu; jen protažený přízvuk připomíná Rusíny za Wieprzem."
 msgstr "Kolberg (1883, p. 23, according to E. Chłopicki 1880) praises the exemplarily pure Polish here; only the drawn-out accent recalls the Ruthenians beyond the Wieprz."
@@ -2278,8 +2278,8 @@ msgstr "A mixed belt without a sharp boundary"
 msgid "Kolberg (1890, s. 42) popisuje pás smíšených vesnic u Radzynia, Krasnegostawu a Turobina."
 msgstr "Kolberg (1890, p. 42) describes a belt of mixed villages near Radzyń, Krasnystaw and Turobin."
 
-msgid "A. Zakrzewski (Wisła 1888, s. 188) píše, že u východních okresů je těžké rozhodnout, zda patří k polskému, nebo ruskému území."
-msgstr "A. Zakrzewski (Wisła 1888, p. 188) writes that for the eastern districts it is hard to decide whether they belong to the Polish or the Ruthenian territory."
+msgid "A. Zakrzewski (Wisła 1888, s. 188) píše, že u východních okresů je těžké rozhodnout, zda patří k polskému, nebo rusínskému národopisnému území."
+msgstr "A. Zakrzewski (Wisła 1888, p. 188) writes that for the eastern districts it is hard to decide whether they belong to the Polish or the Ruthenian ethnographic territory."
 
 msgid "Západní mez východoslovanské řeči"
 msgstr "Western limit of East Slavic speech"
@@ -2287,8 +2287,8 @@ msgstr "Western limit of East Slavic speech"
 msgid "Po Lublin a Szczebrzeszyn"
 msgstr "As far as Lublin and Szczebrzeszyn"
 
-msgid "P. J. Šafařík (1842, podle A. Sobolevského 1910, s. 9) ji vede přes Drohiczyn, Łosice, Radzyń a poblíž Lublinu."
-msgstr "P. J. Šafařík (1842, according to A. Sobolevskij 1910, p. 9) runs it through Drohiczyn, Łosice, Radzyń and close to Lublin."
+msgid "P. J. Šafařík (1842, podle A. Sobolevského 1910, s. 9) ji vede přes Drohiczyn, Łosice, Radzyń a poblíž Lublinu k Szczebrzeszynu."
+msgstr "P. J. Šafařík (1842, according to A. Sobolevskij 1910, p. 9) runs it through Drohiczyn, Łosice, Radzyń and close to Lublin to Szczebrzeszyn."
 
 msgid "Východně od Zamośće a Krasnegostawu"
 msgstr "East of Zamość and Krasnystaw"
@@ -2303,7 +2303,7 @@ msgid "Podle vyznání"
 msgstr "By religion"
 
 msgid "P. Čubinskij (1872, s. 364–374) vyjmenovává 1277 osad; u 695 převažovali uniaté. Šlo o úřední ruskou výpravu."
-msgstr "P. Čubinskij (1872, pp. 364–374) lists 1,277 settlements; in 695 of them Uniates predominated. This was an official Russian expedition."
+msgstr "P. Čubinskij (1872, pp. 364–374) lists 1,277 settlements; in 695 of them Greek Catholics (Uniates) predominated. This was an official Russian expedition."
 
 msgid "Sčítání 1921 (Skorowidz miejscowości, díl 4): v gmině Mieniany bylo 80 % pravoslavných."
 msgstr "1921 census (Skorowidz miejscowości, vol. 4): in the gmina of Mieniany 80% were Orthodox."
@@ -2434,8 +2434,8 @@ msgstr "high proportion of Orthodox"
 msgid "roku 1921 skoro bez pravoslavných"
 msgstr "almost no Orthodox in 1921"
 
-msgid "Od západu sem přicházeli Mazuři, od severovýchodu Litevci a od jihovýchodu Bělorusové. Litevské vesnice leží kolem Puńska a Sejn."
-msgstr "The Mazurzy came here from the west, the Lithuanians from the north-east and the Belarusians from the south-east. The Lithuanian villages lie around Puńsk and Sejny."
+msgid "Od západu sem přicházeli Mazuři (z Mazovska), od severovýchodu Litevci a od jihovýchodu Bělorusové. Litevské vesnice leží kolem Puńska a Sejn."
+msgstr "The Mazurzy (from Masovia) came here from the west, the Lithuanians from the north-east and the Belarusians from the south-east. The Lithuanian villages lie around Puńsk and Sejny."
 
 msgid "Litevské vesnice"
 msgstr "Lithuanian villages"
@@ -2446,7 +2446,7 @@ msgstr "By language and nationality"
 msgid "E. Volter (1901, s. 32–93) uvádí řeč a národnost po obcích; v Romanowcích mluvili litevsky i lidé vedení jako Poláci."
 msgstr "E. Volter (1901, pp. 32–93) gives language and nationality by village; in Romanowce people recorded as Poles also spoke Lithuanian."
 
-msgid "Sčítání 1921 (Skorowidz miejscowości, díl 5): Litevců bylo v gmině Krasnowo 1931 a v gmině Sejwy 1689."
+msgid "Sčítání 1921 (Skorowidz miejscowości, díl 5): v gmině Krasnowo žilo 1 931 Litevců a v gmině Sejwy 1 689."
 msgstr "1921 census (Skorowidz miejscowości, vol. 5): there were 1,931 Lithuanians in the gmina of Krasnowo and 1,689 in the gmina of Sejwy."
 
 msgid "Dnešní většina jen v Puńsku"
@@ -2459,7 +2459,7 @@ msgid "Polská nářečí"
 msgstr "Polish dialects"
 
 msgid "Východ severokresový, západ mazurský"
-msgstr "Northern Borderland dialect in the east, Masurian in the west"
+msgstr "Northern Borderlands (Kresy) dialect in the east, Masurian in the west"
 
 msgid "T. Zdancewicz (podle L. Bednarczuka 2017, s. 101–102) vede hranici přes Rutku-Tartak, Szypliszki a Giby."
 msgstr "T. Zdancewicz (according to L. Bednarczuk 2017, pp. 101–102) runs the boundary through Rutka-Tartak, Szypliszki and Giby."
@@ -2467,7 +2467,7 @@ msgstr "T. Zdancewicz (according to L. Bednarczuk 2017, pp. 101–102) runs the 
 msgid "Východní větev Mazurů"
 msgstr "An eastern branch of the Mazurzy"
 
-msgid "A. Zakrzewski (Wisła 1888, s. 190) tak zařazuje augustowský lid."
+msgid "A. Zakrzewski (Wisła 1888, s. 190) tak zařazuje augustovský lid."
 msgstr "This is how A. Zakrzewski (Wisła 1888, p. 190) classifies the people of the Augustów area."
 
 msgid "Lipsk"
@@ -2494,8 +2494,8 @@ msgstr "Lithuanian majority (1901–2002)"
 msgid "litevské vesnice vedle polských"
 msgstr "Lithuanian villages alongside Polish ones"
 
-msgid "severokresová polská nářečí"
-msgstr "Northern Borderland Polish dialects"
+msgid "severokresová polská nářečí (z bývalého severovýchodu Polska)"
+msgstr "Northern Borderlands (Kresy) dialects of Polish"
 
 msgid "běloruská řeč kolem roku 1900"
 msgstr "Belarusian speech around 1900"
@@ -2549,7 +2549,7 @@ msgid "Mazowsze"
 msgstr "Mazowsze"
 
 msgid "jen v širokém pojetí W. Pola"
-msgstr "only in W. Pol's broad conception"
+msgstr "only in W. Pol’s broad conception"
 
 msgid "jádro Kurpí"
 msgstr "core of Kurpie"
@@ -2567,7 +2567,7 @@ msgid "S. Ulanowska (1884, podle O. Kolberga, Mazowsze III, 1887, s. 24) píše,
 msgstr "S. Ulanowska (1884, according to O. Kolberg, Mazowsze III, 1887, p. 24) writes that people near Parysów, Garwolin and Żelechów called themselves Podlasianie, not Mazurzy."
 
 msgid "Kolberg to v poznámce vysvětluje zařazením do podlaského vojvodství; vlastní Podlasany klade až k Siedlcům, Sokołowu a Drohiczynu."
-msgstr "In a note Kolberg explains this by the area's inclusion in the Podlasie voivodeship; he places the Podlasianie proper only near Siedlce, Sokołów and Drohiczyn."
+msgstr "In a note Kolberg explains this by the area’s inclusion in the Podlasie voivodeship; he places the Podlasianie proper only near Siedlce, Sokołów and Drohiczyn."
 
 msgid "Rozsah Kołbielska a jeho kroje"
 msgstr "Extent of Kołbielskie and its costume"
@@ -2576,7 +2576,7 @@ msgid "Mezi Otwockem, Mińskem Mazowieckým a Garwolinem"
 msgstr "Between Otwock, Mińsk Mazowiecki and Garwolin"
 
 msgid "Sornat (2018, s. 140) to uvádí podle gminy Kołbiel; jméno regionu se podle téže práce (s. 140–141) úředně ujalo až po druhé světové válce."
-msgstr "Sornat (2018, p. 140) gives this following the gmina of Kołbiel; according to the same work (pp. 140–141), the name of the region became officially established only after the Second World War."
+msgstr "Sornat (2018, p. 140) gives this on the authority of the gmina of Kołbiel; according to the same work (pp. 140–141), the name of the region became officially established only after the Second World War."
 
 msgid "K. Braun (1999, s. 46) klade region mezi stejná města a Vislu a rozlišuje v něm kroj kołbielský a garwolinský; garwolinský zanikl mezi válkami."
 msgstr "K. Braun (1999, p. 46) places the region between the same towns and the Vistula and distinguishes a Kołbiel and a Garwolin costume within it; the Garwolin costume died out between the wars."
@@ -2605,10 +2605,10 @@ msgstr "centre of folk art of Kołbielskie (Błachowski 1973)"
 msgid "sami se nazývali Podlasany (Ulanowska 1884)"
 msgstr "called themselves Podlasianie (Ulanowska 1884)"
 
-msgid "Mezi goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzané a několik skupin Lachů. Prameny se liší v tom, které vesnice jsou ještě goralské. Část jmen zavedli až badatelé nebo vznikla jako přezdívka."
+msgid "Mezi Goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzané a několik skupin Lachů. Prameny se liší v tom, které vesnice jsou ještě goralské. Část jmen zavedli až badatelé nebo vznikla jako přezdívka."
 msgstr "Between the Gorals and the Krakowiacy lies a belt of transitional groups: the Kliszczacy, the Zagórzanie and several groups of Lachy. The sources differ on which villages are still Goral. Some of the names were introduced only by scholars or arose as nicknames."
 
-msgid "Kde goralé na severu končí"
+msgid "Kde Goralé na severu končí"
 msgstr "Where the Gorals end in the north"
 
 msgid "Hranice od Szczyrku po Łącko, severně od ní přechodný pás"
@@ -2623,13 +2623,13 @@ msgstr "North of it he has a transitional belt, for example Wilkowice, Łodygowi
 msgid "Dál na sever"
 msgstr "Further north"
 
-msgid "W. Pol (1851) a S. Udziela (podle Reinfusse) počítají ke goralům i velkou část tohoto pásu a Lachy sądecké."
+msgid "W. Pol (1851) a S. Udziela (podle Reinfusse) počítají ke Goralům i velkou část tohoto pásu a Lachy sądecké."
 msgstr "W. Pol (1851) and S. Udziela (according to Reinfuss) also count a large part of this belt and the Lachy Sądeckie among the Gorals."
 
 msgid "Podle toho, za koho se lidé mají"
-msgstr "By what people consider themselves to be"
+msgstr "By self-identification"
 
-msgid "R. Reinfuss (1946, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům."
+msgid "R. Reinfuss (1946, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke Goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům."
 msgstr "R. Reinfuss (1946, p. 244): in Kocierz, Rzyki and Krzeszów people identified as Gorals, in Targanice, Śleszowice, Tarnawa Dolna, Mucharz and Dobra as Lachy."
 
 msgid "Kliščáci a Babohorci"
@@ -2638,7 +2638,7 @@ msgstr "Kliszczacy and Babiogórcy"
 msgid "Kliščáků 14 vesnic"
 msgstr "14 villages of the Kliszczacy"
 
-msgid "W. Pol (1851, s. 123) je jmenuje a dodává, že se sami nazývají goraly."
+msgid "W. Pol (1851, s. 123) je jmenuje a dodává, že se sami nazývají Goraly."
 msgstr "W. Pol (1851, p. 123) names them and adds that they call themselves Gorals."
 
 msgid "Kliščáků 22 vesnic"
@@ -2686,7 +2686,7 @@ msgstr "The website of the Limanowa powiat lists the Lachy od Dobrej in eleven v
 msgid "Lachové sądečtí"
 msgstr "Lachy Sądeckie"
 
-msgid "Mimo goraly"
+msgid "Mimo Goraly"
 msgstr "Outside the Gorals"
 
 msgid "Portál Etnozagroda a J. Kamocki (2021, s. 19–20) užívají jméno Lachy Sądeckie."
@@ -2695,7 +2695,7 @@ msgstr "The Etnozagroda portal and J. Kamocki (2021, pp. 19–20) use the name L
 msgid "Goralé od Sącze"
 msgstr "Gorals of Sącz"
 
-msgid "W. Pol (1851, s. 117–118) je popisuje jako goraly z roviny, Równiaky."
+msgid "W. Pol (1851, s. 117–118) je popisuje jako Goraly z roviny, Równiaky."
 msgstr "W. Pol (1851, pp. 117–118) describes them as Gorals of the plain, Równiaki."
 
 msgid "Goralé u Dunajce"
@@ -2704,10 +2704,10 @@ msgstr "Gorals by the Dunajec"
 msgid "Dvě skupiny, různá jména"
 msgstr "Two groups, different names"
 
-msgid "W. Pol (1851, s. 116–117) má goraly od Łącka a od Krościenka a píše, že společné jméno nemají."
+msgid "W. Pol (1851, s. 116–117) má Goraly od Łącka a od Krościenka a píše, že společné jméno nemají."
 msgstr "W. Pol (1851, pp. 116–117) has the Gorals of Łącko and of Krościenko and writes that they have no common name."
 
-msgid "Portál Etnozagroda odlišuje goraly sądecké a szczawnické; szczawničtí se podle něj dnes spojují s obyvateli obou vesnic Sromowce pod jménem pieninští goralé."
+msgid "Portál Etnozagroda odlišuje Goraly sądecké a szczawnické; szczawničtí se podle něj dnes spojují s obyvateli obou vesnic Sromowce pod jménem pieninští Goralé."
 msgstr "The Etnozagroda portal distinguishes the Górale sądeccy and the Górale szczawniccy; according to it, the latter are today grouped with the inhabitants of the two villages of Sromowce under the name Górale pienińscy."
 
 msgid "Ochotnica zvlášť, nebo u Łącka"
@@ -2716,10 +2716,10 @@ msgstr "Ochotnica separate or with Łącko"
 msgid "W. Pol (1851) ji počítá k Łącku, Portál Etnozagroda ji uvádí jako samostatnou skupinu."
 msgstr "W. Pol (1851) counts it with Łącko; the Etnozagroda portal gives it as a separate group."
 
-msgid "<1>Tato mapa</1> vyznačuje skupiny po vesnicích podle novějších soupisů; osm vesnic mezi Babohorci a Kliščáky a okolí Rabky, Tymbarku a Jordanowa má jako přechod. Szczyrk má u goralů, Reinfussův přechodný pás vyznačuje šrafou přechodu."
-msgstr "<1>This map</1> marks the groups by village according to more recent lists; it has eight villages between the Babiogórcy and the Kliszczacy, and the areas of Rabka, Tymbark and Jordanów, as a transition. It has Szczyrk with the Gorals and hatches Reinfuss's transitional belt as a transition."
+msgid "<1>Tato mapa</1> vyznačuje skupiny po vesnicích podle novějších soupisů; osm vesnic mezi Babohorci a Kliščáky a okolí Rabky, Tymbarku a Jordanowa má jako přechod. Szczyrk má u Goralů, Reinfussův přechodný pás vyznačuje šrafou přechodu."
+msgstr "<1>This map</1> marks the groups by village according to more recent lists; it has eight villages between the Babiogórcy and the Kliszczacy, and the areas of Rabka, Tymbark and Jordanów, as a transition. It has Szczyrk with the Gorals and hatches Reinfuss’s transitional belt as a transition."
 
-msgid "Zařazení v mapě po obcích: Severní hranice goralů"
+msgid "Zařazení v mapě po obcích: Severní hranice Goralů"
 msgstr "Classification on the map by municipality: The northern boundary of the Gorals"
 
 msgid "Góralszczyzna (Kliszczacy), přechod: Górale babiogórscy"
@@ -2764,7 +2764,7 @@ msgstr "centre of the Lachy Sądeckie"
 msgid "Góralszczyzna (Górale łąccy)"
 msgstr "Góralszczyzna (Górale łąccy)"
 
-msgid "goralé od Łącka, nebo zvláštní skupina"
+msgid "Goralé od Łącka, nebo zvláštní skupina"
 msgstr "Gorals of Łącko or a distinct group"
 
 msgid "Hranice z let 1920–1924 rozdělila vesnice se stejným nářečím mezi dva státy. Polské práce řadí nářečí k polským, slovenské ho pokládají za pomezní nebo přechodné. Obě strany přitom vymezují téměř tytéž obce."
@@ -2776,7 +2776,7 @@ msgstr "Dialect"
 msgid "Polské"
 msgstr "Polish"
 
-msgid "M. Małecki (1938, s. 38–39, 56–57 a 72–73) uvádí na Spiši 46 a na Oravě 23 polských vesnic a k nim čtyři na Kysucích. Psal v době, kdy Polsko část území zabralo."
+msgid "M. Małecki (1938, s. 38–39, 56–57 a 72–73) uvádí na Spiši 46 a na Oravě 23 polských vesnic a k nim čtyři na Kysucích. Psal v době, kdy Polsko část území připojilo."
 msgstr "M. Małecki (1938, pp. 38–39, 56–57 and 72–73) gives 46 Polish villages in Spisz and 23 in Orawa, plus four in Kysuce. He was writing at a time when Poland had annexed part of the territory."
 
 msgid "Goralské, pomezní nebo přechodné"
@@ -2806,7 +2806,7 @@ msgstr "Identity of the inhabitants"
 msgid "Na polské Spiši"
 msgstr "In Polish Spisz"
 
-msgid "I. Kulak (2023, s. 33): 77 % dotázaných uvedlo Poláky, 15 % Slováky, část jen Spišany. Podíl Slováků je podle autorky nadsazený, protože přes polovinu rozhovorů vedla se staršími lidmi a ti se za Slováky pokládají častěji."
+msgid "I. Kulak (2023, s. 33): 77 % dotázaných se označilo za Poláky, 15 % za Slováky, část jen za Spišany. Podíl Slováků je podle autorky nadsazený, protože přes polovinu rozhovorů vedla se staršími lidmi a ti se za Slováky pokládají častěji."
 msgstr "I. Kulak (2023, p. 33): 77% of respondents identified as Poles, 15% as Slovaks, some only as Spiszacy. According to the author, the proportion of Slovaks is overstated, because more than half of the interviews were with older people, who more often consider themselves Slovaks."
 
 msgid "Na polské Oravě"
@@ -2824,13 +2824,13 @@ msgstr "B. Sekerášová (2022, pp. 53–55): in Novoť and Oravská Polhora Slo
 msgid "K. Nowak (2025, s. 9–10): obyvatelé Čadecka se hlásí ke Slovákům."
 msgstr "K. Nowak (2025, pp. 9–10): the inhabitants of the Čadca area identify as Slovaks."
 
-msgid "Slovo „goralé“"
+msgid "Slovo „Goralé“"
 msgstr "The word “Gorals”"
 
 msgid "Nadřazené odborné jméno"
 msgstr "A scholarly umbrella term"
 
-msgid "Polští odborníci píšou o oravských a spišských goralech."
+msgid "Polští odborníci píšou o oravských a spišských Goralech."
 msgstr "Polish scholars write of the Gorals of Orawa and Spisz."
 
 msgid "Označení sousedů"
@@ -2893,7 +2893,7 @@ msgstr "J. Šemlej (according to J. Tarnovyč 1936) runs the dialect boundary th
 msgid "Encyclopedia of Ukraine uvádí linii Ptaszkowa – Szymbark – Żmigród – Dukla – Rymanów."
 msgstr "The Encyclopedia of Ukraine gives the line Ptaszkowa – Szymbark – Żmigród – Dukla – Rymanów."
 
-msgid "Až k Rzeszowu"
+msgid "Až k Řešovu"
 msgstr "As far as Rzeszów"
 
 msgid "J. Tarnovyč (1936) popisuje mnohem širší území; Encyclopedia of Ukraine část tohoto rozšíření u Dynowa odmítá."
@@ -3052,7 +3052,7 @@ msgstr "P. Olbert (2016, p. 446) describes a Polish-Rusyn group with a small Ger
 msgid "Obyvatelé nížiny Sanu"
 msgstr "Inhabitants of the San lowland"
 
-msgid "M. Hluško (2017, s. 9, podle A. Fischera) užívá jméno pro okolí Przemyśle a Jarosławi."
+msgid "M. Hluško (2017, s. 9, podle A. Fischera) užívá jméno pro okolí Přemyšle a Jarosławi."
 msgstr "M. Hluško (2017, p. 9, according to A. Fischer) uses the name for the Przemyśl and Jarosław area."
 
 msgid "<1>Tato mapa</1> má Rusíny od Krosna po vesnicích se šrafou, stav do roku 1945. Dolinany nevyznačuje, protože chybí výčet obcí; okolí Sanoku je v kraji Ziemia przemyska i sanocka."
@@ -3085,7 +3085,7 @@ msgstr "F. Kotula (1951, pp. 9–11) distinguishes the Rzeszów, Łańcut and Pr
 msgid "Kotula (1951 a 1955) jmenuje vesnice obou prvních krojů a kolem nich přechodné pásmo; przeworský kroj po vesnicích nevymezuje."
 msgstr "Kotula (1951 and 1955) names the villages of the first two costumes and a transition zone around them; he does not delimit the Przeworsk costume by village."
 
-msgid "Osa Rzeszów – Łańcut – Przeworsk"
+msgid "Osa Řešov – Łańcut – Przeworsk"
 msgstr "The Rzeszów – Łańcut – Przeworsk axis"
 
 msgid "P. Olbert (2016, s. 453) je klade do tohoto pásu."
@@ -3100,7 +3100,7 @@ msgstr "T. Tomaszek (2021, pp. 47–49) recalls authors with a broader definitio
 msgid "Jméno z odborné literatury"
 msgstr "A name from scholarly literature"
 
-msgid "Podle Tomaszka (s. 48) ho roku 1925 zavedl J. S. Bystroń kvůli třídění."
+msgid "Podle Tomaszka (s. 48) ho roku 1925 zavedl J. S. Bystroń pro potřeby třídění."
 msgstr "According to Tomaszek (p. 48), it was introduced in 1925 by J. S. Bystroń for the purpose of classification."
 
 msgid "Kotula (1951) píše, že společné vědomí skupina nemá a že jménem Rzeszowiaci lidé rozumějí měšťany z Řešova."
@@ -3160,7 +3160,7 @@ msgstr "Lasowiacy with influence of the Łańcut costume (Kotula 1955)"
 msgid "pomezí obou skupin"
 msgstr "borderland of the two groups"
 
-msgid "Jméno Pogórzané je novodobé. Hranici proti Krakovanům na severu udávají prameny jen podle krajiny, západní a východní část dělí stará polsko-ruská hranice."
+msgid "Jméno Pogórzané je novodobé. Hranici proti Krakovanům na severu udávají prameny jen podle krajiny, západní a východní část dělí stará hranice Polska a Rusi."
 msgstr "The name Pogórzanie is modern. The sources give the boundary with the Krakowiacy in the north only by landscape; the western and eastern parts are divided by the old border between Poland and Rus."
 
 msgid "Pogórzané"
@@ -3175,7 +3175,7 @@ msgstr "P. Olbert (2016, p. 446) places the western part from the Biała to the 
 msgid "Stará politická hranice"
 msgstr "An old political border"
 
-msgid "S. Nabywaniec (1995, s. 89, podle M. Parczewského) ji pro 11.–14. století vede přes Dukelský průsmyk, Jasiołku a Babici pod Rzeszowem."
+msgid "S. Nabywaniec (1995, s. 89, podle M. Parczewského) ji pro 11.–14. století vede přes Dukelský průsmyk, Jasiołku a Babici u Řešova."
 msgstr "S. Nabywaniec (1995, p. 89, according to M. Parczewski) runs it for the 11th–14th centuries through the Dukla Pass, the Jasiołka and Babica near Rzeszów."
 
 msgid "Hranice s Krakovany"

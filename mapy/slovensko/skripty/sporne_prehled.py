@@ -66,23 +66,23 @@ BODY = [
               "Maďarský národopisný lexikon (heslo Csallóköz) ho vymezuje mezi Dunajem a Malým Dunajem od Bratislavy ke Komárnu."]),
             ("Horní a dolní ostrov",
              ["Studie ve sborníku Slovenského národního muzea (2001, s. 111) popisuje předválečné rozlišení západní části v Bratislavské župě "
-              "a východní v Komárňanské."])]),
+              "a východní v Komárenské."])]),
             ("Csilizköz", [
                 ("Zvláštní část ostrova",
                  ["J. Liszka (heslo Csilizköz) jmenuje sedm vsí mezi Dunajem a říčkou Čiliž, které obchodovaly s Győrem a Komárnem.",
-                  "Je to týchž sedm obcí, které při sčítání 1910 patřily k Rábské župě."])]),
+                  "Je to týchž sedm obcí, které při sčítání 1910 patřily k Rábské župě (Győr)."])]),
             ("Hlohovec", [
-                ("K Nitriansku", ["Roku 1910 byl v Nitrianské župě (J. Majo, s. 792)."]),
+                ("K Nitriansku", ["Roku 1910 byl v Nitranské župě (J. Majo, s. 792)."]),
                 ("K Trnavsku",
-                 ["Pátková (Slovenský národopis 1954, s. 94) počítá k trnavskému kroji některé obce Hlohovského okresu; město samo nejmenuje."]),
+                 ["Pátková (Slovenský národopis 1954, s. 94) počítá k trnavskému kroji některé obce hlohovského okresu; město samo nejmenuje."]),
                 ("K dolnímu Považí",
                  ["Publikace Tradícia v slove (s. 112) klade na dolní Považí kraj od Hlohovce po Šurany.", f"Stejně ho řadí {DNES}."])])],
         mapy=["**Mapa podle členění z roku 2025** má Žitný ostrov samostatně; všech jeho 152 katastrů leží na mapě tradičních regionů v Trnavsku."],
         vyrez=(["k:Kvetoslavov", "k:Dunajská Streda", "k:Komárno", "k:Medveďov", "k:Trnava", "k:Hlohovec"], 6),
         ku=[(["k:Kvetoslavov"], "německé osídlení západu ostrova (2012)"),
             (["k:Dunajská Streda", "k:Komárno"], "Žitný ostrov podle maďarského lexikonu"),
-            (["k:Baloň", "k:Čiližská Radvaň", "k:Kľúčovec", "k:Medveďov", "k:Ňárad", "k:Pataš", "k:Sap"], "Csilizköz; roku 1910 Rábská župa"),
-            (["k:Hlohovec"], "roku 1910 Nitrianská župa; dolní Považie (Tradícia v slove, 2025)")]),
+            (["k:Baloň", "k:Čiližská Radvaň", "k:Kľúčovec", "k:Medveďov", "k:Ňárad", "k:Pataš", "k:Sap"], "Csilizköz; roku 1910 Rábská župa (Győr)"),
+            (["k:Hlohovec"], "roku 1910 Nitranská župa; dolní Považie (Tradícia v slove, 2025)")]),
     dict(
         kod="03_piestansko", cislo="3", nazev="Piešťansko",
         podklady=[("pomezi.md", "Piešťanský kroj na obou stranách hranice Trnavska a Trenčianska")],
@@ -100,7 +100,7 @@ BODY = [
             ("Hrachovište", [
                 ("Dva kroje v jedné obci",
                  ["Obecní kronika popisuje katolický kroj blízký piešťanskému a evangelický blízký myjavskému."])])],
-        mapy=["**Mapa podle členění z roku 2025** vede hranici Stredného Považia až za Piešťany, tedy jižněji než mapa tradičních regionů."],
+        mapy=["**Mapa podle členění z roku 2025** vede hranici Stredného Považí až za Piešťany, tedy jižněji než mapa tradičních regionů."],
         vyrez=(["k:Piešťany", "k:Podolie", "k:Hrachovište", "k:Hôrka nad Váhom", "k:Veľké Orvište", "k:Banka"], 5),
         ku=[(["k:Piešťany", "k:Banka", "k:Moravany nad Váhom", "k:Hubina", "k:Ducové"], "skupina 1a piešťanského kroje"),
             (["k:Modrová", "k:Modrovka", "k:Stará Lehota", "k:Nová Lehota|Nové Mesto nad Váhom", "k:Lúka", "k:Hrádok", "k:Hôrka nad Váhom"], "skupina 1b"),
@@ -121,7 +121,7 @@ BODY = [
               f"{DNES} řadí všechny k regionu Kopanice."]),
             ("K Novému Mestu nad Váhom",
              ["Při sčítání 1910 patřily k tamnímu okresu (J. Majo, s. 802–803); Hrubá Strana, dnes část Bzinců, patřila k Moravskému Lieskovému "
-              "v Trenčianské župě.",
+              "v Trenčínské župě.",
               "Katalog krojů řadí lubinský kroj s Bzincemi k Považí."])]),
             ("Hrachovište a Vaďovce", [
                 ("Dva směry podle vyznání nebo podle doby",
@@ -133,7 +133,7 @@ BODY = [
                   "jako Hrachovište a Vaďovce."])]),
             ("Bošáca a Horná Súča", [
                 ("K myjavským kopanicím", ["Kniha z roku 2012 (s. 175) popisuje kopanice od Senice až k údolí Vláry."]),
-                ("K Trenčiansku", [f"Tatáž kniha (s. 316) je uvádí i u Trenčianska a {DNES} u Stredného Považia."])]),
+                ("K Trenčiansku", [f"Tatáž kniha (s. 316) je uvádí i u Trenčianska a {DNES} u Stredného Považí."])]),
             ("Hranice se Záhorím", [
                 ("Přibližná čára Jablonica – Prietrž – Turá Lúka – Vrbovce",
                  ["Uvádějí ji shodně kapitoly o Myjavsku i o Záhorí (2012, s. 175 a 382)."])])],
@@ -141,7 +141,7 @@ BODY = [
         vyrez=(["k:Myjava", "k:Vrbovce", "k:Moravské Lieskové", "k:Čachtice", "k:Jablonica", "k:Bošáca", "k:Horná Súča"], 4),
         ku=[(["k:Stará Turá"], "Myjavsko (2012); roku 1910 okres Nové Mesto nad Váhom"),
             (["k:Lubina", "k:Dolné Bzince", "k:Horné Bzince", "k:Hrušové"], "roku 1910 okres Nové Mesto nad Váhom"),
-            (["k:Hrubá Strana"], "dříve část Moravského Lieskového, Trenčianská župa"),
+            (["k:Hrubá Strana"], "dříve část Moravského Lieskového, Trenčínská župa"),
             (["k:Hrachovište"], "roku 1910 okres Myjava; dva kroje podle vyznání"),
             (["k:Vaďovce"], "roku 1910 okres Myjava; kroj myjavský, později lubinský"),
             (["k:Višňové|Nové Mesto nad Váhom"], "roku 1910 okres Myjava"),
@@ -151,7 +151,7 @@ BODY = [
     dict(
         kod="05_povazie_kysuce", cislo="5", nazev="Trenčiansko, Žilinsko, Kysuce a Pováží",
         podklady=[("srovnani.md", "celý")],
-        uvod="Údolí středního a horního Váhu patřilo k jedné velké Trenčianské župě. Prameny ho dělí buď podle ní, nebo podle řek a měst.",
+        uvod="Údolí středního a horního Váhu patřilo k jedné velké Trenčínské župě. Prameny ho dělí buď podle ní, nebo podle řek a měst.",
         nazory=[("", [
             ("Trenčiansko a vedle něj Žilinsko s Kysucemi",
              [f"{KNIHA}, s. 316) popisuje Trenčiansko podél středního Váhu od Bílých Karpat a Javorníků po Považský Inovec a Strážovské vrchy. Žilinské kotlině "
@@ -160,16 +160,16 @@ BODY = [
              [f"{DNES} dělí Pováží na střední a horní. Bytča a Žilina patří k hornímu, Kysuce jsou zvlášť."])]),
             ("Bánovce nad Bebravou", [
                 ("K Trenčiansku",
-                 ["Roku 1910 patřily do Trenčianské župy (Majo, s. 838), podle které se na mapě tradičních regionů řadí okrajové obce.",
+                 ["Roku 1910 patřily do Trenčínské župy (Majo, s. 838), podle které se na mapě tradičních regionů řadí okrajové obce.",
                   "Kniha z roku 2012 (s. 317) je jmenuje mezi řemeslnými středisky středního Pováží."]),
                 ("K Ponitří",
-                 [f"{DNES} je řadí ke Strednému Ponitriu; členění se opírá i o povodí a Bebrava teče do Nitry."])])],
+                 [f"{DNES} je řadí ke Strednému Ponitrí; členění se opírá i o povodí a Bebrava teče do Nitry."])])],
         mapy=["**Starší členění podle M. Benži (Kontexty 2/2011):** většina vychází z hranic bývalých žup, Kysuce ale podle něj vznikly mimo ně."],
         vyrez=(["k:Trenčín", "k:Bánovce nad Bebravou", "k:Čadca", "k:Žilina", "k:Veľká Bytča", "k:Kysucké Nové Mesto"], 8),
         ku=[(["k:Trenčín"], "střed Trenčianska"),
             (["k:Veľká Bytča"], "tradičně Trenčiansko, dnes Horné Považie"),
             (["k:Žilina", "k:Kysucké Nové Mesto", "k:Čadca"], "společná kapitola Žilinsko a Kysuce (2012)"),
-            (["k:Bánovce nad Bebravou"], "roku 1910 Trenčianská župa, dnes Stredné Ponitrie")]),
+            (["k:Bánovce nad Bebravou"], "roku 1910 Trenčínská župa, dnes Stredné Ponitrie")]),
     dict(
         kod="06_tekov_ponitrie", cislo="6", nazev="Tekov a Ponitří",
         podklady=[("pomezi.md", "Tekov a Ponitří")],
@@ -180,17 +180,17 @@ BODY = [
              [f"{KNIHA}, s. 294) jmenuje Oslany v kapitole o Tekově jako středisko řemesel.",
               "Roku 1910 byly Oslany sídlem okresu v Tekovské župě (J. Majo, s. 835)."]),
             ("K Ponitří",
-             [f"{DNES} řadí část obcí někdejšího okresu k Hornej Nitre a část ke Strednému Ponitriu."])]),
+             [f"{DNES} řadí část obcí někdejšího okresu k Horné Nitře a část ke Strednému Ponitrí."])]),
             ("Kostoľany pod Tribečom", [
                 ("Hranice stolic uvnitř obce",
-                 ["Podle obecního dokumentu (s. 10) vedla potokem Drevenica: levý břeh s kostelem sv. Jiří patřil k Tekovu, pravý s hradem Gýmeš k Nitře. Platilo to do 19. století, "
+                 ["Podle obecního dokumentu (s. 10) vedla potokem Drevenica: levý břeh s kostelem sv. Jiří patřil k Tekovu, pravý s hradem Gýmeš k Nitranské stolici. Platilo to do 19. století, "
                   "části se spojily roku 1873."]),
                 ("K Nitriansku",
-                 ["Roku 1910 má obec jediný záznam v Nitrianské župě (Majo, s. 795) a kniha z roku 2012 ji zmiňuje v kapitole o Nitriansku (s. 192 a 197)."]),
+                 ["Roku 1910 má obec jediný záznam v Nitranské župě (Majo, s. 795) a kniha z roku 2012 ji zmiňuje v kapitole o Nitriansku (s. 192 a 197)."]),
                 ("K Tekovu", [f"Tak ji řadí {DNES}."])]),
             ("Partizánske", [
                 ("Různá minulost částí města",
-                 ["Malé a Veľké Bielice byly roku 1910 v Nitrianské župě (Majo, s. 797). Šimonovany, "
+                 ["Malé a Veľké Bielice byly roku 1910 v Nitranské župě (Majo, s. 797). Šimonovany, "
                   "další z obcí, ze kterých město vzniklo, patřily k okresu Oslany v Tekovské župě (s. 835)."])])],
         mapy=["**Mapa podle členění z roku 2025** má Tekov na západě menší o dvě oddělené části, okolí Vrábel (18 katastrů) a okolí Oslan "
               "(16 katastrů). Kostoľany pod Tribečom naopak řadí k Tekovu."],
@@ -199,31 +199,31 @@ BODY = [
              "roku 1910 okres Oslany v Tekovské župě"),
             (["k:Brodzany", "k:Kolačno", "k:Malé Uherce", "k:Veľké Uherce", "k:Pažiť", "k:Veľké Kršteňany"], "roku 1910 okres Oslany v Tekovské župě"),
             (["k:Kostoľany pod Tribečom"], "hranice stolic přímo v obci"),
-            (["k:Malé Bielice", "k:Veľké Bielice"], "roku 1910 Nitrianská župa"),
+            (["k:Malé Bielice", "k:Veľké Bielice"], "roku 1910 Nitranská župa"),
             (["k:Vráble"], "tradičně Tekov, dnes Dolná Nitra")]),
     dict(
         kod="07_dolny_hron", cislo="7", nazev="Dolní Hron, Hont a Podunajsko",
-        podklady=[("pomezi.md", "Dolní Hron, Hont a někdejší Ostrihomská župa")],
-        uvod="Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nemá pro obce někdejší Ostrihomské župy vlastní region, dnešní tu vyčleňuje Podunajsko.",
-        nazory=[("Obce Ostrihomské župy (Štúrovo a okolí)", [
+        podklady=[("pomezi.md", "Dolní Hron, Hont a někdejší Ostřihomská župa")],
+        uvod="Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nemá pro obce někdejší Ostřihomské župy vlastní region, dnešní tu vyčleňuje Podunajsko.",
+        nazory=[("Obce Ostřihomské župy (Štúrovo a okolí)", [
             ("K Nitriansku a Tekovu",
-             [f"{KNIHA}, s. 192) vymezuje Nitriansko na západě a jihu Váhem a státní hranicí, na východě ale bývalou Nitrianskou župou. "
-              "O Tekovu píše, že ho od státní hranice dělí jen úzký pás (s. 293). Obce Ostrihomské župy výslovně nezařazuje.",
+             [f"{KNIHA}, s. 192) vymezuje Nitriansko na západě a jihu Váhem a státní hranicí, na východě ale bývalou Nitranskou župou. "
+              "O Tekovu píše, že ho od státní hranice dělí jen úzký pás (s. 293). Obce Ostřihomské župy výslovně nezařazuje.",
               "Farná, Keť, Kuraľany a Veľké Ludince se na obou mapách řadí k Tekovu."]),
             ("K Podunajsku", [f"Tak většinu z nich řadí {DNES}."])]),
             ("Bajtava, Chľaba, Salka a okolí", [
-                ("K Hontu", ["Roku 1910 patřily k okresům Szob a Vámosmikola v Hontianské župě (J. Majo, s. 783)."]),
+                ("K Hontu", ["Roku 1910 patřily k okresům Szob a Vámosmikola v Hontské župě (J. Majo, s. 783)."]),
                 ("K Podunajsku", [f"Tak je řadí {DNES}."])]),
             ("Podle kroje", [
                 ("Oblast krátkých sukní na dolním Hronu",
-                 ["Program obce Bruty (s. 8) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostrihomské župy."])])],
+                 ["Program obce Bruty (s. 8) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostřihomské župy."])])],
         mapy=["**Mapa podle členění z roku 2025** spojuje obě strany Hronu do Podunajska."],
         vyrez=(["k:Štúrovo", "k:Salka", "k:Pavlová", "k:Bruty", "k:Farná|Levice", "k:Veľké Ludince"], 5),
-        ku=[(["k:Bajtava", "k:Chľaba", "k:Kamenica nad Hronom", "k:Leľa", "k:Salka", "k:Malé Kosihy"], "roku 1910 Hontianská župa"),
-            (["k:Pavlová", "k:Sikenička"], "roku 1910 Hontianská župa; oblast krátkých sukní"),
-            (["k:Bruty", "k:Bíňa", "k:Kamenný Most", "k:Kamenín"], "roku 1910 Ostrihomská župa; oblast krátkých sukní"),
-            (["k:Štúrovo"], "roku 1910 Ostrihomská župa"),
-            (["k:Farná|Levice", "k:Keť", "k:Kuraľany", "k:Veľké Ludince"], "roku 1910 Ostrihomská župa; na obou mapách Tekov")]),
+        ku=[(["k:Bajtava", "k:Chľaba", "k:Kamenica nad Hronom", "k:Leľa", "k:Salka", "k:Malé Kosihy"], "roku 1910 Hontská župa"),
+            (["k:Pavlová", "k:Sikenička"], "roku 1910 Hontská župa; oblast krátkých sukní"),
+            (["k:Bruty", "k:Bíňa", "k:Kamenný Most", "k:Kamenín"], "roku 1910 Ostřihomská župa; oblast krátkých sukní"),
+            (["k:Štúrovo"], "roku 1910 Ostřihomská župa"),
+            (["k:Farná|Levice", "k:Keť", "k:Kuraľany", "k:Veľké Ludince"], "roku 1910 Ostřihomská župa; na obou mapách Tekov")]),
     dict(
         kod="08_hont_novohrad", cislo="8", nazev="Hont a Novohrad",
         podklady=[("pomezi.md", "Hont a Novohrad")],
@@ -233,26 +233,26 @@ BODY = [
              ["V. Nosáľová (Slovenský národopis 1974, s. 247) vymezuje devátou variantu hontského kroje v Plachtincích, Príbelcích a Záhorcích, ale i v Obeckově "
               "a Sklabiné, které patřily k Novohradu."]),
             ("Podle žup",
-             ["Při sčítání 1910 patřily Záhorce do Hontianské župy (J. Majo, s. 780), Obeckov a Sklabiná do Novohradské (s. 804)."])]),
+             ["Při sčítání 1910 patřily Záhorce do Hontské župy (J. Majo, s. 780), Obeckov a Sklabiná do Novohradské (s. 804)."])]),
             ("Plachtince a Veľká Čalomija", [
                 ("K Hontu",
-                 ["Dokládá to kroj (Nosáľová) i župa; u Veľké Čalomije župa podle obecních dějin.",
+                 ["U Plachtinců to dokládá kroj (Nosáľová) i župa, u Veľké Čalomije župa podle obecních dějin.",
                  "Kniha z roku 2012 (s. 68) uvádí v kapitole o Hontu místní název strapaček z Plachtinců."]),
                 ("Spojované s Novohradem",
                  [f"{KNIHA}, s. 235) má výzkum z Horných a Stredných Plachtinců a z „Veľké Čolomije“ v literatuře ke kapitole o Novohradu."])]),
             ("Záhorce", [
-                ("K Hontu", ["Župa i kroj, viz výše.", "Historie Selešťan, dnes části obce, popisuje polohu na styku obou regionů a příslušnost k Hontianské stolici."]),
+                ("K Hontu", ["Župa i kroj, viz výše.", "Historie Selešťan, dnes části obce, popisuje polohu na styku obou regionů a příslušnost k Hontské stolici."]),
                 ("K Novohradu", [f"Tak je řadí {DNES}."])]),
             ("Opatovská Nová Ves", [
-                ("K Hontu", ["Roku 1910 patřila k Hontianské župě (J. Majo, s. 780).", f"K Hontu ji řadí i {DNES}."]),
-                ("K Novohradu", ["E. Jóna (Novohradské nárečia, 2009, s. 73) má její nářečí mezi novohradskými; příslušnost k Hontianské stolici připomíná (s. 18)."])])],
+                ("K Hontu", ["Roku 1910 patřila k Hontské župě (J. Majo, s. 780).", f"K Hontu ji řadí i {DNES}."]),
+                ("K Novohradu", ["E. Jóna (Novohradské nárečia, 2009, s. 73) má její nářečí mezi novohradskými; příslušnost k Hontské stolici připomíná (s. 18)."])])],
         mapy=["**Mapa podle členění z roku 2025** se na tomto rozhraní liší od tradiční jen u Záhorců."],
         vyrez=(["k:Dolné Plachtince", "k:Dolné Príbelce", "k:Záhorce", "k:Obeckov", "k:Sklabiná", "k:Veľká Čalomija", "k:Opatovská Nová Ves"], 4),
         ku=[(["k:Dolné Plachtince", "k:Horné Plachtince", "k:Stredné Plachtince", "k:Dolné Príbelce", "k:Horné Príbelce"], "hontský kroj, varianta IX"),
-            (["k:Záhorce"], "hontský kroj, varianta IX; roku 1910 Hontianská župa"),
+            (["k:Záhorce"], "hontský kroj, varianta IX; roku 1910 Hontská župa"),
             (["k:Obeckov", "k:Sklabiná|Veľký Krtíš"], "hontský kroj, varianta IX; roku 1910 Novohradská župa"),
-            (["k:Veľká Čalomija"], "Hontianská stolica; v literatuře i u Novohradu"),
-            (["k:Opatovská Nová Ves"], "roku 1910 Hontianská župa; novohradské nářečí (Jóna)")]),
+            (["k:Veľká Čalomija"], "Hontská stolice; v literatuře i u Novohradu"),
+            (["k:Opatovská Nová Ves"], "roku 1910 Hontská župa; novohradské nářečí (Jóna)")]),
     dict(
         kod="09_hont_tekov_zvolen", cislo="9", nazev="Hont, Tekov a Pliešovce",
         podklady=[("pomezi.md", "Pomezí Hontu s Tekovem a Zvolenskem")],
@@ -262,7 +262,7 @@ BODY = [
             ("K Hontu", [f"Tak je řadí {DNES}."]),
             ("Podle oděvu spolu s Dobrou Nivou",
              ["Popis výšivky z Pliešovců v soukromé sbírce uvádí první čtyři vsi mezi obcemi s podobným oděvem a přidává Dobrou Nivu, kterou dnešní členění "
-              "nechává ve Strednom Pohroní."])]),
+              "nechává ve Stredném Pohroní."])]),
             ("Podhorie (Teplá a Žakýl)", [
                 ("K Tekovu", ["Roku 1910 byly obě vsi v Tekovské župě (Majo, s. 833)."]),
                 ("K Hontu", [f"Tak je řadí {DNES}.", "Územní plán obce (s. 16) popisuje polohu na hranici stolic a společného rychtáře v roce 1509."])])],
@@ -280,20 +280,20 @@ BODY = [
             ("Jeden region Zvolensko",
              [f"{KNIHA}, s. 422–423) ho vymezuje územím župy. Podpoľanie popisuje jako jeho jihovýchodní část s vlastním uměním, hudbou a tancem."]),
             ("Podpoľanie a Stredné Pohronie zvlášť",
-             [f"{DNES} mají Podpoľanie s Detvou samostatně. Zvolen a Banskou Bystrici spojují se severem Tekova do Stredného Pohronia."])]),
+             [f"{DNES} mají Podpoľanie s Detvou samostatně. Zvolen a Banskou Bystrici spojují se severem Tekova do Stredného Pohroní."])]),
             ("Podkriváň a Stará Huta", [
                 ("K Novohradu",
-                 ["Studie o stravě Podpoľania (s. 10) jmenuje Starou Hutu a Trhanovou (dnes část Podkriváně) jako historické výjimky, které patřily k Novohradu.",
+                 ["Studie o stravě Podpoľaní (s. 10) jmenuje Starou Hutu a Trhanovou (dnes část Podkriváně) jako historické výjimky, které patřily k Novohradu.",
                   "Roku 1910 byly v Novohradské župě (J. Majo, s. 805–806)."]),
-                ("K Podpoľaniu",
+                ("K Podpoľaní",
                  [f"Tak je řadí {DNES}.", "Tatáž studie popisuje, že lazové osídlení z Detvy sahalo až sem.",
                   "Nářečí Podkriváně se podle E. Jóny (2009, s. 64) od Novohradu odlišuje a shoduje se se Zvolenem a Detvou."])]),
             ("Horný Tisovník", [
                 ("K Novohradu", ["Studie o Podpoľaní ho uvádí mezi týmiž výjimkami; k Novohradu ho řadí i dnešní členění."])])],
-        mapy=["**Mapa podle členění z roku 2025** nemá Zvolensko vůbec; jeho území dělí mezi Stredné Pohronie, Podpoľanie a okrajem i Hont."],
+        mapy=["**Mapa podle členění z roku 2025** nemá Zvolensko vůbec; jeho území dělí mezi Stredné Pohronie a Podpoľanie, okrajově i Hont."],
         vyrez=(["k:Banská Bystrica", "k:Zvolen", "k:Detva", "k:Podkriváň", "k:Stará Huta", "k:Horný Tisovník"], 6),
         ku=[(["k:Zvolen", "k:Banská Bystrica"], "střediska Zvolenska (2012)"),
-            (["k:Detva"], "střed Podpoľania"),
+            (["k:Detva"], "střed Podpoľaní"),
             (["k:Podkriváň", "k:Stará Huta"], "roku 1910 Novohradská župa; lazy osídlené z Detvy"),
             (["k:Horný Tisovník"], "historicky Novohrad")]),
     dict(
@@ -303,10 +303,10 @@ BODY = [
              "a kudy vést hranici s Novohradem u Fiľakova.",
         nazory=[("Malohont (Rimavská Sobota a okolí)", [
             ("Západní část Gemera",
-             [f"{KNIHA}, s. 46) ho popisuje uvnitř Gemera a připomíná, že původně patřil k Hontianské župě."]),
+             [f"{KNIHA}, s. 46) ho popisuje uvnitř Gemera a připomíná, že původně patřil k Hontské župě."]),
             ("Samostatný region",
              [f"{DNES} ho vyčleňují i s Rimavskou Sobotou.",
-              "Sdružení MAS Malohont má jiný rozsah, patří k němu například i Drienčany a Teplý Vrch."])]),
+              "Místní akční skupina (MAS) Malohont má jiný rozsah, patří k němu například i Drienčany a Teplý Vrch."])]),
             ("Obce mezi Fiľakovem a Rimavskou Sečí", [
                 ("Ke Gemeru", ["Belina, Čamovce, Nová Bašta, Šíd, Šurice a Tachty byly roku 1910 v gemerském okrese Rimavská Seč (J. Majo, s. 773–774).",
                                 "Program rozvoje Nové Bašty (s. 3) počítá obec k plánovacímu území Gemeru."]),
@@ -316,7 +316,7 @@ BODY = [
                 ("Od Polomky na východ zvlášť",
                  ["Kniha z roku 2012 (s. 46) ho z Gemera vyčleňuje, i když Polomka a Telgárt roku 1910 patřily ke gemerské župě. Stejně ho má i dnešní členění."])]),
             ("Lom nad Rimavicou", [
-                ("K Horehroní", ["Kniha z roku 2012 (s. 88) ho jmenuje u Horehronia.", f"Stejně ho řadí {DNES}."]),
+                ("K Horehroní", ["Kniha z roku 2012 (s. 88) ho jmenuje u Horehroní.", f"Stejně ho řadí {DNES}."]),
                 ("Ke Gemeru",
                  ["V. Nosáľová (Slovenský národopis 1967, s. 217) ho podle oděvu počítá ke Gemeru, jako okrajovou obec s vazbou na Detvu.",
                   "Roku 1910 patřil ke Gemersko-malohontské župě (J. Majo, s. 775)."])])],

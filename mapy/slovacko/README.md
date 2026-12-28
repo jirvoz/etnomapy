@@ -271,7 +271,7 @@ webové stránky ve `web_obsah.py`.
 | **Moravské Kopanice** | Wiki (užší i širší vymezení), Niederle E18 | užší: St. Hrozenkov, Vápenice, Žítková, Vyškovec, Lopeník; **sporné jsou Březová a Strání** (Niederle je řadí ke kroji uherskobrodskému) |
 | **Podluží** | Jaborník 2013 (syntéza), DSO Region Podluží, Niederle B9 | jádro jasné; **sporné jsou Velké Bílovice, Podivín, Moravský Žižkov, Nový Poddvorov, Čejkovice** (přechod k Hanáckému Slovácku) a západ (Lednice, Valtice, Hlohovec – dříve německé) |
 | **Hanácké Slovácko** | hraniční linie podle Jelínkové (wiki), Niederle H27/H28, Jeřábek NR 1996 | obrys dobře popsaný; ke Ždánsku a Klobucku přechází v Hanou |
-| **Luhačovské Zálesí** | Václavík (wiki), Niederle G25/G26 | jádro jasné; **slavičsko-bojkovská oblast (G26)** je přechodová k Valašsku |
+| **Luhačovské Zálesí** | Václavík (wiki), Niederle G25/G26 | jádro jasné; **slavicko-bojkovská oblast (G26)** je přechodová k Valašsku |
 | **Dolňácko** a dělení na **Uherskohradišťsko, Strážnicko, Kyjovsko, Uherskobrodsko** | Niederle A, B7–B8, C, F; nominace verbuňku; Plockova mapa | dělení se opírá hlavně o kroje (Niederle); veřejný seznam obcí podle subregionů jsem nenašel. |
 
 Orientační přiřazení Niederleho krojových typů k dnešním podregionům:

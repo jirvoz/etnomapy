@@ -35,13 +35,13 @@ KONCEPTY = [
 TITUL = "Slovensko – etnografická mapa tradičních a dnešních regionů | Etnomapy"
 PODTITUL = "etnografická mapa Slovenska"
 POPIS = (f"Mapy {len(MAPA.TRADICNI)} tradičních etnografických a {len(MAPA.REGIONY)} dnešních kulturních regionů Slovenska volně ke stažení "
-         "a k tisku jako plakát: od Záhoria po Šariš a Zemplín. Přehled regionů, prameny a postup.")
+         "a k tisku jako plakát: od Záhorí po Šariš a Zemplín. Přehled regionů, prameny a postup.")
 POPIS_KRATCE = "Mapy tradičních a dnešních regionů Slovenska volně ke stažení a k tisku."
 ROZCESTNIK = (f"Dvě členění: {len(MAPA.TRADICNI)} tradičních etnografických regionů první poloviny 20. století a {len(MAPA.REGIONY)} dnešních "
               "kulturních regionů podle soupisu obcí z roku 2025. Texty na mapách jsou slovensky.")
 NAHLED = "koncept_A_tradicne_regiony"
 OKRAJ = "1 : 1 080 000"
-UVOD = f"""<p class="lead">Dvě mapy regionů Slovenska – od Záhoria přes Liptov a Horehronie po Šariš a Zemplín – volně
+UVOD = f"""<p class="lead">Dvě mapy regionů Slovenska – od Záhorí přes Liptov a Horehronie po Šariš a Zemplín – volně
 ke stažení pro každého, kdo si je chce vytisknout jako plakát nebo je použít v dalších materiálech. Texty na mapách jsou slovensky.</p>
 <p class="uvod">Mapa A ukazuje tradiční etnografické regiony první poloviny 20. století, jak je popisuje národopisná literatura.
 Mapa B ukazuje dnešní kulturní regiony, do kterých obce řadí soupis z roku 2025. Rozdíly mezi mapami popisuji v oddílu <a href="#srovnani">Srovnání</a>. Kdo chce
@@ -55,25 +55,25 @@ VYMEZENI = {
     "Abov": "Severní část bývalé Abovské župy v Košické kotlině; jižní část je v Maďarsku.",
     "Dolný Zemplín": "Jih bývalé Zemplínské župy, Východoslovenská nížina a okolí Sobranců z bývalé Užské župy.",
     "Gemer": "Bývalá Gemersko-malohontská župa bez horehronských obcí, s Malohontem a západním okrajem Turnianska.",
-    "Hont": "Bývalá Hontianská župa od Štiavnických vrchů po Ipeľ a dolní Hron.",
+    "Hont": "Bývalá Hontská župa od Štiavnických vrchů po Ipeľ a dolní Hron.",
     "Horehronie": "Horní tok Hronu mezi Nízkými Tatrami a Slovenským rudohořím; části bývalé Zvolenské a Gemersko-malohontské župy.",
     "Horný Zemplín": "Sever bývalé Zemplínské župy, povodí Laborce a Cirochy.",
     "Liptov": "Bývalá Liptovská župa v Liptovské kotlině.",
     "Malokarpatsko": "Vinařské obce pod Malými Karpaty od Devínské Nové Vsi po Horné Orešany, s Bratislavou.",
     "Myjavsko": "Myjavská pahorkatina a podhůří Bílých Karpat, kraj kopanic.",
-    "Nitriansko": "Obě strany řeky Nitry; na severu a východě po hranici bývalé Nitrianské župy, na západě po Váh.",
+    "Nitriansko": "Obě strany řeky Nitry; na severu a východě po hranici bývalé Nitranské župy, na západě po Váh.",
     "Novohrad": "Severní část bývalé Novohradské župy; jižní část je v Maďarsku.",
     "Orava": "Bývalá Oravská župa v povodí řeky Oravy.",
     "Spiš": "Bývalá Spišská župa mezi Vysokými Tatrami, Levočskými vrchy a Braniskem.",
-    "Tekov": "Území kolem bývalé Tekovské župy od Kremnických vrchů po dolní Hron.",
+    "Tekov": "Zhruba území bývalé Tekovské župy od Kremnických vrchů po dolní Hron.",
     "Trenčiansko": "Střední Váh mezi Bílými Karpaty a Javorníky na jedné straně a Považským Inovcem a Strážovskými vrchy na druhé.",
     "Trnavsko": "Trnavská pahorkatina a Podunajská nížina; zasahuje na Žitný ostrov.",
     "Turiec": "Turčianská kotlina mezi Malou a Velkou Fatrou, bývalá Turčianská župa.",
     "Zamagurie": "Obce na sever od Spišské Magury k Dunajci, část bývalé Spišské župy.",
     "Zvolensko": "Bývalá Zvolenská župa bez horehronských obcí.",
     "Záhorie": "Mezi Malými Karpaty a řekou Moravou.",
-    "Šariš": "Území kolem bývalé Šarišské župy mezi Spišem a Horným Zemplínem.",
-    "Žilinsko a Kysuce": "Žilinská kotlina a povodí Kysuce, sever bývalé Trenčianské župy.",
+    "Šariš": "Zhruba území bývalé Šarišské župy mezi Spiší a Horním Zemplínem.",
+    "Žilinsko a Kysuce": "Žilinská kotlina a povodí Kysuce, sever bývalé Trenčínské župy.",
 }
 
 # kde se obě členění liší nejvíc: (tradiční region, dnešní regiony)
@@ -102,7 +102,7 @@ PRAMENY = [
      "https://www.unipo.sk/sites/default/files/content/83253/Goralske-narecia_web-_s-obalkou.pdf"),
     ("[Kroj ako inšpirácia] – piešťanský kroj", "https://www.cestakroja.sk/wp-content/uploads/2026/03/Kniha-KROJ-AKO-INSPIRACIA.pdf#page=26"),
     ("J. Liszka: maďarský národopisný lexikon, heslo [Csilizköz]", "https://adatbank.sk/lexikon/csilizkoz/"),
-    ("Studie o stravě [Podpoľania]", "https://regionalnyproduktpodpolanie.sk/wp-content/uploads/2018/12/studia-final.pdf#page=10"),
+    ("Studie o stravě [Podpoľaní]", "https://regionalnyproduktpodpolanie.sk/wp-content/uploads/2018/12/studia-final.pdf#page=10"),
     ("E. Jóna: Novohradské nárečia (2009), s. 18, 64 a 73 – Podkriváň, Opatovská Nová Ves", ""),
     ("V. Nosáľová: Ľudový odev v Gemeri (Slovenský národopis 15, 1967), s. 217; S. Kovačevičová o vztazích na Spiši (tamtéž 24, 1976), s. 253; "
      "Pátková o oděvu trnavského okolí (tamtéž 2, 1954), s. 94", ""),
@@ -117,7 +117,7 @@ Zamagurie podle <a href="{ATLAS}" rel="noopener">Atlasu rozmanitosti Zamaguria</
 <li><strong>Vymezení regionů a zařazení obcí, mapa B:</strong> <a href="{PUBLIKACE}" rel="noopener">Kultúrne regióny Slovenska</a>,
 Štatistický úrad SR ve spolupráci s Ústavem etnológie a sociálnej antropológie SAV, 2025. Při dalším užití mapy B uveďte i tento zdroj.</li>"""
 
-SPORNE_UVOD = f"""<p>Slovenské regiony se tradičně odvozují od bývalých žup, ale kroj, nářečí ani farnosti se s jejich hranicemi vždy nekryjí. Tady je
+SPORNE_UVOD = f"""<p>Slovenské regiony se tradičně odvozují od bývalých žup, ale kroj, nářečí ani farnosti se s jejich hranicemi ne vždy kryjí. Tady je
 {len(SP.BODY)} území, na jejichž zařazení se prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají.</p>
 <p>Pořadí názorů nevyjadřuje jejich váhu. Detail ukazuje barvou regiony mapy A (tradiční) a růžovou čárkovanou čarou hranice mapy B (dnešní),
 v tabulkách jsou obě zařazení vedle sebe. O správnosti ostatních názorů to nic neříká.</p>"""

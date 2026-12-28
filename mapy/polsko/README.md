@@ -34,12 +34,12 @@ Okolí Polska (hranice mezi sousedními státy, pobřeží, větší řeky a mě
   na jádrech krajů, ne na okrajích.
 - **Skupiny a malé kraje** (sloupec `podoblast`) jen tam, kde pramen vyjmenovává nebo vymezuje obce. Pramen je u každého pravidla ve sloupci `opora`.
   Obec mezi vesnicemi z výčtu, kterou výčet nejmenuje, patří ke skupině okolí; je to u ní napsané.
-- **Kraje osídlené po roce 1945** mají šrafu a jméno kraje. Jižní Warmie, Mazury, Powiśle, Złotowsko, Bytowsko, Slovinci a Hlubčicko mají barvu i šrafu,
+- **Kraje osídlené po roce 1945** mají šrafu a jméno kraje. Jižní Varmie, Mazury, Powiśle, Złotowsko, Bytowsko, Slovinci a Hlubčicko mají barvu i šrafu,
   Horní Slezsko a Opolsko jen barvu.
 - **Lemkové, Bojkové a Rusíni** mají barvu a šrafu: jde o stav do roku 1947.
 - **Chełmsko a Přemyšlsko** jsou obyčejné kraje; výměnu obyvatel popisují sporná území.
 - **Moravci** jsou vymezení podle toho, za koho se lidé měli (M. Kowalski 2016, s. 121), ne podle nářečí.
-- **Přechodná pásma**: pás na sever od goralů (R. Reinfuss 1946), okraj Rzeszowiaků (F. Kotula 1951 a 1955), osm vesnic mezi Babohorci a Kliščáky, levý břeh Pilice,
+- **Přechodná pásma**: pás na sever od Goralů (R. Reinfuss 1946), okraj Rzeszowiaků (F. Kotula 1951 a 1955), osm vesnic mezi Babohorci a Kliščáky, levý břeh Pilice,
   východ Podlasí, okraje Kašub, Kociewí a Borů Tucholských a další.
 
 ## 3. Omezení pramenů

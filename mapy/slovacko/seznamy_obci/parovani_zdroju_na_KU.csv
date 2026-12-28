@@ -28,16 +28,16 @@ Niederle1923_kroje,A1 hradišťský – velehradsko-spytinovský,Huštěnovice,,
 Niederle1923_kroje,A1 hradišťský – staroměstsko-jarošovský,Staré Město,,,,obec přesně,1,754617,Staré Město u Uherského Hradiště,Staré Město,Uherské Hradiště
 Niederle1923_kroje,A1 hradišťský – staroměstsko-jarošovský,Jarošov,,,,KÚ bez přívlastku,1,657565,Jarošov u Uherského Hradiště,Uherské Hradiště,Uherské Hradiště
 Niederle1923_kroje,A1 hradišťský – staroměstsko-jarošovský,Mařatice,,,,KÚ přesně,1,772925,Mařatice,Uherské Hradiště,Uherské Hradiště
-Niederle1923_kroje,A1 hradišťský – bilovský,Bílovice,,,,obec přesně,1,604518,Bílovice u Uherského Hradiště,Bílovice,Uherské Hradiště
-Niederle1923_kroje,A1 hradišťský – bilovský,Mistřice,,Mistřice I;Mistřice II,,ručně určeno,2,696099;696081,Mistřice II;Mistřice I,Mistřice;Mistřice,Uherské Hradiště;Uherské Hradiště
-Niederle1923_kroje,A1 hradišťský – bilovský,Kněžpole,,,,obec přesně,1,667102,Kněžpole u Uherského Hradiště,Kněžpole,Uherské Hradiště
-Niederle1923_kroje,A1 hradišťský – bilovský,Včelary,,,,KÚ přesně,1,604526,Včelary,Bílovice,Uherské Hradiště
-Niederle1923_kroje,A1 hradišťský – bilovský,Topolná,,,,KÚ přesně,1,767778,Topolná,Topolná,Uherské Hradiště
-Niederle1923_kroje,A1 hradišťský – bilovský,Nedachlebice,,,,KÚ přesně,1,702137,Nedachlebice,Nedachlebice,Uherské Hradiště
-Niederle1923_kroje,A1 hradišťský – bilovský,Částkov,,,,KÚ přesně,1,618608,Částkov,Částkov,Uherské Hradiště
-Niederle1923_kroje,A1 hradišťský – bilovský,Březolupy,,,,KÚ přesně,1,614599,Březolupy,Březolupy,Uherské Hradiště
-Niederle1923_kroje,A1 hradišťský – bilovský,Šarovy,,,,KÚ přesně,1,762067,Šarovy,Šarovy,Zlín
-Niederle1923_kroje,A1 hradišťský – bilovský,Komárov,,,,obec přesně,1,668711,Komárov u Napajedel,Komárov,Zlín
+Niederle1923_kroje,A1 hradišťský – bílovský,Bílovice,,,,obec přesně,1,604518,Bílovice u Uherského Hradiště,Bílovice,Uherské Hradiště
+Niederle1923_kroje,A1 hradišťský – bílovský,Mistřice,,Mistřice I;Mistřice II,,ručně určeno,2,696099;696081,Mistřice II;Mistřice I,Mistřice;Mistřice,Uherské Hradiště;Uherské Hradiště
+Niederle1923_kroje,A1 hradišťský – bílovský,Kněžpole,,,,obec přesně,1,667102,Kněžpole u Uherského Hradiště,Kněžpole,Uherské Hradiště
+Niederle1923_kroje,A1 hradišťský – bílovský,Včelary,,,,KÚ přesně,1,604526,Včelary,Bílovice,Uherské Hradiště
+Niederle1923_kroje,A1 hradišťský – bílovský,Topolná,,,,KÚ přesně,1,767778,Topolná,Topolná,Uherské Hradiště
+Niederle1923_kroje,A1 hradišťský – bílovský,Nedachlebice,,,,KÚ přesně,1,702137,Nedachlebice,Nedachlebice,Uherské Hradiště
+Niederle1923_kroje,A1 hradišťský – bílovský,Částkov,,,,KÚ přesně,1,618608,Částkov,Částkov,Uherské Hradiště
+Niederle1923_kroje,A1 hradišťský – bílovský,Březolupy,,,,KÚ přesně,1,614599,Březolupy,Březolupy,Uherské Hradiště
+Niederle1923_kroje,A1 hradišťský – bílovský,Šarovy,,,,KÚ přesně,1,762067,Šarovy,Šarovy,Zlín
+Niederle1923_kroje,A1 hradišťský – bílovský,Komárov,,,,obec přesně,1,668711,Komárov u Napajedel,Komárov,Zlín
 Niederle1923_kroje,A2 kunovský,Derfla,,Sady,"Derfla = Sady, dnes část Uh. Hradiště (ztotožněno 2026-12-11)",ručně určeno,1,772917,Sady,Uherské Hradiště,Uherské Hradiště
 Niederle1923_kroje,A2 kunovský,Mařatice,,,,KÚ přesně,1,772925,Mařatice,Uherské Hradiště,Uherské Hradiště
 Niederle1923_kroje,A2 kunovský,Kunovice,,,,obec přesně,1,677345,Kunovice u Uherského Hradiště,Kunovice,Uherské Hradiště
@@ -191,25 +191,25 @@ Niederle1923_kroje,G25 luhačovsko-pozlovský,Žilín,,Kladná Žilín,dnes KÚ 
 Niederle1923_kroje,G25 luhačovsko-pozlovský,Kladná,,Kladná Žilín,dnes KÚ Kladná Žilín (obec Luhačovice),ručně určeno,1,664944,Kladná Žilín,Luhačovice,Zlín
 Niederle1923_kroje,G25 luhačovsko-pozlovský,Biskupice,,,,obec přesně,1,604780,Biskupice u Luhačovic,Biskupice,Zlín
 Niederle1923_kroje,G25 luhačovsko-pozlovský,Přečkovice,,,,KÚ přesně,1,734195,Přečkovice,Bojkovice,Uherské Hradiště
-Niederle1923_kroje,G26 slavičsko-bojkovský,Nevšová,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,704369,Nevšová,Slavičín,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Lipová,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,obec přesně,1,684589,Lipová u Slavičína,Lipová,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Vlachovice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,783277,Vlachovice,Vlachovice,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Křekov,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,684082,Křekov,Křekov,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Vlachova Lhota,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,783269,Vlachova Lhota,Vlachova Lhota,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Vrbětice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,783285,Vrbětice,Vlachovice,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Bohuslavice nad Vláří,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,606561,Bohuslavice nad Vláří,Bohuslavice nad Vláří,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Hrádek,"doplněno podle originálu (Moravské Slovensko I, 1918, s. 109 a 238); v přepisu u Sečkové chybí",Hrádek na Vlárské dráze,,ručně určeno,1,750077,Hrádek na Vlárské dráze,Slavičín,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Slavičín,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,750085,Slavičín,Slavičín,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Mladotice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",Slavičín,"osada u Slavičína (Klvaňa 1899; Peřinka 1905, s. 206)",ručně určeno,1,750085,Slavičín,Slavičín,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Rudimov,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,743275,Rudimov,Rudimov,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Roketnice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",Rokytnice u Slavičína,Roketnice = Rokytnice,ručně určeno,1,740888,Rokytnice u Slavičína,Rokytnice,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Hostětín,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,721131,Hostětín,Hostětín,Uherské Hradiště
-Niederle1923_kroje,G26 slavičsko-bojkovský,Šanov,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,761966,Šanov,Šanov,Zlín
-Niederle1923_kroje,G26 slavičsko-bojkovský,Pitín,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,721158,Pitín,Pitín,Uherské Hradiště
-Niederle1923_kroje,G26 slavičsko-bojkovský,Bojkovice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,606979,Bojkovice,Bojkovice,Uherské Hradiště
-Niederle1923_kroje,G26 slavičsko-bojkovský,Krhov,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ bez přívlastku,1,674401,Krhov u Bojkovic,Bojkovice,Uherské Hradiště
-Niederle1923_kroje,G26 slavičsko-bojkovský,Bzová,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ bez přívlastku,1,617326,Bzová u Uherského Brodu,Bojkovice,Uherské Hradiště
-Niederle1923_kroje,G26 slavičsko-bojkovský,Komňa,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,668800,Komňa,Komňa,Uherské Hradiště
+Niederle1923_kroje,G26 slavicko-bojkovský,Nevšová,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,704369,Nevšová,Slavičín,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Lipová,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,obec přesně,1,684589,Lipová u Slavičína,Lipová,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Vlachovice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,783277,Vlachovice,Vlachovice,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Křekov,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,684082,Křekov,Křekov,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Vlachova Lhota,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,783269,Vlachova Lhota,Vlachova Lhota,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Vrbětice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,783285,Vrbětice,Vlachovice,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Bohuslavice nad Vláří,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,606561,Bohuslavice nad Vláří,Bohuslavice nad Vláří,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Hrádek,"doplněno podle originálu (Moravské Slovensko I, 1918, s. 109 a 238); v přepisu u Sečkové chybí",Hrádek na Vlárské dráze,,ručně určeno,1,750077,Hrádek na Vlárské dráze,Slavičín,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Slavičín,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,750085,Slavičín,Slavičín,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Mladotice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",Slavičín,"osada u Slavičína (Klvaňa 1899; Peřinka 1905, s. 206)",ručně určeno,1,750085,Slavičín,Slavičín,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Rudimov,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,743275,Rudimov,Rudimov,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Roketnice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",Rokytnice u Slavičína,Roketnice = Rokytnice,ručně určeno,1,740888,Rokytnice u Slavičína,Rokytnice,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Hostětín,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,721131,Hostětín,Hostětín,Uherské Hradiště
+Niederle1923_kroje,G26 slavicko-bojkovský,Šanov,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,761966,Šanov,Šanov,Zlín
+Niederle1923_kroje,G26 slavicko-bojkovský,Pitín,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,721158,Pitín,Pitín,Uherské Hradiště
+Niederle1923_kroje,G26 slavicko-bojkovský,Bojkovice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,606979,Bojkovice,Bojkovice,Uherské Hradiště
+Niederle1923_kroje,G26 slavicko-bojkovský,Krhov,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ bez přívlastku,1,674401,Krhov u Bojkovic,Bojkovice,Uherské Hradiště
+Niederle1923_kroje,G26 slavicko-bojkovský,Bzová,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ bez přívlastku,1,617326,Bzová u Uherského Brodu,Bojkovice,Uherské Hradiště
+Niederle1923_kroje,G26 slavicko-bojkovský,Komňa,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,668800,Komňa,Komňa,Uherské Hradiště
 Niederle1923_kroje,H27 hanáckoslovácký severní,Brumovice,"ostatní obce Klobucka a Ždánska nosí tentýž kroj, ale mluví hanácky",,,KÚ přesně,1,613096,Brumovice,Brumovice,Břeclav
 Niederle1923_kroje,H27 hanáckoslovácký severní,Morkůvky,"ostatní obce Klobucka a Ždánska nosí tentýž kroj, ale mluví hanácky",,,KÚ přesně,1,699284,Morkůvky,Morkůvky,Břeclav
 Niederle1923_kroje,H27 hanáckoslovácký severní,Krumvíř,"ostatní obce Klobucka a Ždánska nosí tentýž kroj, ale mluví hanácky",,,KÚ přesně,1,675211,Krumvíř,Krumvíř,Břeclav

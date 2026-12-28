@@ -8,9 +8,9 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 
 | č. | území | názory v pramenech |
 |---|---|---|
-| 1 | Rozsah Valašska: jádro, okraje a přechod | **Podle čeho Valašsko vymezit:** Podle vědomí obyvatel · Podle kroje · Podle nářečí · Podle panství a správy<br>**Dá se vést přesná hranice:** Přechodná pásma místo čáry · Soupis obcí<br>**Jak se rozsah měnil:** Menší Valašsko před 19. stoletím · Ústup na severu |
-| 2 | Slavičínsko a Vlachovsko | **Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Rokytnice:** Mimo Valašsko, ke Slovákům · K luhačovskému Zálesí · Krojem k Valašsku · Okraj Valašska · Dnešní vědomí obyvatel<br>**Bohuslavice nad Vláří a Šanov:** Mimo Valašsko · K Valašsku<br>**Vlachovice, Vrbětice, Vlachova Lhota, Křekov a Haluzice:** K Valašsku · Krojem na rozhraní |
-| 3 | Zlínsko a Malenovsko | **Zlín a východní část údolí:** K Valašsku · Mimo Valašsko, ke Slovákům · Přechodné území<br>**Malenovsko:** K Valašsku · Mimo Valašsko · Přechodné území |
+| 1 | Rozsah Valašska: jádro, okraje a přechod | **Podle čeho Valašsko vymezit:** Podle vědomí obyvatel · Podle kroje · Podle nářečí · Podle panství a správy<br>**Možnost přesné hranice:** Přechodná pásma místo čáry · Soupis obcí<br>**Jak se rozsah měnil:** Menší Valašsko před 19. stoletím · Ústup na severu |
+| 2 | Slavičínsko a Vlachovsko | **Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Rokytnice:** Mimo Valašsko, ke Slovácku · K Luhačovskému Zálesí · Krojem k Valašsku · Okraj Valašska · Dnešní vědomí obyvatel<br>**Bohuslavice nad Vláří a Šanov:** Mimo Valašsko · K Valašsku<br>**Vlachovice, Vrbětice, Vlachova Lhota, Křekov a Haluzice:** K Valašsku · Krojem na rozhraní |
+| 3 | Zlínsko a Malenovsko | **Zlín a východní část údolí:** K Valašsku · Mimo Valašsko, ke Slovácku · Přechodné území<br>**Malenovsko:** K Valašsku · Mimo Valašsko · Přechodné území |
 | 4 | Fryštácko a Lukovsko | **Fryšták, Dolní a Horní Ves, Vítová, Lukov, Lukoveček, Štípa, Kostelec:** K Valašsku · Okraj a přechod k Hané · K Hané<br>**Kde začíná Haná:** Za Fryštákem a Lukovečkem · Neostré rozhraní<br>**Rusava:** K Valašsku · Enkláva mimo souvislé Valašsko |
 | 5 | Vizovicko, Slušovsko a pojem Podřevnicko | **Vizovice, Slušovice a obce na sever a východ od nich:** K Valašsku · Přechodové Podřevnicko · Valaši i Slováci<br>**Zádveřice, Raková a Veselá:** K Valašsku · Okraj Valašska · Mimo Valašsko<br>**Pojem Podřevnicko:** Užitečný název přechodového kraje · Umělý název |
 | 6 | Hostýnské vrchy: Chvalčov a Rajnochovice | **Chvalčov a Chvalčova Lhota:** K Valašsku · K Hané nebo Záhoří · Okraj, nebo přechod · Vlastní krojový okrsek<br>**Rajnochovice a Podhradní Lhota:** K Valašsku · Okraj Valašska · Kelečsko jako přilehlé území<br>**Bystřice pod Hostýnem:** K Záhoří · K Valašsku |
@@ -18,7 +18,7 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 | 8 | Lešensko, Hustopečsko a Starojicko | **Lešná, Lhotka, Perná, Příluky, Vysoká, Jasenice, Mštěnovice a Bynina:** K Valašsku · Přechod ke Kravařsku · Okraj Valašska<br>**Hustopečsko a Pobečví:** K Valašsku · Přechod<br>**Starojicko:** K Valašsku · Ke Kravařsku |
 | 9 | Frenštátsko a Hodslavsko | **Frenštát, Trojanovice a Bordovice:** K Valašsku · K Lašsku · Pomezí a okraj<br>**Hodslavice, Hostašovice, Mořkov a Veřovice:** K Valašsku · Okraj Valašska · Hranice Lašska |
 | 10 | Kozlovicko, horní Ostravice a Štramberk | **Kozlovice, Měrkovice, Kunčice, Pstruží, Lhotka:** K Valašsku · Okraj a přechod · K Lašsku<br>**Čeladná, Ostravice a Staré Hamry:** K Valašsku · Okraj Valašska · K Lašsku<br>**Štramberk a Příborsko:** K Valašsku · K Lašsku · Přechod |
-| 11 | Slopné, Lhoty a Luhačovicko | **Slopné:** K Valašsku · K luhačovskému Zálesí<br>**Sehradice, Horní a Dolní Lhota:** K Valašsku · Mimo Valašsko · Přechodné území<br>**Luhačovice a okolí:** Valašský typ kroje na počátku 19. století · Slovácko nebo samostatné Zálesí |
+| 11 | Slopné, Lhoty a Luhačovicko | **Slopné:** K Valašsku · K Luhačovskému Zálesí<br>**Sehradice, Horní a Dolní Lhota:** K Valašsku · Mimo Valašsko · Přechodné území<br>**Luhačovice a okolí:** Valašský typ kroje na počátku 19. století · Slovácko nebo samostatné Zálesí |
 | 12 | Valašské enklávy v Chřibech | Valašské enklávy · Podle pozdějšího kroje a nářečí ke Slovácku nebo Hané |
 | 13 | Vnitřní členění Valašska | **Kolik má Valašsko částí:** Sever a jih · Tři části · Drobnější podoblasti po obcích<br>**Velké a Malé Karlovice:** K Rožnovsku · Ke Vsetínsku<br>**Zašová, Střítež, Veselá, obě Lhoty, Brňov, Malá a Valašská Bystřice:** K Valašskomeziříčsku · K Rožnovsku · Kroj Valašské Bystřice<br>**Údolí Senice a Hornolidečsko:** Samostatná podoblast · Součást Vsetínska · K jihu<br>**Skupiny s vlastním krojem:** Závrší (Nedašov, Nedašova Lhota, Návojná) · Nový Hrozenkov a okolí · Pržensko (Jablůnka, Pržno, Mikulůvka, Ratiboř, Kateřinice) |
 | 14 | Slovenská strana Javorníků a Bílých Karpat | Hranice Valašska je na zemské hranici · Společné znaky na obou stranách · Valaši na slovenské straně |
@@ -49,12 +49,12 @@ Jméno Valašsko původně označovalo jen horský kraj, kde se chovaly ovce val
 
 - Popisy panství z 18. a 19. století (F. J. Schwoy, G. Wolny) mluví o Valaších hlavně na panstvích Rožnov a Meziříčí, Vsetín, Brumov a Hukvaldy.
 
-### Dá se vést přesná hranice
+### Možnost přesné hranice
 
 **Přechodná pásma místo čáry**
 
 - R. Jeřábek (Národopisná encyklopedie 2007) soudí, že pokusy o přesnou hranici po katastrech nedávají přijatelné výsledky.
-- Štika (1973) má na západě široké přechodné území: Zlínsko, Malenovicko, Fryštácko, hostýnské Záhoří a Kelečsko.
+- Štika (1973) má na západě široké přechodné území: Zlínsko, Malenovsko, Fryštácko, hostýnské Záhoří a Kelečsko.
 
 **Soupis obcí**
 
@@ -81,18 +81,18 @@ Jméno Valašsko původně označovalo jen horský kraj, kde se chovaly ovce val
 
 ## 2. Slavičínsko a Vlachovsko
 
-Jihozápadní cíp mapy mezi Slavičínem, Vlárou a Bojkovicemi. Kroj tu měl valašské i slovácké prvky a zanikl už v 19. století. Prameny se liší v tom, zda tudy vede okraj Valašska, okraj Slovácka, nebo luhačovské Zálesí. Pohled ze strany Slovácka popisuje sporné území 4 u mapy Slovácka.
+Jihozápadní cíp mapy mezi Slavičínem, Vlárou a Bojkovicemi. Kroj tu měl valašské i slovácké prvky a zanikl už v 19. století. Prameny se liší v tom, zda tu leží okraj Valašska, okraj Slovácka, nebo Luhačovské Zálesí. Pohled ze strany Slovácka popisuje sporné území 4 u mapy Slovácka.
 
 ### Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Rokytnice
 
-**Mimo Valašsko, ke Slovákům**
+**Mimo Valašsko, ke Slovácku**
 
 - F. Bartoš (1886): slavičínská farnost patří podle nářečí i bývalého kroje ke Slovákům.
 - F. V. Peřinka (Val.-Klobucký okres, 1905) to přejímá; kroj označuje za poloslovácký až polovalašský.
 - M. Václavek (1898) Slavičínsko mezi obcemi Valašska nemá; J. Válek ho vynechal na mapě z roku 1910 i ve stati z roku 1930.
 - K. Pavlištík (Zlínsko, 1995) kreslí Slavičín a Rokytnici na Slovácku.
 
-**K luhačovskému Zálesí**
+**K Luhačovskému Zálesí**
 
 - A. Václavík (1930) a K. Pavlištík (1995) k němu počítají Nevšovou, Lipovou, Rudimov a Petrůvku.
 - O. Floriánová a kol. (Lidové stavby známé neznámé, 2009) vedou podle staveb k Zálesí většinu Slavičínska a Vrbětice; Rokytnice je u nich na rozhraní.
@@ -100,7 +100,7 @@ Jihozápadní cíp mapy mezi Slavičínem, Vlárou a Bojkovicemi. Kroj tu měl v
 **Krojem k Valašsku**
 
 - B. Dudík (1873) vede hranici valašského kroje přes Šanov, Rokytnici, Bohuslavice nad Vláří a Nevšovou; Slavičín zůstává uvnitř.
-- A. Jeřábková (1968–69) počítá slavičínsko-bojkovský kroj počátku 19. století k valašskému typu.
+- A. Jeřábková (1968–69) počítá slavičínsko-bojkovický kroj počátku 19. století k valašskému typu.
 
 **Okraj Valašska**
 
@@ -135,7 +135,7 @@ Jihozápadní cíp mapy mezi Slavičínem, Vlárou a Bojkovicemi. Kroj tu měl v
 
 **Krojem na rozhraní**
 
-- Klvaňa (1918) je kromě Haluzic, které nejmenuje, počítá ke slavičínsko-bojkovskému okrsku. V soupisu valašských krojů z roku 1916 chybějí.
+- Klvaňa (1918) je kromě Haluzic, které nejmenuje, počítá ke slavicko-bojkovskému okrsku. V soupisu valašských krojů z roku 1916 chybějí.
 - Václavík (1930, s. 10) uvádí podle Klvani jako čistě valašské obce až Jestřabí, Popov, Lipinu, Mirošov, Újezd a Loučku.
 
 ### Co ukazují mapy
@@ -153,25 +153,25 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 
 | katastr | obec | v mapě | Václavek 1898 | Klvaňa 1916 | Malach–Válka | co uvádějí prameny |
 |---|---|---|---|---|---|---|
-| Divnice | Slavičín | Slavičínsko, přechod: Slovácko | — | — | Valašsko | slavičínská farnost: ke Slovákům (Bartoš, Peřinka); okraj Valašska (Štika 1973) |
-| Hrádek na Vlárské dráze | Slavičín | Slavičínsko, přechod: Slovácko | — | slavičínsko-bojkovský (1918) | Valašsko | slavičínská farnost: ke Slovákům (Bartoš, Peřinka); okraj Valašska (Štika 1973) |
-| Slavičín | Slavičín | Slavičínsko, přechod: Slovácko | — | slavičínsko-bojkovský (1918) | Valašsko | slavičínská farnost: ke Slovákům (Bartoš, Peřinka); okraj Valašska (Štika 1973) |
-| Lipová u Slavičína | Lipová | Slavičínsko, přechod: Slovácko | — | slavičínsko-bojkovský (1918) | Valašsko | k luhačovskému Zálesí (Václavík, Pavlištík); okraj Valašska (Štika 1973) |
-| Nevšová | Slavičín | Slavičínsko, přechod: Slovácko | — | slavičínsko-bojkovský (1918) | Valašsko | k luhačovskému Zálesí (Václavík, Pavlištík); okraj Valašska (Štika 1973) |
-| Rudimov | Rudimov | Slavičínsko, přechod: Slovácko | — | slavičínsko-bojkovský (1918) | Valašsko | k luhačovskému Zálesí (Václavík, Pavlištík); okraj Valašska (Štika 1973) |
-| Rokytnice u Slavičína | Rokytnice | Slavičínsko, přechod: Slovácko | — | slavičínsko-bojkovský (1918) | Valašsko | Slovácko (Pavlištík 1995); hranice valašského kroje (Dudík, Jeřábková); okraj Valašska (Štika 1973) |
-| Bohuslavice nad Vláří | Bohuslavice nad Vláří | Slavičínsko, přechod: Slovácko | — | slavičínsko-bojkovský (1918) | Valašsko | vyloučeny z Valašska roku 1895 (Válek 1930); valašský typ kroje (Jeřábková) |
-| Šanov | Šanov | Slavičínsko, přechod: Slovácko | — | slavičínsko-bojkovský (1918) | Valašsko | krajní obec valašského kroje (Dudík, Jeřábková); přechod ke Kopanicím (Štika 1973) |
-| Vlachova Lhota | Vlachova Lhota | Brumovsko | Brumovsko | slavičínsko-bojkovský (1918) | Valašsko | pohraniční valašská farnost (Bartoš); jádro (Štika 1973) |
-| Vlachovice | Vlachovice | Brumovsko | Brumovsko | slavičínsko-bojkovský (1918) | Valašsko | pohraniční valašská farnost (Bartoš); jádro (Štika 1973) |
-| Vrbětice | Vlachovice | Brumovsko | Brumovsko | slavičínsko-bojkovský (1918) | Valašsko | pohraniční valašská farnost (Bartoš); jádro (Štika 1973) |
-| Křekov | Křekov | Valašskokloboucko | Klobucko | slavičínsko-bojkovský (1918) | Valašsko | slavičínsko-bojkovský kroj (Klvaňa 1918); jádro (Štika 1973) |
+| Divnice | Slavičín | Slavičínsko, přechod: Slovácko | — | — | Valašsko | slavičínská farnost: ke Slovácku (Bartoš, Peřinka); okraj Valašska (Štika 1973) |
+| Hrádek na Vlárské dráze | Slavičín | Slavičínsko, přechod: Slovácko | — | slavicko-bojkovský (1918) | Valašsko | slavičínská farnost: ke Slovácku (Bartoš, Peřinka); okraj Valašska (Štika 1973) |
+| Slavičín | Slavičín | Slavičínsko, přechod: Slovácko | — | slavicko-bojkovský (1918) | Valašsko | slavičínská farnost: ke Slovácku (Bartoš, Peřinka); okraj Valašska (Štika 1973) |
+| Lipová u Slavičína | Lipová | Slavičínsko, přechod: Slovácko | — | slavicko-bojkovský (1918) | Valašsko | k Luhačovskému Zálesí (Václavík, Pavlištík); okraj Valašska (Štika 1973) |
+| Nevšová | Slavičín | Slavičínsko, přechod: Slovácko | — | slavicko-bojkovský (1918) | Valašsko | k Luhačovskému Zálesí (Václavík, Pavlištík); okraj Valašska (Štika 1973) |
+| Rudimov | Rudimov | Slavičínsko, přechod: Slovácko | — | slavicko-bojkovský (1918) | Valašsko | k Luhačovskému Zálesí (Václavík, Pavlištík); okraj Valašska (Štika 1973) |
+| Rokytnice u Slavičína | Rokytnice | Slavičínsko, přechod: Slovácko | — | slavicko-bojkovský (1918) | Valašsko | Slovácko (Pavlištík 1995); hranice valašského kroje (Dudík, Jeřábková); okraj Valašska (Štika 1973) |
+| Bohuslavice nad Vláří | Bohuslavice nad Vláří | Slavičínsko, přechod: Slovácko | — | slavicko-bojkovský (1918) | Valašsko | vyloučeny z Valašska roku 1895 (Válek 1930); valašský typ kroje (Jeřábková) |
+| Šanov | Šanov | Slavičínsko, přechod: Slovácko | — | slavicko-bojkovský (1918) | Valašsko | krajní obec valašského kroje (Dudík, Jeřábková); přechod ke Kopanicím (Štika 1973) |
+| Vlachova Lhota | Vlachova Lhota | Brumovsko | Brumovsko | slavicko-bojkovský (1918) | Valašsko | pohraniční valašská farnost (Bartoš); jádro (Štika 1973) |
+| Vlachovice | Vlachovice | Brumovsko | Brumovsko | slavicko-bojkovský (1918) | Valašsko | pohraniční valašská farnost (Bartoš); jádro (Štika 1973) |
+| Vrbětice | Vlachovice | Brumovsko | Brumovsko | slavicko-bojkovský (1918) | Valašsko | pohraniční valašská farnost (Bartoš); jádro (Štika 1973) |
+| Křekov | Křekov | Valašskokloboucko | Klobucko | slavicko-bojkovský (1918) | Valašsko | slavicko-bojkovský kroj (Klvaňa 1918); jádro (Štika 1973) |
 | Haluzice | Haluzice | Újezdsko | Záhorsko | — | Valašsko | krajní obec jádra (Štika 1973); „někdy“ k Zálesí (Václavík) |
 | Petrůvka u Slavičína | Petrůvka | — | — | luhačovsko-pozlovský (1918) | Valašsko | Zálesí (Václavík); přechod (Štika 1973) |
-| Bojkovice | Bojkovice | — | — | slavičínsko-bojkovský (1918) | Valašsko | v přechodném území Valašska, Bojkovice a Krhov jen zčásti (Štika 1973); valašský typ kroje počátku 19. století (Jeřábková) |
-| Hostětín | Hostětín | — | — | slavičínsko-bojkovský (1918) | Valašsko | v přechodném území Valašska, Bojkovice a Krhov jen zčásti (Štika 1973); valašský typ kroje počátku 19. století (Jeřábková) |
-| Krhov u Bojkovic | Bojkovice | — | — | slavičínsko-bojkovský (1918) | Valašsko | v přechodném území Valašska, Bojkovice a Krhov jen zčásti (Štika 1973); valašský typ kroje počátku 19. století (Jeřábková) |
-| Pitín | Pitín | — | — | slavičínsko-bojkovský (1918) | Valašsko | v přechodném území Valašska, Bojkovice a Krhov jen zčásti (Štika 1973); valašský typ kroje počátku 19. století (Jeřábková) |
+| Bojkovice | Bojkovice | — | — | slavicko-bojkovský (1918) | Valašsko | v přechodném území Valašska, Bojkovice a Krhov jen zčásti (Štika 1973); valašský typ kroje počátku 19. století (Jeřábková) |
+| Hostětín | Hostětín | — | — | slavicko-bojkovský (1918) | Valašsko | v přechodném území Valašska, Bojkovice a Krhov jen zčásti (Štika 1973); valašský typ kroje počátku 19. století (Jeřábková) |
+| Krhov u Bojkovic | Bojkovice | — | — | slavicko-bojkovský (1918) | Valašsko | v přechodném území Valašska, Bojkovice a Krhov jen zčásti (Štika 1973); valašský typ kroje počátku 19. století (Jeřábková) |
+| Pitín | Pitín | — | — | slavicko-bojkovský (1918) | Valašsko | v přechodném území Valašska, Bojkovice a Krhov jen zčásti (Štika 1973); valašský typ kroje počátku 19. století (Jeřábková) |
 
 Podrobné prameny: [../slovacko/sporne_body/podklady_B.md](../../slovacko/sporne_body/podklady_B.md), oddíl Bojkovsko a Slavičínsko.
 
@@ -189,7 +189,7 @@ Dolní část údolí Dřevnice od Želechovic po Malenovice s vesnicemi na jih 
 - J. Válek (1930) počítá k Valašsku Zlín s Březnicí; V. Kovářů (Zlínsko, 1995) řadí kroj Zlína a okolí k valašským.
 - F. V. Peřinka (Vizovský okres, 1907) počítá skoro celé zlínské panství k Valašsku, na jiném místě ale píše, že Zlínsko samo je ryze slovenské.
 
-**Mimo Valašsko, ke Slovákům**
+**Mimo Valašsko, ke Slovácku**
 
 - Bartoš (1886) řadil zlínské nářečí ke slovenskému; lid panství se podle něj nehlásil k žádnému kmeni a jeho kroj se lišil od všech sousedů.
 - Mapa L. Klabusaye (1892) má Příluky, Lužkovice, Želechovice, Lípu, Jaroslavice a Kudlov na Slovensku, tedy na Slovácku.
@@ -221,7 +221,7 @@ Dolní část údolí Dřevnice od Želechovic po Malenovice s vesnicemi na jih 
 ### Co ukazují mapy
 
 - **Malach–Válka 2015:** celé Zlínsko i Malenovsko je ve Valašsku, okolí Zlína a Vizovic v něm má vyznačené Podřevnicko; na západě sousedí s Hanou, u Karlovic se Slováckem.
-- **Plocek 2002:** Zlín, Malenovice, Želechovice, Březnice a Salaš jsou v barvě luhačovského Zálesí, Lužkovice a Klečůvka ve Valašsku, západní okraj zůstává bílý.
+- **Plocek 2002:** Zlín, Malenovice, Želechovice, Březnice a Salaš jsou v barvě Luhačovského Zálesí, Lužkovice a Klečůvka ve Valašsku, západní okraj zůstává bílý.
 - **R. Jeřábek (Národopisná encyklopedie 2007):** Zlín je v ploše Valašska, Malenovice, Louky, Karlovice, Lhota a Salaš zůstávají bez barvy.
 - **J. Válek 1910:** Zlín leží přímo na čáře, Příluky, Lužkovice, Želechovice a Kudlov uvnitř, Prštné, Mladcová a Malenovsko vně.
 
@@ -236,13 +236,13 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Zlín | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); mimo Valašsko (Bartoš 1886, Václavek); přechod (Štika 1973, Pavlištík) |
 | Mladcová | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); vně čáry (Válek 1910) |
 | Prštné | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); vně čáry (Válek 1910) |
-| Jaroslavice u Zlína | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); Slovensko (Klabusay 1892); přechod (Štika 1973) |
-| Kudlov | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); Slovensko (Klabusay 1892); přechod (Štika 1973) |
-| Lužkovice | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); Slovensko (Klabusay 1892); přechod (Štika 1973) |
-| Příluky u Zlína | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); Slovensko (Klabusay 1892); přechod (Štika 1973) |
-| Želechovice nad Dřevnicí | Želechovice nad Dřevnicí | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); Slovensko (Klabusay 1892); přechod (Štika 1973) |
-| Klečůvka | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | okraj Valašska (Štika 1973); Lípa na Slovensku, Klečůvka na čáře (Klabusay 1892) |
-| Lípa nad Dřevnicí | Lípa | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | okraj Valašska (Štika 1973); Lípa na Slovensku, Klečůvka na čáře (Klabusay 1892) |
+| Jaroslavice u Zlína | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); „Slovensko“, tedy Slovácko (Klabusay 1892); přechod (Štika 1973) |
+| Kudlov | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); „Slovensko“, tedy Slovácko (Klabusay 1892); přechod (Štika 1973) |
+| Lužkovice | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); „Slovensko“, tedy Slovácko (Klabusay 1892); přechod (Štika 1973) |
+| Příluky u Zlína | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); „Slovensko“, tedy Slovácko (Klabusay 1892); přechod (Štika 1973) |
+| Želechovice nad Dřevnicí | Želechovice nad Dřevnicí | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | valašský kroj (Klvaňa, Rutte); „Slovensko“, tedy Slovácko (Klabusay 1892); přechod (Štika 1973) |
+| Klečůvka | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | okraj Valašska (Štika 1973); Lípa na „Slovensku“, tedy na Slovácku, Klečůvka na čáře (Klabusay 1892) |
+| Lípa nad Dřevnicí | Lípa | Zlínsko, přechod: Haná a Slovácko | — | Zlínsko | Valašsko | okraj Valašska (Štika 1973); Lípa na „Slovensku“, tedy na Slovácku, Klečůvka na čáře (Klabusay 1892) |
 | Karlovice u Zlína | Karlovice | Zlínsko, přechod: Haná a Slovácko | — | Malenovsko | Valašsko | valašské Malenovsko (Klvaňa); dolské nářečí (Bělič); přechod (Štika 1973) |
 | Lhota u Zlína | Lhota | Zlínsko, přechod: Haná a Slovácko | — | Malenovsko | Valašsko | valašské Malenovsko (Klvaňa); dolské nářečí (Bělič); přechod (Štika 1973) |
 | Lhotka u Zlína | Zlín | Zlínsko, přechod: Haná a Slovácko | — | Malenovsko | Valašsko | valašské Malenovsko (Klvaňa); dolské nářečí (Bělič); přechod (Štika 1973) |
@@ -374,7 +374,7 @@ Horní povodí Dřevnice a Lutoninky. Většina pramenů je počítá k Valašsk
 **Mimo Valašsko**
 
 - Klabusay (1892) má Zádveřice na Slovensku, tedy na Slovácku.
-- A. Václavík (1930) uvádí Zádveřice mezi obcemi, které se někdy počítají k luhačovskému Zálesí.
+- A. Václavík (1930) uvádí Zádveřice mezi obcemi, které se někdy počítají k Luhačovskému Zálesí.
 
 ### Pojem Podřevnicko
 
@@ -415,7 +415,7 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Slušovice | Slušovice | Vizovicko | Slušovsko | Vizovsko | Valašsko | jádro (Štika 1973); bývalé panství Lukov |
 | Všemina | Všemina | Vizovicko | Slušovsko | Vizovsko | Valašsko | jádro (Štika 1973); bývalé panství Lukov |
 | Trnava u Zlína | Trnava | Vizovicko | Fryštácko | Vizovsko | Valašsko | jádro (Štika 1973); Václavek ji má na Fryštácku, Klvaňa na Vizovsku |
-| Zádveřice | Zádveřice-Raková | Vizovicko, přechod: Slovácko | Slušovsko | Zádveřicko | Valašsko | pohraniční valašská farnost (Bartoš); Slovensko (Klabusay 1892); okraj (Štika 1973) |
+| Zádveřice | Zádveřice-Raková | Vizovicko, přechod: Slovácko | Slušovsko | Zádveřicko | Valašsko | pohraniční valašská farnost (Bartoš); „Slovensko“, tedy Slovácko (Klabusay 1892); okraj (Štika 1973) |
 | Raková | Zádveřice-Raková | Vizovicko | Slušovsko | Vizovsko | Valašsko | okraj (Štika 1973); vně hranice z roku 2009 |
 | Veselá u Zlína | Veselá | Vizovicko | Slušovsko | Hvozdensko / Vizovsko | Valašsko | na rozhraní dvou krojových okrsků (Klvaňa); okraj (Štika 1973) |
 
@@ -630,7 +630,7 @@ Obce v Moravské bráně severně od Valašského Meziříčí, na předělu Be�
 
 **Ke Kravařsku**
 
-- R. Malach a M. Válka (2015) je mají v Kravařsku, R. Jeřábek (mapa v Národopisné encyklopedii, 2007) v ploše Kravařska a Lašska. Štika takové zařazení pokládá podle A. Turka za umělé.
+- R. Malach a M. Válka (2015) je mají v Kravařsku, R. Jeřábek (mapa v Národopisné encyklopedii, 2007) v ploše Kravařska a Lašska. Už J. Štika pokládal takové zařazení podle A. Turka za umělé.
 
 ### Co ukazují mapy
 
@@ -812,7 +812,7 @@ Podrobné prameny: [../morava/kravarsko_a_lassko.md](../../morava/kravarsko_a_la
 
 ## 11. Slopné, Lhoty a Luhačovicko
 
-Pás mezi Vizovicemi, Újezdem a Luhačovicemi. Na mapě patří k luhačovskému Zálesí na Slovácku. Prameny se rozcházejí hlavně u Slopného a u staršího kroje celého Luhačovicka, který měl valašské znaky.
+Pás mezi Vizovicemi, Újezdem a Luhačovicemi. Na mapě patří k Luhačovskému Zálesí na Slovácku. Prameny se rozcházejí hlavně u Slopného a u staršího kroje celého Luhačovicka, který měl valašské znaky.
 
 ### Slopné
 
@@ -821,7 +821,7 @@ Pás mezi Vizovicemi, Újezdem a Luhačovicemi. Na mapě patří k luhačovském
 - M. Václavek (1898) ho řadí k podoblasti Záhorsko spolu s Loučkou a Újezdem; J. Válek (1910 a 1930) ho má ve Valašsku.
 - J. Štika (1973) ho má na okraji Valašska; nářečím je k němu podle Štikova přehledu počítal i A. Vašek (1967).
 
-**K luhačovskému Zálesí**
+**K Luhačovskému Zálesí**
 
 - J. Klvaňa (1916): Slopné má kroj pozlovský, který řadil ke slováckým.
 - A. Václavík (1930) i K. Pavlištík (Zlínsko, 1995) ho mají v Zálesí; stejně O. Floriánová a kol. (2009) podle staveb.
@@ -856,7 +856,7 @@ Pás mezi Vizovicemi, Újezdem a Luhačovicemi. Na mapě patří k luhačovském
 ### Co ukazují mapy
 
 - **Malach–Válka 2015:** Slopné leží na rozhraní Slovácka a Valašska, Sehradice, Lhoty a Luhačovice jsou ve Slovácku.
-- **Plocek 2002:** Slopné je v barvě Valašska, Sehradice na hranici barev, Lhoty a Luhačovice v luhačovském Zálesí.
+- **Plocek 2002:** Slopné a převážně i Sehradice jsou v barvě Valašska, Lhoty a Luhačovice v Luhačovském Zálesí.
 - **J. Válek 1910:** Slopné je uvnitř čáry, Sehradice, Lhoty a Provodov vně.
 
 ### Po katastrech
@@ -867,7 +867,7 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 
 | katastr | obec | v mapě | Václavek 1898 | Klvaňa 1916 | Malach–Válka | co uvádějí prameny |
 |---|---|---|---|---|---|---|
-| Slopné | Slopné | — | Záhorsko | luhačovsko-pozlovský (1918) | Slovácko (0.52) | okraj Valašska (Štika 1973); Zálesí (Václavík, Pavlištík); Slovensko (Klabusay 1892) |
+| Slopné | Slopné | — | Záhorsko | luhačovsko-pozlovský (1918) | Slovácko (0.52) | okraj Valašska (Štika 1973); Zálesí (Václavík, Pavlištík); „Slovensko“, tedy Slovácko (Klabusay 1892) |
 | Dolní Lhota u Luhačovic | Dolní Lhota | — | — | luhačovsko-pozlovský (1918) | Slovácko | Zálesí (Václavík); přechod (Štika 1973) |
 | Horní Lhota u Luhačovic | Horní Lhota | — | — | luhačovsko-pozlovský (1918) | Slovácko | Zálesí (Václavík); přechod (Štika 1973) |
 | Sehradice | Sehradice | — | — | luhačovsko-pozlovský (1918) | Slovácko | Zálesí (Václavík); přechod (Štika 1973) |
@@ -884,7 +884,7 @@ Několik vesnic na svazích Chřibů, daleko od souvislého Valašska, založili
 
 **Valašské enklávy**
 
-- Valašské muzeum v přírodě (E. Románková 2015) uvádí Halenkovice, Žlutavu, Jankovice, Košíky, Kudlovice, Novou Dědinu a Rusavu jako valašské enklávy vzniklé osídlením hraběte z Rottalu.
+- Valašské muzeum v přírodě (E. Románková 2015) uvádí Halenkovice, Žlutavu, Jankovice, Košíky, Kudlovice, Novou Dědinu a Rusavu jako valašské enklávy vzniklé osídlením za hraběte z Rottalu.
 - J. Štika (1973) má Jankovice a Novou Dědinu mezi místy, kde se salašnictví ujalo jen krátkodobě.
 - Zdounecký okres (Vlastivěda moravská, 1910) uvádí Novou Dědinu jako obec osadníků z Valašska.
 
@@ -994,7 +994,7 @@ Ustálené dělení Valašska na podoblasti neexistuje. Podle kroje a tance vych
 ### Co ukazují mapy
 
 - **Malach–Válka 2015:** uvnitř Valašska vyznačuje jen Podřevnicko.
-- **R. Jeřábek (Národopisná encyklopedie 2007):** Valašsko je jedna plocha se jmény Podřevnicko a (kloboucké) Závrší a se čtyřmi tmavšími plochami.
+- **R. Jeřábek (Národopisná encyklopedie 2007):** Valašsko je jedna plocha se jmény Podřevnicko a (kloboucké) Závrší.
 - **K. Kuča (Krojové oblasti České republiky, 2021):** tři oblasti – Rožnovsko-Meziříčská, Vsetínská a Jihovalašská i se Zlínem.
 
 ### Po katastrech

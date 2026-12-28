@@ -81,16 +81,16 @@ BODY = [
               "Mapa subregionů v nominaci verbuňku (2004) vede „typ strážnický“ až po Uherský Ostroh a Blatnici.",
               "A. Jagošová (2018): tři subregiony se nejčastěji sdružují pod jméno Strážnicko.",
               "Soutěž verbířů má šest regionálních kol (Horňácko, strážnické Dolňácko, Uherskohradišťsko s Uherskobrodskem, "
-              "kyjovské Dolňácko, hanácké Slovácko, Podluží); Veselsko ani Ostrožsko vlastní kolo nemají."]),
+              "kyjovské Dolňácko, Hanácké Slovácko, Podluží); Veselsko ani Ostrožsko vlastní kolo nemají."]),
             ("Veselsko jako přechodné pásmo",
-             ["J. Pajer (1973): hranice mezi kulturou Dolňácka a slovenského Záhoří probíhá právě obcemi Veselska (Vnorovy, "
-              "Kozojídky, Žeraviny, Hroznová Lhota, Tvarožná Lhota, Kněždub); k Záhoří se kloní jen Strážnice, Petrov, "
+             ["J. Pajer (1973): hranice mezi kulturou Dolňácka a slovenského Záhorí probíhá právě obcemi Veselska (Vnorovy, "
+              "Kozojídky, Žeraviny, Hroznová Lhota, Tvarožná Lhota, Kněždub); k Záhorí se kloní jen Strážnice, Petrov, "
               "Sudoměřice a Radějov.",
-              "Už Klvaňa (1899) popisuje Veselsko jako místo, kde se střetá ostrožský a strážnický vliv."]),
+              "Už Klvaňa (1899) popisuje Veselsko jako místo, kde se střetává ostrožský a strážnický vliv."]),
         ])],
         mapy=["**Plocek 2002:** žlutá barva Uherskohradišťska pokrývá Ostrožsko, Hluk, Blatnici, Blatničku, Moravský "
               "Písek, Milokošť a město Veselí; v barvě Strážnicka jsou Zarazice, Veselí-Předměstí, Vnorovy, Lidéřovice, Kozojídky, "
-              "Žeraviny, Hroznová Lhota, Kněždub a Tvarožná Lhota. Tasov padá do barvy Horňácka, Rohatec na rozhraní s Kyjovskem.",
+              "Žeraviny, Hroznová Lhota, Kněždub a Tvarožná Lhota. Tasov je v barvě Horňácka, Rohatec na rozhraní s Kyjovskem.",
               "**Malach–Válka 2015, Jeřábek, atlas JMK 2017:** Dolňácko uvnitř nedělí.",
               "**Mapka NÚLK (díl IV, 2002):** Strážnicko, Veselsko a Uherskoostrožsko jako tři plošky "
               "(`mapy_hranic/nulk_verbunk_2000-2003/`)."]),
@@ -186,7 +186,7 @@ BODY = [
                   "Klvaňa (1918): kroj komenský (Komňa, Bzová, Krhov) se ze slavicko-bojkovských nejvíc chýlil ke slovenskému, "
                   "bánovsko-bystřickému; kroj bojkovský (Bojkovice, Pitín) byl „jedním z městských krojů slovenských“.",
                   "Seznam obcí Slovácka v nominaci verbuňku (2004) uvádí Bojkovice, Hostětín, Komňu, Pitín, Nezdenice i Záhorovice.",
-                  "Správně a spádově jde o Uherskobrodsko."]),
+                  "Správou i spádem patří k Uherskobrodsku."]),
                 ("Samostatný přechodný okrsek",
                  ["NÚLK (2002) i Zlínský kraj uvádějí, že Bojkovsko leží mimo vlastní Uherskobrodsko.",
                   "Klvaňa (1899, 1918) mu dává vlastní okrsek ve skupině valašsko-slováckých krojů; klade ho za hranici slováckého "
@@ -234,8 +234,8 @@ BODY = [
                   "Křekov, Haluzice i Bohuslavice nad Vláří; Mirošov už ne."])]),
         ],
         mapy=["**Plocek 2002:** Bojkovice, Krhov, Hostětín, Komňa, Pitín, Nezdenice a Záhorovice v barvě "
-              "Uherskobrodska (Bzová na rozhraní s Kopanicemi); celé Slavičínsko a Vlachovsko v barvě Valašska; Šanov a Rudimov "
-              "na rozhraní, Petrůvka v Zálesí.",
+              "Uherskobrodska (Bzová na rozhraní s Kopanicemi); většina Slavičínska a celé Vlachovsko v barvě Valašska; Šanov většinou "
+              "v barvě Uherskobrodska, Rokytnice a Rudimov na rozhraní, Petrůvka v Zálesí.",
               "**Malach–Válka 2015:** Valašsko začíná už u Bojkovic (i Pitín, Krhov, Hostětín a Bzová); Komňa, Nezdenice "
               "a Záhorovice zůstávají ve Slovácku.",
               "**Jeřábek:** většina oblasti leží mimo vybarvení."]),
@@ -277,8 +277,8 @@ BODY = [
                   "uvádí jen mezi obcemi, které se k Zálesí řadí „někdy“.",
                   "F. Bartoš (1886) řadí Březnici ke Zlínsku; Polichno má Klvaňa u uherskobrodského kroje."]),
                 ("Širší vymezení",
-                 ["Dnešní mikroregion zahrnuje i Březnici a Bohuslavice u Zlína a Želechovice nad Dřevnicí; stejně je "
-                  "i s Polichnem a Zlámancem kreslí Plockova mapa."])]),
+                 ["Dnešní mikroregion zahrnuje i Březnici a Bohuslavice u Zlína a Želechovice nad Dřevnicí; Plockova "
+                  "mapa kreslí do Zálesí i tyto obce a k nim Polichno a Zlámanec."])]),
         ],
         mapy=["**Plocek 2002:** vlastní barva; patří do ní i Březnice a Bohuslavice u Zlína, Želechovice nad Dřevnicí, Polichno "
               "a Zlámanec. Sehradice a Slopné už jsou v barvě Valašska.",
@@ -317,7 +317,7 @@ BODY = [
             ("Bzenecko (Bzenec, Domanín, Syrovín, Těmice, Žeravice, Moravský Písek)", [
                 ("Ke Kyjovsku",
                  ["Bartoš (1886) řadí nářečí Bzence ke kyjovskému typu.",
-                  "Domanín, Syrovín, Těmice a Žeravice jsou správně i svazkově na kyjovské straně; Bzenec je členem MAS Kyjovské "
+                  "Domanín, Syrovín, Těmice a Žeravice patří správou i členstvím ve svazcích obcí ke Kyjovsku; Bzenec je členem MAS Kyjovské "
                   "Slovácko v pohybu."]),
                 ("K Veselsku",
                  ["Z. Jelínková řadí Bzenecko, Moravskopísecko i Těmice tanečně k Veselsku.",
@@ -330,7 +330,7 @@ BODY = [
                   "Dnešní Mikroregion Bzenecko má přesně těchto šest obcí."])]),
         ],
         mapy=["**Plocek 2002:** Osvětimany, Medlovice, Hostějov, Újezdec a Ořechov v barvě Kyjovska; Vážany, "
-              "Stříbrnice, Polešovice a Moravský Písek v barvě Uherskohradišťska. Stupava a Staré Hutě už padají do barvy Hané "
+              "Stříbrnice, Polešovice a Moravský Písek v barvě Uherskohradišťska. Stupava a Staré Hutě jsou už v barvě Hané "
               "(hrubá kresba v lesích Chřibů), Buchlovice na okraj.",
               "**Malach–Válka, Jeřábek, atlas JMK:** Dolňácko uvnitř nedělí."]),
     dict(
@@ -350,7 +350,7 @@ BODY = [
               "Poštorná, Charvátská Nová Ves a Hlohovec; celkem 18 obcí. Valtice ani Lednici nejmenuje.",
               "J. Klvaňa (1899): „týž kroj nosí dosud dolnorakouské osady blízké (české) Hlohovec, Charvatská Nová Ves, "
               "Poštorná“. Tradice je v nich doložená od roku 1811 dodnes a obyvatelstvo se roku 1945 neměnilo.",
-              "V Lednici žilo roku 1910 jen 99 Čechů a mapy Jeřábka i Malacha a Války ji nechávají mimo Podluží."]),
+              "V Lednici napočítalo sčítání roku 1910 jen 99 Čechů a mapy Jeřábka i Malacha a Války ji nechávají mimo Podluží."]),
             ("Lednice ano, Valtice ne",
              ["Lednice má doloženou starou slováckou vrstvu: J. A. Zeman (1811), B. Dudík (1873); Klvaňa (1899) ji má v seznamu "
               "podlužáckého kroje s poznámkou „skorém úplně poněmčilé“. Pro Valtice takový doklad není.",
@@ -400,7 +400,7 @@ BODY = [
             ("Mutěnsko-Hovoransko", [
                 ("Ke Kyjovsku",
                  ["Mužský kroj je podle Klvani blízký dubňansko-milotskému.",
-                  "Hovorany, Čejč, Karlín a Šardice jsou svazkově na Kyjovsku."]),
+                  "Hovorany, Čejč, Karlín a Šardice patří do svazků obcí na Kyjovsku."]),
                 ("K Podluží, nebo jako přechod k němu",
                  ["Klvaňa (1918) dal okrsek do skupiny s podlužáckým krojem, ženský kroj se už v roce 1899 klonil k Podluží; "
                   "NÚLK vede Mutěnsko-Hovoransko mimo národopisné Kyjovsko.",
@@ -432,7 +432,7 @@ BODY = [
               "Mapa Malach–Válka je má ve Slovácku."]),
             ("Mimo Slovácko, k jižní Hané",
              ["Klvaňa (1899) do hranice zahrnul jen Jestřabice.",
-              "NÚLK (2000) má sever od Kyjovska jako „jižní Hanou“; seznam obcí Slovácka z roku 2004 je neuvádí.",
+              "NÚLK (2000) označuje území severně od Kyjovska jako „jižní Hanou“; seznam obcí Slovácka z roku 2004 je neuvádí.",
               "Plockova mapa je kreslí do Hané."]),
         ])],
         mapy=["**Plocek 2002:** Koryčansko v barvě Hané.",
@@ -458,7 +458,7 @@ BODY = [
               "Z. Jelínková (1984, s. 7) vede severozápadní hranici přes Žarošice, Uhřice, Dambořice, Borkovany, Těšany, Šitbořice "
               "a Křepice. Otnice, Bošovice a Lovčičky v tom výčtu nejsou; má je seznam Moravského zemského muzea (2024).",
               "Společným znakem je kroj a zvyk, ne nářečí: zavádka žije i v obcích hanáckého nářečí (Klobouky, Boleradice, "
-              "Archlebov, Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánsku nosí týž kroj.",
+              "Archlebov, Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánicku nosí týž kroj.",
               "Chasa ze Ždánic se představuje jako „soubor zpracovávající písně a tance z Hanáckého Slovácka“ a vystupuje "
               "na jeho přehlídce (program festivalu Kraj beze stínu 2023)."]),
             ("Nejširší hranice: i obce dosídlené po roce 1945",
@@ -466,7 +466,7 @@ BODY = [
               "Slovácku. V kroji Hanáckého Slovácka se hoduje i v Přítlukách.",
               "Pro Kurdějov a Starovice se doklad o dnešním folkloru nenašel; Starovice uvádí jen seznam Moravského zemského muzea."]),
             ("Dosídlené obce mimo národopisné oblasti",
-             ["Jeřábek (2000): na Valticku, Mikulovsku a jihu Hustopečska neměl český živel do poloviny 20. století podmínky "
+             ["Jeřábek (2000): na Valticku, Mikulovsku a jihu Hustopečska neměl „nepočetný český živel“ do poloviny 20. století podmínky "
               "pro vlastní kulturu.",
               "Dnešní kroj bývá v dosídlených obcích přejatý: v Klentnici si dosídlenci „zvolili kyjovský kroj“ (web obce) "
               "a mikulovské soubory Pálava a Palavánek zpracovávají tradice všech krajů, odkud dosídlenci přišli."]),
@@ -523,7 +523,7 @@ BODY = [
             ("Pět a více oblastí",
              ["Z. Jelínková rozlišuje pět tanečních oblastí: Uherskobrodsko, Uherskohradišťsko s Napajedelskem "
               "a Uherskoostrožskem, Veselsko s Moravskopíseckem a Bzeneckem, Strážnicko a Kyjovsko.",
-              "L. Tarcalová (2014, 2016) vede zvlášť uherskoostrožské a veselské Dolňácko a Mutěnicko-Hovoransko, v Kyjovsku "
+              "L. Tarcalová (2014, 2016) vede zvlášť uherskoostrožské a veselské Dolňácko a Mutěnsko-Hovoransko, v Kyjovsku "
               "rozlišuje jih, sever a Vracov.",
               "NÚLK (2000–2002) jmenuje jako subregiony i Veselsko a Uherskoostrožsko a dělí Kyjovsko na severní a jižní."]),
             ("Krojové okrsky",

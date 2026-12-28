@@ -191,7 +191,7 @@ BODY = [
                  ["H. Laudová (Lidové tance III, s. 4) je označuje za osobité taneční oblasti a uvádí k nim střediska Sobotku, Železnici, "
                   "Miletín a Lázně Bělohrad. V soupisu mají společný oddíl oddělený od Podkrkonoší."]),
                 ("Sobotecko k Pojizeří podle tance",
-                 ["Svazek Lidových tanců ze středních Čech řadí mazurku ze Sobotky a Staňkovy Lhoty do oddílu Podještědí a Pojizeří "
+                 ["Svazek Lidových tanců věnovaný středním Čechám řadí mazurku ze Sobotky a Staňkovy Lhoty do oddílu Podještědí a Pojizeří "
                   "(E.5, s. 105).",
                   "Pešta (s. 69) k tamním patrovým domům přirovnává i dům na Sobotecku, samo Sobotecko ale řadí k Českému ráji (s. 70)."])])],
         mapy=["**J. Vařeka (Národopisná encyklopedie 2007):** Podkrkonoší je menší než na této mapě. Bez barvy nechává 111 ze zdejších "
@@ -274,23 +274,23 @@ BODY = [
             (["k:Bechyňská Smoleč", "k:Myslkovice", "k:Záluží u Budislavě", "k:Březina u Deštné"], "severní okraj blatského kroje (encyklopedie)")]),
     dict(
         kod="08_blata", cislo="8", nazev="Rozsah jihočeských Blat",
-        podklady=[("jizni_cechy.md", "Soběslavsko-veselská a třeboňská Blata, Zbudovská Blata")],
+        podklady=[("jizni_cechy.md", "Soběslavsko-veselská a Třeboňská blata, Zbudovská Blata")],
         uvod="Jádrem Blat jsou podle encyklopedie vsi u Soběslavi a Veselí nad Lužnicí. Prameny se liší v tom, jak široké okolí k nim "
              "připojují; nejširší vymezení sahá od Jindřichova Hradce po Netolice.",
         nazory=[("", [
-            ("Soběslavsko-veselská Blata",
+            ("Soběslavsko-veselská blata",
              ["Národopisná encyklopedie (heslo jihočeská Blata) jmenuje jedenáct hlavních vsí, mezi nimi Borkovice, Komárov, Mažice, Vlastiboř a Zálší.",
               "Tance z Komárova, Mažic, Vlastiboře a Zálší tvoří většinu oddílu Blata v Lidových tancích (II)."]),
-            ("I třeboňská a zbudovsko-hlubocká Blata",
-             ["Encyklopedie uvádí jako další části třeboňská Blata v okolí Třeboně a Lomnice nad Lužnicí a zbudovsko-hlubocká, zvaná malá.",
+            ("I Třeboňská a Zbudovsko-hlubocká blata",
+             ["Encyklopedie uvádí jako další části Třeboňská blata v okolí Třeboně a Lomnice nad Lužnicí a Zbudovsko-hlubocká, zvaná malá.",
               "Přechod blatského kroje k sousedním označuje mimo severní okraj za spíše pozvolný. Také podle E. Fryšové (Český lid IX, s. 292) "
               "se hranice k třeboňskému kroji určuje hůř."]),
-            ("Široká Blata od Hradce po Netolice",
+            ("Široká Blata od Jindřichova Hradce po Netolice",
              ["Podle vymezení, které encyklopedie připisuje E. Fryšové, sahají na východ za Kardašovu Řečici k Deštné a Jindřichovu Hradci, "
               "na jih k Lutové a Domanínu a na západ k Netolicím."]),
             ("Více blatských okruhů podle staveb",
              ["J. Pešta (2014, s. 52) dělí kraj podle zednických mistrů na Soběslavsko-veselská, Pšeničná, Hlubocká a Zbudovská blata, Třeboňsko, "
-              "Lomnicko, Českobudějovicko a Vodňansko. V encyklopedii jsou Pšeničná Blata jen jiné jméno pro soběslavsko-veselská."])]),
+              "Lomnicko, Českobudějovicko a Vodňansko. V encyklopedii jsou Pšeničná blata jen jiné jméno pro Soběslavsko-veselská."])]),
             ("Zbudovská blata", [
                 ("Devět vsí",
                  ["F. Krejča a P. Luniaczek (Lidová architektura Zbudovských blat) k nim počítají Českou Lhotu, Novosedly, Zbudov, Hlavatce, Mydlovary, "
@@ -307,8 +307,8 @@ BODY = [
               "**Kartografie Praha:** Blata jsou jen napsaná jménem uvnitř Povltaví."],
         vyrez=(["#Blata", "k:Netolice", "k:Jindřichův Hradec"], 5),
         ku=[(["k:Borkovice", "k:Hodětín", "k:Klečaty", "k:Komárov u Soběslavi", "k:Mažice", "k:Svinky", "k:Sviny|Tábor", "k:Vesce u Soběslavi",
-              "k:Vlastiboř u Soběslavi", "k:Zálší|Tábor", "k:Záluží u Vlastiboře"], "jádro soběslavsko-veselských Blat"),
-            (["k:Lomnice nad Lužnicí"], "třeboňská Blata"),
+              "k:Vlastiboř u Soběslavi", "k:Zálší|Tábor", "k:Záluží u Vlastiboře"], "jádro Soběslavsko-veselských blat"),
+            (["k:Lomnice nad Lužnicí"], "Třeboňská blata"),
             (["k:Lutová", "k:Domanín u Třeboně"], "jižní okraj širokého vymezení"),
             (["k:Kardašova Řečice", "k:Deštná u Jindřichova Hradce", "k:Jindřichův Hradec"], "východní dosah širokého vymezení"),
             (["k:Netolice"], "západní dosah širokého vymezení; dosah doudlebského kroje"),
@@ -475,7 +475,7 @@ BODY = [
         nazory=[("", [
             ("Jmenované zvlášť",
              ["H. Laudová (Lidové tance II) uvádí Vitorazsko jako málo známý příhraniční kraj, ze kterého Čechám připadlo asi jedenáct vesnic; "
-              "česko-německé obyvatelstvo tu bylo smíšené.",
+              "obyvatelstvo tu bylo smíšené, české a německé.",
               "Podle ní Č. Holas otiskl osm písní z Vitorazska v doplňku ke své sbírce."]),
             ("Území připojené roku 1920",
              ["Historický lexikon ČSÚ (s. 18) jmenuje patnáct sídel, která dnes leží v jedenácti katastrech. Jde o správní změnu, "

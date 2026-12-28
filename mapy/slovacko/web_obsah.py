@@ -140,7 +140,7 @@ mapy s PDF pro tisk, pár zajímavostí a území, na jejichž zařazení se pra
 skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod pro lidi i agenty je v souboru
 <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
 <p class="uvod">Tisk plakátu vám za úplatu zprostředkuji.
-Pokud máte zájem o tisk, dotaz nebo návrh na zlepšení, napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>
+Pokud máte zájem o tisk nebo máte dotaz či návrh na zlepšení, napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>
 <p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Mapy a texty smíte šířit a upravovat, i komerčně, pod licencí
 CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>"""
 
@@ -189,16 +189,16 @@ ZAJIMAVOSTI = [
     "17. a 18. století, protože různé kroje v jednom kostele by budily posměch.",
     "V <strong>Moravském Žižkově</strong> se nosil dvojí kroj. Obec vznikla koncem 18. století, osadili ji zčásti "
     "hanáčtí Slováci a zčásti Podlužáci a jejich rody se podle Klvani krojem lišily ještě po sto letech.",
-    "<strong>Horňácko</strong> je jediný podregion, na jehož rozsahu se prameny shodnou beze zbytku: devět obcí.",
+    "<strong>Horňácko</strong> je podregion, na jehož rozsahu se prameny shodnou nejlíp: devět obcí.",
     "Slovo <strong>kopanice</strong> patřilo původně jen osadám Žítková, Vápenice, Vyškovec a Lopeník: na strmých "
     "svazích se nedalo orat, a tak se půda kopala motykou.",
-    "Národní ústav lidové kultury vydal v letech 2000–2003 šest brožur o <strong>slováckém verbuňku</strong>; "
+    "Národní ústav lidové kultury (NÚLK) vydal v letech 2000–2003 šest brožur o <strong>slováckém verbuňku</strong>; "
     "každá vyjmenovává obce svého regionu, a tak jsou zatím nejpodrobnějším novodobým vymezením podregionů.",
     "Soutěž o nejlepšího tanečníka verbuňku má <strong>šest regionálních kol</strong>: Horňácko, Strážnicko, "
     "Uherskohradišťsko s Uherskobrodskem, Kyjovsko, Hanácké Slovácko a Podluží. Kopanice ani Luhačovské Zálesí "
     "vlastní typ verbuňku nemají.",
-    "Slovo <strong>Zálesí</strong> se stěhovalo: v 19. století jím F. Bartoš označoval Uherskobrodsko "
-    "a Luhačovicko dohromady, dnes patří jen okolí Luhačovic. Atlas krajiny ČR (2009) ho vede jako region vymezený "
+    "Slovo <strong>Zálesí</strong> se posunulo: F. Bartoš (1886) nazval Uherskobrodsko s Luhačovickem "
+    "Záhoří a dodal, že se tamním lidem jinde říká Zálešáci; dnes jméno patří jen okolí Luhačovic. Atlas krajiny ČR (2009) ho vede jako region vymezený "
     "jen vlastivědným výzkumem, ne jako etnografický region.",
     "<strong>Hodonín</strong> dal podlužáckému kroji jedno ze jmen (Klvaňa mu říká „břeclavsko-hodonský“), "
     "mezi obcemi, kde se nosil, ho ale Klvaňa nejmenuje.",
@@ -278,8 +278,8 @@ def clanek_uzemi(b, dku):
     """Jedno sporné území na podstránce; tabulka po katastrech má navíc krojové typy a seznamy NÚLK."""
     tab = SP.tabulka_ku(SP.SM.okno(*SP.SM.BODY[b["kod"]][1:])[1], dku) if b["kod"] else None
     return web_sporna.clanek(MAPA, SP.BODY, b, tab, "Po katastrech: zařazení v mapě, krojové okrsky, NÚLK a čtení map",
-                             "Sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ jsou strojově přečtené z georeferencovaných "
-                             "map a jsou orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6 (katastr leží na hranici "
+                             "Sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ vznikly strojovým čtením map usazených "
+                             "do souřadnic a jsou jen orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6 (katastr leží na hranici "
                              "barev).")
 
 
@@ -289,7 +289,7 @@ z kroje, nářečí, tance, správních vazeb, nebo z dnešní folklorní praxe.
 prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Přehled vychází z {cislo(len(duk))}
 dokladů ze {duk["pramen"].nunique()} pramenů pro {duk["obec"].nunique()} obcí a ze čtyř map jiných autorů.</p>
 <p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jednomu podregionu; kam ho řadí, ukazuje u každého
-území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká.</p>"""
+území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká. NÚLK je Národní ústav lidové kultury, JMK Jihomoravský kraj a MAS místní akční skupina. Starší autoři píšou Slováci, slovenský a Slovensko i o lidech a kraji dnešního Slovácka.</p>"""
 
 
 def podstranky():

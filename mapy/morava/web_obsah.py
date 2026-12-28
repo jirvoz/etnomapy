@@ -54,7 +54,7 @@ POPIS_REGIONU = {
     "Těšínské Slezsko": "Od Bohumína a Karviné přes Těšín a Třinec k Jablunkovu.",
     "Opavské Slezsko": "Okolí Opavy a výběžky Nízkého Jeseníku ke Klimkovicím a Bílovci.",
     "Hlučínsko": "Levý břeh řeky Opavy kolem Hlučína a Kravař.",
-    "Brněnsko": "Území mezi Hanou, Horáckem a Slováckem s vlastním krojem, písněmi a tanci.",
+    "Brněnsko": "Území mezi Hanou, Podhoráckem a Slováckem s vlastním krojem, písněmi a tanci.",
     "Drahansko": "Drahanská vrchovina mezi Blanskem a Konicí.",
     "Horácko": "Podél česko-moravské hranice kolem Jihlavy, Žďáru nad Sázavou a Dačic.",
     "Podhorácko": "Třebíčsko, Moravskobudějovicko, Hrotovicko a Náměšťsko, na severu až k Tišnovu; část pramenů je počítá "
@@ -74,8 +74,8 @@ DELENI = [
      "s Kelečskem a Pobečvím."),
     ("R. Jeřábek (Národopisná encyklopedie, 2007)",
      "Plochou Horácko, Haná s Horní Hanou, Valašsko, Lašsko, Slovácko, Hřebečsko, Kravařsko a Goralé na Jablunkovsku; jen jménem "
-     "Podhorácko, Malá Haná, Záhoří, luhačovické Zálesí, Brněnsko a opavské a těšínské Slezsko. Zbytek zůstává bez barvy."),
-    ("Lidové tance z Čech, Moravy a Slezska (NÚLK, 1994–1997)",
+     "Podhorácko, Malá Haná, Záhoří, Luhačovské Zálesí, Brněnsko a Opavské a Těšínské Slezsko. Zbytek zůstává bez barvy."),
+    ("Lidové tance z Čech, Moravy a Slezska (Národní ústav lidové kultury – NÚLK, 1994–1997)",
      "Horácko a Podhorácko společně, Malá Haná, Záhoří, Haná, Brněnsko, Valašsko, Lašsko a Slezsko, vymezené slovně a obcemi, "
      "kde se tance zapsaly. Drahanská vrchovina patří k Malé Hané, Frenštátsko leží na pomezí Valašska a Lašska."),
     ("F. Bartoš (Dialektologie moravská, 1886)",
@@ -127,7 +127,7 @@ z kroje, nářečí, tance, hospodaření nebo ze správy. Tady je {len(SP.BODY)
 neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Území uvnitř Slovácka a na jeho okraji popisuje
 <a href="/slovacko/sporna/">mapa Slovácka</a>, okraje Valašska podrobněji <a href="/valassko/sporna/">mapa Valašska</a>.</p>
 <p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jednomu regionu; kam ho řadí, ukazuje u každého území
-detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká.</p>"""
+detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká. NÚLK je Národní ústav lidové kultury. Starší autoři píšou Slováci a slovenský i o lidech a nářečí dnešního Slovácka.</p>"""
 
 
 def pripravit():
@@ -153,7 +153,7 @@ Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na n
           (f"{round(100 * po_1945 / plocha)} %", "území se po roce 1945 nově osídlilo (na mapě šrafou)")])}
 {regiony}
 <p class="pozn">Šrafa označuje tyto regiony: {W.e(", ".join(MAPA.PO_1945))}. Žilo zde převážně německé obyvatelstvo.
-Jeho odsun po roce 1945 přerušil místní tradici. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů.</p>"""),
+Jeho vysídlení po roce 1945 přerušil místní tradici. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů.</p>"""),
 
         ("deleni", "Různá dělení", "Jak Moravu dělí prameny", f"""<p>Národopisné oblasti nemají ostré hranice a prameny se liší v tom, kolik jich je
 i kam sahají. Pořadí nevyjadřuje jejich váhu.</p>
@@ -168,7 +168,7 @@ Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 vede jinudy, po jednotlivých obcích nebo katastrech. Tabulka s pramenem u každého řádku je
 <a href="{W.REPO}/blob/main/mapy/morava/seznamy_obci/pravidla_zarazeni.csv">v repozitáři</a>.</li>
 <li>Přednost mají slovní vymezení regionů v Lidových tancích (NÚLK) a místa, kde byly tance zapsané. Kde chybí, vede hranice podle přehledných map v měřítku
-1 : 900 000 a menším a je proto jen orientační: hlavně u Podyjí, Jesenicka, Šumperska, Kravařska, Drahanska a mezi Horáckem a Podhoráckem.</li>
+1 : 900 000 a menším, a je proto jen orientační: hlavně u Podyjí, Jesenicka, Šumperska, Kravařska, Drahanska a mezi Horáckem a Podhoráckem.</li>
 <li>Na Mohelnicku uvádějí oba místopisy Hřebečska Líšnici, Vyšehorky, Svinov, Vacetín a Zavadilku. Chornice, Březina, Pacov, Přední
 a Zadní Arnoštov jsou v Hřebečsku podle M. Gehreho (1886) a F. Helda (1888), kteří je popisují jako německé obce jazykového ostrova.</li>
 <li><strong>Bílá šrafa</strong> vyznačuje přechodná pásma mezi Záhořím a Hanou, mezi Valašskem a Lašskem,

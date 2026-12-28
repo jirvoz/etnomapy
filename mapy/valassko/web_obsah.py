@@ -83,7 +83,7 @@ DELENI = [
      "Příborsko a Bystřicko."),
     ("J. Štika (Etnografický region Moravské Valašsko, 1973)",
      "Jádro, okrajové území a přechodná oblast podle toho, za koho se obyvatelé pokládali a za koho je měli sousedé."),
-    ("Z. Jelínková (Lidové tance, NÚLK 1994)",
+    ("Z. Jelínková (Lidové tance, Národní ústav lidové kultury – NÚLK, 1994)",
      "Severní, střední a jižní Valašsko podle tanců a hudby."),
     ("A. Jeřábková (Národopisná encyklopedie, 2007)",
      "Severní a jižní typ valašského kroje a na jihozápadě smíšený typ na Vizovicku a Zlínsku."),
@@ -106,7 +106,7 @@ ZAJIMAVOSTI = [
     "<strong>Vesnickými památkovými zónami</strong> jsou Podťaté ve Velkých Karlovicích, Kychová v Huslenkách a Zděchov.",
     "Ve <strong>Velkých Karlovicích</strong> stojí dřevěný kostel Panny Marie Sněžné dokončený roku 1754, ve <strong>Velké Lhotě</strong> "
     "dřevěný toleranční kostel z roku 1783.",
-    "Část pramenů uvádí <strong>valašské enklávy</strong> i v Chřibech mimo souvislé Valašsko, například Halenkovice, Žlutava, Jankovice a Košíky. "
+    "Část pramenů uvádí <strong>valašské enklávy</strong> i v Chřibech mimo souvislé Valašsko, například Halenkovice, Žlutavu, Jankovice a Košíky. "
     "Osídlení tam v 17. století vzniklo za hraběte z Rottalu.",
     "Pojem <strong>Podřevnicko</strong> pro okolí Zlína a Vizovic zavedl J. Žíla-Lipjan, podle R. Jeřábka po roce 1920, podle A. Prudké počátkem 30. let.",
 ]
@@ -171,7 +171,7 @@ SPORNE_UVOD = f"""<p>Hranice národopisných oblastí nejsou čáry, ale přecho
 z kroje, nářečí, vědomí obyvatel, tance nebo ze starých panství. Tady je {len(SP.BODY)} území na okrajích Valašska i uvnitř něj, na jejichž
 zařazení se prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají.</p>
 <p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jedné podoblasti; kam ho řadí, ukazuje u každého
-území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká. Pohled ze strany sousedů popisují sporná území
+území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká. Starší autoři píšou Slováci, slovenský a Slovensko i o lidech a kraji dnešního Slovácka. Pohled ze strany sousedů popisují sporná území
 <a href="/slovacko/sporna/">mapy Slovácka</a> a <a href="/morava/sporna/">mapy Moravy a Slezska</a>.</p>"""
 
 

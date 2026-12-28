@@ -130,8 +130,8 @@ msgstr "A schematic map of broader regions: West Bohemia with Podkrušnohoří, 
 msgid "Podle krajů z let 1749–1849 a v nich podle vžitých oblastí, například Chodsko, Plzeňsko, Klatovsko, Doudlebsko, Blata, Táborsko, Prácheňsko, Podkrkonoší, Podorlicko nebo Hlinecko."
 msgstr "By the administrative regions (kraje) of 1749–1849 and, within them, by customary areas, for example Chodsko, Plzeňsko, Klatovsko, Doudlebsko, Blata, Táborsko, Prácheňsko, Podkrkonoší, Podorlicko or Hlinecko."
 
-msgid "Národopisné oblasti Čech nemají ustálené hranice. Jedny prameny je vymezují krojem nebo tancem, jiné starými výsadami, panstvími či kraji a některé oblasti jen jmenují. Tady je 14 území, na jejichž zařazení nebo rozsahu se prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Moravu a Slezsko popisují stejným způsobem mapy <1>Moravy a Slezska</1> a <2>Slovácka</2>."
-msgstr "The ethnographic regions of Bohemia have no settled boundaries. Some sources define them by costume or dance, others by old privileges, estates or administrative regions, and some areas are merely named. Here are 14 areas on whose classification or extent the sources disagree, each with the individual views: who holds them and what they are based on. Moravia and Silesia are described in the same way by the maps of <1>Moravia and Silesia</1> and of <2>Slovácko</2>."
+msgid "Národopisné oblasti Čech nemají ustálené hranice. Jedny prameny je vymezují krojem nebo tancem, jiné starými výsadami, panstvími či kraji a některé oblasti jen jmenují. Tady je 14 území, na jejichž zařazení nebo rozsahu se prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Moravu a Slezsko popisují stejným způsobem mapy <1>Moravy a Slezska</1>, <2>Slovácka</2> a <3>Valašska</3>."
+msgstr "The ethnographic regions of Bohemia have no settled boundaries. Some sources define them by costume or dance, others by old privileges, estates or administrative regions, and some areas are merely named. Here are 14 areas on whose classification or extent the sources disagree, each with the individual views: who holds them and what they are based on. Moravia and Silesia are described in the same way by the maps of <1>Moravia and Silesia</1>, <2>Slovácko</2> and <3>Valašsko</3>."
 
 msgid "Pořadí názorů nevyjadřuje jejich váhu. Kam mapa katastr řadí, ukazuje u každého území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká."
 msgstr "The order of the views does not reflect their weight. Where the map places a cadastral area is shown, for each disputed area, by the detail map and the “on the map” column. This says nothing about whether the other views are correct."
@@ -194,7 +194,7 @@ msgid "Hradecké Polabí"
 msgstr "Hradecké Polabí"
 
 msgid "Hradecké Polabí jako součást Polabí · Západ Pardubicka a Přeloučsko s jedním typem tanců"
-msgstr "Hradecké Polabí as part of Polabí · Western Pardubicko and Přeloučsko with a single type of dances"
+msgstr "Hradecké Polabí as part of Polabí · Western Pardubicko and Přeloučsko with a single type of dance"
 
 msgid "<1>Smidary:</1> Na rozhraní dvou oblastí"
 msgstr "<1>Smidary:</1> In the boundary zone between two areas"
@@ -214,8 +214,8 @@ msgstr "<1>Roudná and Klenovice:</1> Kozácko costume, dances from both sides"
 msgid "Rozsah jihočeských Blat"
 msgstr "The extent of the South Bohemian Blata"
 
-msgid "Soběslavsko-veselská Blata · I třeboňská a zbudovsko-hlubocká Blata · Široká Blata od Hradce po Netolice · Více blatských okruhů podle staveb"
-msgstr "Soběslav-Veselí Blata · Also the Třeboň and Zbudov-Hluboká Blata · A broad Blata from Hradec to Netolice · Several Blata districts by architecture"
+msgid "Soběslavsko-veselská blata · I Třeboňská a Zbudovsko-hlubocká blata · Široká Blata od Jindřichova Hradce po Netolice · Více blatských okruhů podle staveb"
+msgstr "Soběslav-Veselí Blata · Also the Třeboň and Zbudov-Hluboká Blata · A broad Blata from Jindřichův Hradec to Netolice · Several Blata districts by architecture"
 
 msgid "<1>Zbudovská blata:</1> Devět vsí · Širší území stavebního vlivu"
 msgstr "<1>Zbudov Blata:</1> Nine villages · A wider area of architectural influence"
@@ -266,7 +266,7 @@ msgid "Neostrá mez po úpatí vrchoviny · Až po Pelhřimovsko a Pacovsko · P
 msgstr "An indistinct limit along the foot of the highlands · As far as Pelhřimovsko and Pacovsko · By architecture, one area with Kozácko and Posázaví"
 
 msgid "<1>Štoky a Jihlavsko:</1> K Horácku · Německý jazykový ostrov"
-msgstr "<1>Štoky and Jihlavsko:</1> Part of Horácko · A German language island"
+msgstr "<1>Štoky and Jihlavsko:</1> Part of Horácko · A German-language island"
 
 msgid "Vitorazsko"
 msgstr "Vitorazsko"
@@ -457,7 +457,7 @@ msgstr "Kdyňsko, part of Chodsko in Pešta"
 msgid "dosah starších forem kroje a buláckého nářečí"
 msgstr "extent of the older forms of the costume and of the Bulák dialect"
 
-msgid "Sloupec „J. Vařeka“ je strojově přečtený z georeferencované mapy a je orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6."
+msgid "Sloupec „J. Vařeka“ vznikl strojovým čtením mapy usazené do souřadnic a je jen orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6."
 msgstr "The “J. Vařeka” column is machine-read from a georeferenced map and is indicative; the number in brackets is the share of the prevailing colour where it is below 0.6."
 
 msgid "Chebsko (Egerland) byl kraj s německým obyvatelstvem, proslulý hrázděnými statky a krojem. Jeho rozsah závisí na tom, zda se vychází ze staveb, z kroje, nebo z povědomí vysídlených obyvatel."
@@ -512,7 +512,7 @@ msgid "Krajanské členění ho počítá k Egerlandu jako jeden z osmi okrsků.
 msgstr "The homeland associations’ classification counts it as part of Egerland, as one of the eight districts."
 
 msgid "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> Chebsko má jádro mezi Skalnou, Chebem a Starým Hrozňatovem a širší oblast, která zasahuje na Mariánskolázeňsko a k Hazlovu. Okolí Sokolova v ní šrafuje jako hornický a dělnický celek."
-msgstr "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> Chebsko has a core between Skalná, Cheb and Starý Hrozňatov and a wider area that extends into Mariánskolázeňsko and towards Hazlov. Within it, the surroundings of Sokolov are hatched as a mining and working-class unit."
+msgstr "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> Chebsko has a core between Skalná, Cheb and Starý Hrozňatov and a wider area that extends into Mariánskolázeňsko and towards Hazlov. Within it, the surroundings of Sokolov are hatched as a mining and working-class area."
 
 msgid "<1>Kartografie Praha:</1> Chebsko je jen napsané jménem uvnitř Západních Čech, Ašsko je bez barvy."
 msgstr "<1>Kartografie Praha:</1> Chebsko is only written as a name within West Bohemia; Ašsko is uncoloured."
@@ -530,7 +530,7 @@ msgid "okraj širšího Chebska podle encyklopedie"
 msgstr "edge of wider Chebsko according to the Encyclopaedia"
 
 msgid "Chebsko, hornický celek (šrafa)"
-msgstr "Chebsko, mining unit (hatching)"
+msgstr "Chebsko, mining area (hatching)"
 
 msgid "ohlasy chebského hrázdění (Pešta); okolí města i jako hornický region, viz území 4"
 msgstr "echoes of the Chebsko half-timbering (Pešta); the surroundings of the town also as a mining region, see area 4"
@@ -599,7 +599,7 @@ msgid "K Plzeňsku i s německými obcemi"
 msgstr "Part of Plzeňsko, including the German municipalities"
 
 msgid "Encyklopedie je počítá k širšímu Plzeňsku, i když byly po třicetileté válce z velké části poněmčené. V českém ostrůvku u Stříbra se kroj a řeč zastavily na stavu z přelomu 18. a 19. století."
-msgstr "The Encyclopaedia counts them as part of wider Plzeňsko, even though they were largely Germanised after the Thirty Years’ War. In the small Czech enclave near Stříbro, costume and speech stopped at their state at the turn of the 18th and 19th centuries."
+msgstr "The Encyclopaedia counts them as part of wider Plzeňsko, even though they were largely Germanised after the Thirty Years’ War. In the small Czech enclave near Stříbro, costume and speech remained as they had been at the turn of the 19th century."
 
 msgid "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> jádro kolem Plzně odlišuje tmavší barvou. Širší plocha se s touto mapou z velké části kryje, části Stříbrska, Manětínska, Všerubska, Nepomucka a Rokycanska v ní chybí."
 msgstr "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> a darker colour distinguishes the core around Plzeň. The wider surface largely coincides with this map; parts of Stříbrsko, Manětínsko, Všerubsko, Nepomucko and Rokycansko are missing from it."
@@ -730,7 +730,7 @@ msgstr "H. Laudová (Lidové tance III, p. 4) calls them distinctive dance areas
 msgid "Sobotecko k Pojizeří podle tance"
 msgstr "Sobotecko part of Pojizeří by dance"
 
-msgid "Svazek Lidových tanců ze středních Čech řadí mazurku ze Sobotky a Staňkovy Lhoty do oddílu Podještědí a Pojizeří (E.5, s. 105)."
+msgid "Svazek Lidových tanců věnovaný středním Čechám řadí mazurku ze Sobotky a Staňkovy Lhoty do oddílu Podještědí a Pojizeří (E.5, s. 105)."
 msgstr "The Lidové tance volume on Central Bohemia places the mazurka from Sobotka and Staňkova Lhota in the section Podještědí and Pojizeří (E.5, p. 105)."
 
 msgid "Pešta (s. 69) k tamním patrovým domům přirovnává i dům na Sobotecku, samo Sobotecko ale řadí k Českému ráji (s. 70)."
@@ -782,10 +782,10 @@ msgid "J. Pešta (2014, s. 45) spojuje Hradecko s Polabím i podle staveb a poč
 msgstr "J. Pešta (2014, p. 45) also links Hradecko with Polabí by architecture, and includes in it the basins of the Cidlina and the Mrlina as well."
 
 msgid "Západ Pardubicka a Přeloučsko s jedním typem tanců"
-msgstr "Western Pardubicko and Přeloučsko with a single type of dances"
+msgstr "Western Pardubicko and Přeloučsko with a single type of dance"
 
 msgid "Laudová (s. 4) je spojuje jedním typem tanců i s Bohdanečskem a připomíná, že do poloviny 19. století patřily k Chrudimskému kraji."
-msgstr "Laudová (p. 4) links them, together with Bohdanečsko, by a single type of dances and recalls that until the mid-19th century they belonged to the Chrudim administrative region."
+msgstr "Laudová (p. 4) links them, together with Bohdanečsko, by a single type of dance and points out that until the mid-19th century they belonged to the Chrudim administrative region."
 
 msgid "V jejím soupisu mají Hradecko a Pardubicko společný oddíl."
 msgstr "In her list, Hradecko and Pardubicko have a joint section."
@@ -806,7 +806,7 @@ msgid "K Hradecku a Pardubicku"
 msgstr "Part of Hradecko and Pardubicko"
 
 msgid "Laudová zařadila vrták z Jaroměře do oddílu Královéhradecko a Pardubicko (B.3). Ke Smiřicím přímý doklad chybí, tamní paměti dokládají jen polohu v labské rovině."
-msgstr "Laudová placed the vrták (a folk dance) from Jaroměř in the section Královéhradecko and Pardubicko (B.3). There is no direct evidence for Smiřice; the local memoirs only document its position in the Elbe plain."
+msgstr "Laudová placed the vrták (a folk dance) from Jaroměř in the section Královéhradecko and Pardubicko (B.3). There is no direct evidence for Smiřice; local chronicles only document the town’s position in the Elbe plain."
 
 msgid "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> Polabí je napsané jménem bez vybarvené plochy."
 msgstr "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> Polabí is written as a name without a coloured surface."
@@ -833,7 +833,7 @@ msgid "labská rovina severně od Hradce"
 msgstr "Elbe plain north of Hradec"
 
 msgid "Pardubicko, Přeloučsko a Bohdanečsko s jedním typem tanců"
-msgstr "Pardubicko, Přeloučsko and Bohdanečsko with a single type of dances"
+msgstr "Pardubicko, Přeloučsko and Bohdanečsko with a single type of dance"
 
 msgid "Mezi Táborem a Soběslaví se stýkal kozácký a blatský kroj. Hranici popsali tři autoři v devátém ročníku Českého lidu a každý ji vedl trochu jinudy."
 msgstr "The Kozácko and Blata costumes met between Tábor and Soběslav. The boundary was described by three authors in the ninth volume of Český lid, and each drew it slightly differently."
@@ -940,7 +940,7 @@ msgstr "northern edge of the Blata costume (Encyclopaedia)"
 msgid "Jádrem Blat jsou podle encyklopedie vsi u Soběslavi a Veselí nad Lužnicí. Prameny se liší v tom, jak široké okolí k nim připojují; nejširší vymezení sahá od Jindřichova Hradce po Netolice."
 msgstr "According to the Encyclopaedia, the core of Blata is formed by the villages near Soběslav and Veselí nad Lužnicí. The sources differ in how wide a surrounding area they add to them; the broadest definition extends from Jindřichův Hradec to Netolice."
 
-msgid "Soběslavsko-veselská Blata"
+msgid "Soběslavsko-veselská blata"
 msgstr "Soběslav-Veselí Blata"
 
 msgid "Národopisná encyklopedie (heslo jihočeská Blata) jmenuje jedenáct hlavních vsí, mezi nimi Borkovice, Komárov, Mažice, Vlastiboř a Zálší."
@@ -949,17 +949,17 @@ msgstr "The Ethnographic Encyclopaedia (entry jihočeská Blata) names eleven ma
 msgid "Tance z Komárova, Mažic, Vlastiboře a Zálší tvoří většinu oddílu Blata v Lidových tancích (II)."
 msgstr "Dances from Komárov, Mažice, Vlastiboř and Zálší make up most of the Blata section in Lidové tance (II)."
 
-msgid "I třeboňská a zbudovsko-hlubocká Blata"
+msgid "I Třeboňská a Zbudovsko-hlubocká blata"
 msgstr "Also the Třeboň and Zbudov-Hluboká Blata"
 
-msgid "Encyklopedie uvádí jako další části třeboňská Blata v okolí Třeboně a Lomnice nad Lužnicí a zbudovsko-hlubocká, zvaná malá."
-msgstr "As further parts the Encyclopaedia lists the Třeboň Blata, around Třeboň and Lomnice nad Lužnicí, and the Zbudov-Hluboká Blata, known as the Little Blata (malá)."
+msgid "Encyklopedie uvádí jako další části Třeboňská blata v okolí Třeboně a Lomnice nad Lužnicí a Zbudovsko-hlubocká, zvaná malá."
+msgstr "As further parts the Encyclopaedia lists the Třeboň Blata, around Třeboň and Lomnice nad Lužnicí, and the Zbudov-Hluboká Blata, known as Malá (“Little”) Blata."
 
 msgid "Přechod blatského kroje k sousedním označuje mimo severní okraj za spíše pozvolný. Také podle E. Fryšové (Český lid IX, s. 292) se hranice k třeboňskému kroji určuje hůř."
 msgstr "It describes the transition from the Blata costume to the neighbouring ones, except at the northern edge, as rather gradual. According to E. Fryšová (Český lid IX, p. 292), too, the boundary with the Třeboň costume is harder to determine."
 
-msgid "Široká Blata od Hradce po Netolice"
-msgstr "A broad Blata from Hradec to Netolice"
+msgid "Široká Blata od Jindřichova Hradce po Netolice"
+msgstr "A broad Blata from Jindřichův Hradec to Netolice"
 
 msgid "Podle vymezení, které encyklopedie připisuje E. Fryšové, sahají na východ za Kardašovu Řečici k Deštné a Jindřichovu Hradci, na jih k Lutové a Domanínu a na západ k Netolicím."
 msgstr "According to the definition that the Encyclopaedia attributes to E. Fryšová, it extends in the east beyond Kardašova Řečice to Deštná and Jindřichův Hradec, in the south to Lutová and Domanín, and in the west to Netolice."
@@ -967,7 +967,7 @@ msgstr "According to the definition that the Encyclopaedia attributes to E. Fry�
 msgid "Více blatských okruhů podle staveb"
 msgstr "Several Blata districts by architecture"
 
-msgid "J. Pešta (2014, s. 52) dělí kraj podle zednických mistrů na Soběslavsko-veselská, Pšeničná, Hlubocká a Zbudovská blata, Třeboňsko, Lomnicko, Českobudějovicko a Vodňansko. V encyklopedii jsou Pšeničná Blata jen jiné jméno pro soběslavsko-veselská."
+msgid "J. Pešta (2014, s. 52) dělí kraj podle zednických mistrů na Soběslavsko-veselská, Pšeničná, Hlubocká a Zbudovská blata, Třeboňsko, Lomnicko, Českobudějovicko a Vodňansko. V encyklopedii jsou Pšeničná blata jen jiné jméno pro Soběslavsko-veselská."
 msgstr "J. Pešta (2014, p. 52) divides the area by master masons into the Soběslav-Veselí, Pšeničná, Hluboká and Zbudov Blata, Třeboňsko, Lomnicko, Českobudějovicko and Vodňansko. In the Encyclopaedia, Pšeničná Blata is just another name for the Soběslav-Veselí Blata."
 
 msgid "Zbudovská blata"
@@ -1009,10 +1009,10 @@ msgstr "<1>Kartografie Praha:</1> Blata is only written as a name within Povltav
 msgid "Zařazení v mapě po katastrech: Rozsah jihočeských Blat"
 msgstr "Classification on the map by cadastral area: The extent of the South Bohemian Blata"
 
-msgid "jádro soběslavsko-veselských Blat"
+msgid "jádro Soběslavsko-veselských blat"
 msgstr "core of the Soběslav-Veselí Blata"
 
-msgid "třeboňská Blata"
+msgid "Třeboňská blata"
 msgstr "Třeboň Blata"
 
 msgid "jižní okraj širokého vymezení"
@@ -1130,7 +1130,7 @@ msgid "růžičková koleda, rozšířená až po roce 1945"
 msgstr "růžičková koleda, spread only after 1945"
 
 msgid "Hřebečsko byl německý jazykový ostrov po obou stranách zemské hranice. Na české straně se prameny liší v tom, kam až sahal u Lanškrouna, Ústí nad Orlicí a Poličky."
-msgstr "Hřebečsko was a German language island on both sides of the border between the historical lands. On the Bohemian side, the sources differ on how far it extended near Lanškroun, Ústí nad Orlicí and Polička."
+msgstr "Hřebečsko was a German-language island on both sides of the border between the historical lands. On the Bohemian side, the sources differ on how far it extended near Lanškroun, Ústí nad Orlicí and Polička."
 
 msgid "Obecně okolí Lanškrouna a území východně od Poličky"
 msgstr "In general terms, the surroundings of Lanškroun and the area east of Polička"
@@ -1337,7 +1337,7 @@ msgid "Z. Jelínková (NÚLK, Horácko) popisuje Jihlavsko jako „kraj skřipá
 msgstr "Z. Jelínková (NÚLK, Horácko) describes Jihlavsko as “the land of the skřipáci” (players of skřipky, folk fiddles), which extends into Bohemia towards Štoky and Havlíčkův Brod."
 
 msgid "Německý jazykový ostrov"
-msgstr "A German language island"
+msgstr "A German-language island"
 
 msgid "Mapka V. Urbánka v knize J. F. Svobody Moravské Horácko (1940) podle Vlastivědy moravské 10 (2000, s. 14) Jihlavsko z Horácka vyčleňuje; zachycuje jen moravskou stranu."
 msgstr "The small map by V. Urbánek in J. F. Svoboda’s book Moravské Horácko (1940), according to Vlastivěda moravská 10 (2000, p. 14), excludes Jihlavsko from Horácko; it covers only the Moravian side."
@@ -1346,7 +1346,7 @@ msgid "Jazykovou hranici kolem Štok kreslí na české straně J. Vařeka."
 msgstr "The language boundary around Štoky on the Bohemian side is drawn by J. Vařeka."
 
 msgid "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> České Horácko je pás podél zemské hranice, zhruba polovina zdejšího. Pelhřimov, Humpolec a Chotěboř leží na jeho okraji. Severně od Humpolce píše jméno Voplešácko, mezi Humpolcem a Pelhřimovem Zálesí, obojí bez vlastní plochy."
-msgstr "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> České Horácko is a belt along the border between the historical lands, roughly half of the one shown here. Pelhřimov, Humpolec and Chotěboř lie on its edge. North of Humpolec it has the name Voplešácko, and between Humpolec and Pelhřimov Zálesí, both without a surface of their own."
+msgstr "<1>J. Vařeka (Národopisná encyklopedie 2007):</1> České Horácko is a belt along the border between the historical lands, roughly half of the one shown here. Pelhřimov, Humpolec and Chotěboř lie on its edge. North of Humpolec it has the name Voplešácko, and between Humpolec and Pelhřimov Zálesí, both without an area of their own."
 
 msgid "<1>Kartografie Praha:</1> okraj Horácka vede u Pelhřimova a Havlíčkova Brodu, Humpolec je už mimo; Ledečsko, Světelsko a Pacovsko jsou bez barvy."
 msgstr "<1>Kartografie Praha:</1> the edge of Horácko runs near Pelhřimov and Havlíčkův Brod, Humpolec is already outside; Ledečsko, Světelsko and Pacovsko are uncoloured."
@@ -1379,12 +1379,12 @@ msgid "přesah Jihlavska do Čech, „kraj skřipáků“"
 msgstr "extension of Jihlavsko into Bohemia, “the land of the skřipáci”"
 
 msgid "Z Vitorazska, které patřilo k Dolním Rakousům, připadl Čechám po první světové válce pruh u Českých Velenic a Suchdola nad Lužnicí. Prameny ho většinou jen zmíní a liší se v počtu připojených vsí i v roce připojení (Laudová 1919, ČSÚ 1920)."
-msgstr "Of Vitorazsko, which belonged to Lower Austria, a strip near České Velenice and Suchdol nad Lužnicí passed to Bohemia after the First World War. Most sources only mention it, and they differ on the number of villages incorporated and on the year of incorporation (Laudová 1919, ČSÚ 1920)."
+msgstr "Vitorazsko belonged to Lower Austria; after the First World War a strip of it near České Velenice and Suchdol nad Lužnicí passed to Bohemia. Most sources only mention it, and they differ on the number of villages incorporated and on the year of incorporation (Laudová 1919, Czech Statistical Office – ČSÚ 1920)."
 
 msgid "Jmenované zvlášť"
 msgstr "Named separately"
 
-msgid "H. Laudová (Lidové tance II) uvádí Vitorazsko jako málo známý příhraniční kraj, ze kterého Čechám připadlo asi jedenáct vesnic; česko-německé obyvatelstvo tu bylo smíšené."
+msgid "H. Laudová (Lidové tance II) uvádí Vitorazsko jako málo známý příhraniční kraj, ze kterého Čechám připadlo asi jedenáct vesnic; obyvatelstvo tu bylo smíšené, české a německé."
 msgstr "H. Laudová (Lidové tance II) mentions Vitorazsko as a little-known border region from which about eleven villages passed to Bohemia; the population here was mixed Czech and German."
 
 msgid "Podle ní Č. Holas otiskl osm písní z Vitorazska v doplňku ke své sbírce."

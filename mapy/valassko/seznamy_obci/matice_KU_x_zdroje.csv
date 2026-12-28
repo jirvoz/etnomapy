@@ -6,9 +6,9 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 600687,Babice u Kelče,Kelč,Vsetín,Kelecko,Kelecko
 602850,Bernartice nad Odrou,Bernartice nad Odrou,Nový Jičín,Jicko,Starojicko
 604780,Biskupice u Luhačovic,Biskupice,Zlín,,luhačovsko-pozlovský (1918)
-606561,Bohuslavice nad Vláří,Bohuslavice nad Vláří,Zlín,,slavičínsko-bojkovský (1918)
+606561,Bohuslavice nad Vláří,Bohuslavice nad Vláří,Zlín,,slavicko-bojkovský (1918)
 606570,Bohuslavice u Zlína,Bohuslavice u Zlína,Zlín,,Malenovsko
-606979,Bojkovice,Bojkovice,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+606979,Bojkovice,Bojkovice,Uherské Hradiště,,slavicko-bojkovský (1918)
 607444,Bordovice,Bordovice,Nový Jičín,Frenštátsko,Frenštátsko (Kubeša 1947)
 609404,Branky,Branky,Vsetín,Meziříčsko,Kelecko – Podhoří
 609676,Bratřejov u Vizovic,Bratřejov,Zlín,Vyzovsko,Vizovsko
@@ -22,7 +22,7 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 617148,Bystřička II,Bystřička,Vsetín,Vsacko,Vsacko
 617156,Bystřička I,Bystřička,Vsetín,Vsacko,Vsacko
 617202,Býškovice,Býškovice,Přerov,,kroj hanácký
-617326,Bzová u Uherského Brodu,Bojkovice,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+617326,Bzová u Uherského Brodu,Bojkovice,Uherské Hradiště,,slavicko-bojkovský (1918)
 619116,Čeladná,Čeladná,Frýdek-Místek,Frenštátsko,Frenštátsko (Kubeša 1947)
 620483,Černotín,Černotín,Přerov,,Hustopečsko
 625710,Dešná u Zlína,Dešná,Zlín,Slušovsko,Vizovsko
@@ -95,13 +95,13 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 667889,Kojetín u Starého Jičína,Nový Jičín,Nový Jičín,Jicko,Starojicko
 668621,Komárno,Komárno,Kroměříž,Kelecko,Kelecko
 668745,Komárovice,Kelč,Vsetín,Kelecko,Kelecko
-668800,Komňa,Komňa,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+668800,Komňa,Komňa,Uherské Hradiště,,slavicko-bojkovský (1918)
 669393,Kopřivnice,Kopřivnice,Nový Jičín,,Příborsko (Kubeša 1947)
 670138,Kostelec u Zlína,Zlín,Zlín,Fryštácko,Fryštácko
 670146,Štípa,Zlín,Zlín,Fryštácko,Fryštácko
 671771,Kozlovice,Kozlovice,Frýdek-Místek,Frenštátsko,Frenštátsko (Kubeša 1947)
 671789,Měrkovice,Kozlovice,Frýdek-Místek,Frenštátsko,Frenštátsko (Kubeša 1947)
-674401,Krhov u Bojkovic,Bojkovice,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+674401,Krhov u Bojkovic,Bojkovice,Uherské Hradiště,,slavicko-bojkovský (1918)
 677094,Kunčice pod Ondřejníkem,Kunčice pod Ondřejníkem,Frýdek-Místek,Frenštátsko,Frenštátsko (Kubeša 1947)
 677353,Kunovice,Kunovice,Vsetín,Kelecko,Kelecko
 678864,Lačnov,Lačnov,Vsetín,Údolí Senice,Vsacko – údolí Senice
@@ -116,9 +116,9 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 681512,Lhotsko,Lhotsko,Zlín,Vyzovsko,Vizovsko
 683671,Lidečko,Lidečko,Vsetín,Údolí Senice,Vsacko – údolí Senice
 683787,Lichnov u Nového Jičína,Lichnov,Nový Jičín,Frenštátsko,Frenštátsko (Kubeša 1947)
-684082,Křekov,Křekov,Zlín,Klobucko,slavičínsko-bojkovský (1918)
+684082,Křekov,Křekov,Zlín,Klobucko,slavicko-bojkovský (1918)
 684091,Lipina,Valašské Klobouky,Zlín,Klobucko,Valašskokloboucko
-684589,Lipová u Slavičína,Lipová,Zlín,,slavičínsko-bojkovský (1918)
+684589,Lipová u Slavičína,Lipová,Zlín,,slavicko-bojkovský (1918)
 684767,Liptál,Liptál,Vsetín,Vsacko,Vsacko – Liptál
 686981,Loučka I,Loučka,Zlín,Záhorsko,Újezdsko
 687006,Loučka u Nového Jičína,Nový Jičín,Nový Jičín,Jicko,Starojicko
@@ -145,7 +145,7 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 702196,Nedašova Lhota,Nedašova Lhota,Zlín,Brumovsko,Brumovsko
 703095,Němetice,Kelč,Vsetín,Kelecko,Kelecko
 704156,Neubuz,Neubuz,Zlín,Slušovsko,Vizovsko
-704369,Nevšová,Slavičín,Zlín,,slavičínsko-bojkovský (1918)
+704369,Nevšová,Slavičín,Zlín,,slavicko-bojkovský (1918)
 707384,Nový Hrozenkov,Nový Hrozenkov,Vsetín,Vsacko,Vsacko – Nový Hrozenkov
 710024,Oldřichovice u Napajedel,Oldřichovice,Zlín,,Malenovsko
 711187,Olšovec,Olšovec,Přerov,,Hranicko
@@ -159,8 +159,8 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 719251,Perná u Valašského Meziříčí,Lešná,Vsetín,Meziříčsko,Hustopečsko
 720399,Petrůvka u Slavičína,Petrůvka,Zlín,,luhačovsko-pozlovský (1918)
 720461,Petřkovice u Starého Jičína,Starý Jičín,Nový Jičín,Jicko,Starojicko
-721131,Hostětín,Hostětín,Uherské Hradiště,,slavičínsko-bojkovský (1918)
-721158,Pitín,Pitín,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+721131,Hostětín,Hostětín,Uherské Hradiště,,slavicko-bojkovský (1918)
+721158,Pitín,Pitín,Uherské Hradiště,,slavicko-bojkovský (1918)
 723797,Podhradní Lhota,Podhradní Lhota,Kroměříž,Kelecko,Kelecko – Podhoří
 723843,Podkopná Lhota,Podkopná Lhota,Zlín,Fryštácko,Hvozdensko
 723941,Brňov,Valašské Meziříčí,Vsetín,Meziříčsko,Valašskomeziříčsko
@@ -185,10 +185,10 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 737755,Radíkov u Hranic,Radíkov,Přerov,,Hranicko
 739006,Rajnochovice,Rajnochovice,Kroměříž,Kelecko,Kelecko – Podhoří
 739847,Ratiboř u Vsetína,Ratiboř,Vsetín,Vsacko,Valašskomeziříčsko – Pržensko
-740888,Rokytnice u Slavičína,Rokytnice,Zlín,,slavičínsko-bojkovský (1918)
+740888,Rokytnice u Slavičína,Rokytnice,Zlín,,slavicko-bojkovský (1918)
 741957,Rouské,Rouské,Přerov,Kelecko,Kelecko
 742937,Rožnov pod Radhoštěm,Rožnov pod Radhoštěm,Vsetín,Rožnovsko,Rožnovsko
-743275,Rudimov,Rudimov,Zlín,,slavičínsko-bojkovský (1918)
+743275,Rudimov,Rudimov,Zlín,,slavicko-bojkovský (1918)
 743666,Rusava,Rusava,Kroměříž,Fryštácko,Rusavsko
 743739,Růžďka,Růžďka,Vsetín,Vsacko,Vsacko
 744727,Hážovice,Rožnov pod Radhoštěm,Vsetín,Rožnovsko,Rožnovsko
@@ -199,8 +199,8 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 747483,Seninka,Seninka,Vsetín,Vsacko,Vsacko – Liptál
 748021,Skalička u Hranic,Skalička,Přerov,Kelecko,Kelecko
 750042,Slavíč,Hranice,Přerov,,Hranicko
-750077,Hrádek na Vlárské dráze,Slavičín,Zlín,,slavičínsko-bojkovský (1918)
-750085,Slavičín,Slavičín,Zlín,,slavičínsko-bojkovský (1918)
+750077,Hrádek na Vlárské dráze,Slavičín,Zlín,,slavicko-bojkovský (1918)
+750085,Slavičín,Slavičín,Zlín,,slavicko-bojkovský (1918)
 750611,Slopné,Slopné,Zlín,Záhorsko,luhačovsko-pozlovský (1918)
 750794,Slušovice,Slušovice,Zlín,Slušovsko,Vizovsko
 751103,Smolina,Valašské Klobouky,Zlín,Klobucko,Valašskokloboucko
@@ -211,7 +211,7 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 757471,Střelná na Moravě,Střelná,Vsetín,Údolí Senice,Vsacko – údolí Senice
 757942,Střítež nad Bečvou,Střítež nad Bečvou,Vsetín,Meziříčsko,Rožnovsko
 757969,Střítež nad Ludinou,Střítež nad Ludinou,Přerov,,Hranicko
-761966,Šanov,Šanov,Zlín,,slavičínsko-bojkovský (1918)
+761966,Šanov,Šanov,Zlín,,slavicko-bojkovský (1918)
 762954,Špičky,Špičky,Přerov,Kelecko,
 763934,Popov nad Vláří,Štítná nad Vláří-Popov,Zlín,Brumovsko,Brumovsko
 763942,Štítná nad Vláří,Štítná nad Vláří-Popov,Zlín,Brumovsko,Brumovsko
@@ -250,9 +250,9 @@ KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
 781525,Vidče,Vidče,Vsetín,Rožnovsko,Rožnovsko
 781762,Vigantice,Vigantice,Vsetín,Rožnovsko,Rožnovsko
 783196,Vizovice,Vizovice,Zlín,Vyzovsko,Vizovsko
-783269,Vlachova Lhota,Vlachova Lhota,Zlín,Brumovsko,slavičínsko-bojkovský (1918)
-783277,Vlachovice,Vlachovice,Zlín,Brumovsko,slavičínsko-bojkovský (1918)
-783285,Vrbětice,Vlachovice,Zlín,Brumovsko,slavičínsko-bojkovský (1918)
+783269,Vlachova Lhota,Vlachova Lhota,Zlín,Brumovsko,slavicko-bojkovský (1918)
+783277,Vlachovice,Vlachovice,Zlín,Brumovsko,slavicko-bojkovský (1918)
+783285,Vrbětice,Vlachovice,Zlín,Brumovsko,slavicko-bojkovský (1918)
 783846,Vlčková,Vlčková,Zlín,Fryštácko,Hvozdensko
 783901,Vlčovice,Kopřivnice,Nový Jičín,Frenštátsko,Frenštátsko (Kubeša 1947)
 786764,Vsetín,Vsetín,Vsetín,Vsacko,Vsacko

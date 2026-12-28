@@ -24,7 +24,7 @@ U Dolných Plachtinců popisuje odlišný čepec oproti evangelickým vesnicím 
 | 867641 | Veľká Čalomija | Hont | Hont | mimo výčet varianty IX |
 
 [Lexikon J. Maja](https://slovak.statistics.sk/wps/wcm/connect/dfc58c55-73de-4f75-b408-6d5cae8fba71/Historicko-demograficky_lexikon_obci_sr_1880_1910.pdf?MOD=AJPERES)
-pro rok 1910 uvádí Záhorce v Hontianské župě (s. 780), Obeckov a Sklabinou v Novohradské (s. 804).
+pro rok 1910 uvádí Záhorce v Hontské župě (s. 780), Obeckov a Sklabinou v Novohradské (s. 804).
 U Záhorců je důležitý rozdíl v členění sídel. Roku 1900 jsou Selešťany a Záhorce uvedeny
 zvlášť v Hontu (PDF s. 542), v mapě je pro celou obec jediný katastr. Nosáľová Selešťany
 ve variantě IX samostatně nejmenuje. Také [obecní historie Selešťan](https://www.zahorce.sk/obec-1/historia/historia-selestany/)
@@ -34,7 +34,7 @@ popisuje polohu na styku obou regionů.
 (2012) na s. 68 přímo uvádí místní pojmenování hontianských strapaček v Plachtincích, bez rozlišení vesnic.
 Na s. 235 je v bibliografii Novohradu výzkum z Horných a Stredných Plachtinců a položka
 „Veľká Čolomija“ (pravděpodobně Veľká Čalomija). Jde o původ materiálu. Samotná bibliografie
-nevymezuje hranici. [Veľká Čalomija](https://velkacalomija.sk/sk/uzemno-spravny-vyvin/) dokládá příslušnost k Hontianské stolici.
+nevymezuje hranici. [Veľká Čalomija](https://velkacalomija.sk/sk/uzemno-spravny-vyvin/) dokládá příslušnost k Hontské stolici.
 
 ## Zemplín mezi Sninou a Sobranci
 
@@ -90,7 +90,7 @@ je dalším dokladem Šarišská župa z roku 1910. Zmínka o řemesle sama nepo
 
 ## Myjavsko a Pováží
 
-V Nitrianské župě lze pro rok 1910 rozlišit i okresy. Majo na s. 793 a 802–803 uvádí
+V Nitranské župě lze pro rok 1910 rozlišit i okresy. Majo na s. 793 a 802–803 uvádí
 následující rozdělení. U Hrubé Strany vychází spojení s tehdejší obcí z místní monografie,
 u Moravského Lieskového je zdrojem s. 845. Sloupec A/B uvádí zařazení v obou mapách.
 
@@ -106,7 +106,7 @@ u Moravského Lieskového je zdrojem s. 845. Sloupec A/B uvádí zařazení v ob
 | 807826 | Horné Bzince | okres Nové Mesto nad Váhom | Myjavsko / Kopanice |
 | 807842 | Hrušové | okres Nové Mesto nad Váhom | Myjavsko / Kopanice |
 | 807834 | Hrubá Strana | součást Moravského Lieskového | Myjavsko / Kopanice |
-| 838454 | Moravské Lieskové | obec v Trenčianské župě | Trenčiansko / Stredné Považie |
+| 838454 | Moravské Lieskové | obec v Trenčínské župě | Trenčiansko / Stredné Považie |
 
 **Hrachovište.** [Obecní kronika](https://www.hrachoviste.sk/kronika/33-spolocensky-zivot-v-hrachovisti)
 rozlišuje v téže vesnici katolický kroj orientovaný na Piešťany a evangelický na Myjavu.
@@ -126,7 +126,7 @@ jako pravděpodobnou. Hrušové spojuje s Lubinou až do připojení k Bzincům 
 V lexikonu má Hrušové v roce 1910 vlastní řádek (s. 802, č. 10).
 
 Hrubá Strana s okolními kopanicemi podle téže monografie patřila k Moravskému Lieskovému
-a přes ně k panství Beckov v Trenčianské stolici. [Inventář západoslovenského krajského národního výboru](https://www.minv.sk/swift_data/source/verejna_sprava/saba_2024/inventare_2022/210_4470_Zs%20KNV%20v%20Bratislave%20Odbor%20vnutornych%20veci%201960%20-1969_compressed.pdf#page=33)
+a přes ně k panství Beckov v Trenčínské stolici. [Inventář západoslovenského krajského národního výboru](https://www.minv.sk/swift_data/source/verejna_sprava/saba_2024/inventare_2022/210_4470_Zs%20KNV%20v%20Bratislave%20Odbor%20vnutornych%20veci%201960%20-1969_compressed.pdf#page=33)
 uvádí pod č. 102, zn. 604/5 spis o převodu Hrubé Strany a Rybníku z Moravského Lieskového
 k Bzincům. Rok 1960 uvedený u Hrušového nelze z této položky přenášet na Hrubou Stranu.
 Historická župní hranice tak procházela dnešní obcí. Přesnou shodu s hranicí dnešního KÚ
@@ -258,9 +258,9 @@ uvádí v soupisu z roku 1746 Inovce jako mateřskou farnost a Hrabovou Roztoku 
 jako její filiálku. Ta je v obou mapách v Horním Zemplíně. Tato starší vazba překračuje
 dnešní hranici. Hrabová Roztoka je jiná ves než Ruský Hrabovec.
 
-## Dolní Hron, Hont a někdejší Ostrihomská župa
+## Dolní Hron, Hont a někdejší Ostřihomská župa
 
-**Devět KÚ z Hontu v A je v Podunajsku v B.** V roce 1910 šlo o dva okresy Hontianské
+**Devět KÚ z Hontu v A je v Podunajsku v B.** V roce 1910 šlo o dva okresy Hontské
 župy (Majo, s. 783). K okresu Szob patřily Bajtava (800589), Chľaba (820661), Kamenica
 nad Hronom (823333), Leľa (831255) a Salka (854352), k okresu Vámosmikola Malé Kosihy
 (835544), Pavlová (845701) a Sikenička (855464). Devátý KÚ Horný chotár (875163)
@@ -269,11 +269,11 @@ patří dnes k Salce. V soupisu nemá vlastní řádek.
 [Program obce Bruty, s. 9](https://www.bruty.sk/files/2024-10-04-142208-PHRSR_2024.pdf#page=9)
 popisuje oblast krátkých sukní (*kurtaszoknya*) na dolním Hronu. K Pavlové a Sikeničce
 přidává **Bruty (807036), Bíňu (802956), Kamenný Most (823490) a Kamenín (823422)**.
-Poslední čtyři byly v Ostrihomské župě (Majo, s. 811) a v A jsou v Nitriansku.
+Poslední čtyři byly v Ostřihomské župě (Majo, s. 811) a v A jsou v Nitriansku.
 B zahrnuje všech šest do Podunajska. To dokládá společný oděvní znak napříč hranicí A,
 nikoli shodný kroj v celém Podunajsku.
 
-**Okres Štúrovo.** Všech 25 položek slovenské části Ostrihomské župy na s. 811
+**Okres Štúrovo.** Všech 25 položek slovenské části Ostřihomské župy na s. 811
 má v dnešních datech stejnojmenný KÚ. Farná (814202), Keť (830178), Kuraľany (829901)
 a Veľké Ludince (868213) jsou v obou mapách v Tekově. Zbylých 21 je v A v Nitriansku
 a v B v Podunajsku. Samotná župa pro toto rozdělení neposkytuje hranici.
@@ -299,7 +299,7 @@ Jde o srovnání v soukromé sbírce. Samostatný doklad ze Zaježové v něm ch
 **Kostoľany pod Tribečom (826596, A Nitriansko, B Tekov).**
 [Obecní dokument, s. 10](https://www.kostolanypodtribecom.sk/download_file_f.php?id=2039206#page=10)
 popisuje někdejší hranici stolic přímo po potoce Drevenica. Levý břeh s kostelem sv. Jiří
-patřil k Tekovu, pravý s hradem Gýmeš k Nitře. Pro rok 1910 je jeden záznam v Nitrianské
+patřil k Tekovu, pravý s hradem Gýmeš k Nitře. Pro rok 1910 je jeden záznam v Nitranské
 župě (Majo, s. 795). Kapitola o Nitriansku (2012, s. 192 a 197) zmiňuje kostel i místní
 pečení mrváně. Starší správní dělení protíná jediný dnešní KÚ.
 
@@ -316,7 +316,7 @@ Kamenec odpovídá dvěma položkám Dolný a Horný Kamenec (Majo, s. 901). Z d
 Veľké Pole (868248) v A v Tekově a v B ve Stredném Pohroní. Šimonovany se v dnešním
 seznamu KÚ pod tímto jménem nevyskytují. Pro [Partizánske](https://khis.ff.ukf.sk/wp-content/uploads/2024/02/vdh-1.pdf#page=121)
 je významné starší rozlišení Šimonovan a Bielic. Malé a Veľké Bielice (835480, 867934)
-jsou v roce 1910 v Nitrianské župě (Majo, s. 797). Převod na Partizánske je na s. 898. Správní historie dnešního města
+jsou v roce 1910 v Nitranské župě (Majo, s. 797). Převod na Partizánske je na s. 898. Správní historie dnešního města
 se tak liší podle části.
 
 ## Piešťanský kroj na obou stranách hranice Trnavska a Trenčianska

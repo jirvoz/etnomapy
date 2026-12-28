@@ -44,16 +44,16 @@ Mezi Strážnicí a Uherským Hradištěm leží dvě skupiny obcí s vlastním 
 - Krist (2002): verbuňkem jde o jednu oblast kromě Hluku.
 - Mapa subregionů v nominaci verbuňku (2004) vede „typ strážnický“ až po Uherský Ostroh a Blatnici.
 - A. Jagošová (2018): tři subregiony se nejčastěji sdružují pod jméno Strážnicko.
-- Soutěž verbířů má šest regionálních kol (Horňácko, strážnické Dolňácko, Uherskohradišťsko s Uherskobrodskem, kyjovské Dolňácko, hanácké Slovácko, Podluží); Veselsko ani Ostrožsko vlastní kolo nemají.
+- Soutěž verbířů má šest regionálních kol (Horňácko, strážnické Dolňácko, Uherskohradišťsko s Uherskobrodskem, kyjovské Dolňácko, Hanácké Slovácko, Podluží); Veselsko ani Ostrožsko vlastní kolo nemají.
 
 **Veselsko jako přechodné pásmo**
 
-- J. Pajer (1973): hranice mezi kulturou Dolňácka a slovenského Záhoří probíhá právě obcemi Veselska (Vnorovy, Kozojídky, Žeraviny, Hroznová Lhota, Tvarožná Lhota, Kněždub); k Záhoří se kloní jen Strážnice, Petrov, Sudoměřice a Radějov.
-- Už Klvaňa (1899) popisuje Veselsko jako místo, kde se střetá ostrožský a strážnický vliv.
+- J. Pajer (1973): hranice mezi kulturou Dolňácka a slovenského Záhorí probíhá právě obcemi Veselska (Vnorovy, Kozojídky, Žeraviny, Hroznová Lhota, Tvarožná Lhota, Kněždub); k Záhorí se kloní jen Strážnice, Petrov, Sudoměřice a Radějov.
+- Už Klvaňa (1899) popisuje Veselsko jako místo, kde se střetává ostrožský a strážnický vliv.
 
 ### Co ukazují mapy
 
-- **Plocek 2002:** žlutá barva Uherskohradišťska pokrývá Ostrožsko, Hluk, Blatnici, Blatničku, Moravský Písek, Milokošť a město Veselí; v barvě Strážnicka jsou Zarazice, Veselí-Předměstí, Vnorovy, Lidéřovice, Kozojídky, Žeraviny, Hroznová Lhota, Kněždub a Tvarožná Lhota. Tasov padá do barvy Horňácka, Rohatec na rozhraní s Kyjovskem.
+- **Plocek 2002:** žlutá barva Uherskohradišťska pokrývá Ostrožsko, Hluk, Blatnici, Blatničku, Moravský Písek, Milokošť a město Veselí; v barvě Strážnicka jsou Zarazice, Veselí-Předměstí, Vnorovy, Lidéřovice, Kozojídky, Žeraviny, Hroznová Lhota, Kněždub a Tvarožná Lhota. Tasov je v barvě Horňácka, Rohatec na rozhraní s Kyjovskem.
 - **Malach–Válka 2015, Jeřábek, atlas JMK 2017:** Dolňácko uvnitř nedělí.
 - **Mapka NÚLK (díl IV, 2002):** Strážnicko, Veselsko a Uherskoostrožsko jako tři plošky (`mapy_hranic/nulk_verbunk_2000-2003/`).
 
@@ -216,7 +216,7 @@ Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobro
 - F. Bartoš (1886): farnosti Bojkovice, Pitín a Komňa patří k Záhoří, tedy k uherskobrodským Slovákům. J. Klvaňa (1899): řečí se od sousedních Slováků neliší.
 - Klvaňa (1918): kroj komenský (Komňa, Bzová, Krhov) se ze slavicko-bojkovských nejvíc chýlil ke slovenskému, bánovsko-bystřickému; kroj bojkovský (Bojkovice, Pitín) byl „jedním z městských krojů slovenských“.
 - Seznam obcí Slovácka v nominaci verbuňku (2004) uvádí Bojkovice, Hostětín, Komňu, Pitín, Nezdenice i Záhorovice.
-- Správně a spádově jde o Uherskobrodsko.
+- Správou i spádem patří k Uherskobrodsku.
 
 **Samostatný přechodný okrsek**
 
@@ -267,7 +267,7 @@ Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobro
 
 ### Co ukazují mapy
 
-- **Plocek 2002:** Bojkovice, Krhov, Hostětín, Komňa, Pitín, Nezdenice a Záhorovice v barvě Uherskobrodska (Bzová na rozhraní s Kopanicemi); celé Slavičínsko a Vlachovsko v barvě Valašska; Šanov a Rudimov na rozhraní, Petrůvka v Zálesí.
+- **Plocek 2002:** Bojkovice, Krhov, Hostětín, Komňa, Pitín, Nezdenice a Záhorovice v barvě Uherskobrodska (Bzová na rozhraní s Kopanicemi); většina Slavičínska a celé Vlachovsko v barvě Valašska; Šanov většinou v barvě Uherskobrodska, Rokytnice a Rudimov na rozhraní, Petrůvka v Zálesí.
 - **Malach–Válka 2015:** Valašsko začíná už u Bojkovic (i Pitín, Krhov, Hostětín a Bzová); Komňa, Nezdenice a Záhorovice zůstávají ve Slovácku.
 - **Jeřábek:** většina oblasti leží mimo vybarvení.
 
@@ -279,31 +279,31 @@ Strojové čtení map je orientační; číslo v závorce = podíl barvy, pokud 
 
 | katastr | v mapě | Klvaňa 1899 | Klvaňa/Niederle 1918–23 | NÚLK 2000–03 | nominace 2004 | Plocek 2002 | Malach–Válka | Jeřábek |
 |---|---|---|---|---|---|---|---|---|
-| Bohuslavice nad Vláří | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Bohuslavice nad Vláří | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Divnice | — | — | — | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Haluzice | — | — | — | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Hrádek na Vlárské dráze | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Hrádek na Vlárské dráze | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Kochavec | — | — | — | — | — | Uherskobrodsko | Valašsko | mimo vybarvení |
-| Křekov | — | — | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Lipová u Slavičína | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Nevšová | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Rokytnice u Slavičína | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko (0.44) | Valašsko | mimo vybarvení |
-| Rudimov | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Uherskobrodsko (0.44) | Valašsko | mimo vybarvení |
-| Slavičín | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Vlachova Lhota | — | — | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | v oblasti |
-| Vlachovice | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Vrbětice | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Šanov | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Uherskobrodsko | Valašsko | mimo vybarvení |
+| Křekov | — | — | G26 slavicko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Lipová u Slavičína | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Nevšová | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Rokytnice u Slavičína | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Valašsko (0.44) | Valašsko | mimo vybarvení |
+| Rudimov | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Uherskobrodsko (0.44) | Valašsko | mimo vybarvení |
+| Slavičín | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Vlachova Lhota | — | — | G26 slavicko-bojkovský | — | — | Valašsko | Valašsko | v oblasti |
+| Vlachovice | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Vrbětice | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Šanov | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Uherskobrodsko | Valašsko | mimo vybarvení |
 | Petrůvka u Slavičína | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Valašsko / zčásti Slovácko | mimo vybarvení |
 | Přečkovice | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Valašsko / zčásti Slovácko | mimo vybarvení |
 | Slopné | Luhačovské Zálesí | — | G25 luhačovsko-pozlovský | — | — | Valašsko | Luhačovické Zálesí | v oblasti |
-| Bojkovice | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | ano | Uherskobrodsko (0.59) | Valašsko | mimo vybarvení |
-| Bzová u Uherského Brodu | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Moravské Kopanice (0.46) | Valašsko / zčásti Slovácko | v oblasti |
-| Hostětín | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | ano | Uherskobrodsko | Valašsko | mimo vybarvení |
-| Komňa | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | ano | Uherskobrodsko | Slovácko | v oblasti |
-| Krhov u Bojkovic | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Uherskobrodsko (0.55) | Valašsko | mimo vybarvení |
+| Bojkovice | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | ano | Uherskobrodsko (0.59) | Valašsko | mimo vybarvení |
+| Bzová u Uherského Brodu | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Moravské Kopanice (0.46) | Valašsko / zčásti Slovácko | v oblasti |
+| Hostětín | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | ano | Uherskobrodsko | Valašsko | mimo vybarvení |
+| Komňa | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | ano | Uherskobrodsko | Slovácko | v oblasti |
+| Krhov u Bojkovic | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | — | Uherskobrodsko (0.55) | Valašsko | mimo vybarvení |
 | Nezdenice | Uherskobrodsko | — | — | — | ano | Uherskobrodsko | Slovácko | v oblasti |
-| Pitín | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | ano | Uherskobrodsko | Valašsko | mimo vybarvení |
+| Pitín | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavicko-bojkovský | — | ano | Uherskobrodsko | Valašsko | mimo vybarvení |
 | Záhorovice | Uherskobrodsko | — | — | — | ano | Uherskobrodsko | Slovácko | mimo vybarvení |
 | Šumice u Uherského Brodu | Uherskobrodsko | A6 uherskobrodský | C10 uherskobrodský | Uherskobrodsko | ano | Uherskobrodsko | Slovácko | v oblasti |
 
@@ -345,7 +345,7 @@ Prameny se liší v tom, zda je Zálesí podregion Slovácka jako ostatní, pře
 
 **Širší vymezení**
 
-- Dnešní mikroregion zahrnuje i Březnici a Bohuslavice u Zlína a Želechovice nad Dřevnicí; stejně je i s Polichnem a Zlámancem kreslí Plockova mapa.
+- Dnešní mikroregion zahrnuje i Březnici a Bohuslavice u Zlína a Želechovice nad Dřevnicí; Plockova mapa kreslí do Zálesí i tyto obce a k nim Polichno a Zlámanec.
 
 ### Co ukazují mapy
 
@@ -412,7 +412,7 @@ Pás obcí pod jižním svahem Chřibů dělí okresní a krajská hranice: Osv�
 **Ke Kyjovsku**
 
 - Bartoš (1886) řadí nářečí Bzence ke kyjovskému typu.
-- Domanín, Syrovín, Těmice a Žeravice jsou správně i svazkově na kyjovské straně; Bzenec je členem MAS Kyjovské Slovácko v pohybu.
+- Domanín, Syrovín, Těmice a Žeravice patří správou i členstvím ve svazcích obcí ke Kyjovsku; Bzenec je členem MAS Kyjovské Slovácko v pohybu.
 
 **K Veselsku**
 
@@ -430,7 +430,7 @@ Pás obcí pod jižním svahem Chřibů dělí okresní a krajská hranice: Osv�
 
 ### Co ukazují mapy
 
-- **Plocek 2002:** Osvětimany, Medlovice, Hostějov, Újezdec a Ořechov v barvě Kyjovska; Vážany, Stříbrnice, Polešovice a Moravský Písek v barvě Uherskohradišťska. Stupava a Staré Hutě už padají do barvy Hané (hrubá kresba v lesích Chřibů), Buchlovice na okraj.
+- **Plocek 2002:** Osvětimany, Medlovice, Hostějov, Újezdec a Ořechov v barvě Kyjovska; Vážany, Stříbrnice, Polešovice a Moravský Písek v barvě Uherskohradišťska. Stupava a Staré Hutě jsou už v barvě Hané (hrubá kresba v lesích Chřibů), Buchlovice na okraj.
 - **Malach–Válka, Jeřábek, atlas JMK:** Dolňácko uvnitř nedělí.
 
 Výřezy: [zařazení v mapě](mapy/06_podchribi_0_navrh.png), [Plocek 2002](mapy/06_podchribi_1_plocek.png), [Malach–Válka 2015](mapy/06_podchribi_2_malach_valka.png), [atlas JMK 2017](mapy/06_podchribi_3_jmk.png), [Jeřábek](mapy/06_podchribi_4_jerabek.png)
@@ -476,7 +476,7 @@ Valticko patřilo do roku 1920 k Dolním Rakousům. Hlohovec, Poštorná a Charv
 - NÚLK (2001) jmenuje k jižnímu Podluží jen Hlohovec, Poštornou, Charvátskou Novou Ves a Starou Břeclav; Valtice a Lednici vynechává.
 - R. Jeřábek (2000): Podluží leží mezi Břeclaví a Hodonínem a přičítají se k němu bývalé charvátské obce Poštorná, Charvátská Nová Ves a Hlohovec; celkem 18 obcí. Valtice ani Lednici nejmenuje.
 - J. Klvaňa (1899): „týž kroj nosí dosud dolnorakouské osady blízké (české) Hlohovec, Charvatská Nová Ves, Poštorná“. Tradice je v nich doložená od roku 1811 dodnes a obyvatelstvo se roku 1945 neměnilo.
-- V Lednici žilo roku 1910 jen 99 Čechů a mapy Jeřábka i Malacha a Války ji nechávají mimo Podluží.
+- V Lednici napočítalo sčítání roku 1910 jen 99 Čechů a mapy Jeřábka i Malacha a Války ji nechávají mimo Podluží.
 
 **Lednice ano, Valtice ne**
 
@@ -558,7 +558,7 @@ Na rozhraní Kyjovska, Podluží, Strážnicka a Hanáckého Slovácka leží Ho
 **Ke Kyjovsku**
 
 - Mužský kroj je podle Klvani blízký dubňansko-milotskému.
-- Hovorany, Čejč, Karlín a Šardice jsou svazkově na Kyjovsku.
+- Hovorany, Čejč, Karlín a Šardice patří do svazků obcí na Kyjovsku.
 
 **K Podluží, nebo jako přechod k němu**
 
@@ -617,7 +617,7 @@ Koryčany s dnešními částmi Blišice, Lískovec a Jestřabice leží v okres
 **Mimo Slovácko, k jižní Hané**
 
 - Klvaňa (1899) do hranice zahrnul jen Jestřabice.
-- NÚLK (2000) má sever od Kyjovska jako „jižní Hanou“; seznam obcí Slovácka z roku 2004 je neuvádí.
+- NÚLK (2000) označuje území severně od Kyjovska jako „jižní Hanou“; seznam obcí Slovácka z roku 2004 je neuvádí.
 - Plockova mapa je kreslí do Hané.
 
 ### Co ukazují mapy
@@ -656,7 +656,7 @@ Západní hranice Slovácka vychází jinak podle nářečí, jinak podle kroje 
 - R. Jeřábek (1996), NÚLK (2001) a Seifertová (2009); kreslí ji tak i mapa Malach–Válka a atlas JMK.
 - Jeřábek (2000): severozápadní hranice proti Brněnsku je nezřetelná; počítá s Boleradicemi, Diváky, Borkovany a s obcemi na jižních svazích Ždánického lesa (Dambořice, Uhřice, Žarošice, Archlebov, Ždánice).
 - Z. Jelínková (1984, s. 7) vede severozápadní hranici přes Žarošice, Uhřice, Dambořice, Borkovany, Těšany, Šitbořice a Křepice. Otnice, Bošovice a Lovčičky v tom výčtu nejsou; má je seznam Moravského zemského muzea (2024).
-- Společným znakem je kroj a zvyk, ne nářečí: zavádka žije i v obcích hanáckého nářečí (Klobouky, Boleradice, Archlebov, Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánsku nosí týž kroj.
+- Společným znakem je kroj a zvyk, ne nářečí: zavádka žije i v obcích hanáckého nářečí (Klobouky, Boleradice, Archlebov, Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánicku nosí týž kroj.
 - Chasa ze Ždánic se představuje jako „soubor zpracovávající písně a tance z Hanáckého Slovácka“ a vystupuje na jeho přehlídce (program festivalu Kraj beze stínu 2023).
 
 **Nejširší hranice: i obce dosídlené po roce 1945**
@@ -666,7 +666,7 @@ Západní hranice Slovácka vychází jinak podle nářečí, jinak podle kroje 
 
 **Dosídlené obce mimo národopisné oblasti**
 
-- Jeřábek (2000): na Valticku, Mikulovsku a jihu Hustopečska neměl český živel do poloviny 20. století podmínky pro vlastní kulturu.
+- Jeřábek (2000): na Valticku, Mikulovsku a jihu Hustopečska neměl „nepočetný český živel“ do poloviny 20. století podmínky pro vlastní kulturu.
 - Dnešní kroj bývá v dosídlených obcích přejatý: v Klentnici si dosídlenci „zvolili kyjovský kroj“ (web obce) a mikulovské soubory Pálava a Palavánek zpracovávají tradice všech krajů, odkud dosídlenci přišli.
 
 ### Co ukazují mapy
@@ -753,17 +753,17 @@ Strojové čtení map je orientační; číslo v závorce = podíl barvy, pokud 
 |---|---|---|---|---|---|---|---|---|
 | Kvítkovice u Otrokovic | — | — | — | — | — | mimo (bílá) | Slovácko | mimo vybarvení |
 | Otrokovice | — | — | — | — | — | Haná | Haná / zčásti Slovácko | mimo vybarvení |
-| Bílovice u Uherského Hradiště | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bilovský | Uherskohradišťsko | ano | Uherskohradišťsko | Slovácko | v oblasti |
-| Březolupy | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bilovský | Uherskohradišťsko | ano | Uherskohradišťsko | Slovácko | v oblasti |
+| Bílovice u Uherského Hradiště | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bílovský | Uherskohradišťsko | ano | Uherskohradišťsko | Slovácko | v oblasti |
+| Březolupy | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bílovský | Uherskohradišťsko | ano | Uherskohradišťsko | Slovácko | v oblasti |
 | Halenkovice | Uherskohradišťsko | A1b hradišťský – velehradsko-spytinovský | A1 hradišťský – velehradsko-spytinovský | Uherskohradišťsko | ano | Haná (0.43) | Slovácko | mimo vybarvení |
-| Komárov u Napajedel | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bilovský | Uherskohradišťsko | ano | Uherskohradišťsko (0.54) | Slovácko | v oblasti |
+| Komárov u Napajedel | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bílovský | Uherskohradišťsko | ano | Uherskohradišťsko (0.54) | Slovácko | v oblasti |
 | Napajedla | Uherskohradišťsko | — | — | Uherskohradišťsko | ano | Uherskohradišťsko (0.45) | Slovácko | v oblasti |
-| Nedachlebice | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bilovský | Uherskohradišťsko | ano | Uherskohradišťsko (0.5) | Slovácko | v oblasti |
+| Nedachlebice | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bílovský | Uherskohradišťsko | ano | Uherskohradišťsko (0.5) | Slovácko | v oblasti |
 | Pohořelice u Napajedel | Uherskohradišťsko | — | — | — | — | mimo (bílá) (0.4) | Slovácko | v oblasti |
 | Spytihněv | Uherskohradišťsko | A1b hradišťský – velehradsko-spytinovský | A1 hradišťský – velehradsko-spytinovský | Uherskohradišťsko | ano | Uherskohradišťsko (0.57) | Slovácko | v oblasti |
-| Topolná | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bilovský | Uherskohradišťsko | ano | Uherskohradišťsko | Slovácko | v oblasti |
-| Včelary | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bilovský | — | — | Uherskohradišťsko | Slovácko | v oblasti |
-| Šarovy | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bilovský | Uherskohradišťsko | ano | mimo (bílá) | Hanácké Slovácko | mimo vybarvení |
+| Topolná | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bílovský | Uherskohradišťsko | ano | Uherskohradišťsko | Slovácko | v oblasti |
+| Včelary | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bílovský | — | — | Uherskohradišťsko | Slovácko | v oblasti |
+| Šarovy | Uherskohradišťsko | A1d hradišťský – bílovský | A1 hradišťský – bílovský | Uherskohradišťsko | ano | mimo (bílá) | Hanácké Slovácko | mimo vybarvení |
 | Žlutava | Uherskohradišťsko | A1b hradišťský – velehradsko-spytinovský | A1 hradišťský – velehradsko-spytinovský | — | — | Haná | Slovácko | v oblasti |
 
 Podrobné prameny: [podklady_D.md](podklady_D.md), oddíl 4.
@@ -780,7 +780,7 @@ Dolňácko je největší část Slovácka a prameny ho dělí různě podrobně
 **Pět a více oblastí**
 
 - Z. Jelínková rozlišuje pět tanečních oblastí: Uherskobrodsko, Uherskohradišťsko s Napajedelskem a Uherskoostrožskem, Veselsko s Moravskopíseckem a Bzeneckem, Strážnicko a Kyjovsko.
-- L. Tarcalová (2014, 2016) vede zvlášť uherskoostrožské a veselské Dolňácko a Mutěnicko-Hovoransko, v Kyjovsku rozlišuje jih, sever a Vracov.
+- L. Tarcalová (2014, 2016) vede zvlášť uherskoostrožské a veselské Dolňácko a Mutěnsko-Hovoransko, v Kyjovsku rozlišuje jih, sever a Vracov.
 - NÚLK (2000–2002) jmenuje jako subregiony i Veselsko a Uherskoostrožsko a dělí Kyjovsko na severní a jižní.
 
 **Krojové okrsky**
