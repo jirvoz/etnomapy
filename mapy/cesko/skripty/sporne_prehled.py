@@ -47,7 +47,11 @@ BODY = [
               "i nářečí mají různý rozsah.",
               "J. Pešta (Plošný průzkum lidové architektury a venkovských sídel, NPÚ 2014, s. 56) vymezuje oblast nejbližším okolím Domažlic, podhůřím Českého lesa a Kdyňskem.",
               "Podle hesla o chodském kroji se jeho starší formy nosily na větším území, které vymezuje bulácké nářečí; "
-              "zasahovalo na Horšovskotýnsko, Staňkovsko a do okolí Kdyně."]),
+              "zasahovalo na Horšovskotýnsko, Staňkovsko a do okolí Kdyně.",
+              "A. V. Šembera (1864, s. 14) klade domažlické různořečí k Domažlicím, Nové Kdyni a Koutu, k lidem, kteří si zachovali i "
+              "zvláštní kroj. Jméno Chodsko nepoužívá.",
+              "V. J. Dušek (Národopisná výstava českoslovanská, 1895, s. 86) píše, že se řeč na Stříbrsku úplně shoduje s domažlickou a "
+              "chodskou; soudí, že dřív zabírala celý kraj."]),
             ("„Velké Chodsko“ od Plané k Prachaticům",
              ["Návrh spisovatele J. Vrby. Podle encyklopedie se neujal."])]),
             ("Tachovsko a Přimdsko", [
@@ -76,10 +80,16 @@ BODY = [
         nazory=[("", [
             ("Jádro kolem Chebu a Františkových Lázní",
              ["Národopisná encyklopedie (s. 297) sem klade střed oblasti s převahou návesních sídel.",
-              "J. Pešta (2014, s. 61) mluví o nevelkém regionu a na Sokolovsku a Mariánskolázeňsku vidí jen ohlasy chebského hrázdění."]),
+              "J. Pešta (2014, s. 61) mluví o nevelkém regionu a na Sokolovsku a Mariánskolázeňsku vidí jen ohlasy chebského hrázdění.",
+              "J. Neubauer (1887, úvod) klade Lítov těsně za okraj vlastního Egerlandu, i když jeho obyvatele řečí, zvyky a krojem "
+              "pokládá za Chebany. Za Lítovem, u Habartova a Dasnic, podle něj místní začínali říkat „Čechy“."]),
             ("Širší Chebsko podle staveb",
              ["Encyklopedie vede hranici přes Tři Sekery, Mariánské Lázně, Lázně Kynžvart, severozápadní úpatí Slavkovského lesa, Kostelní "
               "Břízu, Loket, Vřesovou, Krajkovou, Luby, Skalnou a Skalku."]),
+            ("Kraj jednoho nářečí až po úpatí Krušných hor",
+             ["Podle J. Schiepka (1899, s. VII) sahá nářečí, ke kterému patří chebské, od linie Sušice – Železná Ruda až k úpatí "
+              "Krušných hor. Severovýchodní mez vede mezi Jesenicí a Kolešovicemi, mezi Doupovem a Mašťovem, mezi Ostrovem a Jáchymovem "
+              "a končí u Lubů a Kraslic."]),
             ("Egerland krajanských spolků",
              ["Krajanské členění ženských krojů, stanovené koncem 30. let 20. století při obnově kroje, má osm okrsků. Patří k nim i Ašsko, Kraslice s Nejdkem, Tachov s Přimdou a Borem "
               "a Horšovskotýnsko.",
@@ -92,7 +102,8 @@ BODY = [
                   "Krajanské členění uvádí ašský kroj samostatně."]),
                 ("Spolu s Chebskem",
                  ["Lidové tance I probírají Ašsko v jednom oddílu s Chebskem, Sokolovskem a Karlovarskem.",
-                  "Krajanské členění ho počítá k Egerlandu jako jeden z osmi okrsků."])])],
+                  "Krajanské členění ho počítá k Egerlandu jako jeden z osmi okrsků.",
+                  "J. Neubauer (1887, úvod) jmenuje podle nářečí na horní Ohři vedle sebe Egerland, Sechsämter a Ašsko."])])],
         mapy=["**J. Vařeka (Národopisná encyklopedie 2007):** Chebsko má jádro mezi Skalnou, Chebem a Starým Hrozňatovem a širší oblast, která "
               "zasahuje na Mariánskolázeňsko a k Hazlovu. Okolí Sokolova v ní šrafuje jako hornický a dělnický celek.",
               "**Kartografie Praha:** Chebsko je jen napsané jménem uvnitř Západních Čech, Ašsko je bez barvy."],
@@ -127,11 +138,15 @@ BODY = [
                 ("K širšímu Plzeňsku", ["Tak ho řadí Národopisná encyklopedie."]),
                 ("K Rakovnicku a Berounsku",
                  ["Pešta (s. 48) je podle staveb spojuje s Křivoklátskem a Rakovnickem, Lidové tance I podle tanců s Rakovnickem "
-                  "a Berounskem."])]),
+                  "a Berounskem.",
+                  "D. Stránská (1950, podle T. Matysky Mičánkové 2021, s. 25) klade k Rokycanům západní okraj středočeských krojů."])]),
             ("Stříbrsko a Chotěšovsko", [
                 ("K Plzeňsku i s německými obcemi",
                  ["Encyklopedie je počítá k širšímu Plzeňsku, i když byly po třicetileté válce z velké části poněmčené. V českém ostrůvku "
-                  "u Stříbra se kroj a řeč zastavily na stavu z přelomu 18. a 19. století."])])],
+                  "u Stříbra se kroj a řeč zastavily na stavu z přelomu 18. a 19. století.",
+                  "A. V. Šembera (1864, s. 10) jmenuje kolem Stříbra osm vsí se smíšeným obyvatelstvem: Těchlovice, Otročín, Milíkov, "
+                  "Svinnou, Sytno, Sulislav, Vranov a Butov.",
+                  "Ženský oděv Němců na Chotěšovsku a Kladrubsku se podle encyklopedie (s. 623) lišil od českého jen v detailech."])])],
         mapy=["**J. Vařeka (Národopisná encyklopedie 2007):** jádro kolem Plzně odlišuje tmavší barvou. Širší plocha se s touto mapou z velké části "
               "kryje, části Stříbrska, Manětínska, Všerubska, Nepomucka a Rokycanska v ní chybí.",
               "**Kartografie Praha:** Plzeňsko je jen napsané jménem uvnitř Západních Čech."],
@@ -160,10 +175,14 @@ BODY = [
             ("Žatecko, Podbořansko a Poohří", [
                 ("V jedné stavební oblasti s podkrušnohorskými pánvemi",
                  ["J. Pešta (2014, s. 63) je popisuje spolu s pánvemi jako přilehlé oblasti; ke znakům řadí velké hrázděné domy a stavby pro chmel. "
-                  "V samotných pánvích se lidové stavby většinou nedochovaly."])]),
+                  "V samotných pánvích se lidové stavby většinou nedochovaly."]),
+                ("Ke Slánsku podle staveb",
+                 ["Národopisná encyklopedie (s. 349–350) popisuje společnou starou tradici kamenných staveb ve středním a dolním Poohří "
+                  "a na Slánsku. Opukové domy se podle ní v Poohří a na Džbánu místy neomítaly."])]),
             ("Horský hřeben", [
                 ("Zvlášť, jako pohraniční pásmo",
-                 ["Pešta (s. 62) popisuje Krušné hory se Smrčinami samostatně, s patrovými hrázděnými a obkládanými domy."])])],
+                 ["Pešta (s. 62) popisuje Krušné hory se Smrčinami samostatně, s patrovými hrázděnými a obkládanými domy.",
+                  "J. Schiepek (1899, s. VII) vede úpatím Krušných hor mez nářečí, ke kterému patří chebské."])])],
         mapy=["**J. Vařeka (Národopisná encyklopedie 2007):** Podkrušnohoří je napsané jménem od Karlových Varů po Ústí nad Labem. Plochu "
               "má jen šrafovaný severočeský hnědouhelný revír mezi Chomutovem a Ústím.",
               "**Kartografie Praha:** pás má stejnou barvu jako Západní Čechy a navazuje na ně; Žatec leží mimo něj."],
@@ -181,15 +200,24 @@ BODY = [
         nazory=[("Jižní mez Podkrkonoší", [
             ("Po linii Lomnice nad Popelkou – Nová Paka – Dvůr Králové – Úpice",
              ["Národopisná encyklopedie (s. 752) tak vede jižní okraj zhruba po čtyřech městech. K jejím znakům patří roubené stavby "
-              "s bohatě zdobenou lomenicí, malovaný nábytek a kroj."]),
+              "s bohatě zdobenou lomenicí, malovaný nábytek a kroj.",
+              "V. J. Dušek (1895, s. 86) vede podkrkonošské podřečí k Semilům a Nové Pace. A. V. Šembera (1864, s. 30) má krkonošské "
+              "různořečí jen od Vysokého a Držkova k Semilům, Jilemnici a Vrchlabí."]),
             ("Podkrkonoší spolu s Českým rájem",
              ["J. Pešta (2014, s. 70) popisuje horní Pojizeří, podhůří Krkonoš a Český ráj jako jednu stavební oblast; příkladem je dům "
               "z Karlova na Jičínsku. Lomenice jsou nejlépe zachované na Novopacku a Lomnicku.",
-              "Zvláštní ostrov v ní tvoří patrové domy kolem Sobotky."])]),
+              "Zvláštní ostrov v ní tvoří patrové domy kolem Sobotky."]),
+            ("Podle kroje přes Novopacko a Hořicko až k Jičínsku",
+             ["Tak je popisuje T. Mašek (Kroje severovýchodních Čech, 2022, s. 7–8) podle J. Langhammerové (2001). Jičínsko podle oděvu "
+              "počítá k Podkrkonoší, píše ale (s. 35), že je nelze s jistotou zařadit ani k Podkrkonoší, ani k Pojizeří."])]),
             ("Jičínsko a Hořicko", [
                 ("Vlastní taneční oblasti",
                  ["H. Laudová (Lidové tance III, s. 4) je označuje za osobité taneční oblasti a uvádí k nim střediska Sobotku, Železnici, "
                   "Miletín a Lázně Bělohrad. V soupisu mají společný oddíl oddělený od Podkrkonoší."]),
+                ("Každé jinam podle kroje",
+                 ["Národopisná encyklopedie (s. 1079) počítá Jičínsko ke kraji turnovského kroje.",
+                  "T. Matyska Mičánková (Odkládání krojů v Čechách, 2021, s. 25 a 31) má Hořicko spolu s Hradeckem u středních Čech. "
+                  "Stejně je podle téže práce řadila D. Stránská (1950)."]),
                 ("Sobotecko k Pojizeří podle tance",
                  ["Svazek Lidových tanců věnovaný středním Čechám řadí mazurku ze Sobotky a Staňkovy Lhoty do oddílu Podještědí a Pojizeří "
                   "(E.5, s. 105).",
@@ -215,7 +243,14 @@ BODY = [
               "J. Pešta (2014, s. 45) spojuje Hradecko s Polabím i podle staveb a počítá k němu také povodí Cidliny a Mrliny."]),
             ("Západ Pardubicka a Přeloučsko s jedním typem tanců",
              ["Laudová (s. 4) je spojuje jedním typem tanců i s Bohdanečskem a připomíná, že do poloviny 19. století patřily k Chrudimskému kraji.",
-              "V jejím soupisu mají Hradecko a Pardubicko společný oddíl."])]),
+              "V jejím soupisu mají Hradecko a Pardubicko společný oddíl."]),
+            ("Podle kroje ke středním Čechám",
+             ["D. Stránská (1950, podle T. Matysky Mičánkové) počítá ke středním Čechám Pardubicko, Hradecko a Hořicko. T. Matyska Mičánková (2021, s. 28 a 31) je "
+              "má v polabském oddílu středočeských krojů a zároveň píše, že jejich zařazení je nejspornější."]),
+            ("Podle nářečí k východu a severovýchodu Čech",
+             ["A. V. Šembera (1864, s. 24) má na Královéhradecku podřečí východní, s mezí u Poděbrad a Chlumce nad Cidlinou.",
+              "V. J. Dušek (1895, s. 86) píše, že se severovýchodní nářečí zdvihá z labské nížiny k horám a zabírá značnou část "
+              "východních Čech."])]),
             ("Smidary", [
                 ("Na rozhraní dvou oblastí",
                  ["Poznámka k tanci A.2 v Lidových tancích (III, s. 19) klade Smidary na pomezí Hořicka a Bydžovska a upozorňuje, že zmínka "
@@ -244,13 +279,19 @@ BODY = [
               "Radimovice, Planou, Doubí, Třebiště a Želeč."]),
             ("Přes Roudnou, Brandlín a Budislav k Psárovu",
              ["V. Petrů (s. 211), rodák z Klenovic, vychází z vlastních vzpomínek. Od Roudné vede hranici na západ přes Třebiště a Želeč "
-              "k Hlavatcům, na východ přes Doubí, Brandlín, Mirovice (poloha není jistá), Dvorce a Budislav k Tříklasovicím a Psárovu."]),
+              "k Hlavatcům, na východ přes Doubí, Brandlín, Mirovice (poloha není jistá), Dvorce a Budislav k Tříklasovicím a Psárovu.",
+              "E. Fryšová (výtah v Českém lidu XXIII, 1914, s. 115) vede severní mez Blat podle jazyka, kroje a zvyků také přes "
+              "Budislav, dál přes Tučapy a severně od Soběslavi na Skalici."]),
             ("Podle dochovaných oděvů, i uvnitř jedné obce",
              ["E. Fryšová (s. 292) našla ve Skalici kroj blatský a na osmi samotách severně od ní kozácký. Kozáckou stranu dokládá "
               "i v Hlavatcích, Želči, Doubí a Krátošicích."]),
             ("Souhrn sedmnácti okrajových vsí",
              ["Národopisná encyklopedie (heslo Kozácko, s. 413–414) vychází ze všech tří článků a z práce M. Prunerové-Roudné. "
-              "Hranice platí pro oděv v 19. století."])]),
+              "Hranice platí pro oděv v 19. století."]),
+            ("Nářečí až za Tábor",
+             ["Lužnické čili třeboňské různořečí, jehož mluvčím se říkalo Blatané nebo Blatáci, přechází podle A. V. Šembery (1864, s. "
+              "19) na Táborsko až k Miličínu. V. J. Dušek (1895, s. 86) s ním nesouhlasí a velkou část Táborska počítá ke středočeskému "
+              "nářečí."])]),
             ("Roudná a Klenovice", [
                 ("Kozácký kroj, tance z obou stran",
                  ["U Petrů začíná v Roudné kozácká strana. V roce 1952 tu V. Prokešová a M. Flíček zapsali párové kolečko, které H. Laudová zařadila "
@@ -280,21 +321,31 @@ BODY = [
         nazory=[("", [
             ("Soběslavsko-veselská blata",
              ["Národopisná encyklopedie (heslo jihočeská Blata) jmenuje jedenáct hlavních vsí, mezi nimi Borkovice, Komárov, Mažice, Vlastiboř a Zálší.",
-              "Tance z Komárova, Mažic, Vlastiboře a Zálší tvoří většinu oddílu Blata v Lidových tancích (II)."]),
+              "Tance z Komárova, Mažic, Vlastiboře a Zálší tvoří většinu oddílu Blata v Lidových tancích (II).",
+              "F. Lego (Český lid VI, 1897, s. 150) uvádí jako Blata v užším smyslu patnáct vsí kolem Bukovska, od Žíšova a Dráchova po "
+              "Bošilec a Ponědraž; Záblatí už leží mimo.",
+              "E. Fryšová (výtah v Českém lidu XXIII, 1914, s. 116) počítá k „bohatým“ Blatům pět vsí: Borkovice, Mažice, Zálší, Klečaty "
+              "a Komárov."]),
             ("I Třeboňská a Zbudovsko-hlubocká blata",
              ["Encyklopedie uvádí jako další části Třeboňská blata v okolí Třeboně a Lomnice nad Lužnicí a Zbudovsko-hlubocká, zvaná malá.",
               "Přechod blatského kroje k sousedním označuje mimo severní okraj za spíše pozvolný. Také podle E. Fryšové (Český lid IX, s. 292) "
               "se hranice k třeboňskému kroji určuje hůř."]),
             ("Široká Blata od Jindřichova Hradce po Netolice",
              ["Podle vymezení, které encyklopedie připisuje E. Fryšové, sahají na východ za Kardašovu Řečici k Deštné a Jindřichovu Hradci, "
-              "na jih k Lutové a Domanínu a na západ k Netolicím."]),
+              "na jih k Lutové a Domanínu a na západ k Netolicím.",
+              "F. Lego (1897, s. 150) vede okres blatského kroje na sever k Roudné, na západ téměř k Lišovu, na jih k Suchdolu nad "
+              "Lužnicí a na východ k německému území u Jindřichova Hradce.",
+              "A. V. Šembera (1864, s. 19) má od Soběslavi k Třeboni jedno nářečí a jeho mluvčím se podle něj říkalo Blatané nebo "
+              "Blatáci."]),
             ("Více blatských okruhů podle staveb",
              ["J. Pešta (2014, s. 52) dělí kraj podle zednických mistrů na Soběslavsko-veselská, Pšeničná, Hlubocká a Zbudovská blata, Třeboňsko, "
               "Lomnicko, Českobudějovicko a Vodňansko. V encyklopedii jsou Pšeničná blata jen jiné jméno pro Soběslavsko-veselská."])]),
             ("Zbudovská blata", [
                 ("Devět vsí",
                  ["F. Krejča a P. Luniaczek (Lidová architektura Zbudovských blat) k nim počítají Českou Lhotu, Novosedly, Zbudov, Hlavatce, Mydlovary, "
-                  "Pašice, Pištín, Plástovice a Sedlec."]),
+                  "Pašice, Pištín, Plástovice a Sedlec.",
+                  "V. Novotný-Kolenský (Český lid XIV, 1905, s. 118) píše, že jméno zbudovská Blata označovalo ještě nedávno jen sporné "
+                  "louky a na okolní kraj se teprve rozšiřuje."]),
                 ("Širší území stavebního vlivu",
                  ["Tatáž práce ukazuje podobné stavby v Mahouši, Malých Chrášťanech, Olešníku a Vlhlavech, na jihovýchodě až v Zalinách, "
                   "které leží na Doudlebsku."])]),
@@ -326,9 +377,14 @@ BODY = [
              ["Národopisná encyklopedie (s. 152) tu klade severozápadní pás, jehož obyvatelům se říkalo Zahoráci."]),
             ("Kroj až k Netolicím a Lomnici nad Lužnicí",
              ["Tak široko sleduje oděv sousední heslo doudlebský kroj. V obou místech se překrývá s popisem Blat."]),
+            ("Nářečí jen po České Budějovice",
+             ["V. Kotsmích roku 1868 vymezil doudlebské nářečí jen po České Budějovice; Lišov a Třeboň k němu už podle něj nepatří. J. "
+              "Voráč (1976, s. 75–76) s tím souhlasí (obojí podle K. Jirovce 2024, s. 26–27)."]),
             ("I Křemžsko a okolí Zlaté Koruny",
              ["Encyklopedie (s. 152) vymezuje Doudlebsko místy České Budějovice, Brloh, Český Krumlov, Kaplice, Trhové Sviny a Borovany, "
               "tedy i s tímto krajem.",
+              "Autor podepsaný M. T. (Český lid XX, 1911, s. 357) kreslí Doudlebsko jako kruh přes České Budějovice, Křemži, Krumlov, "
+              "Kaplici, Trhové Sviny, Borovany a Ledenice. Stejný kroj se podle něj nosil i v německých vsích u Budějovic.",
               "Výstava Jihočeského muzea Střípky z Doudlebska zahrnuje i tyto vsi.",
               "H. Laudová zařadila doudlebská kolečka ze Zlatokorunska do oddílu Českokrumlovsko (F.4)."])]),
             ("Jih", [
@@ -367,7 +423,14 @@ BODY = [
             ("Po jednotlivých vsích",
              ["Český Místopis Hřebečska a německý soupis Der Schönhengstgau jmenují vsi na Lanškrounsku, Svitavsku, Litomyšlsku, Českotřebovsku, "
               "Ústeckoorlicku a Poličsku. Německý soupis připouští, že zařazení okrajových obcí může být sporné. "
-              "Na severu má navíc Čenkovice, Orličky, Rýdrovice a Novou Ves."])]),
+              "Na severu má navíc Čenkovice, Orličky, Rýdrovice a Novou Ves.",
+              "K. Czoernig (1857, s. 40) uvádí jako mezní body ostrova v Čechách Horní Libchavy na severu a Strakov s Čistou u Litomyšle "
+              "na západě."]),
+            ("Uvnitř s vlastními rozdíly",
+             ["J. Janiczek (1911, s. 13–14) řadí Koclířov, Kamennou Horku, Opatov a místa na západ od nich k jedné skupině nářečí. Úplně "
+              "zvláštní nářečí má podle něj jihozápadní cíp kolem Radiměře.",
+              "Národopisná encyklopedie (s. 624) rozlišuje i kroj: na české straně bílou kartounovou zástěru, na moravské tmavomodrou "
+              "leštěnou."])]),
             ("Poličsko", [
                 ("Část okresu k Hřebečsku",
                  ["J. Najbert (Češi a Němci na Poličsku, 2011, s. 19–20) počítá k jihozápadní části Hřebečska deset vsí, mezi nimi Jedlovou, "
@@ -409,7 +472,11 @@ BODY = [
              ["H. Laudová (Lidové tance III) jim dává vlastní oddíl D, Hlinecko a Poličsko řadí pod Vysočinu. V úvodu svazku ale "
               "Nasavrcko a okolí Heřmanova Městce jmenuje i mezi kraji s tanci z Vysočiny.",
               "J. Zemánek (Tance našich okresů, 1912) otiskl tance z řady vsí na Chrudimsku a Nasavrcku. Mnohé z těch, které už dřív sebral "
-              "na Hlinecku a které vydal K. V. Adámek, znovu neotiskl."])]),
+              "na Hlinecku a které vydal K. V. Adámek, znovu neotiskl."]),
+            ("Podle kroje a nářečí ke středním Čechám",
+             ["D. Stránská (1950, podle T. Matysky Mičánkové) klade východní okraj středočeských krojů k Chrudimi a Čáslavi. T. Matyska Mičánková (2021, s. 25 a "
+              "27–28) píše, že se odborníci na zařazení Chrudimska ke středním Čechám shodují.",
+              "A. V. Šembera (1864, s. 24) počítá k východnímu podřečí jen východní Chrudimsko, od Stradouně k Poličce."])]),
             ("Horní Bradlo", [
                 ("Dvě jména v jedné obci",
                  ["Laudová píše u Lipky Chrudimsko (s. 52), u Velké Stříteže Nasavrcko (s. 55 a 57). Obě vsi dnes patří k Hornímu Bradlu."])]),
@@ -419,7 +486,10 @@ BODY = [
                 ("Přechod k Chrudimsku",
                  ["Zemánek uvádí i tance z Dřevíkova a Trhové Kamenice, které leží na Hlinecku."]),
                 ("Hlinecko podle masopustních obchůzek",
-                 ["Jako nositele obchůzek na Hlinecku uvádí Národní muzeum v přírodě Hamry, Studnice, Vortovou a Blatno u Hlinska."])])],
+                 ["Jako nositele obchůzek na Hlinecku uvádí Národní muzeum v přírodě Hamry, Studnice, Vortovou a Blatno u Hlinska."]),
+                ("Spolu se Skutečskem podle kroje",
+                 ["T. Nováková (Národopisná výstava českoslovanská, 1895, s. 156–157) popisuje zvláštní kroj rychmburského panství, ke "
+                  "kterému patřily Hlinsko i Skuteč. Vymezuje ho Prosečí, Vojtěchovem, Herálcem a Brdem pod Košumberkem."])])],
         mapy=["**J. Vařeka (Národopisná encyklopedie 2007):** České Horácko sahá na sever po Hlinsko a Svratouch, Chrudimsko a Nasavrcko jsou bez barvy.",
               "**Kartografie Praha:** Hlinsko leží na severním okraji Horácka, Chrudimsko a Nasavrcko jsou bez barvy."],
         vyrez=(["k:Chrudim", "k:Heřmanův Městec", "k:Hlinsko v Čechách", "k:Vortová", "k:Skuteč", "k:Horní Bradlo"], 5),
@@ -437,13 +507,24 @@ BODY = [
         nazory=[("", [
             ("Neostrá mez po úpatí vrchoviny",
              ["Národopisná encyklopedie (s. 259) vede hranici po severozápadním úpatí Českomoravské vrchoviny. Zřetelnější je podle ní až "
-              "od humpoleckého Zálesí k jihozápadu; na české straně Horácko splývá se sousedy víc než na moravské."]),
+              "od humpoleckého Zálesí k jihozápadu; na české straně Horácko splývá se sousedy víc než na moravské.",
+              "M. Válka (Národopisná revue 1–2/1994, s. 11) má hranici Horácka na české straně také za neurčitou. Zemská hranice podle "
+              "něj nebyla skutečným kulturním předělem."]),
             ("Až po Pelhřimovsko a Pacovsko",
              ["H. Laudová (Lidové tance III) označuje Pelhřimovsko a Pacovsko za poslední výspu Vysočiny. Dudácká hudba tu podle ní spojovala "
               "Vysočinu s jižními Čechami.",
               "Svazek Horácko (s. 3) jmenuje Humpolecko s Pelhřimovskem, Pacovsko ne. Počátecko, Žirovnicko a Kunžacko podle něj "
               "už sousedí s Jindřichohradeckem.",
               "Tance z Havlíčkobrodska řadí Laudová pod Čáslavsko, tanec ze Žirovnice k Vysočině."]),
+            ("Kroj po horním Posázaví, směrem na západ stále méně výrazný",
+             ["T. Nováková (1895, s. 158) sleduje kroj od Skutečska a Hlinecka k Chotěboři, Havlíčkovu Brodu a po horním Posázaví k "
+              "Dolním Kralovicím a Vlašimi. Postupně podle ní ztrácí výrazné rysy a blíží se městskému."]),
+            ("I okolí Počátek, Kunžaku a Nové Bystřice",
+             ["M. Válka (Národopisná revue 1–2/1994, s. 13) ho uvádí jako nejjižnější část českého Horácka. Podle lidové keramiky ho ale "
+              "V. Scheufler přiřadil k jižním Čechám."]),
+            ("Podle nářečí ke středním Čechám",
+             ["V. J. Dušek (1895, s. 86) počítá ke středočeskému nářečí „želivské“ podřečí, které sahá k moravské hranici. Moravskočeské "
+              "nářečí má podle něj v Čechách jen úzký pruh od Svratky přes Krucemburk, Polničku a Nížkov ke Stříteži."]),
             ("Podle staveb jedna oblast s Kozáckem a Posázavím",
              ["J. Pešta (2014, s. 49) spojuje Pelhřimovsko, Táborsko, Kozácko, Havlíčkobrodsko a horní Posázaví střídmými zděnými domy."])]),
             ("Štoky a Jihlavsko", [
@@ -452,7 +533,8 @@ BODY = [
                 ("Německý jazykový ostrov",
                  ["Mapka V. Urbánka v knize J. F. Svobody Moravské Horácko (1940) podle Vlastivědy moravské 10 (2000, s. 14) Jihlavsko "
                   "z Horácka vyčleňuje; zachycuje jen moravskou stranu.",
-                  "Jazykovou hranici kolem Štok kreslí na české straně J. Vařeka."])])],
+                  "Jazykovou hranici kolem Štok kreslí na české straně J. Vařeka.",
+                  "K. Czoernig (1857, s. 40) vede jihlavský jazykový ostrov od Stonařova až do blízkosti Havlíčkova Brodu."])])],
         mapy=["**J. Vařeka (Národopisná encyklopedie 2007):** České Horácko je pás podél zemské hranice, zhruba polovina zdejšího. Pelhřimov, Humpolec "
               "a Chotěboř leží na jeho okraji. Severně od Humpolce píše jméno Voplešácko, mezi Humpolcem a Pelhřimovem Zálesí, "
               "obojí bez vlastní plochy.",
@@ -476,10 +558,19 @@ BODY = [
             ("Jmenované zvlášť",
              ["H. Laudová (Lidové tance II) uvádí Vitorazsko jako málo známý příhraniční kraj, ze kterého Čechám připadlo asi jedenáct vesnic; "
               "obyvatelstvo tu bylo smíšené, české a německé.",
-              "Podle ní Č. Holas otiskl osm písní z Vitorazska v doplňku ke své sbírce."]),
+              "Podle ní Č. Holas otiskl osm písní z Vitorazska v doplňku ke své sbírce.",
+              "K. Czoernig (1857, s. 139) uvádí na rakouské straně osm obcí se smíšeným českým a německým obyvatelstvem, mezi nimi Tušť, "
+              "Rapšach, Kunšach, Lomy, Halámky a Německé.",
+              "M. Skuhrová a J. Havlín (Zprávy památkové péče 4/2022, s. 608) popisují Vitorazsko jako území mezi Novohradskem, "
+              "Třeboňskem a dolnorakouským Waldviertlem, pojmenované podle města Weitra. Nová Ves u Klikova podle nich už ležela za jeho "
+              "severní hranicí."]),
+            ("Krojem a řečí k Blatům a Třeboňsku",
+             ["E. Fryšová (výtah v Českém lidu XXIII, 1914, s. 116) píše, že za hranicí, hlavně v Německém, Tušti a Rapšachu, ještě "
+              "zbývá blatský ženský kroj s třeboňským rázem a starý jazyk."]),
             ("Území připojené roku 1920",
              ["Historický lexikon ČSÚ (s. 18) jmenuje patnáct sídel, která dnes leží v jedenácti katastrech. Jde o správní změnu, "
-              "ne o popis národopisné oblasti."]),
+              "ne o popis národopisné oblasti.",
+              "M. Skuhrová a J. Havlín (2022, s. 608) uvádějí jako den připojení 31. července 1920."]),
             ("Součást jižního pohraničí",
              ["J. Pešta (2014, s. 50) popisuje celé pomezí s Rakouskem od Jindřichohradecka po Novohradské hory jako jednu národnostně smíšenou "
               "oblast se střídmými zděnými statky. Vitorazsko přitom výslovně nejmenuje."])])],
@@ -505,7 +596,12 @@ BODY = [
               "Příbramsko s Podbrdskem má zvlášť (s. 47)."]),
             ("Podle starých krajů",
              ["H. Laudová (Lidové tance, Střední Čechy) řadí tance z Benešovska, Sedlecka a Sedlčanska k Berounsku, z Choceradska a Vlašimska "
-              "ke Kouřimsku."])])],
+              "ke Kouřimsku."]),
+            ("Více středočeských krajů podle kroje",
+             ["I. Štěpánová (1984, podle T. Matysky Mičánkové 2021, s. 26) má zvlášť Příbramsko s Dobříšskem a zvlášť Benešovsko. T. "
+              "Matyska Mičánková (s. 31) počítá k Benešovsku Sedlčany a Votice, Dobříš řadí k Berounsku.",
+              "T. Nováková (1895, s. 151) uvádí kraj kolem Jistebnice, Sedlce a Sedlčan mezi územími, kde si je kroj ve velkých rysech "
+              "podobný a jen místy má něco zvláštního."])])],
         mapy=["**J. Vařeka (Národopisná encyklopedie 2007):** území nechává bez barvy; blízko píše jména Podbrdsko a Podblanicko.",
               "**Kartografie Praha:** kraj dělí mezi Povltaví, Posázaví, Kraj pražský a Západní Čechy."],
         vyrez=(["k:Dobříš", "k:Příbram", "k:Březnice", "k:Milevsko", "k:Votice", "k:Neveklov", "k:Slapy nad Vltavou"], 6),

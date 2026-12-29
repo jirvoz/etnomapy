@@ -10,21 +10,21 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 |---|---|---|
 | 1 | Malokarpatsko, Záhorie a Bratislava | **Bratislava a její čtvrti:** K Malokarpatsku · Samostatný region · Okrajové části k Záhorí<br>**Severní konec:** K Trnavsku · K Malokarpatsku<br>**Marianka:** K Záhorí · K Bratislavě |
 | 2 | Trnavsko a Žitný ostrov | Trnavsko zasahuje i na Žitný ostrov · Okolí Komárna u Nitrianska · Žitný ostrov jako samostatný region · Horní a dolní ostrov<br>**Csilizköz:** Zvláštní část ostrova<br>**Hlohovec:** K Nitriansku · K Trnavsku · K dolnímu Považí |
-| 3 | Piešťansko | Piešťany s okolím k trnavské oblasti · Hranice uvnitř území kroje · Celé ke Strednému Považí<br>**Hrachovište:** Dva kroje v jedné obci |
+| 3 | Piešťansko | Piešťany s okolím k trnavské oblasti · Hranice uvnitř území kroje · Celé ke Strednému Považí · Rozdíly uvnitř kroje<br>**Hrachovište:** Dva kroje v jedné obci |
 | 4 | Myjavsko a Pováží | **Stará Turá, Lubina a Bzince pod Javorinou:** K Myjavsku · K Novému Mestu nad Váhom<br>**Hrachovište a Vaďovce:** Dva směry podle vyznání nebo podle doby<br>**Čachtice a Višňové:** K Pováží<br>**Bošáca a Horná Súča:** K myjavským kopanicím · K Trenčiansku<br>**Hranice se Záhorím:** Přibližná čára Jablonica – Prietrž – Turá Lúka – Vrbovce |
 | 5 | Trenčiansko, Žilinsko, Kysuce a Pováží | Trenčiansko a vedle něj Žilinsko s Kysucemi · Stredné Považie, Horné Považie a Kysuce<br>**Bánovce nad Bebravou:** K Trenčiansku · K Ponitří |
 | 6 | Tekov a Ponitří | **Oslany a okolí:** K Tekovu · K Ponitří<br>**Kostoľany pod Tribečom:** Hranice stolic uvnitř obce · K Nitriansku · K Tekovu<br>**Partizánske:** Různá minulost částí města |
-| 7 | Dolní Hron, Hont a Podunajsko | **Obce Ostřihomské župy:** K Nitriansku a Tekovu · K Podunajsku<br>**Bajtava, Chľaba, Salka a okolí:** K Hontu · K Podunajsku<br>**Podle kroje:** Oblast krátkých sukní na dolním Hronu |
+| 7 | Dolní Hron, Hont a Podunajsko | **Obce Ostřihomské župy:** K Nitriansku a Tekovu · K Podunajsku · Zvláštní část Ostřihomské župy<br>**Bajtava, Chľaba, Salka a okolí:** K Hontu · K Podunajsku<br>**Podle kroje:** Oblast krátkých sukní na dolním Hronu |
 | 8 | Hont a Novohrad | Podle kroje i přes hranici · Podle žup<br>**Plachtince a Veľká Čalomija:** K Hontu · Spojované s Novohradem<br>**Záhorce:** K Hontu · K Novohradu<br>**Opatovská Nová Ves:** K Hontu · K Novohradu |
-| 9 | Hont, Tekov a Pliešovce | **Pliešovce, Sása, Babiná, Bzovská Lehôtka a Zaježová:** Ke Zvolensku · K Hontu · Podle oděvu spolu s Dobrou Nivou<br>**Podhorie:** K Tekovu · K Hontu |
-| 10 | Zvolensko, Podpoľanie a Stredné Pohronie | Jeden region Zvolensko · Podpoľanie a Stredné Pohronie zvlášť<br>**Podkriváň a Stará Huta:** K Novohradu · K Podpoľaní<br>**Horný Tisovník:** K Novohradu |
-| 11 | Gemer, Malohont a východ Novohradu | **Malohont:** Západní část Gemera · Samostatný region<br>**Obce mezi Fiľakovem a Rimavskou Sečí:** Ke Gemeru · K Novohradu<br>**Horehronie:** Od Polomky na východ zvlášť<br>**Lom nad Rimavicou:** K Horehroní · Ke Gemeru |
+| 9 | Hont, Tekov a Pliešovce | **Pliešovce, Sása, Babiná, Bzovská Lehôtka a Zaježová:** Ke Zvolensku · K Hontu · Podle oděvu spolu s Dobrou Nivou · Okraj Podpoľaní<br>**Podhorie:** K Tekovu · K Hontu |
+| 10 | Zvolensko, Podpoľanie a Stredné Pohronie | Jeden region Zvolensko · Podpoľanie a Stredné Pohronie zvlášť · Užší a širší Podpoľanie<br>**Podkriváň a Stará Huta:** K Novohradu · K Podpoľaní<br>**Horný Tisovník:** K Novohradu |
+| 11 | Gemer, Malohont a východ Novohradu | **Malohont:** Západní část Gemera · Samostatný region<br>**Obce mezi Fiľakovem a Rimavskou Sečí:** Ke Gemeru · K Novohradu · Jedna oblast přes župní hranici<br>**Horehronie:** Od Polomky na východ zvlášť<br>**Lom nad Rimavicou:** K Horehroní · Ke Gemeru |
 | 12 | Turniansko, Úhorná, Hnilec a Medzev | **Západ Turnianska:** Ke Gemeru podle kultury · K Abovu<br>**Úhorná:** Ke Gemeru · Ke Spiši<br>**Hnilec:** Rozdělený řekou · Ke Gemeru · Ke Spiši<br>**Medzev a Vyšný Medzev:** K Abovu · Ke Spiši |
-| 13 | Orava, Liptov a Spiš | **Valaská Dubová:** K Oravě · K Liptovu<br>**Šuňava:** Ke Spiši · K Liptovu · Každá část jinam podle nářečí<br>**Stankovany:** K Liptovu · K dolní Oravě podle oděvu |
+| 13 | Orava, Liptov a Spiš | **Valaská Dubová:** K Oravě · K Liptovu<br>**Šuňava:** Ke Spiši · K Liptovu · Každá část jinam podle nářečí · Jedno nářečí v obou částech<br>**Stankovany:** K Liptovu · K dolní Oravě podle oděvu |
 | 14 | Zamagurie a Spiš | Užší Zamagurie · I Ždiar a Tatranská Javorina · Podtatranská trojice ve stejné nářeční skupině<br>**Malý Lipník:** K Šariši · Do širšího okruhu Zamagurí<br>**Matiašovce:** K Zamagurí · Doklady i u Spiše |
 | 15 | Šariš, Abov a okolí Košic | **Kysak:** K Šariši · Doklad v kapitole o Abovu<br>**Trebejov, Kostoľany nad Hornádom, Malá Vieska, Tepličany a Sokoľ:** K Šariši · K Abovu<br>**Košice a Kavečany:** K Abovu a Šariši · Samostatný region |
-| 16 | Vladiča: Šariš a Horný Zemplín | K Hornímu Zemplínu · K Šariši · Každá část jinam |
-| 17 | Horný a Dolný Zemplín | Ruská Bystrá a Ruský Hrabovec k Hornímu Zemplínu · Inovce, Podhoroď a Beňatina k Dolnímu Zemplínu · Sobrance a okolí k Dolnímu Zemplínu · Sobrance a okolí k Hornímu Zemplínu · Podle okresů společně · Starší farní vazba na sever |
+| 16 | Vladiča: Šariš a Horný Zemplín | K Hornímu Zemplínu · K Šariši · Každá část jinam · Na rozhraní nářečí |
+| 17 | Horný a Dolný Zemplín | Ruská Bystrá a Ruský Hrabovec k Hornímu Zemplínu · Inovce, Podhoroď a Beňatina k Dolnímu Zemplínu · Sobrance a okolí k Dolnímu Zemplínu · Sobrance a okolí k Hornímu Zemplínu · Podle okresů společně · Starší farní vazba na sever · Rozhraní řeči |
 
 ## 1. Malokarpatsko, Záhorie a Bratislava
 
@@ -43,6 +43,8 @@ Vinařské obce pod Malými Karpaty tvoří pás od Bratislavy k severovýchodu.
 **Okrajové části k Záhorí**
 
 - Tatáž kniha z roku 2012 (s. 382) píše, že Záhorie zasahuje až na okraj Bratislavy, a jmenuje Záhorskou Bystricu; na s. 395 řadí k vinařským obcím Záhorí i Devínskou Novou Ves, Lamač, Devín a Dúbravku.
+- Malacký kroj (portál Záhorí.sk) zahrnuje Marianku, Záhorskou Bystricu, Devínskou Novou Ves, Dúbravku, Lamač i Devín.
+- S. Pápay (Bratislavská župa, 1904, s. 234) píše, že se kroj malackého okresu, hlavně jeho horní části, od kroje zbytku župy v mnohém liší.
 
 ### Severní konec (Smolenice, Lošonec)
 
@@ -102,10 +104,12 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Malé Karpaty, Záhorie a okraj Br
 
 - *Kultúrne regióny Slovenska* (2025) ho mají jako vlastní region.
 - Maďarský národopisný lexikon (heslo Csallóköz) ho vymezuje mezi Dunajem a Malým Dunajem od Bratislavy ke Komárnu.
+- E. Pápay (Komárenská župa, 1907, s. 165) odlišuje Žitný ostrov od hurbanovského okresu.
 
 **Horní a dolní ostrov**
 
 - Studie ve sborníku Slovenského národního muzea (2001, s. 111) popisuje předválečné rozlišení západní části v Bratislavské župě a východní v Komárenské.
+- S. Pápay (1904, s. 229 a 232) rozlišuje horní a dolní ostrov i uvnitř Bratislavské župy.
 
 ### Csilizköz
 
@@ -113,6 +117,7 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Malé Karpaty, Záhorie a okraj Br
 
 - J. Liszka (heslo Csilizköz) jmenuje sedm vsí mezi Dunajem a říčkou Čiliž, které obchodovaly s Győrem a Komárnem.
 - Je to týchž sedm obcí, které při sčítání 1910 patřily k Rábské župě (Győr).
+- J. Liszka (1992, s. 15) má národopisnou svébytnost Csilizközu za dosud otevřenou otázku.
 
 ### Hlohovec
 
@@ -166,6 +171,10 @@ Piešťanský kroj se nosil po obou stranách rozhraní Trnavska a Trenčianska.
 **Celé ke Strednému Považí**
 
 - Všech 26 obcí tam řadí *Kultúrne regióny Slovenska* (2025).
+
+**Rozdíly uvnitř kroje**
+
+- J. Sziklay (Nitranská župa, kolem 1900, s. 209) popisuje jiné zástěry v Brunovcích a Potvoricích, vyšívané žlutě, a jiné v Krakovanech a Trebaticích, kde se nosila jen černá, zelená nebo modrá.
 
 ### Hrachovište
 
@@ -292,6 +301,7 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Myjavsko a Pováží.
 **Trenčiansko a vedle něj Žilinsko s Kysucemi**
 
 - Kniha *Kulinárna kultúra regiónov Slovenska* (2012, s. 316) popisuje Trenčiansko podél středního Váhu od Bílých Karpat a Javorníků po Považský Inovec a Strážovské vrchy. Žilinské kotlině a Kysucím věnuje společnou kapitolu (s. 443).
+- Také T. Mrázek a kol. (2018, s. 37) spojují Kysuce s okolím Žiliny a Bytče, i když by se podle nich daly popsat zvlášť.
 
 **Stredné Považie, Horné Považie a Kysuce**
 
@@ -303,6 +313,7 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Myjavsko a Pováží.
 
 - Roku 1910 patřily do Trenčínské župy (Majo, s. 838), podle které se na mapě tradičních regionů řadí okrajové obce.
 - Kniha z roku 2012 (s. 317) je jmenuje mezi řemeslnými středisky středního Pováží.
+- A. V. Šembera (1864, s. 69) počítá nářečí Bánovců k dolnotrenčianskému.
 
 **K Ponitří**
 
@@ -335,6 +346,7 @@ Na rozhraní Tekova a Nitrianska vedla hranice dvou stolic. Podle ní dělí kra
 
 - Kniha *Kulinárna kultúra regiónov Slovenska* (2012, s. 294) jmenuje Oslany v kapitole o Tekově jako středisko řemesel.
 - Roku 1910 byly Oslany sídlem okresu v Tekovské župě (J. Majo, s. 835).
+- Popis lidu Tekovské župy (1903, s. 158–159) jmenuje Oslany mezi obcemi s vyšívanou vestou a kroj Brodzan uvádí jako zvláštní.
 
 **K Ponitří**
 
@@ -402,11 +414,16 @@ Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nem�
 
 - Tak většinu z nich řadí *Kultúrne regióny Slovenska* (2025).
 
+**Zvláštní část Ostřihomské župy**
+
+- Zs. Móricz (Ostřihomská župa, kolem 1910, s. 76) píše, že se severní okres župy od jižního liší i národopisně.
+
 ### Bajtava, Chľaba, Salka a okolí
 
 **K Hontu**
 
 - Roku 1910 patřily k okresům Szob a Vámosmikola v Hontské župě (J. Majo, s. 783).
+- M. Komoróczy (Hontská župa, 1906, s. 128–129) má Kamenicu nad Hronom a Salku mezi maďarskými obcemi Hontu, které patří k Palócům.
 
 **K Podunajsku**
 
@@ -417,6 +434,7 @@ Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nem�
 **Oblast krátkých sukní na dolním Hronu**
 
 - Program obce Bruty (s. 8) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostřihomské župy.
+- Maďarský národopisný lexikon (heslo bényi viselet) popisuje kroj týchž šesti vsí. Obce tvořily i sňatkovou skupinu.
 
 ### Co ukazují mapy
 
@@ -468,6 +486,7 @@ U Veľkého Krtíša se stýkal Hont s Novohradem. Kroj, jaký se nosil v Placht
 **Spojované s Novohradem**
 
 - Kniha *Kulinárna kultúra regiónov Slovenska* (2012, s. 235) má výzkum z Horných a Stredných Plachtinců a z „Veľké Čolomije“ v literatuře ke kapitole o Novohradu.
+- E. Jóna (2009, s. 73) má nářečí Plachtinců v modrokamenské skupině novohradských nářečí.
 
 ### Záhorce
 
@@ -530,11 +549,16 @@ U Banské Štiavnice a Pliešovců se setkávaly tři stolice. Prameny vycházej
 
 - Popis výšivky z Pliešovců v soukromé sbírce uvádí první čtyři vsi mezi obcemi s podobným oděvem a přidává Dobrou Nivu, kterou dnešní členění nechává ve Stredném Pohroní.
 
+**Okraj Podpoľaní**
+
+- Z. Beňušková a V. Kotradyová (2023, s. 8, pozn. 5) uvádějí Dobrou Nivu, Babinou, Pliešovce a Sásu mezi okrajovými obcemi Podpoľaní.
+
 ### Podhorie (Teplá a Žakýl)
 
 **K Tekovu**
 
 - Roku 1910 byly obě vsi v Tekovské župě (Majo, s. 833).
+- V. Nosáľová (Slovenský národopis 1974, s. 225) píše, že Teplá a Žakýl už do Hontu nepatří.
 
 **K Hontu**
 
@@ -572,6 +596,11 @@ Bývalá Zvolenská župa spojovala hornickou Banskou Bystrici s pastýřskou De
 
 - *Kultúrne regióny Slovenska* (2025) mají Podpoľanie s Detvou samostatně. Zvolen a Banskou Bystrici spojují se severem Tekova do Stredného Pohroní.
 
+**Užší a širší Podpoľanie**
+
+- Z. Beňušková a V. Kotradyová (2023, s. 7–8): Podpoľanie zabírá většinu bývalé Zvolenské župy, v užším smyslu jen lazovou oblast. Pro kraj severně od Banské Bystrice se to jméno neužívá, kvůli společným znakům se ale někdy mluví o širším Podpoľaní.
+- M. Lukáč Kinčeš (Slovenský národopis 2024, s. 274–275) s tím u obcí ve Starohorských vrších souhlasí jen zčásti. Byly hornické a vázané na Banskou Bystrici, Podpoľanie bylo zemědělské.
+
 ### Podkriváň a Stará Huta
 
 **K Novohradu**
@@ -590,6 +619,7 @@ Bývalá Zvolenská župa spojovala hornickou Banskou Bystrici s pastýřskou De
 **K Novohradu**
 
 - Studie o Podpoľaní ho uvádí mezi týmiž výjimkami; k Novohradu ho řadí i dnešní členění.
+- K Novohradu počítá Horný Tisovník i E. Jóna (2009, s. 64–65).
 
 ### Co ukazují mapy
 
@@ -629,10 +659,17 @@ Gemer byl velká župa, ke které se v roce 1803 připojil Malohont. Prameny se 
 
 - Belina, Čamovce, Nová Bašta, Šíd, Šurice a Tachty byly roku 1910 v gemerském okrese Rimavská Seč (J. Majo, s. 773–774).
 - Program rozvoje Nové Bašty (s. 3) počítá obec k plánovacímu území Gemeru.
+- A. Kiss v popisu Gemersko-malohontské župy (red. J. Hunfalvy, 1867; podle A. Paládiho-Kovácse, 1982, s. 7) uvádí na jejím jihozápadě Palóce v Šuricích, Gemerském Jablonci, Petrovcích, Dubně a Bašte.
 
 **K Novohradu**
 
 - Tak je řadí *Kultúrne regióny Slovenska* (2025).
+
+**Jedna oblast přes župní hranici**
+
+- Maďarský národopisný lexikon (heslo Medvesalja) klade tento kraj do Novohradu i Gemeru. L. Cs. Nagy (2006) jmenuje v Medvesalji a okolí mimo jiné Starou a Novou Baštu, Tachty, Studenou, Večelkov, Hajnáčku a Šurice.
+- A. Paládi-Kovács (1982, s. 12, mapa 2) má mezi vesnicemi zvanými barkó třináct obcí na obou stranách hranice, od Vlkyně přes Hajnáčku po Studenou, Večelkov a Tachty. Šurice, Čamovce, Belina a Šíd mezi nimi nejsou.
+- Medvesalju popisuje (s. 14) jako šest vesnic se silným vědomím sounáležitosti. Hajnáčku a Gemerský Jablonec k ní tamní lidé nepočítají.
 
 ### Horehronie
 
@@ -684,10 +721,12 @@ Na východním okraji Gemera leží Turniansko, malá župa připojená v roce 1
 **Ke Gemeru podle kultury**
 
 - Kniha *Kulinárna kultúra regiónov Slovenska* (2012, s. 11) to píše o celém Turniansku. Jeho východ s Turňou nad Bodvou je na obou mapách v Abovu.
+- Popis Abovsko-turnianské župy (red. S. Borovszky, 1896, s. 376–378) uvádí, že obyvatelé Turnianska mají společné rysy s Maďary východního Gemeru a severního Borsodu. U kroje jmenuje Hrhov a Hrušov spolu se Zádielem a Turňou.
 
 **K Abovu**
 
 - Roku 1910 patřily všechny tři obce k okresu Turňa nad Bodvou v Abovsko-turnianské župě (J. Majo, s. 761).
+- M. Méry (1984, s. 221–222) má Hrhov a Jablonov v jedné krojové skupině s dalšími obcemi bývalé Abovsko-turnianské župy.
 - K Abovu je řadí i *Kultúrne regióny Slovenska* (2025).
 
 ### Úhorná
@@ -699,6 +738,7 @@ Na východním okraji Gemera leží Turniansko, malá župa připojená v roce 1
 **Ke Spiši**
 
 - Tak ji řadí *Kultúrne regióny Slovenska* (2025).
+- V. Nosáľová (Slovenský národopis 1967, s. 218, pozn. 15) ji oděvem počítá ke Spiši.
 
 ### Hnilec
 
@@ -713,6 +753,7 @@ Na východním okraji Gemera leží Turniansko, malá župa připojená v roce 1
 **Ke Spiši**
 
 - Tak ho řadí *Kultúrne regióny Slovenska* (2025).
+- Mezi spišská nářečí ho klade G. Múcsková (2009, s. 63–64).
 
 ### Medzev a Vyšný Medzev
 
@@ -724,6 +765,7 @@ Na východním okraji Gemera leží Turniansko, malá župa připojená v roce 1
 **Ke Spiši**
 
 - S. Kovačevičová (Slovenský národopis 1976, s. 253, pozn. 11) jmenuje Medzev jako obec na jihu Spiše.
+- D. B. Gardiner (1997) počítá Medzev a Vyšný Medzev podle německého osídlení k městům dolní Spiše.
 
 ### Co ukazují mapy
 
@@ -773,6 +815,10 @@ Valaská Dubová leží mezi Oravou a Liptovem, Šuňava mezi Spiší a Liptovem
 
 - Přehled nářečí na stránkách obce, založený na textu místního kronikáře z doby kolem roku 1962, připisuje Vyšné silnější liptovský vliv, u Nižné s výhradou převahu spišských prvků. Obce se spojily roku 1974.
 
+**Jedno nářečí v obou částech**
+
+- G. Múcsková (2009, s. 63) má obě Šuňavy ve společné skupině spišsko-liptovských nářečí. S. Czambel (1906, s. 118–119) popisuje v obou stejnou, polsko-slovenskou řeč.
+
 ### Stankovany
 
 **K Liptovu**
@@ -816,6 +862,8 @@ Zamagurie na sever od Spišské Magury patřilo ke Spišské župě. Prameny se 
 **Podtatranská trojice ve stejné nářeční skupině**
 
 - Dudášová-Kriššáková (s. 22–23) řadí Tatranskou Javorinu, Ždiar a Lendak spolu se Zamagurím k severní skupině goralských nářečí. Lendak přitom obě členění nechávají na Spiši.
+- S. Plucińska (2018) píše, že se mužský kroj Jurgowa zčásti podobá kroji Ždiaru a Lendaku.
+- S. Czambel (1906, s. 63–64) má Lendak a Ždiar mezi obcemi severního Spiše, které označuje za polské.
 
 ### Malý Lipník
 
@@ -863,6 +911,7 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Zamagurie a Spiš.
 **K Šariši**
 
 - Roku 1910 patřil k okresu Lemešany v Šarišské župě (J. Majo, s. 829–830). Program rozvoje obce (s. 14) uvádí jižní Šariš a zároveň spádovost ke Košicím.
+- R. Krajčovič (1988, s. 281, podle J. Bilského 2012) vede šarišské nářečí na jihu po Kysak.
 - K Šariši ho řadí i *Kultúrne regióny Slovenska* (2025).
 
 **Doklad v kapitole o Abovu**
@@ -886,6 +935,8 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Zamagurie a Spiš.
 **K Abovu a Šariši**
 
 - Kniha z roku 2012 (s. 11) počítá Košice k Abovu. Kavečany ležely roku 1910 v Šariši.
+- Krojem patří Kavečany podle M. Méryho (1984, s. 222) do skupiny s Baškou, Košickou Belou, Myslavou a Popročem.
+- Popis Abovsko-turnianské župy (1896, s. 371–372 a 378) uvádí, že vsi kolem Košic osídlili Slováci ze Šariše a jiných krajů a že Slováci v župě mluví většinou šarišsky.
 
 **Samostatný region**
 
@@ -922,10 +973,15 @@ Obec Vladiča vznikla ze vsí, mezi kterými vedla hranice Šarišské a Zemplí
 
 - Celou obec tam řadí *Kultúrne regióny Slovenska* (2025).
 - V roce 1850 uvádí Vybrané populačné štruktúry obcí všech pět sídel v Šariši. Suchá patřila k Šariši i roku 1910.
+- Soupis pastýřské kultury Prešovského kraje (2017, s. 42) uvádí, že obě Vladiče, obě Driečny i Suchá patřily roku 1619 k panství Makovica.
 
 **Každá část jinam**
 
 - Dnešní profil obce spojuje Nižnou Vladiču se Šarišem a Vyšnou se Zemplínem. V roce 1869 je to v soupisech naopak; archivní inventář sčítání 1869 ale vede Driečnu, Suchou i Vladiču v Šarišské župě.
+
+**Na rozhraní nářečí**
+
+- J. Dudášová-Kriššáková (2023, s. 432) vede hranici západních a východních rusínských nářečí povodím řek Oľka, Chotčanka a Laborec. Vladiča na Chotčance leží, autorka ji ale nejmenuje.
 
 ### Co ukazují mapy
 
@@ -950,6 +1006,7 @@ Zemplín se dělí na horní a dolní. Po obcích jejich hranici uvádí jen sou
 - Kniha *Kulinárna kultúra regiónov Slovenska* (2012, s. 105) jmenuje Ruskou Bystrou v kapitole o Horním Zemplíně, v širším výčtu jmen spojených s východoslovanským osídlením.
 - Stejně je řadí *Kultúrne regióny Slovenska* (2025).
 - Ruská Bystrá je dodnes filiálkou řeckokatolické farnosti Ruský Hrabovec.
+- F. Virter (Zemplínská župa, 1903, s. 168) píše, že celý sninský okres obývají Rusíni. Ruská Bystrá, Ruský Hrabovec i Inovce do něj tehdy patřily.
 
 **Inovce, Podhoroď a Beňatina k Dolnímu Zemplínu**
 
@@ -971,6 +1028,11 @@ Zemplín se dělí na horní a dolní. Po obcích jejich hranici uvádí jen sou
 **Starší farní vazba na sever**
 
 - Soupis z roku 1746 uvádí Inovce jako mateřskou farnost Hrabové Roztoky, která leží v Horním Zemplíně.
+
+**Rozhraní řeči**
+
+- O. Broch (1897, mapa za s. 8) klade Ruský Hrabovec do čistě rusínského území, Ruskou Bystrou, Podhoroď a Beňatinu do smíšeného pásu.
+- S. Czambel (1906, s. 56 a 76) má Podhoroď za krajní východoslovenskou obec a Inovce za rusínské.
 
 ### Co ukazují mapy
 

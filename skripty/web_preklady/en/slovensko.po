@@ -232,8 +232,8 @@ msgstr "<1>Hlohovec:</1> Part of Nitriansko · Part of Trnavsko · Part of Doln�
 msgid "Piešťansko"
 msgstr "Piešťansko"
 
-msgid "Piešťany s okolím k trnavské oblasti · Hranice uvnitř území kroje · Celé ke Strednému Považí"
-msgstr "Piešťany and its surroundings as part of the Trnava area · A boundary within the costume area · All of it part of Stredné Považie"
+msgid "Piešťany s okolím k trnavské oblasti · Hranice uvnitř území kroje · Celé ke Strednému Považí · Rozdíly uvnitř kroje"
+msgstr "Piešťany and its surroundings as part of the Trnava area · A boundary within the costume area · All of it part of Stredné Považie · Differences within the costume"
 
 msgid "<1>Hrachovište:</1> Dva kroje v jedné obci"
 msgstr "<1>Hrachovište:</1> Two costumes in one village"
@@ -280,8 +280,8 @@ msgstr "<1>Partizánske:</1> Parts of the town with different histories"
 msgid "Dolní Hron, Hont a Podunajsko"
 msgstr "Lower Hron, Hont and Podunajsko"
 
-msgid "<1>Obce Ostřihomské župy:</1> K Nitriansku a Tekovu · K Podunajsku"
-msgstr "<1>Villages of Esztergom County:</1> Part of Nitriansko and Tekov · Part of Podunajsko"
+msgid "<1>Obce Ostřihomské župy:</1> K Nitriansku a Tekovu · K Podunajsku · Zvláštní část Ostřihomské župy"
+msgstr "<1>Villages of Esztergom County:</1> Part of Nitriansko and Tekov · Part of Podunajsko · A distinct part of Esztergom County"
 
 msgid "<1>Bajtava, Chľaba, Salka a okolí:</1> K Hontu · K Podunajsku"
 msgstr "<1>Bajtava, Chľaba, Salka and surroundings:</1> Part of Hont · Part of Podunajsko"
@@ -307,8 +307,8 @@ msgstr "<1>Opatovská Nová Ves:</1> Part of Hont · Part of Novohrad"
 msgid "Hont, Tekov a Pliešovce"
 msgstr "Hont, Tekov and Pliešovce"
 
-msgid "<1>Pliešovce, Sása, Babiná, Bzovská Lehôtka a Zaježová:</1> Ke Zvolensku · K Hontu · Podle oděvu spolu s Dobrou Nivou"
-msgstr "<1>Pliešovce, Sása, Babiná, Bzovská Lehôtka and Zaježová:</1> Part of Zvolensko · Part of Hont · Together with Dobrá Niva by dress"
+msgid "<1>Pliešovce, Sása, Babiná, Bzovská Lehôtka a Zaježová:</1> Ke Zvolensku · K Hontu · Podle oděvu spolu s Dobrou Nivou · Okraj Podpoľaní"
+msgstr "<1>Pliešovce, Sása, Babiná, Bzovská Lehôtka and Zaježová:</1> Part of Zvolensko · Part of Hont · Together with Dobrá Niva by dress · Edge of Podpoľanie"
 
 msgid "<1>Podhorie:</1> K Tekovu · K Hontu"
 msgstr "<1>Podhorie:</1> Part of Tekov · Part of Hont"
@@ -316,8 +316,8 @@ msgstr "<1>Podhorie:</1> Part of Tekov · Part of Hont"
 msgid "Zvolensko, Podpoľanie a Stredné Pohronie"
 msgstr "Zvolensko, Podpoľanie and Stredné Pohronie"
 
-msgid "Jeden region Zvolensko · Podpoľanie a Stredné Pohronie zvlášť"
-msgstr "A single region, Zvolensko · Podpoľanie and Stredné Pohronie separately"
+msgid "Jeden region Zvolensko · Podpoľanie a Stredné Pohronie zvlášť · Užší a širší Podpoľanie"
+msgstr "A single region, Zvolensko · Podpoľanie and Stredné Pohronie separately · Podpoľanie in the narrower and the wider sense"
 
 msgid "<1>Podkriváň a Stará Huta:</1> K Novohradu · K Podpoľaní"
 msgstr "<1>Podkriváň and Stará Huta:</1> Part of Novohrad · Part of Podpoľanie"
@@ -331,8 +331,8 @@ msgstr "Gemer, Malohont and the east of Novohrad"
 msgid "<1>Malohont:</1> Západní část Gemera · Samostatný region"
 msgstr "<1>Malohont:</1> The western part of Gemer · A region in its own right"
 
-msgid "<1>Obce mezi Fiľakovem a Rimavskou Sečí:</1> Ke Gemeru · K Novohradu"
-msgstr "<1>Villages between Fiľakovo and Rimavská Seč:</1> Part of Gemer · Part of Novohrad"
+msgid "<1>Obce mezi Fiľakovem a Rimavskou Sečí:</1> Ke Gemeru · K Novohradu · Jedna oblast přes župní hranici"
+msgstr "<1>Villages between Fiľakovo and Rimavská Seč:</1> Part of Gemer · Part of Novohrad · One area across the county boundary"
 
 msgid "<1>Horehronie:</1> Od Polomky na východ zvlášť"
 msgstr "<1>Horehronie:</1> From Polomka eastwards, a region in its own right"
@@ -361,8 +361,8 @@ msgstr "Orava, Liptov and Spiš"
 msgid "<1>Valaská Dubová:</1> K Oravě · K Liptovu"
 msgstr "<1>Valaská Dubová:</1> Part of Orava · Part of Liptov"
 
-msgid "<1>Šuňava:</1> Ke Spiši · K Liptovu · Každá část jinam podle nářečí"
-msgstr "<1>Šuňava:</1> Part of Spiš · Part of Liptov · Each part to a different region by dialect"
+msgid "<1>Šuňava:</1> Ke Spiši · K Liptovu · Každá část jinam podle nářečí · Jedno nářečí v obou částech"
+msgstr "<1>Šuňava:</1> Part of Spiš · Part of Liptov · Each part to a different region by dialect · One dialect in both parts"
 
 msgid "<1>Stankovany:</1> K Liptovu · K dolní Oravě podle oděvu"
 msgstr "<1>Stankovany:</1> Part of Liptov · Part of lower Orava by dress"
@@ -394,14 +394,14 @@ msgstr "<1>Košice and Kavečany:</1> Part of Abov and Šariš · A region in it
 msgid "Vladiča: Šariš a Horný Zemplín"
 msgstr "Vladiča: Šariš and Horný Zemplín"
 
-msgid "K Hornímu Zemplínu · K Šariši · Každá část jinam"
-msgstr "Part of Horný Zemplín · Part of Šariš · Each part to a different region"
+msgid "K Hornímu Zemplínu · K Šariši · Každá část jinam · Na rozhraní nářečí"
+msgstr "Part of Horný Zemplín · Part of Šariš · Each part to a different region · On a dialect boundary"
 
 msgid "Horný a Dolný Zemplín"
 msgstr "Horný and Dolný Zemplín"
 
-msgid "Ruská Bystrá a Ruský Hrabovec k Hornímu Zemplínu · Inovce, Podhoroď a Beňatina k Dolnímu Zemplínu · Sobrance a okolí k Dolnímu Zemplínu · Sobrance a okolí k Hornímu Zemplínu · Podle okresů společně · Starší farní vazba na sever"
-msgstr "Ruská Bystrá and Ruský Hrabovec as part of Horný Zemplín · Inovce, Podhoroď and Beňatina as part of Dolný Zemplín · Sobrance and surroundings as part of Dolný Zemplín · Sobrance and surroundings as part of Horný Zemplín · Together by district · An older parish link to the north"
+msgid "Ruská Bystrá a Ruský Hrabovec k Hornímu Zemplínu · Inovce, Podhoroď a Beňatina k Dolnímu Zemplínu · Sobrance a okolí k Dolnímu Zemplínu · Sobrance a okolí k Hornímu Zemplínu · Podle okresů společně · Starší farní vazba na sever · Rozhraní řeči"
+msgstr "Ruská Bystrá and Ruský Hrabovec as part of Horný Zemplín · Inovce, Podhoroď and Beňatina as part of Dolný Zemplín · Sobrance and surroundings as part of Dolný Zemplín · Sobrance and surroundings as part of Horný Zemplín · Together by district · An older parish link to the north · A language boundary"
 
 msgid "Jak mapy vznikly"
 msgstr "How the maps were made"
@@ -453,6 +453,27 @@ msgstr "E. Jóna: Novohradské nárečia (2009), pp. 18, 64 and 73 – Podkrivá
 
 msgid "V. Nosáľová: Ľudový odev v Gemeri (Slovenský národopis 15, 1967), s. 217; S. Kovačevičová o vztazích na Spiši (tamtéž 24, 1976), s. 253; Pátková o oděvu trnavského okolí (tamtéž 2, 1954), s. 94"
 msgstr "V. Nosáľová: Ľudový odev v Gemeri (Slovenský národopis 15, 1967), p. 217; S. Kovačevičová on relations in Spiš (ibid. 24, 1976), p. 253; Pátková on the dress of the Trnava area (ibid. 2, 1954), p. 94"
+
+msgid "Z. Beňušková, V. Kotradyová: <1>Podpoľanie</1> (2023)"
+msgstr "Z. Beňušková, V. Kotradyová: <1>Podpoľanie</1> (2023)"
+
+msgid "A. Paládi-Kovács: <1>A Barkóság és népe</1> (Miskolc 1982) – obce mezi Gemerem a Novohradem"
+msgstr "A. Paládi-Kovács: <1>A Barkóság és népe</1> (Miskolc 1982) – villages between Gemer and Novohrad"
+
+msgid "M. Méry: <1>Magyar–szlovák kapcsolatok a népviseletben Abaúj északi területén</1> (Miskolc 1984)"
+msgstr "M. Méry: <1>Magyar–szlovák kapcsolatok a népviseletben Abaúj északi területén</1> (Miskolc 1984)"
+
+msgid "S. Czambel: <1>Slovenská reč a jej miesto v rodine slovanských jazykov</1> (1906)"
+msgstr "S. Czambel: <1>Slovenská reč a jej miesto v rodine slovanských jazykov</1> (1906)"
+
+msgid "G. Múcsková: <1>Nárečová diferenciácia a vymedzenie nárečových oblastí</1> (Jazykovedné štúdie 26, 2009)"
+msgstr "G. Múcsková: <1>Nárečová diferenciácia a vymedzenie nárečových oblastí</1> (Jazykovedné štúdie 26, 2009)"
+
+msgid "O. Broch: <1>Studien von der slovakisch-kleinrussischen Sprachgrenze</1> (Kristiania 1897)"
+msgstr "O. Broch: <1>Studien von der slovakisch-kleinrussischen Sprachgrenze</1> (Kristiania 1897)"
+
+msgid "J. Dudášová-Kriššáková: <1>Miesto rusínčiny v rodine slovanských jazykov</1> (Slavica Slovaca 58, 2023)"
+msgstr "J. Dudášová-Kriššáková: <1>Miesto rusínčiny v rodine slovanských jazykov</1> (Slavica Slovaca 58, 2023)"
 
 msgid "Obecní kroniky, rozvojové programy a další doklady ke sporným územím: <1>prameny v repozitáři projektu</1>"
 msgstr "Municipal chronicles, development programmes and other evidence on the disputed areas: <1>sources in the project repository</1>"
@@ -522,6 +543,12 @@ msgstr "Outlying parts belong to Záhorie"
 
 msgid "Tatáž kniha z roku 2012 (s. 382) píše, že Záhorie zasahuje až na okraj Bratislavy, a jmenuje Záhorskou Bystricu; na s. 395 řadí k vinařským obcím Záhorí i Devínskou Novou Ves, Lamač, Devín a Dúbravku."
 msgstr "The same 2012 book (p. 382) writes that Záhorie extends to the edge of Bratislava and names Záhorská Bystrica; on p. 395 it also counts Devínska Nová Ves, Lamač, Devín and Dúbravka among the wine-growing villages of Záhorie."
+
+msgid "Malacký kroj (portál Záhorí.sk) zahrnuje Marianku, Záhorskou Bystricu, Devínskou Novou Ves, Dúbravku, Lamač i Devín."
+msgstr "The Malacky costume (Záhorí.sk portal) includes Marianka, Záhorská Bystrica, Devínska Nová Ves, Dúbravka, Lamač and Devín."
+
+msgid "S. Pápay (Bratislavská župa, 1904, s. 234) píše, že se kroj malackého okresu, hlavně jeho horní části, od kroje zbytku župy v mnohém liší."
+msgstr "S. Pápay (Bratislava County, 1904, p. 234) writes that the costume of the Malacky district, especially of its upper part, differs in many ways from that of the rest of the county."
 
 msgid "Severní konec (Smolenice, Lošonec)"
 msgstr "Northern end (Smolenice, Lošonec)"
@@ -616,11 +643,17 @@ msgstr "<1>Kultúrne regióny Slovenska</1> (2025) has it as a region of its own
 msgid "Maďarský národopisný lexikon (heslo Csallóköz) ho vymezuje mezi Dunajem a Malým Dunajem od Bratislavy ke Komárnu."
 msgstr "The Hungarian Ethnographic Encyclopaedia (Magyar Néprajzi Lexikon, entry Csallóköz) defines it as lying between the Danube and the Malý Dunaj from Bratislava to Komárno."
 
+msgid "E. Pápay (Komárenská župa, 1907, s. 165) odlišuje Žitný ostrov od hurbanovského okresu."
+msgstr "E. Pápay (Komárno County, 1907, p. 165) distinguishes Žitný ostrov from the Hurbanovo district."
+
 msgid "Horní a dolní ostrov"
 msgstr "Upper and lower island"
 
 msgid "Studie ve sborníku Slovenského národního muzea (2001, s. 111) popisuje předválečné rozlišení západní části v Bratislavské župě a východní v Komárenské."
 msgstr "A study in a volume of the Slovak National Museum (2001, p. 111) describes the pre-war distinction between the western part in Bratislava County and the eastern part in Komárno County."
+
+msgid "S. Pápay (1904, s. 229 a 232) rozlišuje horní a dolní ostrov i uvnitř Bratislavské župy."
+msgstr "S. Pápay (1904, pp. 229 and 232) distinguishes an upper and a lower island within Bratislava County too."
 
 msgid "Csilizköz"
 msgstr "Csilizköz"
@@ -633,6 +666,9 @@ msgstr "J. Liszka (entry Csilizköz) names seven villages between the Danube and
 
 msgid "Je to týchž sedm obcí, které při sčítání 1910 patřily k Rábské župě (Győr)."
 msgstr "They are the same seven villages that belonged to Győr County at the 1910 census."
+
+msgid "J. Liszka (1992, s. 15) má národopisnou svébytnost Csilizközu za dosud otevřenou otázku."
+msgstr "J. Liszka (1992, p. 15) regards the ethnographic distinctiveness of Csilizköz as a question still open."
 
 msgid "Hlohovec"
 msgstr "Hlohovec"
@@ -699,6 +735,12 @@ msgstr "All of it part of Stredné Považie"
 
 msgid "Všech 26 obcí tam řadí <1>Kultúrne regióny Slovenska</1> (2025)."
 msgstr "<1>Kultúrne regióny Slovenska</1> (2025) places all 26 villages there."
+
+msgid "Rozdíly uvnitř kroje"
+msgstr "Differences within the costume"
+
+msgid "J. Sziklay (Nitranská župa, kolem 1900, s. 209) popisuje jiné zástěry v Brunovcích a Potvoricích, vyšívané žlutě, a jiné v Krakovanech a Trebaticích, kde se nosila jen černá, zelená nebo modrá."
+msgstr "J. Sziklay (Nitra County, c. 1900, p. 209) describes different aprons in Brunovce and Potvorice, embroidered in yellow, from those in Krakovany and Trebatice, where only black, green or blue ones were worn."
 
 msgid "Hrachovište"
 msgstr "Hrachovište"
@@ -853,6 +895,9 @@ msgstr "Trenčiansko and, next to it, Žilinsko with Kysuce"
 msgid "Kniha <1>Kulinárna kultúra regiónov Slovenska</1> (2012, s. 316) popisuje Trenčiansko podél středního Váhu od Bílých Karpat a Javorníků po Považský Inovec a Strážovské vrchy. Žilinské kotlině a Kysucím věnuje společnou kapitolu (s. 443)."
 msgstr "The book <1>Kulinárna kultúra regiónov Slovenska</1> (2012, p. 316) describes Trenčiansko along the middle Váh from the White Carpathians and Javorníky to Považský Inovec and the Strážovské vrchy. It devotes a joint chapter to the Žilina Basin and Kysuce (p. 443)."
 
+msgid "Také T. Mrázek a kol. (2018, s. 37) spojují Kysuce s okolím Žiliny a Bytče, i když by se podle nich daly popsat zvlášť."
+msgstr "T. Mrázek et al. (2018, p. 37) also join Kysuce with the surroundings of Žilina and Bytča, although they consider that the two could be described separately."
+
 msgid "Stredné Považie, Horné Považie a Kysuce"
 msgstr "Stredné Považie, Horné Považie and Kysuce"
 
@@ -867,6 +912,9 @@ msgstr "In 1910 it belonged to Trenčín County (Majo, p. 838), which determines
 
 msgid "Kniha z roku 2012 (s. 317) je jmenuje mezi řemeslnými středisky středního Pováží."
 msgstr "The 2012 book (p. 317) names it among the craft centres of the middle Váh valley."
+
+msgid "A. V. Šembera (1864, s. 69) počítá nářečí Bánovců k dolnotrenčianskému."
+msgstr "A. V. Šembera (1864, p. 69) counts the dialect of Bánovce among those of lower Trenčín."
 
 msgid "K Ponitří"
 msgstr "Part of Ponitrie"
@@ -915,6 +963,9 @@ msgstr "The book <1>Kulinárna kultúra regiónov Slovenska</1> (2012, p. 294) n
 
 msgid "Roku 1910 byly Oslany sídlem okresu v Tekovské župě (J. Majo, s. 835)."
 msgstr "In 1910 Oslany was the seat of a district in Tekov County (J. Majo, p. 835)."
+
+msgid "Popis lidu Tekovské župy (1903, s. 158–159) jmenuje Oslany mezi obcemi s vyšívanou vestou a kroj Brodzan uvádí jako zvláštní."
+msgstr "The description of the people of Tekov County (1903, pp. 158–159) names Oslany among the villages with an embroidered waistcoat and mentions the costume of Brodzany as distinctive."
 
 msgid "<1>Kultúrne regióny Slovenska</1> (2025) řadí část obcí někdejšího okresu k Horné Nitře a část ke Strednému Ponitrí."
 msgstr "<1>Kultúrne regióny Slovenska</1> (2025) assigns some of the municipalities of the former district to Horná Nitra and some to Stredné Ponitrie."
@@ -985,6 +1036,12 @@ msgstr "Part of Podunajsko"
 msgid "Tak většinu z nich řadí <1>Kultúrne regióny Slovenska</1> (2025)."
 msgstr "This is how <1>Kultúrne regióny Slovenska</1> (2025) classifies most of them."
 
+msgid "Zvláštní část Ostřihomské župy"
+msgstr "A distinct part of Esztergom County"
+
+msgid "Zs. Móricz (Ostřihomská župa, kolem 1910, s. 76) píše, že se severní okres župy od jižního liší i národopisně."
+msgstr "Zs. Móricz (Esztergom County, c. 1910, p. 76) writes that the northern district of the county differs from the southern one ethnographically as well."
+
 msgid "Bajtava, Chľaba, Salka a okolí"
 msgstr "Bajtava, Chľaba, Salka and surroundings"
 
@@ -994,11 +1051,17 @@ msgstr "Part of Hont"
 msgid "Roku 1910 patřily k okresům Szob a Vámosmikola v Hontské župě (J. Majo, s. 783)."
 msgstr "In 1910 they belonged to the districts of Szob and Vámosmikola in Hont County (J. Majo, p. 783)."
 
+msgid "M. Komoróczy (Hontská župa, 1906, s. 128–129) má Kamenicu nad Hronom a Salku mezi maďarskými obcemi Hontu, které patří k Palócům."
+msgstr "M. Komoróczy (Hont County, 1906, pp. 128–129) places Kamenica nad Hronom and Salka among the Hungarian villages of Hont that belong to the Palócs."
+
 msgid "Oblast krátkých sukní na dolním Hronu"
 msgstr "The short-skirt area on the lower Hron"
 
 msgid "Program obce Bruty (s. 8) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostřihomské župy."
 msgstr "The programme of the municipality of Bruty (p. 8) counts in it Pavlová and Sikenička from Hont as well as Bruty, Bíňa, Kamenný Most and Kamenín from Esztergom County."
+
+msgid "Maďarský národopisný lexikon (heslo bényi viselet) popisuje kroj týchž šesti vsí. Obce tvořily i sňatkovou skupinu."
+msgstr "The Magyar Néprajzi Lexikon (entry “bényi viselet”) describes a costume of the same six villages. The villages also formed a marriage group."
 
 msgid "<1>Mapa podle členění z roku 2025</1> spojuje obě strany Hronu do Podunajska."
 msgstr "<1>The map based on the 2025 division</1> joins both sides of the Hron in Podunajsko."
@@ -1056,6 +1119,9 @@ msgstr "Associated with Novohrad"
 
 msgid "Kniha <1>Kulinárna kultúra regiónov Slovenska</1> (2012, s. 235) má výzkum z Horných a Stredných Plachtinců a z „Veľké Čolomije“ v literatuře ke kapitole o Novohradu."
 msgstr "The book <1>Kulinárna kultúra regiónov Slovenska</1> (2012, p. 235) lists research from Horné and Stredné Plachtince and from “Veľká Čolomija” in the literature for the chapter on Novohrad."
+
+msgid "E. Jóna (2009, s. 73) má nářečí Plachtinců v modrokamenské skupině novohradských nářečí."
+msgstr "E. Jóna (2009, p. 73) places the dialect of the Plachtince villages in the Modrý Kameň group of the Novohrad dialects."
 
 msgid "Záhorce"
 msgstr "Záhorce"
@@ -1123,11 +1189,20 @@ msgstr "Together with Dobrá Niva by dress"
 msgid "Popis výšivky z Pliešovců v soukromé sbírce uvádí první čtyři vsi mezi obcemi s podobným oděvem a přidává Dobrou Nivu, kterou dnešní členění nechává ve Stredném Pohroní."
 msgstr "The description of a piece of embroidery from Pliešovce in a private collection lists the first four villages among those with similar dress and adds Dobrá Niva, which the present-day division leaves in Stredné Pohronie."
 
+msgid "Okraj Podpoľaní"
+msgstr "Edge of Podpoľanie"
+
+msgid "Z. Beňušková a V. Kotradyová (2023, s. 8, pozn. 5) uvádějí Dobrou Nivu, Babinou, Pliešovce a Sásu mezi okrajovými obcemi Podpoľaní."
+msgstr "Z. Beňušková and V. Kotradyová (2023, p. 8, note 5) give Dobrá Niva, Babiná, Pliešovce and Sása among the villages on the edge of Podpoľanie."
+
 msgid "Podhorie (Teplá a Žakýl)"
 msgstr "Podhorie (Teplá and Žakýl)"
 
 msgid "Roku 1910 byly obě vsi v Tekovské župě (Majo, s. 833)."
 msgstr "In 1910 both villages were in Tekov County (Majo, p. 833)."
+
+msgid "V. Nosáľová (Slovenský národopis 1974, s. 225) píše, že Teplá a Žakýl už do Hontu nepatří."
+msgstr "V. Nosáľová (Slovenský národopis 1974, p. 225) writes that Teplá and Žakýl no longer belong to Hont."
 
 msgid "Územní plán obce (s. 16) popisuje polohu na hranici stolic a společného rychtáře v roce 1509."
 msgstr "The municipality’s land-use plan (p. 16) describes its position on the county boundary and a shared village reeve in 1509."
@@ -1168,6 +1243,15 @@ msgstr "Podpoľanie and Stredné Pohronie separately"
 msgid "<1>Kultúrne regióny Slovenska</1> (2025) mají Podpoľanie s Detvou samostatně. Zvolen a Banskou Bystrici spojují se severem Tekova do Stredného Pohroní."
 msgstr "<1>Kultúrne regióny Slovenska</1> (2025) has Podpoľanie with Detva separately. It joins Zvolen and Banská Bystrica with the north of Tekov to form Stredné Pohronie."
 
+msgid "Užší a širší Podpoľanie"
+msgstr "Podpoľanie in the narrower and the wider sense"
+
+msgid "Z. Beňušková a V. Kotradyová (2023, s. 7–8): Podpoľanie zabírá většinu bývalé Zvolenské župy, v užším smyslu jen lazovou oblast. Pro kraj severně od Banské Bystrice se to jméno neužívá, kvůli společným znakům se ale někdy mluví o širším Podpoľaní."
+msgstr "Z. Beňušková and V. Kotradyová (2023, pp. 7–8): Podpoľanie covers most of the former Zvolen County, in the narrower sense only the area of scattered upland farmsteads (lazy). The name is not used for the region north of Banská Bystrica, but because of shared features it is sometimes spoken of as Podpoľanie in the wider sense."
+
+msgid "M. Lukáč Kinčeš (Slovenský národopis 2024, s. 274–275) s tím u obcí ve Starohorských vrších souhlasí jen zčásti. Byly hornické a vázané na Banskou Bystrici, Podpoľanie bylo zemědělské."
+msgstr "M. Lukáč Kinčeš (Slovenský národopis 2024, pp. 274–275) agrees only in part in the case of the villages in the Starohorské vrchy: they were mining villages tied to Banská Bystrica, whereas Podpoľanie was agricultural."
+
 msgid "Podkriváň a Stará Huta"
 msgstr "Podkriváň and Stará Huta"
 
@@ -1191,6 +1275,9 @@ msgstr "Horný Tisovník"
 
 msgid "Studie o Podpoľaní ho uvádí mezi týmiž výjimkami; k Novohradu ho řadí i dnešní členění."
 msgstr "The study of Podpoľanie lists it among the same exceptions; the present-day division also assigns it to Novohrad."
+
+msgid "K Novohradu počítá Horný Tisovník i E. Jóna (2009, s. 64–65)."
+msgstr "E. Jóna (2009, pp. 64–65) also counts Horný Tisovník as part of Novohrad."
 
 msgid "<1>Mapa podle členění z roku 2025</1> nemá Zvolensko vůbec; jeho území dělí mezi Stredné Pohronie a Podpoľanie, okrajově i Hont."
 msgstr "<1>The map based on the 2025 division</1> does not have Zvolensko at all; its territory is divided between Stredné Pohronie and Podpoľanie and, at the edge, Hont."
@@ -1242,6 +1329,21 @@ msgstr "In 1910 Belina, Čamovce, Nová Bašta, Šíd, Šurice and Tachty were i
 
 msgid "Program rozvoje Nové Bašty (s. 3) počítá obec k plánovacímu území Gemeru."
 msgstr "The development programme of Nová Bašta (p. 3) counts the municipality in the planning area of Gemer."
+
+msgid "A. Kiss v popisu Gemersko-malohontské župy (red. J. Hunfalvy, 1867; podle A. Paládiho-Kovácse, 1982, s. 7) uvádí na jejím jihozápadě Palóce v Šuricích, Gemerském Jablonci, Petrovcích, Dubně a Bašte."
+msgstr "A. Kiss, in the description of Gemer-Malohont County (ed. J. Hunfalvy, 1867; as cited by A. Paládi-Kovács, 1982, p. 7), records Palócs in its south-west, in Šurice, Gemerský Jablonec, Petrovce, Dubno and Bašta."
+
+msgid "Jedna oblast přes župní hranici"
+msgstr "One area across the county boundary"
+
+msgid "Maďarský národopisný lexikon (heslo Medvesalja) klade tento kraj do Novohradu i Gemeru. L. Cs. Nagy (2006) jmenuje v Medvesalji a okolí mimo jiné Starou a Novou Baštu, Tachty, Studenou, Večelkov, Hajnáčku a Šurice."
+msgstr "The Magyar Néprajzi Lexikon (entry “Medvesalja”) places this region in both Novohrad and Gemer. L. Cs. Nagy (2006) names, among others, Stará Bašta, Nová Bašta, Tachty, Studená, Večelkov, Hajnáčka and Šurice in Medvesalja and its surroundings."
+
+msgid "A. Paládi-Kovács (1982, s. 12, mapa 2) má mezi vesnicemi zvanými barkó třináct obcí na obou stranách hranice, od Vlkyně přes Hajnáčku po Studenou, Večelkov a Tachty. Šurice, Čamovce, Belina a Šíd mezi nimi nejsou."
+msgstr "A. Paládi-Kovács (1982, p. 12, map 2) has thirteen villages on both sides of the boundary among those called barkó, from Vlkyňa through Hajnáčka to Studená, Večelkov and Tachty. Šurice, Čamovce, Belina and Šíd are not among them."
+
+msgid "Medvesalju popisuje (s. 14) jako šest vesnic se silným vědomím sounáležitosti. Hajnáčku a Gemerský Jablonec k ní tamní lidé nepočítají."
+msgstr "A. Paládi-Kovács describes Medvesalja (p. 14) as six villages with a strong sense of belonging together; the people there do not count Hajnáčka and Gemerský Jablonec as part of it."
 
 msgid "Horehronie"
 msgstr "Horehronie"
@@ -1306,11 +1408,17 @@ msgstr "Part of Gemer by culture"
 msgid "Kniha <1>Kulinárna kultúra regiónov Slovenska</1> (2012, s. 11) to píše o celém Turniansku. Jeho východ s Turňou nad Bodvou je na obou mapách v Abovu."
 msgstr "The book <1>Kulinárna kultúra regiónov Slovenska</1> (2012, p. 11) says this of the whole of Turniansko. Its east, with Turňa nad Bodvou, is in Abov on both maps."
 
+msgid "Popis Abovsko-turnianské župy (red. S. Borovszky, 1896, s. 376–378) uvádí, že obyvatelé Turnianska mají společné rysy s Maďary východního Gemeru a severního Borsodu. U kroje jmenuje Hrhov a Hrušov spolu se Zádielem a Turňou."
+msgstr "The description of Abaúj-Torna County (ed. S. Borovszky, 1896, pp. 376–378) states that the inhabitants of the Turňa area share features with the Hungarians of eastern Gemer and northern Borsod. In connection with costume it names Hrhov and Hrušov together with Zádiel and Turňa."
+
 msgid "K Abovu"
 msgstr "Part of Abov"
 
 msgid "Roku 1910 patřily všechny tři obce k okresu Turňa nad Bodvou v Abovsko-turnianské župě (J. Majo, s. 761)."
 msgstr "In 1910 all three villages belonged to the Turňa nad Bodvou district in Abov-Turňa County (J. Majo, p. 761)."
+
+msgid "M. Méry (1984, s. 221–222) má Hrhov a Jablonov v jedné krojové skupině s dalšími obcemi bývalé Abovsko-turnianské župy."
+msgstr "M. Méry (1984, pp. 221–222) places Hrhov and Jablonov in one costume group with other villages of the former Abaúj-Torna County."
 
 msgid "K Abovu je řadí i <1>Kultúrne regióny Slovenska</1> (2025)."
 msgstr "<1>Kultúrne regióny Slovenska</1> (2025) also assigns them to Abov."
@@ -1323,6 +1431,9 @@ msgstr "The municipality states that it belonged to Gemer-Malohont County from 1
 
 msgid "Ke Spiši"
 msgstr "Part of Spiš"
+
+msgid "V. Nosáľová (Slovenský národopis 1967, s. 218, pozn. 15) ji oděvem počítá ke Spiši."
+msgstr "V. Nosáľová (Slovenský národopis 1967, p. 218, note 15) counts it as part of Spiš by clothing."
 
 msgid "Hnilec"
 msgstr "Hnilec"
@@ -1339,6 +1450,9 @@ msgstr "The 1910 census lists the name in the Rožňava district (Majo, p. 776).
 msgid "Tak ho řadí <1>Kultúrne regióny Slovenska</1> (2025)."
 msgstr "This is how <1>Kultúrne regióny Slovenska</1> (2025) classifies it."
 
+msgid "Mezi spišská nářečí ho klade G. Múcsková (2009, s. 63–64)."
+msgstr "G. Múcsková (2009, pp. 63–64) places it among the Spiš dialects."
+
 msgid "Medzev a Vyšný Medzev"
 msgstr "Medzev and Vyšný Medzev"
 
@@ -1350,6 +1464,9 @@ msgstr "In 1910 they belonged to Abov-Turňa County (J. Majo, p. 758). <1>Kultú
 
 msgid "S. Kovačevičová (Slovenský národopis 1976, s. 253, pozn. 11) jmenuje Medzev jako obec na jihu Spiše."
 msgstr "S. Kovačevičová (Slovenský národopis 1976, p. 253, note 11) names Medzev as a village in the south of Spiš."
+
+msgid "D. B. Gardiner (1997) počítá Medzev a Vyšný Medzev podle německého osídlení k městům dolní Spiše."
+msgstr "D. B. Gardiner (1997) counts Medzev and Vyšný Medzev among the towns of lower Spiš on the basis of their German settlement."
 
 msgid "<1>Mapa podle členění z roku 2025</1> zmenšuje Gemer na východě o těchto pět katastrů."
 msgstr "<1>The map based on the 2025 division</1> makes Gemer smaller in the east by these five cadastral areas."
@@ -1410,6 +1527,12 @@ msgstr "Each part to a different region by dialect"
 
 msgid "Přehled nářečí na stránkách obce, založený na textu místního kronikáře z doby kolem roku 1962, připisuje Vyšné silnější liptovský vliv, u Nižné s výhradou převahu spišských prvků. Obce se spojily roku 1974."
 msgstr "An overview of the dialects on the municipality’s website, based on a text by a local chronicler from around 1962, attributes a stronger Liptov influence to Vyšná Šuňava and, with a reservation, a predominance of Spiš elements to Nižná Šuňava. The villages were merged in 1974."
+
+msgid "Jedno nářečí v obou částech"
+msgstr "One dialect in both parts"
+
+msgid "G. Múcsková (2009, s. 63) má obě Šuňavy ve společné skupině spišsko-liptovských nářečí. S. Czambel (1906, s. 118–119) popisuje v obou stejnou, polsko-slovenskou řeč."
+msgstr "G. Múcsková (2009, p. 63) places both Šuňava villages in a joint group of Spiš–Liptov dialects. S. Czambel (1906, pp. 118–119) describes the same Polish–Slovak speech in both."
 
 msgid "Stankovany"
 msgstr "Stankovany"
@@ -1477,6 +1600,12 @@ msgstr "Three villages below the Tatras in the same dialect group"
 msgid "Dudášová-Kriššáková (s. 22–23) řadí Tatranskou Javorinu, Ždiar a Lendak spolu se Zamagurím k severní skupině goralských nářečí. Lendak přitom obě členění nechávají na Spiši."
 msgstr "Dudášová-Kriššáková (pp. 22–23) places Tatranská Javorina, Ždiar and Lendak, together with Zamagurie, in the northern group of Goral dialects. Both divisions, however, leave Lendak in Spiš."
 
+msgid "S. Plucińska (2018) píše, že se mužský kroj Jurgowa zčásti podobá kroji Ždiaru a Lendaku."
+msgstr "S. Plucińska (2018) writes that the men’s costume of Jurgów partly resembles that of Ždiar and Lendak."
+
+msgid "S. Czambel (1906, s. 63–64) má Lendak a Ždiar mezi obcemi severního Spiše, které označuje za polské."
+msgstr "S. Czambel (1906, pp. 63–64) has Lendak and Ždiar among the villages of northern Spiš described as Polish."
+
 msgid "Malý Lipník"
 msgstr "Malý Lipník"
 
@@ -1543,6 +1672,9 @@ msgstr "Kysak"
 msgid "Roku 1910 patřil k okresu Lemešany v Šarišské župě (J. Majo, s. 829–830). Program rozvoje obce (s. 14) uvádí jižní Šariš a zároveň spádovost ke Košicím."
 msgstr "In 1910 it belonged to the Lemešany district in Šariš County (J. Majo, pp. 829–830). The municipality’s development programme (p. 14) gives southern Šariš and, at the same time, Košice as the centre it gravitates to."
 
+msgid "R. Krajčovič (1988, s. 281, podle J. Bilského 2012) vede šarišské nářečí na jihu po Kysak."
+msgstr "R. Krajčovič (1988, p. 281, as cited by J. Bilský 2012) takes the Šariš dialect as far south as Kysak."
+
 msgid "Doklad v kapitole o Abovu"
 msgstr "Evidence in the chapter on Abov"
 
@@ -1569,6 +1701,12 @@ msgstr "Part of Abov and Šariš"
 
 msgid "Kniha z roku 2012 (s. 11) počítá Košice k Abovu. Kavečany ležely roku 1910 v Šariši."
 msgstr "The 2012 book (p. 11) counts Košice as part of Abov. In 1910 Kavečany lay in Šariš."
+
+msgid "Krojem patří Kavečany podle M. Méryho (1984, s. 222) do skupiny s Baškou, Košickou Belou, Myslavou a Popročem."
+msgstr "By costume, according to M. Méry (1984, p. 222), Kavečany belongs to a group with Baška, Košická Belá, Myslava and Poproč."
+
+msgid "Popis Abovsko-turnianské župy (1896, s. 371–372 a 378) uvádí, že vsi kolem Košic osídlili Slováci ze Šariše a jiných krajů a že Slováci v župě mluví většinou šarišsky."
+msgstr "The description of Abaúj-Torna County (1896, pp. 371–372 and 378) states that the villages around Košice were settled by Slovaks from Šariš and other regions and that the Slovaks of the county mostly speak the Šariš dialect."
 
 msgid "<1>Kultúrne regióny Slovenska</1> (2025) vyčleňují Košice i s Kavečany."
 msgstr "<1>Kultúrne regióny Slovenska</1> (2025) separates Košice, including Kavečany."
@@ -1612,11 +1750,20 @@ msgstr "<1>Kultúrne regióny Slovenska</1> (2025) places the whole municipality
 msgid "V roce 1850 uvádí Vybrané populačné štruktúry obcí všech pět sídel v Šariši. Suchá patřila k Šariši i roku 1910."
 msgstr "For 1850, Vybrané populačné štruktúry obcí lists all five settlements in Šariš. Suchá belonged to Šariš in 1910 as well."
 
+msgid "Soupis pastýřské kultury Prešovského kraje (2017, s. 42) uvádí, že obě Vladiče, obě Driečny i Suchá patřily roku 1619 k panství Makovica."
+msgstr "The inventory of pastoral culture in the Prešov Region (2017, p. 42) states that both Vladiča villages, both Driečna villages and Suchá belonged to the Makovica estate in 1619."
+
 msgid "Každá část jinam"
 msgstr "Each part to a different region"
 
 msgid "Dnešní profil obce spojuje Nižnou Vladiču se Šarišem a Vyšnou se Zemplínem. V roce 1869 je to v soupisech naopak; archivní inventář sčítání 1869 ale vede Driečnu, Suchou i Vladiču v Šarišské župě."
 msgstr "The municipality’s present-day profile associates Nižná Vladiča with Šariš and Vyšná Vladiča with Zemplín. In 1869 it is the other way round in the lists; however, the archival inventory of the 1869 census has Driečna, Suchá and Vladiča in Šariš County."
+
+msgid "Na rozhraní nářečí"
+msgstr "On a dialect boundary"
+
+msgid "J. Dudášová-Kriššáková (2023, s. 432) vede hranici západních a východních rusínských nářečí povodím řek Oľka, Chotčanka a Laborec. Vladiča na Chotčance leží, autorka ji ale nejmenuje."
+msgstr "J. Dudášová-Kriššáková (2023, p. 432) draws the boundary between the western and eastern Rusyn dialects through the basins of the rivers Oľka, Chotčanka and Laborec. Vladiča lies on the Chotčanka but is not named in the article."
 
 msgid "<1>Mapa podle členění z roku 2025</1> má celou obec v Šariši, na mapě tradičních regionů vede hranice skrz ni."
 msgstr "<1>The map based on the 2025 division</1> has the whole municipality in Šariš; on the map of traditional regions the boundary runs through it."
@@ -1648,6 +1795,9 @@ msgstr "<1>Kultúrne regióny Slovenska</1> (2025) classifies them in the same w
 msgid "Ruská Bystrá je dodnes filiálkou řeckokatolické farnosti Ruský Hrabovec."
 msgstr "Ruská Bystrá is still a filial church of the Greek Catholic parish of Ruský Hrabovec."
 
+msgid "F. Virter (Zemplínská župa, 1903, s. 168) píše, že celý sninský okres obývají Rusíni. Ruská Bystrá, Ruský Hrabovec i Inovce do něj tehdy patřily."
+msgstr "F. Virter (Zemplín County, 1903, p. 168) writes that the whole Snina district is inhabited by Rusyns. Ruská Bystrá, Ruský Hrabovec and Inovce belonged to it at the time."
+
 msgid "Inovce, Podhoroď a Beňatina k Dolnímu Zemplínu"
 msgstr "Inovce, Podhoroď and Beňatina as part of Dolný Zemplín"
 
@@ -1674,6 +1824,15 @@ msgstr "An older parish link to the north"
 
 msgid "Soupis z roku 1746 uvádí Inovce jako mateřskou farnost Hrabové Roztoky, která leží v Horním Zemplíně."
 msgstr "A list from 1746 gives Inovce as the mother parish of Hrabová Roztoka, which lies in Horný Zemplín."
+
+msgid "Rozhraní řeči"
+msgstr "A language boundary"
+
+msgid "O. Broch (1897, mapa za s. 8) klade Ruský Hrabovec do čistě rusínského území, Ruskou Bystrou, Podhoroď a Beňatinu do smíšeného pásu."
+msgstr "O. Broch (1897, map after p. 8) places Ruský Hrabovec in purely Rusyn territory and Ruská Bystrá, Podhoroď and Beňatina in the mixed belt."
+
+msgid "S. Czambel (1906, s. 56 a 76) má Podhoroď za krajní východoslovenskou obec a Inovce za rusínské."
+msgstr "S. Czambel (1906, pp. 56 and 76) regards Podhoroď as an outermost Eastern Slovak village and Inovce as Rusyn."
 
 msgid "<1>Obě mapy</1> tu vedou stejnou hranici."
 msgstr "<1>Both maps</1> draw the same boundary here."

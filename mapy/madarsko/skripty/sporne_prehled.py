@@ -65,7 +65,12 @@ BODY = [
              [f"{KOSA} má „Nyírség a jeho okolí“ jako jeden ze středních krajů Alföldu."]),
             ("Část Alföldu s vlastním vývojem",
              ["Shrnutí Magyar Néprajz I.1 (zpráva OTKA T 042789) dělí Alföld na tři podregiony a Horní Potisí mezi nimi není. Zároveň uvádí, že maďarské "
-              "obyvatelstvo tu je od středověku kontinuální, zatímco ve středním Potisí ho za turecké vlády silně ubylo."])]),
+              "obyvatelstvo tu je od středověku kontinuální, zatímco ve středním Potisí ho za turecké vlády silně ubylo."]),
+            ("Mimo Alföld podle vědomí obyvatel",
+             ["L. Kósa a A. Filep (A magyar nép táji-történeti tagolódása, 1983) píšou, že se lidé na severovýchodě (Szamoshát, Erdőhát, "
+              "Tiszahát) za obyvatele Alföldu nepokládají. Alföld podle nich začíná až za Nyírségem.",
+              "I. Páll (Néprajz a magyar múzeumokban, 1989, s. 205–206) mluví o satmarské části jako o přechodném kraji mezi Alföldem a "
+              "předhořím Sedmihradska a Karpat."])]),
             ("Debrecín", [
                 ("Středisko Alföldu", ["Kósa ho počítá k centrům velkého kraje. Borsosova linie vede přímo kolem něj."])])],
         mapy=["**Mapa B. Borsose (2024)** má pro severovýchod vlastní barvu. Na mapě Etnomap jí odpovídají regiony Nyírség és környéke a Szatmár és Bereg."],
@@ -99,11 +104,13 @@ BODY = [
         kod="04_palocfold_barkosag", cislo="4", nazev="Palócföld a Barkóság",
         podklady=[SEVER, ("cleneni.md", "oddíl 2.3")],
         uvod="Jménem Palóci se označují maďarští rolníci v kotlinách severně od Mátry a Bükku. Prameny se neshodnou, jak daleko jméno sahá "
-             "ani jestli je Palócföld skutečný kraj. Úplný soupis obcí v použitých pramenech není, proto ho mapa nevyznačuje.",
+             "ani jestli je Palócföld skutečný kraj. Úplný soupis palóckých obcí v použitých pramenech není, proto ho mapa nevyznačuje.",
         nazory=[("Palócföld", [
             ("Pojem z literatury",
              [f"{MNL} (heslo 4-391) mluví o „fiktivním krajovém pojmu“ pro bývalé župy Hont, Nógrád, Heves, Borsod a Gömör a doporučuje jméno Felföld.",
-              "Podle Borsose (2024, s. 101) je vymezení dodnes sporné a zvláštní původ ani kulturu Palóců se nepodařilo přesvědčivě doložit."]),
+              "Podle Borsose (2024, s. 101) je vymezení dodnes sporné a zvláštní původ ani kulturu Palóců se nepodařilo přesvědčivě doložit.",
+              "A. Paládi-Kovács (A Barkóság és népe, 1982, s. 10) píše, že lidé ve zkoumaných krajích Borsodu a Gemeru jméno Palóc "
+              "neznali a rozšířili ho hlavně badatelé zkoumající nářečí."]),
             ("Užší kraj Palóců",
              ["Tentýž lexikon (heslo 4-394) klade Palóce do kotlin severně od Mátry a Bükku a do údolí Ipľa. Za původní oblast považuje okolí Bélapátfalvy."]),
             ("Širší kraj",
@@ -112,10 +119,17 @@ BODY = [
             ("Barkóság", [
                 ("Asi 50 obcí kolem Ózdu",
                  [f"{MNL} (heslo 1-588) klade skupinu Barkó na pomezí čtyř žup mezi Slanou (Sajó) a prameny Zagyvy. Z dnešních obcí jmenuje Ózd a Hangony. "
-                  "Obce po jedné mapuje monografie A. Paládiho-Kovácse *A Barkóság és népe* (1982)."]),
+                  "A. Paládi-Kovács (1982, mapa 2 na s. 12) vyznačuje podle mínění obyvatel 48 vsí, z toho 35 v dnešním Maďarsku a 13 na Slovensku. Střediskem "
+                  "větší části je podle něj Ózd (s. 17). K obcím počítá i Bélapátfalvu a Cered; reformované Szilvásvárad a Nagyvisnyó ne."]),
                 ("Větev Palóců",
                  ["Podle téhož hesla je maďarský národopis často probíral spolu s Palóci nebo jako jejich větev. Balassa a Ortutay píšou, že je "
-                  "někteří za část Palóců pokládají."])]),
+                  "někteří za část Palóců pokládají.",
+                  "Podle A. Paládiho-Kovácse (1982, s. 178–180) je řeč skupiny Barkó málo odlišenou obměnou palóckého nářečí. Kulturou "
+                  "jde většinou s hevešskými Palóci, v mnoha případech ale s Gemerem a severním Borsodem; vlastní je jen v drobnostech."]),
+                ("Hranice podle vyznání",
+                 ["A. Paládi-Kovács (1982, s. 11 a 22) vede severní a východní hranici tam, kde se katolické vsi stýkají s "
+                  "reformovanými. Rozsah kraje podle něj nebyl v různých dobách stejný. K. Herkely a Á. Lajos od roku 1937 připojovali i "
+                  "reformované obce (s. 9–10)."])]),
             ("Cserhát", [
                 ("Obvykle k Palócům",
                  [f"{MNL} (heslo 1-1298) píše, že ho literatura k Palócům obvykle řadí, i když se od okolí Mátry v mnohém liší. Jmenuje kroje obcí Hollókő, "
@@ -123,7 +137,7 @@ BODY = [
         mapy=["**Mapa B. Borsose (2024)** nerozlišuje Palóce ani skupinu Barkó jménem, obě skupiny leží převážně v regionu Nyugat- és Közép-Felföld."],
         vyrez=(["Balassagyarmat", "Buják", "Ózd", "Bélapátfalva", "Eger", "Gyöngyös", "Hangony"], 6),
         ku=[(["Hollókő", "Rimóc", "Buják"], "kroj Cserhátu, obvykle řazený k Palócům"),
-            (["Bélapátfalva"], "původní oblast Palóců (lexikon)"),
+            (["Bélapátfalva"], "původní oblast Palóců (lexikon); Barkóság (Paládi-Kovács 1982, Schwalm 1989)"),
             (["Balassagyarmat", "Szécsény", "Salgótarján"], "střediska v palóckém kraji"),
             (["Eger", "Gyöngyös", "Miskolc"], "k Palócům jen v širším pojetí"),
             (["Ózd", "Hangony"], "Barkóság (lexikon)")]),
@@ -137,7 +151,12 @@ BODY = [
                               "duchovní tradicí k Palócům.",
                               f"{BORSOS} má okolí Mezőkövesdu jako mikroregion v severním velkém regionu."]),
             ("K okraji Alföldu",
-             [f"{KOSA} má předhůří Mátry a Bükku v Alföldu. {MNL} je jmenuje i v popisu roviny Borsodi Mezőség a v hesle matyók (3-1613) jim přisuzuje tradiční řád severního okraje Alföldu."])]),
+             [f"{KOSA} má předhůří Mátry a Bükku v Alföldu. {MNL} je jmenuje i v popisu roviny Borsodi Mezőség a v hesle matyók (3-1613) jim přisuzuje tradiční řád severního okraje Alföldu."]),
+           ("Přechod mezi oběma kraji",
+            ["L. Kósa (Paraszti polgárosulás és a népi kultúra táji megoszlása Magyarországon, 1998) uvádí Mezőkövesd jako výrazný "
+             "příklad přechodu mezi oběma velkými kraji.",
+             "Gy. Viga (Néprajz a magyar múzeumokban, 1989, s. 188) popisuje jako přechodný kraj mezi Alföldem a Horní zemí celou "
+             "Bükkalju."])]),
             ("Mátraalja", [
                 ("Užší, místní význam",
                  [f"{MNL} (heslo 3-1601) tak označuje severní předpolí Mátry mezi Zagyvou a Tarnou se střediskem Parád."]),
@@ -227,9 +246,15 @@ BODY = [
             ("K Rábaközu", [f"{WIKI} je zahrnuje do výčtu 64 obcí Rábaközu a jádro od okraje nerozlišuje."])]),
             ("Rozsah Rábaközu", [
                 ("Mezi Rábou, Hanságem a lesem Nagyerdő",
-                 [f"{MNL} (heslo 4-809) ho klade do Šoproňské župy se středisky Kapuvár a Csorna, obce nevypočítává."])]),
+                 [f"{MNL} (heslo 4-809) ho klade do Šoproňské župy se středisky Kapuvár a Csorna, obce nevypočítává."]),
+               ("I s údolím Répce a s Tóközem",
+                ["I. Göcsei, L. Timaffy a kol. (A Rábaköz térszerkezete, 1988, s. 7–9) dělí Rábaköz na tři malé kraje: vlastní Rábaköz, "
+                 "údolí Répce a Tóköz. Tóköz podle nich začíná na východ od obcí Bősárkány, Maglóca, Barbacs a Bágyogszovát."])]),
             ("Společné jméno Vízköz", [
-                ("Tóköz se Szigetközem a Csilizközem", [f"{MNL} (heslo 5-1425) zaznamenává toto lidové jméno. Csilizköz leží na Slovensku."])]),
+                ("Tóköz se Szigetközem a Csilizközem", [f"{MNL} (heslo 5-1425) zaznamenává toto lidové jméno. Csilizköz leží na Slovensku."]),
+              ("Kóny a jeho sousedé",
+               ["A. Vende (popis Győrské župy v řadě S. Borovszkého, kolem 1910) píše, že v Tóközu leží Kóny; Bezi, Enese a Fehértó klade na "
+                "tóközskou rovinu."])]),
             ("Kunsziget a Mecsér", [
                 ("Szigetköz podle dnešní polohy",
                  ["Pozsgai a Baranyai (Szigetközi települések területhasznosítása, s. 115–116) počítají k Szigetközu Mecsér, Kunsziget ne: leží dnes na pravém "
@@ -251,22 +276,32 @@ BODY = [
              ["G. Kiss (Ormányság, 1937) je vyjmenovává; dnes jim odpovídá 42 obcí. Drávakeresztúr a Drávasztáru vylučuje kvůli jinému jazyku a kroji (podle citátu v maďarské Wikipedii)."]),
             ("22 až 45 obcí", [f"{MNL} (heslo 4-212) uvádí rozpětí podle různých vymezení a připomíná, že jméno kdysi označovalo větší území."]),
             ("52 obcí", [f"{WIKI} přidává mimo jiné Drávasztáru, Drávakeresztúr, Felsőszentmárton, Királyegyházu a Sumony.",
-              "Zároveň uvádí Kissovu výhradu, že Drávasztára a Drávakeresztúr k Ormánságu nepatří."])]),
+              "Zároveň uvádí Kissovu výhradu, že Drávasztára a Drávakeresztúr k Ormánságu nepatří."]),
+            ("42 obcí a vedle nich jiná skupina",
+             ["J. Zentai (Ethnographia 1978, s. 540 a 549) uvádí 42 reformovaných obcí. Devět dalších, které má Wikipedie v Ormánságu, "
+              "řadí ke katolické skupině Közép-Baranya: Sumony, Királyegyháza, Téseny, Kisasszonyfa, Magyartelek, Gilvánfa, Ózdfalu, "
+              "Tengeri a Hegyszentmárton."])]),
             ("Drávaszabolcs, Drávapalkonya a Márfa", [
-                ("K Ormánságu", ["Uvádí je Kiss."]), ("Mimo Ormánság", [f"Ve výčtu maďarské Wikipedie chybějí."])])],
+                ("K Ormánságu", ["Uvádí je Kiss."]), ("Mimo Ormánság", [f"Ve výčtu maďarské Wikipedie chybějí."]),
+                ("Každá jinak", ["J. Zentai (Ethnographia 1978, s. 540 a 544) má Drávapalkonyi a Márfu v Ormánságu,"
+                                " Drávaszabolcs ve vedlejší skupině Drávaszög."])])],
         mapy=["**Tato mapa** vyznačuje 39 obcí, na kterých se shodnou oba soupisy. Borsosova mapa Ormánság barvou neodlišuje."],
         vyrez=(["#Ormánság", "Drávasztára", "Királyegyháza", "Márfa", "Felsőszentmárton"], 5),
         ku=[(["Sellye", "Vajszló"], "střediska ve všech pramenech"),
-            (["Drávaszabolcs", "Drávapalkonya", "Márfa"], "jen Kiss (1937)"),
+            (["Drávapalkonya", "Márfa"], "Kiss (1937), Zentai (1978)"),
+            (["Drávaszabolcs"], "Kiss (1937); Zentai 1978: Drávaszög"),
             (["Drávakeresztúr", "Drávasztára"], "Kiss vylučuje, Wikipedie uvádí"),
-            (["Felsőszentmárton", "Gilvánfa", "Királyegyháza", "Kisasszonyfa", "Magyartelek", "Sumony", "Hegyszentmárton", "Ipacsfa", "Ózdfalu",
-              "Tengeri", "Téseny"], "jen Wikipedie")]),
+            (["Gilvánfa", "Királyegyháza", "Kisasszonyfa", "Magyartelek", "Sumony", "Hegyszentmárton", "Ózdfalu", "Tengeri", "Téseny"],
+             "Wikipedie; Zentai 1978: Közép-Baranya"),
+            (["Felsőszentmárton", "Ipacsfa"], "jen Wikipedie")]),
     dict(
         kod="10_somogy_zselic", cislo="10", nazev="Belső-Somogy, Külső-Somogy a Zselic",
         podklady=[ZADUNAJI],
         uvod="Bývalá župa Somogy se dělí na vnitřní a vnější, hranicí je údolí Kaposu. Na jihovýchodě k nim přiléhá lesnatý Zselic. Nejasné je zařazení Marcali na západě a rozsah Zselicu.",
         nazory=[("Marcali", [
-            ("Ke kraji Külső-Somogy (vnější)", [f"{MNL} (heslo 3-1082) je jmenuje spolu s obcemi Karád, Tab a Igal."]),
+            ("Ke kraji Külső-Somogy (vnější)", [f"{MNL} (heslo 3-1082) je jmenuje spolu s obcemi Karád, Tab a Igal.",
+            "F. Winkler (Néprajz a magyar múzeumokban, 1989, s. 113–114) uvádí Marcali mezi obcemi tohoto kraje s německými "
+            "přistěhovalci z 18. století."]),
             ("Ke kraji Belső-Somogy (vnitřní)", [f"{WIKI} je uvádí mezi městy tohoto zeměpisného kraje."])]),
             ("Zselic", [
                 ("Lesnatá pahorkatina mezi župami Somogy a Baranya",
@@ -296,7 +331,10 @@ BODY = [
              [f"{WIKI} počítá ze svých 31 obcí 17 v Baranyi, například Hegyhátmaróc, Köblény, Szászvár a Mágocs.",
               "Podle téhož hesla národopisně patří k Völgységu i další obce na východě, například Bátaapáti a Kakasd."]),
             ("K Hegyhátu",
-             [f"{MNL} (heslo 2-1222) popisuje Hegyhát jako Baranyu severně od Mecseku mezi Zselicem a Völgységem. Obce nejmenuje; Völgység klade jiné heslo (5-1468) do Tolny."])]),
+             [f"{MNL} (heslo 2-1222) popisuje Hegyhát jako Baranyu severně od Mecseku mezi Zselicem a Völgységem. Obce nejmenuje; Völgység klade jiné heslo (5-1468) do Tolny."]),
+           ("Szászvár a Mágocs k různým skupinám",
+            ["J. Zentai (Ethnographia 1978, s. 548–549) počítá Szászvár k maďarské katolické skupině Völgységu, která má sedm obcí, "
+             "Mágocs ke skupině Baranyazug mezi Hegyhátem a Völgységem."])]),
             ("Zomba", [
                 ("K Völgységu", [f"Uvádí ji {MNL} (heslo 5-1468)."]),
                 ("Mimo Völgység", [f"Ve výčtu maďarské Wikipedie chybí."])]),
@@ -310,7 +348,9 @@ BODY = [
               "nemluvilo maďarsky trvale přes 20 % obyvatel; většinou šlo o německé obce."],
         vyrez=(["#Völgység", "Mágocs", "Szászvár", "Zomba", "Köblény"], 5),
         ku=[(["Bonyhád", "Lengyel", "Nagymányok"], "Völgység"),
-            (["Hegyhátmaróc", "Köblény", "Szászvár", "Mágocs"], "Völgység (Wikipedie); poloha na Hegyhátu"),
+            (["Hegyhátmaróc", "Köblény"], "Völgység (Wikipedie); poloha na Hegyhátu"),
+            (["Szászvár"], "Völgység (Wikipedie, Zentai 1978)"),
+            (["Mágocs"], "Völgység (Wikipedie); Baranyazug (Zentai 1978)"),
             (["Tevel"], "Völgység jen místní částí Kovácsi (Wikipedie)"),
             (["Zomba"], "Völgység jen podle lexikonu"),
             (["Kisvejke"], "Völgység (Wikipedie); Baranyazug (Zentai 1978)")]),
@@ -322,7 +362,11 @@ BODY = [
         nazory=[("", [
             ("Území kumánské samosprávy",
              [f"{MNL} (heslo 3-530) jmenuje pro začátek 18. století pět větších obcí (Kiskunlacháza, Kunszentmiklós, Szabadszállás, Fülöpszállás, Kiskunhalas). Kiskunfélegyházu a Kiskundorozsmu, dnes část Szegedu, uvádí jako později osídlené z Jászságu. Rozšiřování jména "
-              "na celé meziříčí označuje za nesprávné."]),
+              "na celé meziříčí označuje za nesprávné.",
+              "I. Gyárfás (dějiny práv a majetku Jazygů a Kumánů, 1883, s. 10–15) vypisuje osm obcí, které se roku 1745 vykoupily, i s "
+              "jejich pustami: Kiskunhalas, Kiskunfélegyháza, Dorozsma, Kiskunmajsa, Fülöpszállás, Szabadszállás, Kunszentmiklós a "
+              "Kiskunlacháza.",
+              "L. Kósa a A. Filep (1983) uvádějí pro začátek 18. století šest větších obcí, proti lexikonu i Kiskunmajsu."]),
             ("Širší kraj se 39 místy",
              [f"{WIKI} přidává i Kecskemét, Kiskőrös a řadu obcí, které vznikly na někdejších pustách."])]),
             ("Kecskemét, Nagykőrös a Cegléd", [
@@ -331,7 +375,7 @@ BODY = [
                  ["Podle Borsose (2024, s. 101) jsou už méně samostatná než Szeged a Debrecín a tvoří spíš celek s Kiskunságem. Také Kósův střední kraj zahrnuje "
                   "Kiskunság i Tři města."])])],
         mapy=["**Mapa B. Borsose (2024)** rozděluje obce širšího Kiskunságu mezi region Kiskunság és Duna mente, jih s okolím Szegedu a na severovýchodě region Jászság és Közép-Tisza mente. Tři města dělí: Kecskemét má v Kiskunságu, Cegléd a Nagykőrös u Jászságu.",
-              "**Tato mapa** Kiskunság jako malý kraj nevyznačuje, protože soupis obcí někdejšího obvodu v použitých pramenech chybí. Kiskunfélegyháza "
+              "**Tato mapa** Kiskunság jako malý kraj nevyznačuje. Kiskunfélegyháza "
               "a Kiskunmajsa jsou na ní i na Borsosově mapě v regionu Kiskunság és Duna mente."],
         vyrez=(["Kiskunlacháza", "Kiskunhalas", "Kiskunfélegyháza", "Kecskemét", "Szeged", "Cegléd"], 6),
         ku=[(["Kiskunlacháza", "Kunszentmiklós", "Szabadszállás", "Fülöpszállás", "Kiskunhalas"], "pět obcí na začátku 18. století (lexikon)"),
@@ -339,7 +383,8 @@ BODY = [
             (["Szeged"], "jen část Kiskundorozsma"),
             (["Kecskemét"], "Tři města; Kiskunság jen v širším pojetí"),
             (["Nagykőrös", "Cegléd"], "Tři města"),
-            (["Kiskőrös", "Kiskunmajsa", "Lajosmizse"], "Kiskunság jen v širším pojetí")]),
+            (["Kiskunmajsa"], "obvod roku 1745 (Gyárfás 1883)"),
+            (["Kiskőrös", "Lajosmizse"], "Kiskunság jen v širším pojetí")]),
     dict(
         kod="13_kalocsai_sarkoz", cislo="13", nazev="Kalocsai Sárköz",
         podklady=[SEVER],
@@ -348,7 +393,13 @@ BODY = [
             ("Od Géderlaku po Szeremle",
              [f"{MNL} (heslo 2-1800) ho vymezuje Dunajem a okrajem nivy. Jádro skupiny poták tvoří Homokmégy, Szakmár, Öregcsertő a Drágszél s Kalocsou."]),
             ("24 obcí",
-             [f"{WIKI} vychází ze zeměpisného celku; navíc jmenuje Hartu, Dunapataj, Érsekcsanád a Miske."])]),
+             [f"{WIKI} vychází ze zeměpisného celku; navíc jmenuje Hartu, Dunapataj, Érsekcsanád a Miske."]),
+           ("Osm obcí podle popisu župy",
+            ["E. Reiszig (popis obcí Pešťské župy v řadě S. Borovszkého, 1910) klade do Sárközu Bátyu, Dusnok, Géderlak, Hajós, "
+             "Homokmégy, Nemesnádudvar, Ordas a Szakmár. Dunapataj a Hartu uvádí jen u Dunaje."]),
+           ("Dvě jména pro dvě skupiny",
+            ["J. P. Vas (Magyar népcsoportok, néprajzi tájak, 2008) nazývá katolické obce kolem Kalocsy Kalocsa-vidék. Jméno Kalocsai "
+             "Sárköz se podle něj lépe hodí pro podunajské reformované obce, jako jsou Érsekcsanád a Szeremle."])]),
             ("Dunapataj a Uszód", [
                 ("Zvláštní reformované obce", [f"{MNL} je od skupiny poták odlišuje jako podunajské reformované obce."])])],
         mapy=["**Tato mapa** vyznačuje pět obcí, které lexikon spojuje se skupinou poták. Mapa B. Borsose (2024) má celé Podunají v jednom regionu."],
@@ -374,7 +425,9 @@ BODY = [
             ("Tiszazug", [
                 ("Šest obcí", [f"{MNL} (heslo 5-657): Tiszainoka, Tiszakürt, Tiszaug, Tiszasas, Csépa a Szelevény."]),
                 ("Dvanáct obcí",
-                 [f"{WIKI} přidává mimo jiné Kunszentmárton, Mesterszállás, Öcsöd a Cibakházu. Tiszaföldvár připojuje jen z národopisného hlediska."])])],
+                 [f"{WIKI} přidává mimo jiné Kunszentmárton, Mesterszállás, Öcsöd a Cibakházu. Tiszaföldvár připojuje jen z národopisného hlediska.",
+                 "É. Gulyás a L. Szabó (Néprajz a magyar múzeumokban, 1989, s. 253–254) uvádějí Cibakházu a Tiszaföldvár spolu se "
+                 "Szelevényem a Csépou, když popisují, odkud přišli obyvatelé Tiszazugu."])])],
         mapy=["**Mapa B. Borsose (2024)** vede mezi oběma kraji hranici středních regionů. Kunszentmárton je na mapě Etnomap v Nagykunságu."],
         vyrez=(["#Nagykunság", "#Tiszazug", "Mezőtúr", "Törökszentmiklós", "Dévaványa"], 5),
         ku=[(["Karcag", "Kisújszállás", "Kunhegyes", "Kunmadaras", "Túrkeve"], "Nagykunság, stará samospráva"),
@@ -383,8 +436,9 @@ BODY = [
             (["Berekfürdő", "Kuncsorba"], "vznikly na kumánských pustách"),
             (["Abádszalók", "Törökszentmiklós", "Mezőtúr", "Dévaványa"], "Nagykunság jen v širším pojetí"),
             (["Tiszainoka", "Tiszakürt", "Tiszaug", "Tiszasas", "Csépa", "Szelevény"], "Tiszazug (lexikon)"),
-            (["Öcsöd", "Cserkeszőlő", "Nagyrév", "Cibakháza"], "Tiszazug (Wikipedie)"),
-            (["Tiszaföldvár"], "Tiszazug jen národopisně (Wikipedie)")]),
+            (["Öcsöd", "Cserkeszőlő", "Nagyrév"], "Tiszazug (Wikipedie)"),
+            (["Cibakháza"], "Tiszazug (Wikipedie, Gulyás – Szabó 1989)"),
+            (["Tiszaföldvár"], "Tiszazug jen národopisně (Wikipedie; Gulyás – Szabó 1989)")]),
     dict(
         kod="15_hajdusag_hortobagy", cislo="15", nazev="Hajdúság a Hortobágy",
         podklady=[SEVER],
@@ -393,7 +447,15 @@ BODY = [
             ("Šest hajduckých měst",
              [f"{MNL} (heslo 2-912): Hajdúszoboszló, Hajdúböszörmény, Hajdúnánás, Hajdúhadház, Hajdúdorog a Vámospércs."]),
             ("Celá župa Hajdú (1876–1950)", ["Totéž heslo ji uvádí jako širší význam jména, i s okolím Debrecína."]),
-            ("I Polgár", [f"{WIKI} ho řadí mezi staré hajducké obce."])]),
+            ("I Polgár", [f"{WIKI} ho řadí mezi staré hajducké obce."]),
+          ("Polgár s vlastními dějinami",
+           ["B. Andrásfalvy (Táncházas Tudásbázis) píše, že Polgár patřil k sedmi hajduckým městům, jako jediný ale o výsady přišel. "
+            "Usadili se tu potom palóčtí poddaní.",
+            "Popis Szabolcské župy v řadě S. Borovszkého (1900) nazývá Polgár palóckou osadou z Borsodu, která se od okolí národopisně "
+            "úplně liší."]),
+          ("Hajducká města nejsou jedna národopisná oblast",
+           ["Gy. Varga (Néprajz a magyar múzeumokban, 1989, s. 267–268) vidí shody hlavně mezi městy Hajdúnánás, Hajdúböszörmény a "
+            "Hajdúszoboszló. Hajdúhadház je podle něj příbuzný s Nyírségem a Vámospércs s krajem Érmellék."])]),
             ("Hortobágy", [
                 ("Pastviny kolem řeky",
                  [f"{MNL} (heslo 2-1392) mluví o rovině, kterou od 18. století užíval hlavně Debrecín. Podíl na ní měly i Hajdúböszörmény, Balmazújváros, Nádudvar, Püspökladány, Karcag a Kunmadaras."])]),
@@ -403,7 +465,7 @@ BODY = [
               "nesousedí všechna. Hajdúhadház má Borsosova mapa v barvě Nyírségu, na mapě Etnomap je v jednom regionu s ostatními hajduckými městy."],
         vyrez=(["#Hajdúság", "Polgár", "Debrecen", "Karcag", "Hortobágy", "Püspökladány"], 5),
         ku=[(["Hajdúszoboszló", "Hajdúböszörmény", "Hajdúnánás", "Hajdúhadház", "Hajdúdorog", "Vámospércs"], "šest hajduckých měst"),
-            (["Polgár"], "staré hajducké město jen podle Wikipedie"),
+            (["Polgár"], "staré hajducké město, které přišlo o výsady (Andrásfalvy)"),
             (["Debrecen"], "Hajdúság v širším smyslu; pastviny na Hortobágyi"),
             (["Balmazújváros", "Nádudvar", "Püspökladány"], "župa Hajdú; podíl na Hortobágyi"),
             (["Karcag", "Kunmadaras"], "Nagykunság; podíl na Hortobágyi"),
@@ -415,10 +477,14 @@ BODY = [
         nazory=[("Tarcal a Tokaj", [
             ("K Tokaj-Hegyalji", [f"{MNL} (heslo 2-1214) je jmenuje mezi jedenácti hegyaljaskými městečky."]),
             ("K Taktaközu", [f"{WIKI} je uvádí mezi důležitými obcemi Taktaközu.",
-                               "Podle lexikonu (heslo 5-317) leží zemplínské obce při Taktě mimo něj, jejich katastry do něj ale zasahují."])]),
+                               "Podle lexikonu (heslo 5-317) leží zemplínské obce při Taktě mimo něj, jejich katastry do něj ale zasahují."]),
+                             ("Taktaköz jen se šesti obcemi",
+                              ["Popis Szabolcské župy v řadě S. Borovszkého (1900) jmenuje v Taktaközu Tiszaladány, Tiszatardos, Csobaj, "
+                               "Taktabáj, Taktakenéz a Prügy, tedy bez Tokaje a Tarcalu."])]),
             ("Rozsah Tokaj-Hegyalje", [
                 ("Městečka a německé osady", [f"{MNL}: jedenáct městeček od Szerencse po Sátoraljaújhely, dále Hercegkút a Károlyfalva."]),
-                ("27 obcí vinařské oblasti", [f"{WIKI} přebírá právní vymezení tokajské vinařské oblasti."])]),
+                ("27 obcí vinařské oblasti", [f"{WIKI} přebírá právní vymezení tokajské vinařské oblasti.",
+                "Podle L. Kósy (1998) úřední soupisy za posledních dvě stě let zahrnovaly 20 až 28 obcí."])]),
             ("Zalkod, Kenézlő a Viss", [
                 ("Zvláštní část Bodrogzug",
                  [f"{MNL} (heslo 1-804) je odlišuje jako jihozápadní cíp Bodrogközu, který patřil k Szabolcsi, ne k Zemplínu."])]),

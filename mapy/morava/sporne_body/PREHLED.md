@@ -8,19 +8,19 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 
 | č. | území | názory v pramenech |
 |---|---|---|
-| 1 | Horácko a Podhorácko | **Samostatnost Podhorácka:** Podhorácko zvlášť, s hranicí vůči Horácku · Horácko s Podhoráckem dohromady · Podhorácko jako přechod k Hané<br>**Vnitřní členění:** Třebíčsko, Náměšťsko a Velkobítešsko jako jeden celek, jih jako druhý · Jihlavsko jako zvláštní část Horácka |
-| 2 | Brněnsko | **Ráz Brněnska:** Osobitá oblast, „kraj brněnských Hanáků“ · Umělé jméno pro přechodné pásmo<br>**Rozsah:** Užší: Brno a nejbližší okolí · Širší: až k Vyškovu, Slavkovu, Kloboukám a Ivančicím · Nejširší: i se Svitavskem a Moravskotřebovskem · Okolí Brna jako okraj velké Hané |
-| 3 | Malá Haná a Drahanská vrchovina | **Malá Haná a vrchovina:** Jedna oblast s rovinnou a horskou částí · Drahanská vrchovina zvlášť · Malá Haná k Podhorácku nebo k Hané<br>**Okraje:** Letovicko a Blanensko jako Posvitaví · Letovicko k Malé Hané, Adamov a Křtiny k Brněnsku · Plumlovsko k Drahanské vrchovině · Plumlovsko k Hané |
-| 4 | Rozsah Hané a její sever | **Celá Haná:** Úzké jádro · Střední Haná s pevnými hranicemi · Velká Haná<br>**Sever: Zábřežsko, Mohelnicko a Šumpersko:** Součást Hané · Horní Haná zvlášť, Šumpersko mimo ni<br>**Uničov a Šternberk:** Na okraji Hané · Mimo Hanou<br>**Vyškovsko:** K Hané, nebo mimo ni |
+| 1 | Horácko a Podhorácko | **Samostatnost Podhorácka:** Podhorácko zvlášť, s hranicí vůči Horácku · Horácko s Podhoráckem dohromady · Podhorácko jako přechod k Hané · Horáci mnohem dál na východ<br>**Vnitřní členění:** Třebíčsko, Náměšťsko a Velkobítešsko jako jeden celek, jih jako druhý · Jihlavsko jako zvláštní část Horácka |
+| 2 | Brněnsko | **Ráz Brněnska:** Osobitá oblast, „kraj brněnských Hanáků“ · Umělé jméno pro přechodné pásmo · Kraj Horáků<br>**Rozsah:** Užší: Brno a nejbližší okolí · Širší: až k Vyškovu, Slavkovu, Kloboukám a Ivančicím · Nejširší: i se Svitavskem a Moravskotřebovskem · Okolí Brna jako okraj velké Hané |
+| 3 | Malá Haná a Drahanská vrchovina | **Malá Haná a vrchovina:** Jedna oblast s rovinnou a horskou částí · Drahanská vrchovina zvlášť · Drahanská vrchovina k Horákům · Malá Haná k Podhorácku nebo k Hané<br>**Okraje:** Letovicko a Blanensko jako Posvitaví · Letovicko k Malé Hané, Adamov a Křtiny k Brněnsku · Plumlovsko k Drahanské vrchovině · Plumlovsko k Hané |
+| 4 | Rozsah Hané a její sever | **Celá Haná:** Úzké jádro · Střední Haná s pevnými hranicemi · Velká Haná<br>**Sever: Zábřežsko, Mohelnicko a Šumpersko:** Součást Hané · Horní Haná zvlášť, Šumpersko mimo ni · K Horákům podle nářečí<br>**Uničov a Šternberk:** Na okraji Hané · Mimo Hanou<br>**Vyškovsko:** K Hané, nebo mimo ni |
 | 5 | Okraje Hřebečska: Mohelnicko, Jevíčsko a brodecký ostrov u Konice | **Vsi u Mohelnice:** K Hřebečsku · K Horní Hané<br>**Vsi mezi Jevíčkem a Moravskou Třebovou:** K Hřebečsku · K Malé Hané<br>**Brodecko u Konice:** Samostatný ostrov mezi Hanou a Hřebečskem · Část Hřebečska |
 | 6 | Záhoří | **Zařazení:** Část Hané · Přechod mezi Hanou a Valašskem · Východní okraj k Valašsku · Samostatný region<br>**Rozsah:** Jen levý břeh Bečvy · Záhoráci a vedle nich Bečváři · Oba břehy |
-| 7 | Zlínsko (Podřevnicko) | Součást Valašska · Přechodná oblast Podřevnicko · Nářečím ke Slovácku · Západ údolí k Hané |
-| 8 | Frenštátsko a pomezí Valašska s Lašskem | **Frenštát a Trojanovice:** K Valašsku · K Lašsku · Valašsko-lašské pomezí<br>**Štramberk, Kopřivnice a okolí:** K Lašsku · K Valašsku<br>**Hodslavice, Mořkov a Veřovice:** Valašské nářečí s lašskými rysy · K Valašsku |
+| 7 | Zlínsko (Podřevnicko) | Součást Valašska · Přechodná oblast Podřevnicko · Nářečím nebo krojem ke Slovácku · Západ údolí k Hané |
+| 8 | Frenštátsko a pomezí Valašska s Lašskem | **Frenštát a Trojanovice:** K Valašsku · K Lašsku · Valašsko-lašské pomezí<br>**Štramberk, Kopřivnice a okolí:** K Lašsku · K Valašsku<br>**Hodslavice, Mořkov a Veřovice:** Valašské nářečí s lašskými rysy · Lašský kroj · K Valašsku |
 | 9 | Rozsah Kravařska | **Kolik obcí:** 26 obcí a 18 sporných · Až 70 obcí, nebo jen 18<br>**Západ: Odry a okolí:** Odersko patří ke Kravařsku · Odersko je sporné, nebo patří k Jeseníkům<br>**Východ: Příbor, Štramberk a Ženklava:** Ke Kravařsku · K Lašsku |
-| 10 | Lašsko a Těšínsko: Frýdecko | **Frýdek, Dobrá, Morávka a okolí:** K Lašsku · K Těšínskému Slezsku<br>**Co je Lašsko:** Menší oblast mezi Ostravou a Frenštátem · Umělé jméno z literatury · Rozsáhlé Lachy až k horní Visle · Území lašského nářečí<br>**Vasrpoláci na severu:** Smíšené obyvatelstvo na česko-polsko-německém pomezí |
+| 10 | Lašsko a Těšínsko: Frýdecko | **Frýdek, Dobrá, Morávka a okolí:** K Lašsku · K Těšínskému Slezsku · Skupina slezských Valachů · Morávka, Krásná a Pražmo jako Moravané mezi Goraly<br>**Co je Lašsko:** Menší oblast mezi Ostravou a Frenštátem · Umělé jméno z literatury · Rozsáhlé Lachy až k horní Visle · Území lašského nářečí<br>**Vasrpoláci na severu:** Smíšené obyvatelstvo na česko-polsko-německém pomezí |
 | 11 | Opavsko, Hlučínsko a Klimkovsko | **Vnitřní dělení:** Jedna oblast se třemi částmi · Hlučínsko zvlášť<br>**Okraje:** Studénka a Pustějov k Opavsku · Spálovsko k severní Hané · Krnovsko a Vítkovsko bez zařazení |
-| 12 | Jablunkovsko a Goralé | Samostatná goralská oblast · Část Těšínského Slezska |
-| 13 | Podyjí a Dačicko | **Celé Podyjí:** Samostatný region · Území bez vlastního jména<br>**Dačicko a Jemnicko:** K Horácku · Pohraniční obce k německému pásu<br>**České obce u Znojma:** Ke skupině s Moravskokrumlovskem a Moravskobudějovickem |
+| 12 | Jablunkovsko a Goralé | Samostatná goralská oblast · Část Těšínského Slezska · Město Jablunkov zvlášť |
+| 13 | Podyjí a Dačicko | **Celé Podyjí:** Samostatný region · Území bez vlastního jména<br>**Dačicko a Jemnicko:** K Horácku · Pohraniční obce k německému pásu<br>**České obce u Znojma:** Ke skupině s Moravskokrumlovskem a Moravskobudějovickem · Podhorácké nebo horácké nářečí |
 
 ## 1. Horácko a Podhorácko
 
@@ -32,18 +32,28 @@ Jihozápad Moravy od Kunštátu a Tišnova přes Velké Meziříčí a Třebíč
 
 - J. F. Svoboda (mapka V. Urbánka v knize Moravské Horácko, 1940, podle R. Jeřábka) vede hranici od Olešnice přes Křižanov, Velké Meziříčí a Moravské Budějovice k Novému Bítovu. Lid na východ od Náměště, Velké Bíteše, Tišnova a Kunštátu se podle něj nepovažoval za Horáky, ale za Podhoráky.
 - R. Jeřábek (Vlastivěda moravská 2000, s. 14) mezi nimi uvádí nářeční rozdíl: Horácko mluví moravskočeským dialektem, Podhorácko spíš hanácky.
+- Ve starší studii (Národopisná revue 1–2/1994, s. 6–8) R. Jeřábek píše, že Svoboda hranici vedl podle osídlení, sídel a obydlí a kroj pominul. Má ji za přesvědčivější než vymezení ostatních autorů, i když na mapce má Podhorácko zakreslenou hranici jen na jihovýchodě.
 - R. Malach a M. Válka (2015) mají na mapě obě oblasti.
+- A. V. Šembera (1864, s. 40–43) odlišuje podle nářečí podhorské čili žďárské od horského. Podhorské ale klade od Žďárska k Brtnici, Nové Říši, Náměšti a Velké Bíteši a dál k Lysicím a Letovicím, takže se s pozdějším Podhoráckem kryje jen zčásti.
+- V. Haňák (Znojemský okres, 1913, s. 54 a 359) označuje nářečí českých obcí Znojemska jako podhorácké.
 
 **Horácko s Podhoráckem dohromady**
 
 - Z. Jelínková (NÚLK, Horácko, s. 3) popisuje moravské Horácko jako jednu velkou oblast, která však není jednotná. Velkomeziříčsko s Velkobítešskem, Nedvědicko s Tišnovskem a Třebíčsko s Moravskobudějovickem, Hrotovickem a Náměšťskem se podle ní v literatuře označují i jako Podhorácko.
 - R. Jeřábek popisuje Horácko s Podhoráckem společně a Svobodovu hranici označuje za umělou; upozorňuje, že sám Svoboda v monografii o Horácku zpracoval i doklady z Podhorácka.
 - K. J. Jurende (1815) uvádí Horáky a Podhoráky společně a připisuje jim víc než třetinu země.
+- J. Klvaňa (1897, s. 224) dělí lidové kroje na hanácký, valašský, slovácký a horácký; Podhoráky zvlášť nejmenuje.
+- Popis Tišnovska (1908, s. 48) mluví jen o Horácích: „Naše hejtmanství obydleno je Horáky.“
 
 **Podhorácko jako přechod k Hané**
 
 - A. Maniak (1838) popisuje Podhoráky jako přechod od Horáků k Hanákům.
 - R. Jeřábek připomíná, že vliv hanáckého nářečí i kultury sahal v 17. a 18. století dál na západ.
+
+**Horáci mnohem dál na východ**
+
+- Mapa J. Bayera z první poloviny 19. století vede podle R. Jeřábka (Národopisná revue 1–2/1994, s. 6) hranici Horáků kolem Zábřehu, Uničova, Litovle, Plumlova, Dědic, Křenovic, Židlochovic a Pohořelic až ke Slavonicím. Podle čeho Bayer postupoval, se neví.
+- F. Bartoš (1895, podle téže studie) měl Hanáky a Horáky za jeden kmen se dvěma podřečími. F. Autrata (1903) naopak hájil samostatné horácké nářečí.
 
 ### Vnitřní členění
 
@@ -56,6 +66,7 @@ Jihozápad Moravy od Kunštátu a Tišnova přes Velké Meziříčí a Třebíč
 
 - Z. Jelínková ho popisuje jako „kraj skřipáků“, který přesahuje do Čech ke Štokům a Havlíčkovu Brodu.
 - Na mapce z roku 1940 je Jihlavsko z Horácka vyčleněné jako německý jazykový ostrov.
+- Horácký kroj byl podle J. Klvani (1897, s. 228) nejznámější v okolí Jihlavy a s malými odchylkami ho tam nosil i německý venkov.
 
 ### Co ukazují mapy
 
@@ -104,6 +115,13 @@ Okolí Brna leží mezi Hanou, Podhoráckem a Slováckem. Prameny se neshodnou, 
 - R. Jeřábek (Vlastivěda moravská 2000, s. 14–15): název je nelidový, v literatuře od začátku 20. století. Obyvatelé neměli společné pojmenování; zčásti se počítali k Podhorákům, Horákům nebo Hanákům, zčásti k nikomu.
 - Severozápad podle něj tíhne k Horácku, jihovýchod k Hané a Hanáckému Slovácku. Z okolí Brna vyniká Líšeň.
 
+**Kraj Horáků**
+
+- Podle nářečí: A. V. Šembera (1864, s. 42) klade střed horského různořečí mimo jiné k Černé Hoře, Rájci, Kuřimi a Veveří. Směrem k Bučovicům a Ždánicům podle něj slábne a Horáci tamním lidem říkají Doláci.
+- F. Bartoš (1897, s. 178) počítá k Horákům obyvatele celého povodí Svratky a Svitavy.
+- Podle kroje: J. Klvaňa mluví o „Brněnsku horáckém“ ([1907], s. 14–15). V Lulči popisuje „již kroj horácký“, v Milonicích u Bučovic kroj víc hanácký než horácký (1912, s. 109 a 111).
+- Uvnitř hranice Horáků by okolí Brna leželo i na mapě J. Bayera z první poloviny 19. století, jak ji popisuje R. Jeřábek (Národopisná revue 1–2/1994, s. 6).
+
 ### Rozsah
 
 **Užší: Brno a nejbližší okolí**
@@ -122,6 +140,7 @@ Okolí Brna leží mezi Hanou, Podhoráckem a Slováckem. Prameny se neshodnou, 
 **Okolí Brna jako okraj velké Hané**
 
 - Mapa Hané z počátku 19. století (Muzeum Komenského, Přerov) má kolem Ivančic Hrnčíře a od Židlochovic po Bučovice Kopáče. R. Jeřábek je čte jako součást velké Hané, podle Z. Jelínkové jsou to okolní obyvatelé mimo vlastní Hanou.
+- J. Kabelík (1907, s. 263) upozorňuje, že údaje mapy o domácí výrobě, podle které tyto skupiny pojmenovává, už ověřit nejde; pokládá je za pravděpodobné.
 
 ### Co ukazují mapy
 
@@ -164,6 +183,11 @@ Mezi Svitavou a hanáckou rovinou leží nížina od Boskovic k Jevíčku a nad 
 - Obyvatelé vrchoviny si říkají Horáci nebo Horáce, a to podle polohy; k českomoravskému Horácku se tím nehlásí (R. Jeřábek, Vlastivěda moravská 2000, s. 14).
 - Z. Jelínková píše o vlastním tanečním stylu vrchoviny a na jejím západě o příbuznosti s horáckými tanci.
 
+**Drahanská vrchovina k Horákům**
+
+- A. V. Šembera (1864, s. 42) má Protivanovsko a okolí Rozstání mezi kraji, kde je horské různořečí nejvýraznější; mluví se jím i od Plumlova ke Konici a Litovli.
+- F. Bartoš (1897, s. 178) počítá k Horákům lidi z hor mezi Plumlovem, Konicí a Litovlí i z Drahanské vysočiny. Jejich řeč se podle něj od hanácké podstatně neliší.
+
 **Malá Haná k Podhorácku nebo k Hané**
 
 - R. Jeřábek (s. 16): kolem Konice a Jevíčka se mluví hanácky, ale kulturou (typem sídel, domu a kroje) se Malá Haná blíží spíš Podhorácku.
@@ -186,6 +210,7 @@ Mezi Svitavou a hanáckou rovinou leží nížina od Boskovic k Jevíčku a nad 
 **Plumlovsko k Hané**
 
 - K. J. Jurende (1815) vede Plumlovem severní hranici Hané.
+- B. Dudík (1873, s. 4) jmenuje Plumlov mezi krajními osadami Hanáků, A. V. Šembera (1864, s. 46) a F. Bartoš (1897, s. 177) mezi krajními body hanácké roviny.
 
 ### Co ukazují mapy
 
@@ -227,15 +252,19 @@ Jméno Haná v pramenech znamená území velmi různé velikosti: od okrsku ji�
 
 - J. A. Komenský (mapa Moravy 1627) píše jméno k okrsku jižně od Prostějova, zhruba mezi Tovačovem a Vyškovem.
 - R. Jeřábek popisuje pojetí zúžené na Olomoucko s Litovelskem, Přerovsko, západ Kroměřížska, Kojetínsko a Prostějovsko, bez Plumlovska a Vyškovska (Vlastivěda moravská 2000, s. 16). Vzniklo podle něj z několika málo znaků, hlavně z mladší podoby kroje.
+- A. V. Šembera (1864, s. 46) píše, že „praví Hanáci“ jsou jen obyvatelé podél říčky Hané od Vyškova po Kojetín; lidé u Blaty a u Bečvy mají vlastní jména.
 
 **Střední Haná s pevnými hranicemi**
 
 - K. J. Jurende (1815): na východě Velká Bystřice, Lipník, Bystřice pod Hostýnem a Holešov, na jihu Napajedla, Střílky a Bučovice, na západě Slavkov, Pozořice a Vyškov, na severu Plumlov, Litovel, Uničov a Šternberk.
 - M. Václavek (Ottův slovník, 1896, podle Z. Jelínkové) uvádí v užším smyslu rovinu mezi Vyškovem, Prostějovem, Litovlí, Šternberkem, Lipníkem, Holešovem, Napajedly a Zdounkami.
+- A. V. Šembera (1864, s. 46) vede hanácké nářečí od Vyškova a Plumlova k Litovli, Šternberku a Velké Bystřici, dál k Tovačovu a Kojetínu. Hanáci se podle něj nazývají i lidé od ústí Bečvy k Drahotuším, Bystřici pod Hostýnem a Napajedlům.
+- B. Dudík (1873, s. 4) vypisuje krajní osady Hanáků dokola, mimo jiné Holešov, Přerov, Velkou Bystřici, Babice, Mladeč, Plumlov, Drnovice, Střílky a Fryšták.
+- F. Bartoš (1897, s. 177) má vlastní Hanou od Vyškova a Plumlova po Litovel, Šternberk, Velkou Bystřici, Tovačov a Kojetín, v širším smyslu i kraj po Hranice, Bystřici pod Hostýnem a Napajedla.
 
 **Velká Haná**
 
-- Mapu Hané z počátku 19. století čte R. Jeřábek jako velkou Hanou až po Svitavu, Ivančice a Otrokovice. Podle Z. Jelínkové má vlastní Hanou jen v povodí říčky Hané, kolem jsou další skupiny a okolní obyvatelé.
+- Starou mapu Hané klade R. Jeřábek na začátek 19. století, Z. Jelínková na konec 18. století. Jeřábek ji čte jako velkou Hanou až po Svitavu, Ivančice a Otrokovice. Podle Jelínkové má vlastní Hanou jen v povodí říčky Hané, kolem jsou další skupiny a okolní obyvatelé.
 - Národopisná encyklopedie (2007, s. 238) k Hané počítá i Malou Hanou, Horní Hanou a Záhoří. Hanácké nářečí podle ní sahá do velké části západní Moravy a na severu až po Šumperk.
 
 ### Sever: Zábřežsko, Mohelnicko a Šumpersko
@@ -250,6 +279,11 @@ Jméno Haná v pramenech znamená území velmi různé velikosti: od okrsku ji�
 
 - R. Malach a M. Válka (2015) mají na mapě Hanou, Horní Hanou a Šumpersko jako tři regiony.
 - J. Pešta (Plošný průzkum lidové architektury, NPÚ 2014, s. 74) spojuje horský typ staveb na Šumpersku s Rýmařovskem a Potštátskem.
+
+**K Horákům podle nářečí**
+
+- A. V. Šembera (1864, s. 42): horské různořečí sahá k Lošticím, Zábřehu a Štítům. U Zábřehu ale slábne a Horáci tamním lidem říkají Podhoráci, jinde Hanáci (s. 46).
+- F. Bartoš (1897, s. 178) počítá k Horákům lidi z hor od Litovle k Lošticím a Zábřehu.
 
 ### Uničov a Šternberk
 
@@ -268,6 +302,7 @@ Jméno Haná v pramenech znamená území velmi různé velikosti: od okrsku ji�
 
 - Jurende vede Vyškovem západní hranici Hané, na mapě z počátku 19. století leží uvnitř.
 - Podle Národopisné encyklopedie (s. 242) někteří badatelé vyškovský kroj s Hanou nespojují. Z. Jelínková uvádí Vyškov mezi středisky Hané, jeho okolí ale popisuje i v širším Brněnsku.
+- A. V. Šembera (1864) a F. Bartoš (1897) začínají vlastní Hanou právě u Vyškova. J. Klvaňa (1912, s. 109) popisuje u Vyškova „žluté“ Hanáky, v nedaleké Lulči ale už horácký kroj.
 
 ### Co ukazují mapy
 
@@ -315,6 +350,7 @@ Hřebečsko bylo do poválečného vysídlení německý jazykový ostrov kolem 
 - Místopis spolku Hřebečsko je uvádí v heslech Líšnice, Vyšehorky, Svinov se Zavadilkou a Vacetín.
 - Soupis krajanského sdružení Schönhengstgau má v okrese Hohenstadt vsi Lexen (Líšnice), Allerheiligen (Vyšehorky) a Schweine (Svinov); k poslední počítá i Dwazetin (Vacetín) a Vierhöfen (Zavadilka).
 - Na mapě J. Bayera z první poloviny 19. století sahá Hřebečsko k Líšnici a Mohelnici (Národopisná encyklopedie, s. 288–289).
+- M. Gehre (1886, přetisk 1915, s. 38–39) počítá k ostrovu 36 čistě německých obcí mohelnického okresu, se smíšenými 40; mezi nimi Vyšehorky, Svinov, Vacetín a Zavadilku.
 
 **K Horní Hané**
 
@@ -339,6 +375,7 @@ Hřebečsko bylo do poválečného vysídlení německý jazykový ostrov kolem 
 
 - L. Novotný (sborník Státního okresního archivu Prostějov, s. 38) ho od Hřebečska odlišuje.
 - U Labutic popisuje starší přechod k češtině, takže užší výčet má jen pět vsí.
+- B. Dudík (1873, s. 50) uvádí Skřípov u Dešné jako samostatný, čistě německý ostrov vedle Hřebečska.
 
 **Část Hřebečska**
 
@@ -387,11 +424,16 @@ Pásmo mezi Hanou a Valašskem kolem Lipníku nad Bečvou, Hranic, Kelče a Byst
 - Národopisná encyklopedie (2007, s. 238–239) k Hané počítá i Záhoří a jeho obyvatele, Podhoráky, uvádí mezi hanáckými skupinami. Autorem hesla je R. Jeřábek, který zároveň mluví o přechodném pásmu.
 - K. J. Jurende (1815) vede východní hranici Hané Lipníkem a Bystřicí pod Hostýnem.
 - Z. Jelínková (NÚLK, Malá Haná a Záhoří) ho popisuje jako okrajovou oblast Hané s vlastním tanečním stylem.
+- A. V. Šembera (1864, s. 46) píše, že se Hanáci nazývají i lidé od ústí Bečvy k Drahotuším a Bystřici pod Hostýnem. Podobně vymezuje širší Hanou F. Bartoš (1897, s. 177), a to až po Hranice.
+- J. Klvaňa (1913, s. 81–82): Záhoří u Lipníka „patří vlastně pohraničnímu území Hané“. Košile mají hanácký střih, bílé krpce se ale nosí „po valašském způsobu“.
 
 **Přechod mezi Hanou a Valašskem**
 
 - R. Jeřábek (Vlastivěda moravská 2000, s. 16 a 23) mluví o přechodném pásmu, ve kterém se setkávají jazykové i kulturní prvky obou oblastí.
 - Podle Jelínkové tu působí tance z Hané i z Rusavy; slavnostní tanec záhorský má blíž k lašským a valašským starodávným než k hanácké cófavé.
+- Popis hranického okresu ve Vlastivědě moravské (1909, s. 10) nazývá Záhoří „přechodem z Hané na Valašsko“. Kroj okresu popisuje jako směs hanáckých, valašských a kravařských prvků; Záhoří podle něj vlastní rázovitý kroj nemělo (s. 36–37).
+- Deník Čas (28. 8. 1912, s. 4) v opravě k dopisu z Podhostýnska označuje Záhoráky z některých obcí Bystřicka a zčásti Lipenska a Hranicka za přechod od Hanáků k Valachům.
+- K. Pavlištík a L. Matelová (Taneční medailony obcí Valašska, NÚLK 2010, s. 37) popisují Hostýnské Záhoří jako samostatnou přechodnou oblast s více než třiceti obcemi, přibližně mezi Komárnem, Bystřicí pod Hostýnem, Lipovou, Žákovicemi, Malhoticemi a Rouským. Od Valachů se podle nich liší nářečím, krojem, domem i zaměstnáním.
 
 **Východní okraj k Valašsku**
 
@@ -408,6 +450,7 @@ Pásmo mezi Hanou a Valašskem kolem Lipníku nad Bečvou, Hranic, Kelče a Byst
 **Jen levý břeh Bečvy**
 
 - Záhorský kroj vymezuje Národopisná encyklopedie (s. 1187) na levém břehu mezi Lipníkem, Hranicemi, Bystřicí pod Hostýnem a Dřevohosticemi.
+- J. Klvaňa (1913, s. 81) popisuje jeden kroj v obcích od Paršovic přes Soběchleby k Hradčanům a přes Býškovice k Hornímu Újezdu, Loukovu a Dřevohosticím.
 
 **Záhoráci a vedle nich Bečváři**
 
@@ -458,10 +501,12 @@ Povodí Dřevnice se Zlínem a Vizovicemi leží na styku Valašska, Hané a Slo
 - Jméno zavedl J. Žíla-Lipjan po roce 1920 podle polohy na Dřevnici; R. Jeřábek (Vlastivěda moravská 2000, s. 24) ho označuje za nelidové a uznává ho jen pro místní potřebu.
 - F. Bartoš ve starší práci uvedl, že se obyvatelé zlínského panství nehlásili k Valachům, Hanákům ani Slovákům.
 - R. Malach a M. Válka (2015) vyznačují Podřevnicko jako podoblast Valašska.
+- R. Lang (sborník Uherské Hradiště, město a okres, 1934, s. 139) popisuje starší Zlín jako městečko „na rozhraní Valašska, Hané a Slovácka“.
 
-**Nářečím ke Slovácku**
+**Nářečím nebo krojem ke Slovácku**
 
 - F. Bartoš (Dialektologie moravská 1886) řadí zlínské různořečí k nářečí slovenskému, dnes označovanému jako slovácké.
+- R. Indra (Našinec 23. 3. 1913, s. 8) počítá obyvatele mezi Malenovicemi, Zlínem, Zádveřicemi a Bojkovicemi ke Slovákům jako skupinu Záhořanů čili Zálešáků a popisuje jejich kroj.
 
 **Západ údolí k Hané**
 
@@ -500,21 +545,29 @@ Mezi Hodslavicemi, Frenštátem a Hukvaldy se setkává valašský kroj a pastev
 - Kroj: podle R. Jeřábka (Národopisná revue 1/2002, s. 9; Vlastivěda moravská 2000, s. 26) se Frenštátsko od ostatního Lašska liší a blíží se Rožnovsku.
 - J. Válek počítá Frenštát k severnímu Valašsku, Z. Jelínková (NÚLK, Valašsko, s. 3) uvádí Frenštátsko mezi jeho podoblastmi.
 - K. J. Jurende vedl valašskou hranici ještě severněji, přes Frenštát a Místek.
+- M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku. Cituje i Z. Jelínkovou (1991), podle které je Frenštátsko s Tichou a Trojanovicemi nejsevernější částí Valašska.
+- Rukopis z 30. let 19. století (cituje M. Maňáková podle J. Štiky, Taneční medailony obcí Valašska, s. 71) počítá k Valachům obce kolem řeky Ostravice a u Trojanovic, k Lachům okolí Frýdku a Brušperku.
+- Podle J. Felixe (Frenštátský okres, 1908) se obyvatelé Frenštátu sami nazývají Valachy a jméno Lach dávají sousedům. Pro Trojanovské jsou Lachy lidé z Kozlovic (už F. Bartoš 1886, s. 97).
 
 **K Lašsku**
 
 - Nářečí: F. Bartoš (1906, podle Z. Jelínkové) jmenuje Frenštát mezi městy, v jejichž okolí žijí Laši.
 - Tatáž Jeřábkova studie z roku 2000 (s. 26) uvádí obyvatele Frenštátska mezi skupinami uvnitř Lašska.
+- F. Bartoš (1897, s. 179) klade Lachy severně od Valachů, do okolí Frenštátu, Příbora, Brušperku a Moravské Ostravy.
+- Kroj: J. Klvaňa (1897, s. 224) počítá kroj Lachů od Frenštátu k Těšínu.
 
 **Valašsko-lašské pomezí**
 
 - Z. Jelínková (NÚLK, Lašsko, s. 4 a 16) vyčleňuje pás od Frenštátu a Trojanovic ke Kunčicím, Tiché, Kozlovicím a Hukvaldům. Tance z Kunčic mají blízko k tancům z Trojanovic a Frenštátu, zápisy z pomezí jsou i ze Lhotky a Pstruží.
+- J. Felix (1908): Frenštát leží na přechodu valašského nářečí v lašské.
+- Web obce Trojanovice uvádí kroj valašský a nářečí smíšené, lašské i valašské.
 
 ### Štramberk, Kopřivnice a okolí
 
 **K Lašsku**
 
 - F. Bartoš (1906, podle Z. Jelínkové) a Z. Jelínková; podle R. Jeřábka patří Štrambersko k Lašsku zčásti, na přechodu k Valašsku.
+- Kniha Moravské Kravařsko (Příbor 1898, s. 50) řadí podle Bartoše Štramberk, Příbor a dalších 21 obcí k Lachům; lid sám prý pokládá to jméno spíš za přezdívku.
 
 **K Valašsku**
 
@@ -527,6 +580,11 @@ Mezi Hodslavicemi, Frenštátem a Hukvaldy se setkává valašský kroj a pastev
 
 - F. Bartoš (Dialektologie moravská 1886, s. 84) je řadí ke starojickému různořečí valašského nářečí a uvádí u něj i lašskou podobu výslovnosti.
 - Z. Jelínková vede přes Hodslavice a Veřovice hranici Lašska.
+
+**Lašský kroj**
+
+- J. Klvaňa (1913, s. 121–124) popisuje kroj Hodslavic, Mořkova a Veřovic jako „lašský“. Připomíná podle něj kroj rožnovský, všední ženský oděv starší slovácký a starší sváteční sukně těšínskou.
+- O tři roky později vede týž autor Hodslavsko mezi valašskými krojovými okrsky (1916).
 
 **K Valašsku**
 
@@ -603,6 +661,7 @@ Kravařsko (Kuhländchen) byla oblast po obou stranách Moravské brány s přev
 
 - Z. Jelínková (NÚLK, Lašsko, s. 3–4) zahrnuje do Lašska okolí Kopřivnice, Štramberka, Příbora, Nového i Starého Jičína a píše, že se u Nového Jičína a Příbora v některých případech překrývá s Kravařskem.
 - R. Jeřábek uvádí Příbor u obou oblastí.
+- Kniha Moravské Kravařsko (1898, s. 50) řadí české obyvatelstvo 23 obcí s Příborem a Štramberkem podle Bartoše k Lachům.
 
 ### Co ukazují mapy
 
@@ -651,11 +710,20 @@ Podrobné prameny: [kravarsko_a_lassko.md](../kravarsko_a_lassko.md), oddíly Od
 
 - Z. Jelínková (NÚLK, Lašsko, s. 3–4) vede hranici Lašska kolem Morávky, Pražma a Dobré k Frýdku-Místku a Sedlištím.
 - R. Jeřábek (Vlastivěda moravská 2000, s. 25–26) k Lašsku počítá Frýdecko-Místecko a přilehlou část Těšínského Slezska.
+- G. Fierla (1977, s. 14–15) vede západní mez těšínského ženského kroje přes Dobratice, Hnojník a Třanovice; ostrá není, kroj se tu mísil s lašským.
 
 **K Těšínskému Slezsku**
 
 - Tance Těšínského Slezska popisuje NÚLK (Slezsko) na území mezi Odrou, Ostravicí a státní hranicí, tedy včetně pravého břehu Ostravice.
 - R. Malach a M. Válka (2015) vedou hranici regionů po zemské hranici na Ostravici.
+
+**Skupina slezských Valachů**
+
+- J. Kamocki (2021, s. 49–50) dělí slezské Valachy na těšínskou a frýdeckou skupinu; frýdecká žije celá na české straně.
+
+**Morávka, Krásná a Pražmo jako Moravané mezi Goraly**
+
+- W. Pol (1851, s. 119–120) popisuje v těchto třech vsích na řece Morávce „Morawiany“ jako první z goralských rodů na slezské straně; polské nářečí tu podle něj přechází v moravské.
 
 ### Co je Lašsko
 
@@ -668,6 +736,8 @@ Podrobné prameny: [kravarsko_a_lassko.md](../kravarsko_a_lassko.md), oddíly Od
 
 - Podle R. Jeřábka se název oblasti objevuje až na přelomu 19. a 20. století a místní lidé si Laši běžně neříkali; slovo bylo spíš posměšné.
 - Jméno Laši je doložené už v těšínském urbáři z 18. století, tam ale jde o obyvatele nížin na Těšínsku.
+- J. Vyhlídal (Naše Slezsko, 1900) jmenuje Lachy na Bohumínsku a Fryštátsku; jména Lach a Valach jsou podle něj vzájemné přezdívky.
+- A. Novák (Místecký okres, 1915) uvádí, že si lidé jižně od Místku říkají Valaši nebo Laši, v Místku a na sever od něj jsou to přezdívky.
 
 **Rozsáhlé Lachy až k horní Visle**
 
@@ -719,6 +789,7 @@ Opavské Slezsko prameny berou jako jednu oblast se třemi částmi, nebo z něj
 
 - H. Podešvová (podle NÚLK, Slezsko, s. 9) dělí Opavsko na užší Opavsko, Hlučínsko na levém břehu Opavy a Klimkovsko. Rozdíly jsou podle ní malé a hlavně v kroji, oblast je v tanci, písni a zvycích neobyčejně jednotná.
 - Jméno Opavsko se podle ní jako národopisný pojem užívá až po roce 1945.
+- J. Vyhlídal (Čechové v pruském Slezsku, 1900) uvádí, že si Češi na pruské straně říkají Moravci.
 
 **Hlučínsko zvlášť**
 
@@ -773,11 +844,19 @@ Horské obce kolem Jablunkova na pomezí Slezska, Polska a Slovenska obývají G
 
 - R. Jeřábek má na mapě (Národopisná encyklopedie 2007) na Jablunkovsku vlastní plochu Goralů.
 - Z. Jelínková (NÚLK, Slezsko) popisuje goralskou oblast zvlášť podle tance ověnžok, který se tančil v Hrčavě, v dalších obcích na Jablunkovsku a u polských Goralů.
+- W. Pol (1851, s. 120) jmenuje mezi goralskými vesnicemi Jablunkovanů Koniakov, Javořinku, Istebnou, Bukovec, Mosty, Lomnou a Písek.
+- J. Kamocki (2021, s. 49) klade slezské Goraly do okolí Visly, Istebné a Jablunkova na obou stranách hranice a odlišuje je od slezských Valachů.
+- G. Fierla (1977, s. 14–15): těšínský ženský kroj sahal na jihu jen k Nýdku, Hrádku, Karpentné, Oldřichovicím, Gutům, Řece a Komorní Lhotce. Goralky ho nenosily, do hor se rozšířil až později.
 
 **Část Těšínského Slezska**
 
 - Tatáž práce zahrnuje Jablunkovsko do tanců Těšínského Slezska jako jeho horskou část, vedle užšího Těšínska, Třinecka a Orlovska.
 - R. Malach a M. Válka (2015) mají na mapě jen region Těšínské Slezsko, Goraly ale v legendě jmenují mezi jeho obyvateli.
+
+**Město Jablunkov zvlášť**
+
+- W. Pol (1851, s. 120): městečko už Goralé neobývají, žije v něm samostatný podhorský rod zvaný Jackové.
+- Podle F. Slámy (1897, s. 586) mají měšťané vlastní kroj, který připomíná uherský. G. Fierla (1977) dodává, že se nosil jen ve městě.
 
 ### Co ukazují mapy
 
@@ -804,6 +883,8 @@ Pás podél rakouské hranice od Slavonic přes Znojmo po Mikulov měl do roku 1
 
 - R. Malach a M. Válka (2015) mají na mapě region Podyjí.
 - J. Pešta (Plošný průzkum lidové architektury, NPÚ 2014, s. 79) popisuje Podyjí jako celek ze Znojemska, Vranovska a Mikulovska.
+- Podle německého nářečí: G. Waniek (1897, s. 171–172) popisuje bavorsko-rakouské nářečí na jihu od Lipolce přes Znojmo k Lednici a jeho mluvčí nazývá Thayaner.
+- F. Held (1888, s. 7) píše o uzavřeném německém území jižní Moravy, kde Němci tvořili 94 % obyvatel.
 
 **Území bez vlastního jména**
 
@@ -816,6 +897,7 @@ Pás podél rakouské hranice od Slavonic přes Znojmo po Mikulov měl do roku 1
 - Z. Jelínková (NÚLK, Horácko, s. 4) spojuje Telečsko, Dačicko a Jemnicko do jednoho celku se silnými jihočeskými vlivy.
 - J. Pešta (s. 77) jmenuje Dačicko u jižního Horácka.
 - Muzeum v Dačicích dokládá horácký ženský oděv ještě kolem roku 1920 v Chlumci.
+- J. Tiray (Telecký okres, 1913, s. 32) mluví o „našem Horácku“ a podle F. Bartoše odlišuje podřečí od Třeště k Dačicím a podřečí u Jemnice.
 
 **Pohraniční obce k německému pásu**
 
@@ -827,6 +909,11 @@ Pás podél rakouské hranice od Slavonic přes Znojmo po Mikulov měl do roku 1
 
 - Z. Jelínková je spojuje zvyky, krojem a tancem s jižní částí Podhorácka.
 - R. Malach a M. Válka (2015) mají Přímětice, dnes část Znojma, v Podhorácku; na této mapě jsou v Podyjí.
+
+**Podhorácké nebo horácké nářečí**
+
+- V. Haňák (Znojemský okres, 1913, s. 54 a 359) označuje nářečí české části okresu jako podhorácké.
+- F. Bartoš (1897, s. 178) počítá k Horákům lidi z pahorkatiny mezi Brnem a Znojmem.
 
 ### Co ukazují mapy
 

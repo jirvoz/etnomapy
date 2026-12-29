@@ -286,14 +286,14 @@ msgstr "Kociewie"
 msgid "<1>Zařazení:</1> Ke Kujavám podle nářečí · K Pomoří podle tradiční kultury"
 msgstr "<1>Classification:</1> Part of Kujawy by dialect · Part of Pomerania by traditional culture"
 
-msgid "<1>Rozsah:</1> Užší · Širší, i s okolím Świecie a Tczewa"
-msgstr "<1>Extent:</1> Narrower · Broader, including the Świecie and Tczew areas"
+msgid "<1>Rozsah:</1> Užší · Širší, i s okolím Świecie a Tczewa · Hranice s Kašuby"
+msgstr "<1>Extent:</1> Narrower · Broader, including the Świecie and Tczew areas · The boundary with Kashubia"
 
 msgid "Bory Tucholské"
 msgstr "Bory Tucholskie"
 
-msgid "<1>Zařazení:</1> Ke Kujavám podle nářečí · Mezi Kašuby a Kociewiaky"
-msgstr "<1>Classification:</1> Part of Kujawy by dialect · Between the Kashubians and the Kociewiacy"
+msgid "<1>Zařazení:</1> Ke Kujavám podle nářečí · Mezi Kašuby a Kociewiaky · Žádný samostatný nářeční celek"
+msgstr "<1>Classification:</1> Part of Kujawy by dialect · Between the Kashubians and the Kociewiacy · Not a separate dialect unit"
 
 msgid "<1>Zabory:</1> Vlastní kraj mezi Brdou a Czarnou Wodou · Část Kašub"
 msgstr "<1>Zabory:</1> A region in its own right between the Brda and the Czarna Woda · Part of Kashubia"
@@ -307,11 +307,11 @@ msgstr "<1>South-eastern edge:</1> Part of Bory Tucholskie"
 msgid "Krajna a Pałuky"
 msgstr "Krajna and Pałuki"
 
-msgid "<1>Krajna:</1> Velkopolská · Přechodná · Východní hranice podle nakielského powiatu (okresu)"
-msgstr "<1>Krajna:</1> Part of Wielkopolska · Transitional · Eastern boundary following the Nakło powiat (district)"
+msgid "<1>Krajna:</1> Velkopolská · Přechodná · Podle někdejšího nakielského powiatu (okresu)"
+msgstr "<1>Krajna:</1> Part of Wielkopolska · Transitional · According to the former Nakło powiat (district)"
 
-msgid "<1>Pałuky:</1> Mogilno zčásti · Bez Mogilna"
-msgstr "<1>Pałuki:</1> Mogilno in part · Without Mogilno"
+msgid "<1>Pałuky:</1> Mogilno zčásti · Celý mogilenský powiat · Bez Mogilna · Příslušnost Mogilna sporná"
+msgstr "<1>Pałuki:</1> Mogilno in part · The whole of the Mogilno powiat · Without Mogilno · Mogilno’s membership disputed"
 
 msgid "Varmie a Mazury"
 msgstr "Warmia and Masuria"
@@ -343,8 +343,8 @@ msgstr "Pre-war groups · Interrupted tradition · A mixture of settlers · Revi
 msgid "Dąbrowská pánev a Horní Slezsko"
 msgstr "Zagłębie Dąbrowskie and Upper Silesia"
 
-msgid "<1>Dąbrowská pánev:</1> Malopolská bez slezského vlivu · Malopolská se slezskými prvky · Čtyři různě široká vymezení"
-msgstr "<1>Zagłębie Dąbrowskie:</1> Part of Małopolska without Silesian influence · Part of Małopolska with Silesian elements · Four definitions of varying breadth"
+msgid "<1>Dąbrowská pánev:</1> Malopolská bez slezského vlivu · Malopolská se slezskými prvky · Smíšené pomezí · Čtyři různě široká vymezení"
+msgstr "<1>Zagłębie Dąbrowskie:</1> Part of Małopolska without Silesian influence · Part of Małopolska with Silesian elements · A mixed borderland · Four definitions of varying breadth"
 
 msgid "<1>Východ Slezska:</1> Původně malopolské pomezí · Slezské"
 msgstr "<1>Eastern Silesia:</1> Originally a borderland of Małopolska · Silesian"
@@ -373,8 +373,8 @@ msgstr "<1>Barycz:</1> A dialect boundary"
 msgid "<1>Dosah polštiny:</1> Ústup během 19. století · Slezské nářečí až po Chwalim"
 msgstr "<1>Reach of Polish:</1> Retreat during the 19th century · The Silesian dialect as far as Chwalim"
 
-msgid "<1>Valaši:</1> Obyvatelé pahorkatiny, odlišní od Goralů · Pojmenování od sousedů"
-msgstr "<1>Wallachs:</1> Inhabitants of the hill country, distinct from the Gorals · A name given by neighbours"
+msgid "<1>Valaši:</1> Skupina odlišná od Goralů · Pojmenování od sousedů · Pastevci, kteří splynuli s místními"
+msgstr "<1>Wallachs:</1> A group distinct from the Gorals · A name given by neighbours · Shepherds who merged with the local population"
 
 msgid "<1>Jackové:</1> Samostatní měšťané Jablunkova · Goralský rod"
 msgstr "<1>Jackowie:</1> Separate townspeople of Jablunkov · A Goral clan"
@@ -406,11 +406,11 @@ msgstr "<1>After 1945:</1> Interrupted tradition and a new costume · Imported t
 msgid "Lublinsko"
 msgstr "Lubelszczyzna"
 
-msgid "<1>Zařazení:</1> Část Malopolska · Styk nářečí · Čistá polština u Milejowa"
-msgstr "<1>Classification:</1> Part of Małopolska · Meeting point of dialects · “Pure” Polish near Milejów"
+msgid "<1>Zařazení:</1> Část Malopolska · Styk nářečí · Dvě části podle Wieprze · Čistá polština u Milejowa"
+msgstr "<1>Classification:</1> Part of Małopolska · Meeting point of dialects · Two parts divided by the Wieprz · “Pure” Polish near Milejów"
 
-msgid "<1>Kroje:</1> Více místních krojů"
-msgstr "<1>Costumes:</1> Several local costumes"
+msgid "<1>Kroje:</1> Více místních krojů · Krzczonowský kroj podle farností"
+msgstr "<1>Costumes:</1> Several local costumes · The Krzczonów costume by parishes"
 
 msgid "Chełmsko a Hrubešovsko"
 msgstr "Chełmszczyzna and Hrubieszowskie"
@@ -451,14 +451,14 @@ msgstr "<1>Lipsk:</1> Belarusian-speaking"
 msgid "Jihozápadní hranice Kurpí"
 msgstr "The south-western boundary of Kurpie"
 
-msgid "Po Orzyc · Rozdělené šlechtickým pruhem · Jen část gmin na západě · Až k Makowu a Różanu"
-msgstr "As far as the Orzyc · Divided by a strip of gentry villages · Only some gminas in the west · As far as Maków and Różan"
+msgid "Po Orzyc · Rozdělené šlechtickým pruhem · Na jihozápadě Omulew, na západě Orzyc · Jen část gmin na západě · Až k Makowu a Różanu"
+msgstr "As far as the Orzyc · Divided by a strip of gentry villages · The Omulew in the south-west, the Orzyc in the west · Only some gminas in the west · As far as Maków and Różan"
 
 msgid "Okolí Garwolina a Kołbielska"
 msgstr "The Garwolin area and Kołbielskie"
 
-msgid "<1>Zařazení:</1> K Mazovsku · Podlasané"
-msgstr "<1>Classification:</1> Part of Mazowsze · Podlasianie"
+msgid "<1>Zařazení:</1> K Mazovsku · Podlasané · Powiślaci"
+msgstr "<1>Classification:</1> Part of Mazowsze · Podlasianie · Powiślacy"
 
 msgid "<1>Rozsah Kołbielska a jeho kroje:</1> Mezi Otwockem, Mińskem Mazowieckým a Garwolinem · Kraj kolem Kołbiele a Siennice"
 msgstr "<1>Extent of Kołbielskie and its costume:</1> Between Otwock, Mińsk Mazowiecki and Garwolin · The region around Kołbiel and Siennica"
@@ -523,8 +523,8 @@ msgstr "<1>Rusyns of the Krosno area: extent:</1> Ten villages · Eleven village
 msgid "<1>Vztah k Lemkům:</1> Část Lemků · Samostatní"
 msgstr "<1>Relationship to the Lemkos:</1> Part of the Lemkos · Separate"
 
-msgid "<1>Dolinané:</1> Smíšená skupina u Leska a Sanoku · Obyvatelé nížiny Sanu"
-msgstr "<1>Dolinianie:</1> A mixed group near Lesko and Sanok · Inhabitants of the San lowland"
+msgid "<1>Dolinané:</1> Smíšená skupina u Leska a Sanoku · Ukrajinská skupina kolem Sanoku · Obyvatelé nížiny Sanu"
+msgstr "<1>Dolinianie:</1> A mixed group near Lesko and Sanok · A Ukrainian group around Sanok · Inhabitants of the San lowland"
 
 msgid "Rzeszowiaci a Lasowiaci"
 msgstr "Rzeszowiacy and Lasowiacy"
@@ -532,8 +532,8 @@ msgstr "Rzeszowiacy and Lasowiacy"
 msgid "<1>Rzeszowiaci:</1> Tři skupiny podle kroje · Osa Řešov – Łańcut – Przeworsk · I k Ropczycím a Jarosławi · Jméno z odborné literatury"
 msgstr "<1>Rzeszowiacy:</1> Three groups by costume · The Rzeszów – Łańcut – Przeworsk axis · Also towards Ropczyce and Jarosław · A name from scholarly literature"
 
-msgid "<1>Lasowiaci:</1> Mezi Vislou a Sanem · Vesnice pod vlivem łańcuckého kroje"
-msgstr "<1>Lasowiacy:</1> Between the Vistula and the San · Villages influenced by the Łańcut costume"
+msgid "<1>Lasowiaci:</1> Mezi Vislou a Sanem · Osmnáct vesnic u Tarnobrzegu · Až k Biłgoraji · Vesnice pod vlivem łańcuckého kroje"
+msgstr "<1>Lasowiacy:</1> Between the Vistula and the San · Eighteen villages near Tarnobrzeg · As far as Biłgoraj · Villages influenced by the Łańcut costume"
 
 msgid "Pogórzané a východní Krakované"
 msgstr "Pogórzanie and eastern Krakowiacy"
@@ -541,8 +541,11 @@ msgstr "Pogórzanie and eastern Krakowiacy"
 msgid "<1>Pogórzané:</1> Západní a východní část · Stará politická hranice"
 msgstr "<1>Pogórzanie:</1> A western and an eastern part · An old political border"
 
-msgid "<1>Hranice s Krakovany:</1> Jen podle krajiny"
-msgstr "<1>Boundary with the Krakowiacy:</1> By landscape only"
+msgid "<1>Hranice s Lachy sądeckými:</1> Po pěti vesnicích"
+msgstr "<1>The boundary with the Lachy Sądeckie:</1> Along five villages"
+
+msgid "<1>Hranice s Krakovany:</1> Jen podle krajiny · Východní Krakované podle nářečí · Východní Krakované podle kroje"
+msgstr "<1>Boundary with the Krakowiacy:</1> By landscape only · Eastern Krakowiacy by dialect · Eastern Krakowiacy by costume"
 
 msgid "Všech 31 území podrobně: názory, doklady a detailní mapy"
 msgstr "All 31 areas in detail: views, evidence and detail maps"
@@ -706,6 +709,33 @@ msgstr "Tomaszów Mazowiecki powiat: <1>Kultura ludowa</1> – Rawskie and Opocz
 msgid "<1>Skorowidz miejscowości Rzeczypospolitej Polskiej, díl 5: Województwo białostockie</1> – sčítání 1921, východ Podlasí"
 msgstr "<1>Skorowidz miejscowości Rzeczypospolitej Polskiej, vol. 5: Województwo białostockie</1> – the 1921 census, the east of Podlasie"
 
+msgid "K. D. Kadłubiec: <1>O kształtowaniu kulturowego oblicza cieszyńskiej ziemi</1> (Górnośląskie Studia Socjologiczne 12, 2021)"
+msgstr "K. D. Kadłubiec: <1>O kształtowaniu kulturowego oblicza cieszyńskiej ziemi</1> (Górnośląskie Studia Socjologiczne 12, 2021)"
+
+msgid "H. Rusek: <1>„Inny” Śląsk – południowe rubieże województwa śląskiego</1> (Górnośląskie Studia Socjologiczne)"
+msgstr "H. Rusek: <1>„Inny” Śląsk – południowe rubieże województwa śląskiego</1> (Górnośląskie Studia Socjologiczne)"
+
+msgid "Z. Gloger: <1>Geografia historyczna ziem dawnej Polski</1> (Kraków 1900)"
+msgstr "Z. Gloger: <1>Geografia historyczna ziem dawnej Polski</1> (Kraków 1900)"
+
+msgid "O. Kolberg: <1>Lud XV</1> (1882) – rozsah Pałuk"
+msgstr "O. Kolberg: <1>Lud XV</1> (1882) – the extent of Pałuki"
+
+msgid "K. Mátyás: <1>Rabsice dawnej puszczy sandomierskiej</1> (Lwów 1905) – lasowské vsi"
+msgstr "K. Mátyás: <1>Rabsice dawnej puszczy sandomierskiej</1> (Lwów 1905) – villages of the Lasowiacy"
+
+msgid "K. Kowalik: <1>Z dorobku polskiej dialektologii w zakresie badania gwary lasowskiej</1> (Studia Linguistica 13, 2018)"
+msgstr "K. Kowalik: <1>Z dorobku polskiej dialektologii w zakresie badania gwary lasowskiej</1> (Studia Linguistica 13, 2018)"
+
+msgid "L. Bednarczuk: <1>Językowe pogranicza polszczyzny</1> (Gwary Dziś 9, 2017) – Dolinané a Suwalsko"
+msgstr "L. Bednarczuk: <1>Językowe pogranicza polszczyzny</1> (Gwary Dziś 9, 2017) – the Dolinianie and Suwalszczyzna"
+
+msgid "M. Kowalik: <1>Haft krzczonowski</1> (Zeszyty Wiejskie 30, 2024)"
+msgstr "M. Kowalik: <1>Haft krzczonowski</1> (Zeszyty Wiejskie 30, 2024)"
+
+msgid "J. Adamczewski: <1>Budownictwo ludowe na Pałukach</1> (Studia Lednickie 7, 2002)"
+msgstr "J. Adamczewski: <1>Budownictwo ludowe na Pałukach</1> (Studia Lednickie 7, 2002)"
+
 msgid "Další doklady k jednotlivým sporným územím: <1>přehled v repozitáři projektu</1>"
 msgstr "Further evidence on the individual disputed areas: <1>overview in the project repository</1>"
 
@@ -775,8 +805,8 @@ msgstr "A. Zakrzewski (according to the journal Wisła 1902, pp. 111–112) plac
 msgid "O. Kolberg (sv. 23, 1890, s. 36 a 42) píše, že domy na Sieradzku připomínají poznaňské a mazuření (výslovnost s, c, z místo š, č, ž) je tu vzácné."
 msgstr "O. Kolberg (vol. 23, 1890, pp. 36 and 42) writes that the houses in Sieradzkie resemble those of the Poznań area and that mazurzenie (pronouncing sz, cz as s, c) is rare here."
 
-msgid "K. Dejna a M. Kamińska (podle přehledu nářečí) počítají sieradzké nářečí k velkopolským."
-msgstr "K. Dejna and M. Kamińska (according to the dialect overview) count the Sieradz dialect among those of Wielkopolska."
+msgid "K. Dejna a M. Kamińska (podle přehledu nářečí) počítají sieradzké i łęczycké nářečí k velkopolským."
+msgstr "K. Dejna and M. Kamińska (according to the dialect overview) count the dialects of both Sieradzkie and Łęczyckie among those of Wielkopolska."
 
 msgid "K Malopolsku"
 msgstr "Part of Małopolska"
@@ -943,11 +973,17 @@ msgstr "K. Nitsch (1911, p. 59) runs the boundary of Masovian pronunciation thro
 msgid "Týž autor (1960, podle přehledu nářečí) vymezuje severně od čáry Zwoleń – Opoczno pomezní pás."
 msgstr "The same author (1960, according to the dialect overview) defines a borderland belt north of the line Zwoleń – Opoczno."
 
+msgid "Pásmo styku obou nářečí sahá podle A. Kowalské (podle přehledu nářečí) k čáře Opoczno – Radom, místy až ke Kielcům."
+msgstr "According to A. Kowalska (as given in the dialect overview), the contact zone of the two dialects extends to the line Opoczno – Radom, in places as far as Kielce."
+
 msgid "Malopolsko s vlivem Mazovska"
 msgstr "Małopolska with Masovian influence"
 
 msgid "J. Kamocki (2021, s. 27) tak popisuje kroj a kulturu v bývalém radomském pralese."
 msgstr "This is how J. Kamocki (2021, p. 27) describes the costume and culture of the former Radom forest."
+
+msgid "K. Braun (1999, s. 45) píše, že země mezi Radomkou a Kamiennou k Mazovsku nepatřila."
+msgstr "K. Braun (1999, p. 45) writes that the land between the Radomka and the Kamienna did not belong to Mazowsze."
 
 msgid "Kozienice jako zvláštní okolí"
 msgstr "Kozienice as a distinct area"
@@ -1099,6 +1135,9 @@ msgstr "A continuation of Kujawy"
 msgid "A. Fischer (1926, s. 14) popisuje Chełmińsko a Dobrzyńsko jako přirozené pokračování Kujav."
 msgstr "A. Fischer (1926, p. 14) describes ziemia chełmińska and ziemia dobrzyńska as a natural continuation of Kujawy."
 
+msgid "Z. Gloger (1900) uvádí, že se dobrzyńská země dřív počítala ke Kujavám."
+msgstr "Z. Gloger (1900) states that the Dobrzyń land used to be counted as part of Kujawy."
+
 msgid "K. Nitsch (1911, s. 49 a 87–89) je spojuje s Kujavami; chełmińsko-dobrzyńské nářečí má za jednotné a s velmi zřetelnými hranicemi."
 msgstr "K. Nitsch (1911, pp. 49 and 87–89) links them with Kujawy; he regards the Chełmno-Dobrzyń dialect as uniform and with very clear boundaries."
 
@@ -1189,6 +1228,9 @@ msgstr "O. Kolberg (vol. 23, 1890, p. 42) sees a purely Wielkopolska character i
 msgid "K. Nitsch (podle přehledu nářečí) má kališské nářečí jako jednotku vlastní velkopolštiny."
 msgstr "K. Nitsch (according to the dialect overview) has the Kalisz dialect as a unit of the Wielkopolska dialect proper."
 
+msgid "A. Fischer (1926, s. 12) píše, že se v okolí Kalisze mluví velkopolsky."
+msgstr "A. Fischer (1926, p. 12) writes that the dialect of Wielkopolska is spoken in the Kalisz area."
+
 msgid "Přehled krojů strojeludowe.net klade kališský kroj do jihovýchodního Velkopolska podél Prosny."
 msgstr "The costume overview strojeludowe.net places the Kalisz costume in south-eastern Wielkopolska along the Prosna."
 
@@ -1206,6 +1248,9 @@ msgstr "An older link with Wieluńskie"
 
 msgid "O. Kolberg (sv. 23, 1890, s. 22) připomíná, že Kępno, Grabów a Mikstat patřily k wieluńské zemi."
 msgstr "O. Kolberg (vol. 23, 1890, p. 22) recalls that Kępno, Grabów and Mikstat belonged to the Wieluń land."
+
+msgid "Z. Gloger (1900) uvádí Ostrzeszów jako okres wieluńské země."
+msgstr "Z. Gloger (1900) gives Ostrzeszów as a district of the Wieluń land."
 
 msgid "Z. Stieber (1933, podle přehledu nářečí) nachází na celém Ostrzeszowsku malopolský znak výslovnosti."
 msgstr "Z. Stieber (1933, according to the dialect overview) finds a feature of Małopolska pronunciation throughout Ostrzeszowskie."
@@ -1363,6 +1408,9 @@ msgstr "Narrower"
 msgid "A. Fischer (1926, s. 14) jmenuje jen powiat Starogard a část kwidzyńského."
 msgstr "A. Fischer (1926, p. 14) names only the Starogard powiat and part of the Kwidzyn powiat."
 
+msgid "Přehled nářečí gwarypolskie.uw.edu.pl uvádí, že původní Kociewie leželo mezi Skarszewami a Nowem; podle vědomí obyvatel sahalo jen od Nowé Cerkwi po Królówlas. Širší pojetí vychází z nářečních výzkumů K. Nitsche."
+msgstr "The dialect overview gwarypolskie.uw.edu.pl states that the original Kociewie lay between Skarszewy and Nowe; in the minds of its inhabitants it reached only from Nowa Cerkiew to Królówlas. The wider concept is based on K. Nitsch’s dialect research."
+
 msgid "Širší, i s okolím Świecie a Tczewa"
 msgstr "Broader, including the Świecie and Tczew areas"
 
@@ -1374,6 +1422,15 @@ msgstr "The costume overview strojeludowe.net gives the powiats of Tczew, Starog
 
 msgid "Ankety mezi mladými lidmi (A. Łucarz 2013, s. 186): vztah ke Kociewiu uvedlo 25 % dotázaných ve Świeci, podle staršího šetření (K. Chamska a J. Radzewicz 2011) 68 % ve Starogardu a 36 % v Tczewě."
 msgstr "Surveys among young people (A. Łucarz 2013, p. 186): an attachment to Kociewie was reported by 25% of respondents in Świecie and, according to an older survey (K. Chamska and J. Radzewicz 2011), by 68% in Starogard and 36% in Tczew."
+
+msgid "Hranice s Kašuby"
+msgstr "The boundary with Kashubia"
+
+msgid "Nadmorski (J. Łęgowski, 1892, s. 25) ji vede podél silnice Gdaňsk – Kościerzyna, od Nowé Karczmy na Karsin a Rytel. Kolbudy, Przywidz a Grabowo má na kašubské straně, Lubań a Sobącz na kociewské."
+msgstr "Nadmorski (J. Łęgowski, 1892, p. 25) draws it along the Gdańsk – Kościerzyna road and from Nowa Karczma towards Karsin and Rytel, placing Kolbudy, Przywidz and Grabowo on the Kashubian side and Lubań and Sobącz on the Kociewie side."
+
+msgid "A. Fischer (1926, s. 15) počítá Lubań a Sobącz ke Kašubům."
+msgstr "A. Fischer (1926, p. 15) counts Lubań and Sobącz as Kashubian."
 
 msgid "<1>Tato mapa</1> má Kociewie v širším rozsahu jako skupinu Pomoří, s přechody ke Kašubám a Borům Tucholským."
 msgstr "<1>This map</1> has Kociewie in its broader extent as a group of Pomerania, with transitions to Kashubia and Bory Tucholskie."
@@ -1417,6 +1474,12 @@ msgstr "Between the Kashubians and the Kociewiacy"
 msgid "M. Dombrowicz a R. Gotowski (2016, s. 877–878) připomínají, že byli dříve pokládáni za Kašuby nebo Kociewiaky."
 msgstr "M. Dombrowicz and R. Gotowski (2016, pp. 877–878) recall that they were formerly regarded as Kashubians or Kociewiacy."
 
+msgid "Žádný samostatný nářeční celek"
+msgstr "Not a separate dialect unit"
+
+msgid "Přehled nářečí gwarypolskie.uw.edu.pl uvádí, že část jazykovědců Bory Tucholské za samostatnou nářeční jednotku neuznává."
+msgstr "The dialect overview gwarypolskie.uw.edu.pl states that some linguists do not recognise Bory Tucholskie as a separate dialect unit."
+
 msgid "Zabory"
 msgstr "Zabory"
 
@@ -1431,6 +1494,12 @@ msgstr "Part of Kashubia"
 
 msgid "Přehledy kašubštiny (J. Treder) počítají Zaboraky ke Kašubům."
 msgstr "Overviews of Kashubian (J. Treder) count the Zaboracy among the Kashubians."
+
+msgid "F. Lorentz (podle A. Łosińského 2008, s. 121) vymezil zaborské nářečí farnostmi Leśno, Brusy, Swornegacie, Wiele a Czersk."
+msgstr "F. Lorentz (as cited by A. Łosiński 2008, p. 121) defined the Zabory dialect by the parishes of Leśno, Brusy, Swornegacie, Wiele and Czersk."
+
+msgid "Nadmorski (1892, s. 25) zapsal dvojí tvrzení: podle jedněch se kašubsky mluví v Karsinu, podle druhých v Czersku, Brusích a Wielu nemluví kašubsky nikdo."
+msgstr "Nadmorski (1892, p. 25) recorded two claims: according to some, Kashubian is spoken in Karsin; according to others, nobody speaks Kashubian in Czersk, Brusy and Wiele."
 
 msgid "Rozsah Kosznajderie"
 msgstr "Extent of Kosznajderia"
@@ -1498,14 +1567,20 @@ msgstr "Transitional"
 msgid "K. Kołatka (s. 191) klade Krajnu na styk Velkopolska a Pomoří."
 msgstr "K. Kołatka (p. 191) places Krajna where Wielkopolska and Pomerania meet."
 
+msgid "Přechodný ráz dokládá i jmény obcí (s. 199): na severu převažuje přípona -sk, na jihu -sko, typické mimo jiné pro Velkopolsko."
+msgstr "The transitional character is also illustrated by place names (p. 199): the ending -sk prevails in the north and -sko, typical of Wielkopolska among other regions, in the south."
+
 msgid "Popis polských zemí (1904, s. 205 a 358) píše, že se jejich řeč blíží západopruské."
 msgstr "The description of the Polish lands (1904, pp. 205 and 358) says that their speech is close to that of West Prussia."
 
-msgid "Východní hranice podle nakielského powiatu (okresu)"
-msgstr "Eastern boundary following the Nakło powiat"
+msgid "Podle někdejšího nakielského powiatu (okresu)"
+msgstr "According to the former Nakło powiat (district)"
 
 msgid "Kołatka (s. 190–191, podle E. Calliera 1886) ji vede po Brdě, koronowských jezerech a dál přes jmenované vesnice."
 msgstr "Kołatka (pp. 190–191, according to E. Callier 1886) runs it along the Brda and the Koronowo lakes and on through a series of villages that are named."
+
+msgid "Na západě tvoří hranici podle K. Kołatky Gwda, na jihu Noteć, na severu Debrzynka a Kamionka. V człuchowském okrese počítá ke Krajně Buku, Drozdowo, Porębu a Stare Gronowo, v bydhošťském jen některé vsi, například Lucim a Mąkowarsko."
+msgstr "According to K. Kołatka, the boundary is formed by the Gwda in the west, the Noteć in the south and the Debrzynka and the Kamionka in the north. In the Człuchów district, Buka, Drozdowo, Poręba and Stare Gronowo are counted as part of Krajna; in the Bydgoszcz district only some villages, for example Lucim and Mąkowarsko."
 
 msgid "Pałuky"
 msgstr "Pałuki"
@@ -1516,11 +1591,23 @@ msgstr "Mogilno in part"
 msgid "Popis polských zemí (1904, s. 155–157) počítá mogilenský powiat k Pałukám jen zčásti."
 msgstr "The description of the Polish lands (1904, pp. 155–157) counts the Mogilno powiat as part of Pałuki only in part."
 
+msgid "Celý mogilenský powiat"
+msgstr "The whole of the Mogilno powiat"
+
+msgid "O. Kolberg (1882, s. 170) počítá k Pałukám powiaty Wągrowiec, Mogilno a Szubin a část hnězdenského."
+msgstr "O. Kolberg (1882, p. 170) counts the powiats of Wągrowiec, Mogilno and Szubin and part of that of Gniezno as Pałuki."
+
 msgid "Bez Mogilna"
 msgstr "Without Mogilno"
 
 msgid "A. Fischer (1926, s. 12–13) jmenuje powiat Wągrowiec a části szubińského a chodzieského."
 msgstr "A. Fischer (1926, pp. 12–13) names the Wągrowiec powiat and parts of the Szubin and Chodzież powiats."
+
+msgid "Příslušnost Mogilna sporná"
+msgstr "Mogilno’s membership disputed"
+
+msgid "K. Dziczek a B. Kołsut (2025, s. 127) uvádějí, že pałucký ráz Mogilna bývá zpochybňován."
+msgstr "K. Dziczek and B. Kołsut (2025, p. 127) state that the Pałuki character of Mogilno is often questioned."
 
 msgid "<1>Tato mapa</1> má Krajnu a Pałuky jako skupiny Velkopolska. Złotowsko je vyznačené šrafou jako stav před rokem 1945."
 msgstr "<1>This map</1> has Krajna and Pałuki as groups of Wielkopolska. The Złotów area is hatched as the situation before 1945."
@@ -1777,6 +1864,12 @@ msgstr "Part of Małopolska with Silesian elements"
 msgid "Táž práce (s. 127 a 138) uvádí slezská slova a kroj smíšený ze siewierského a slezského."
 msgstr "The same work (pp. 127 and 138) mentions Silesian words and a costume blending those of Siewierz and Silesia."
 
+msgid "Smíšené pomezí"
+msgstr "A mixed borderland"
+
+msgid "M. Lipok-Bierwiaczonek (2008) popisuje smíšené znaky v osvětimské a będzińsko-siewierské zemi. Osvětimsko patřilo ke Slezsku do roku 1453, Siewiersko do roku 1443."
+msgstr "M. Lipok-Bierwiaczonek (2008) describes mixed features in the lands of Oświęcim and of Będzin and Siewierz. The Oświęcim area belonged to Silesia until 1453, the Siewierz area until 1443."
+
 msgid "Čtyři různě široká vymezení"
 msgstr "Four definitions of varying breadth"
 
@@ -1791,6 +1884,9 @@ msgstr "Originally a borderland of Małopolska"
 
 msgid "Přehled nářečí gwarypolskie.uw.edu.pl uvádí u Mysłowic, Pszczyny, Katovic, Chorzowa a Tarnovských Hor původní malopolské znaky; vysvětluje je připojením ke Slezsku kolem roku 1188 a krakovskou diecézí do roku 1821."
 msgstr "The dialect overview gwarypolskie.uw.edu.pl notes original Małopolska features near Mysłowice, Pszczyna, Katowice, Chorzów and Tarnowskie Góry; it explains them by the area’s incorporation into Silesia around 1188 and by its belonging to the diocese of Kraków until 1821."
+
+msgid "A. Fischer (1926, s. 12) nachází malopolské znaky v pásu Pszczyna – Bytom – Lubliniec."
+msgstr "A. Fischer (1926, p. 12) finds Małopolska features in the belt Pszczyna – Bytom – Lubliniec."
 
 msgid "Slezské"
 msgstr "Silesian"
@@ -1846,6 +1942,9 @@ msgstr "I. Kaczmarzyk (2023, pp. 219–221) lists, among others, the costumes of
 msgid "Přehled krojů strojeludowe.net popisuje ratibořský kroj i na Hlubčicku a v části Rybnicka."
 msgstr "The costume overview strojeludowe.net describes the Racibórz costume also in Głubczyckie and in part of the Rybnik area."
 
+msgid "Týž přehled vede meze rozbarského kroje po Brynici, Přemši a Malé Panvi a na jihu po Mikołów a Mysłowice. Oleský klade od Olesna po Sternalice a Wichrów."
+msgstr "The same overview takes the limits of the Rozbark costume to the Brynica, the Przemsza and the Mała Panew, and in the south to Mikołów and Mysłowice. It places the Olesno costume from Olesno to Sternalice and Wichrów."
+
 msgid "Nářeční skupiny"
 msgstr "Dialect groups"
 
@@ -1876,8 +1975,8 @@ msgstr "J. Partsch (1896, p. 365) runs the boundary between Moravian and Polish 
 msgid "J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se tehdy ještě mluvilo česky."
 msgstr "J. Vyhlídal (1900, pp. 22–23) lists 25 villages near Kietrz where Czech was still spoken at that time."
 
-msgid "<1>Tato mapa</1> vyznačuje Moravce po vesnicích podle Kowalského; na Hlubčicku jako stav do roku 1945. Tworków a Bieńkowice mají šrafu přechodu. Krojové oblasti nekreslí, protože k nim chybí výčty obcí."
-msgstr "<1>This map</1> marks the Morawcy by village according to Kowalski; in Głubczyckie as the situation until 1945. Tworków and Bieńkowice are hatched as a transition. It does not draw the costume areas, because there are no lists of municipalities for them."
+msgid "<1>Tato mapa</1> vyznačuje Moravce po vesnicích podle Kowalského; na Hlubčicku jako stav do roku 1945. Tworków a Bieńkowice mají šrafu přechodu. Krojové oblasti nekreslí, protože prameny uvádějí jen slovní meze, ne výčty obcí."
+msgstr "<1>This map</1> marks the Morawcy (Moravians) village by village according to Kowalski; in the Głubczyce area it shows the situation before 1945. Tworków and Bieńkowice have transition hatching. It does not draw costume areas, because the sources give only their limits in words, not lists of municipalities."
 
 msgid "Zařazení v mapě po obcích: Členění Horního Slezska a Moravci"
 msgstr "Classification on the map by municipality: The division of Upper Silesia and the Morawcy"
@@ -2008,8 +2107,8 @@ msgstr "Here the sources distinguish Lachs, Wallachs, Jackowie and Gorals. They 
 msgid "Valaši"
 msgstr "Wallachs"
 
-msgid "Obyvatelé pahorkatiny, odlišní od Goralů"
-msgstr "Inhabitants of the hill country, distinct from the Gorals"
+msgid "Skupina odlišná od Goralů"
+msgstr "A group distinct from the Gorals"
 
 msgid "Zeměpisný slovník (sv. 1, 1880, s. 699–700) dělí lid na Goraly, Valachy a Lachy a píše, že goralské vesnice přejímají valašské zvyky."
 msgstr "The geographical dictionary (vol. 1, 1880, pp. 699–700) divides the people into Gorals, Wallachs and Lachs and says that the Goral villages are adopting Wallachian customs."
@@ -2017,11 +2116,20 @@ msgstr "The geographical dictionary (vol. 1, 1880, pp. 699–700) divides the pe
 msgid "M. Lipok-Bierwiaczonek (2018) uvádí Lachy, Valachy a slezské Goraly."
 msgstr "M. Lipok-Bierwiaczonek (2018) lists Lachs, Wallachs and Silesian Gorals."
 
+msgid "Také H. Rusek (s. 43) jmenuje vedle slezských Goralů Valachy, zvané i Dulané, a slezské Lachy. Valachy klade do beskydských vsí."
+msgstr "H. Rusek (p. 43) also names, alongside the Silesian Gorals, the Wallachs, also called Dulanie, and the Silesian Lachs, and places the Wallachs in the villages of the Beskids."
+
 msgid "Pojmenování od sousedů"
 msgstr "A name given by neighbours"
 
 msgid "J. Vyhlídal (1900, s. 30) píše, že si Lach a Valach tak říkají navzájem."
 msgstr "J. Vyhlídal (1900, p. 30) writes that Lach and Wallach are names they call each other."
+
+msgid "Pastevci, kteří splynuli s místními"
+msgstr "Shepherds who merged with the local population"
+
+msgid "K. D. Kadłubiec (2021, s. 14–15) píše, že se valašští pastevci od 16. století usazovali a splývali s místním obyvatelstvem."
+msgstr "K. D. Kadłubiec (2021, pp. 14–15) writes that from the 16th century Wallachian shepherds settled down and merged with the local population."
 
 msgid "Jackové"
 msgstr "Jackowie"
@@ -2031,6 +2139,9 @@ msgstr "Separate townspeople of Jablunkov"
 
 msgid "Zeměpisný slovník (sv. 1, 1880) je odlišuje od sousedů a dodává, že jméno berou jako urážku."
 msgstr "The geographical dictionary (vol. 1, 1880) distinguishes them from their neighbours and adds that they take the name as an insult."
+
+msgid "Jablunkovský tkadlec A. Sikora v 19. století jméno naopak užil ve verších pochvalně (Kadłubiec 2021, s. 22)."
+msgstr "By contrast, the Jablunkov weaver A. Sikora used the name in a laudatory sense in verse in the 19th century (Kadłubiec 2021, p. 22)."
 
 msgid "Goralský rod"
 msgstr "A Goral clan"
@@ -2227,6 +2338,12 @@ msgstr "Meeting point of dialects"
 msgid "M. Łesiów (1994, s. 33) mluví o styku malopolských a mazovských nářečí s ukrajinskými."
 msgstr "M. Łesiów (1994, p. 33) speaks of the meeting of the Małopolska and Masovian dialects with Ukrainian ones."
 
+msgid "Dvě části podle Wieprze"
+msgstr "Two parts divided by the Wieprz"
+
+msgid "Přehled nářečí gwarypolskie.uw.edu.pl klade mezi Vislu a Wieprz východní okraj malopolských nářečí. Západní mez mladšího pomezí vede v severní části po Wieprzi; K. Dejna je k polským nářečím nepočítal."
+msgstr "The dialect overview gwarypolskie.uw.edu.pl places the eastern edge of the Małopolska dialects between the Vistula and the Wieprz. The western limit of the more recent borderland follows the Wieprz in its northern section; K. Dejna did not count it among the Polish dialects."
+
 msgid "Čistá polština u Milejowa"
 msgstr "“Pure” Polish near Milejów"
 
@@ -2242,8 +2359,17 @@ msgstr "Several local costumes"
 msgid "Kolberg (1883, s. 36–40) popisuje zvlášť Lublin, Kurów, Zawieprzyce, Rybczewice a Turobin; jméno krzczonowský neužívá."
 msgstr "Kolberg (1883, pp. 36–40) describes Lublin, Kurów, Zawieprzyce, Rybczewice and Turobin separately; he does not use the name Krzczonów costume."
 
-msgid "<1>Tato mapa</1> má Lublinsko jako samostatný kraj podle lublinského vojvodství 16. století, navíc s okolím Krasnegostawu a Zamośće, které k němu nepatřilo; krzczonowský kroj nevyznačuje, protože k němu chybí výčet obcí."
-msgstr "<1>This map</1> has Lubelszczyzna as a separate region following the 16th-century Lublin voivodeship, with the addition of the Krasnystaw and Zamość areas, which did not belong to it; it does not mark the Krzczonów costume, because there is no list of municipalities for it."
+msgid "Krzczonowský kroj podle farností"
+msgstr "The Krzczonów costume by parishes"
+
+msgid "Přehled krojů strojeludowe.net ho klade do farnosti Krzczonów a zčásti do sousedních Bychawa, Bychawka a Częstoborowice."
+msgstr "The costume overview strojeludowe.net places it in the parish of Krzczonów and partly in the neighbouring ones of Bychawa, Bychawka and Częstoborowice."
+
+msgid "J. Świeży (1952, podle M. Kowalika 2024, s. 231) počítá s územím farnosti na přelomu 19. a 20. století."
+msgstr "J. Świeży (1952, as cited by M. Kowalik 2024, p. 231) takes the territory of the parish at the turn of the 19th and 20th centuries."
+
+msgid "<1>Tato mapa</1> má Lublinsko jako samostatný kraj podle lublinského vojvodství 16. století, navíc s okolím Krasnegostawu a Zamośće, které k němu nepatřilo; krzczonowský kroj nevyznačuje, protože prameny uvádějí jeho rozsah jen po farnostech."
+msgstr "<1>This map</1> shows Lubelszczyzna as a separate region following the 16th-century Lublin voivodeship, together with the surroundings of Krasnystaw and Zamość, which did not belong to it; it does not mark the Krzczonów costume, because the sources give its extent only by parishes."
 
 msgid "Zařazení v mapě po obcích: Lublinsko"
 msgstr "Classification on the map by municipality: Lubelszczyzna"
@@ -2464,11 +2590,17 @@ msgstr "Northern Borderlands (Kresy) dialect in the east, Masurian in the west"
 msgid "T. Zdancewicz (podle L. Bednarczuka 2017, s. 101–102) vede hranici přes Rutku-Tartak, Szypliszki a Giby."
 msgstr "T. Zdancewicz (according to L. Bednarczuk 2017, pp. 101–102) runs the boundary through Rutka-Tartak, Szypliszki and Giby."
 
+msgid "Přehled nářečí gwarypolskie.uw.edu.pl vede hranici mazuření od Puńska přes Krasnopol k Augustovskému pralesu."
+msgstr "The dialect overview gwarypolskie.uw.edu.pl draws the boundary of mazurzenie (the merging of sz, ż, cz with s, z, c) from Puńsk through Krasnopol to the Augustów Forest."
+
 msgid "Východní větev Mazurů"
 msgstr "An eastern branch of the Mazurzy"
 
 msgid "A. Zakrzewski (Wisła 1888, s. 190) tak zařazuje augustovský lid."
 msgstr "This is how A. Zakrzewski (Wisła 1888, p. 190) classifies the people of the Augustów area."
+
+msgid "A. Fischer (1926, s. 18 a opravy na konci knihy) uvádí v augustowském okrese zvláštní skupinu, augustowské Mazury."
+msgstr "A. Fischer (1926, p. 18 and the corrections at the end of the book) gives a separate group in the Augustów district, the Augustów Mazurzy."
 
 msgid "Lipsk"
 msgstr "Lipsk"
@@ -2512,11 +2644,20 @@ msgstr "L. Krzywicki (1892, p. 536) writes of a continuous area from the Orzyc t
 msgid "A. Dobroński (1993, s. 78), M. Nowotka (1996, s. 30) i H. Samsonowicz (1991, s. 8) vedou západní hranici po Orzyci."
 msgstr "A. Dobroński (1993, p. 78), M. Nowotka (1996, p. 30) and H. Samsonowicz (1991, p. 8) all run the western boundary along the Orzyc."
 
+msgid "Přehled nářečí gwarypolskie.uw.edu.pl klade Kurpie mezi Orzyc a Pisu, na jihu po Narew mezi ústím Pisy a Omulwi."
+msgstr "The dialect overview gwarypolskie.uw.edu.pl places Kurpie between the Orzyc and the Pisa, reaching south to the Narew between the mouths of the Pisa and the Omulew."
+
 msgid "Rozdělené šlechtickým pruhem"
 msgstr "Divided by a strip of gentry villages"
 
 msgid "Krzywicki (1892, s. 531–532) uvádí na pravém břehu Omulwi šlechtický majetek; rolníci se tam podle něj od Kurpiů neliší."
 msgstr "Krzywicki (1892, pp. 531–532) records gentry estates on the right bank of the Omulew; according to him, the peasants there do not differ from the Kurpie."
+
+msgid "Na jihozápadě Omulew, na západě Orzyc"
+msgstr "The Omulew in the south-west, the Orzyc in the west"
+
+msgid "Přehled krojů strojeludowe.net vede hranici kroje na jihozápadě po dolní Omulwi a na západě po střední Orzyci."
+msgstr "The costume overview strojeludowe.net draws the boundary of the costume along the lower Omulew in the south-west and along the middle Orzyc in the west."
 
 msgid "Jen část gmin na západě"
 msgstr "Only some gminas in the west"
@@ -2560,6 +2701,9 @@ msgstr "The sources assign the region south-east of Warsaw to Mazowsze and also 
 msgid "K. Sornat (2018, s. 139–140) popisuje Kołbielsko jako jihovýchodní Mazovsko; opírá se i o členění nářečí K. Nitsche a A. Kowalské."
 msgstr "K. Sornat (2018, pp. 139–140) describes Kołbielskie as south-eastern Mazowsze, drawing also on the dialect divisions of K. Nitsch and A. Kowalska."
 
+msgid "Z. Gloger (1900) uvádí Garwolin v czerské zemi Mazovska."
+msgstr "Z. Gloger (1900) gives Garwolin in the Czersk land of Mazowsze."
+
 msgid "Podlasané"
 msgstr "Podlasianie"
 
@@ -2568,6 +2712,15 @@ msgstr "S. Ulanowska (1884, according to O. Kolberg, Mazowsze III, 1887, p. 24) 
 
 msgid "Kolberg to v poznámce vysvětluje zařazením do podlaského vojvodství; vlastní Podlasany klade až k Siedlcům, Sokołowu a Drohiczynu."
 msgstr "In a note Kolberg explains this by the area’s inclusion in the Podlasie voivodeship; he places the Podlasianie proper only near Siedlce, Sokołów and Drohiczyn."
+
+msgid "Powiślaci"
+msgstr "Powiślacy"
+
+msgid "A. Fischer (1926, s. 18) píše, že se tak nazývají obyvatelé okolí Garwolina a Żelechowa."
+msgstr "A. Fischer (1926, p. 18) writes that this is the name of the inhabitants of the Garwolin and Żelechów area."
+
+msgid "A. Błachowski (1973, s. 19) má Powiśle garwolinské mezi Vislou, Świdrem a Wilgou za samostatnou oblast."
+msgstr "A. Błachowski (1973, p. 19) regards the Garwolin Powiśle between the Vistula, the Świder and the Wilga as a separate area."
 
 msgid "Rozsah Kołbielska a jeho kroje"
 msgstr "Extent of Kołbielskie and its costume"
@@ -2586,6 +2739,9 @@ msgstr "The region around Kołbiel and Siennica"
 
 msgid "A. Błachowski (1973, s. 19–20) ho klade na východ od Świdru a jmenuje střediska lidové tvorby, hlavně tkaní. Rozsah kroje po vesnicích neuvádí."
 msgstr "A. Błachowski (1973, pp. 19–20) places it east of the Świder and names centres of folk art, mainly weaving. He does not give the extent of the costume by village."
+
+msgid "Přehled krojů strojeludowe.net vede jižní hranici kołbielského kroje po Wilze, na východě obloukem před Wiśniewem, Kałuszynem a Jeruzalem."
+msgstr "The costume overview strojeludowe.net draws the southern boundary of the Kołbiel costume along the Wilga, and in the east in an arc short of Wiśniew, Kałuszyn and Jeruzal."
 
 msgid "<1>Tato mapa</1> má celý kraj v Mazovsku; Kołbielsko vyznačuje po vesnicích podle Błachowského."
 msgstr "<1>This map</1> has the whole region in Mazowsze; it marks Kołbielskie by village according to Błachowski."
@@ -2631,6 +2787,9 @@ msgstr "By self-identification"
 
 msgid "R. Reinfuss (1946, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke Goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům."
 msgstr "R. Reinfuss (1946, p. 244): in Kocierz, Rzyki and Krzeszów people identified as Gorals, in Targanice, Śleszowice, Tarnawa Dolna, Mucharz and Dobra as Lachy."
+
+msgid "K. Mátyás (1884, s. 1): obyvatelé Sosnowic si říkali Lachové a za Goraly měli už lidi od Lanckorony a Kalwarie dál do hor."
+msgstr "K. Mátyás (1884, p. 1): the inhabitants of Sosnowice called themselves Lachs, and for them the people from Lanckorona and Kalwaria on into the mountains were already Gorals."
 
 msgid "Kliščáci a Babohorci"
 msgstr "Kliszczacy and Babiogórcy"
@@ -3049,14 +3208,20 @@ msgstr "A mixed group near Lesko and Sanok"
 msgid "P. Olbert (2016, s. 446) popisuje polsko-rusínskou skupinu s malou německou příměsí."
 msgstr "P. Olbert (2016, p. 446) describes a Polish-Rusyn group with a small German admixture."
 
+msgid "Ukrajinská skupina kolem Sanoku"
+msgstr "A Ukrainian group around Sanok"
+
+msgid "M. Łesiów (podle L. Bednarczuka 2017, s. 126) klade ukrajinské Dolinany kolem Sanoku až po Brzozów a Dynów. Bednarczuk jmenuje ukrajinské vsi i na západ od Sanu, například Pakoszówku, Jurowce, Srogów, Lalin, Izdebki, Waru a Łubno."
+msgstr "M. Łesiów (as cited by L. Bednarczuk 2017, p. 126) places the Ukrainian Dolinianie around Sanok as far as Brzozów and Dynów. Bednarczuk also names Ukrainian villages west of the San, for example Pakoszówka, Jurowce, Srogów, Lalin, Izdebki, Wara and Łubno."
+
 msgid "Obyvatelé nížiny Sanu"
 msgstr "Inhabitants of the San lowland"
 
 msgid "M. Hluško (2017, s. 9, podle A. Fischera) užívá jméno pro okolí Přemyšle a Jarosławi."
 msgstr "M. Hluško (2017, p. 9, according to A. Fischer) uses the name for the Przemyśl and Jarosław area."
 
-msgid "<1>Tato mapa</1> má Rusíny od Krosna po vesnicích se šrafou, stav do roku 1945. Dolinany nevyznačuje, protože chybí výčet obcí; okolí Sanoku je v kraji Ziemia przemyska i sanocka."
-msgstr "<1>This map</1> has the Rusyns of the Krosno area by village with hatching, the situation until 1945. It does not mark the Dolinianie, because there is no list of municipalities; the Sanok area is in the region Ziemia przemyska i sanocka."
+msgid "<1>Tato mapa</1> má Rusíny od Krosna po vesnicích se šrafou, stav do roku 1945. Dolinany nevyznačuje, protože chybí ustálený rozsah a úplný výčet obcí; okolí Sanoku je v kraji Ziemia przemyska i sanocka."
+msgstr "<1>This map</1> shows the Rusyns of the Krosno area village by village with hatching, as they were before 1945. It does not mark the Dolinianie, because there is no settled extent or complete list of municipalities; the surroundings of Sanok lie in the region Ziemia przemyska i sanocka."
 
 msgid "Zařazení v mapě po obcích: Rusíni od Krosna a Dolinané"
 msgstr "Classification on the map by municipality: Rusyns of the Krosno area and Dolinianie"
@@ -3084,6 +3249,9 @@ msgstr "F. Kotula (1951, pp. 9–11) distinguishes the Rzeszów, Łańcut and Pr
 
 msgid "Kotula (1951 a 1955) jmenuje vesnice obou prvních krojů a kolem nich přechodné pásmo; przeworský kroj po vesnicích nevymezuje."
 msgstr "Kotula (1951 and 1955) names the villages of the first two costumes and a transition zone around them; he does not delimit the Przeworsk costume by village."
+
+msgid "Přehled krojů strojeludowe.net klade hranici mezi łańcuckým a przeworským krojem mezi vsi Rogóżno a Grząska. Řešovský vede na západě po Świlczu, na jihu po Babici a Tyczyn."
+msgstr "The costume overview strojeludowe.net places the boundary between the Łańcut and Przeworsk costumes between the villages of Rogóżno and Grząska. It takes the Rzeszów costume to Świlcza in the west and to Babica and Tyczyn in the south."
 
 msgid "Osa Řešov – Łańcut – Przeworsk"
 msgstr "The Rzeszów – Łańcut – Przeworsk axis"
@@ -3115,14 +3283,35 @@ msgstr "Between the Vistula and the San"
 msgid "Olbert (2016, s. 447) je klade mezi Vislu a San a na část levého břehu Sanu."
 msgstr "Olbert (2016, p. 447) places them between the Vistula and the San and on part of the left bank of the San."
 
+msgid "Osmnáct vesnic u Tarnobrzegu"
+msgstr "Eighteen villages near Tarnobrzeg"
+
+msgid "K. Mátyás (1905, s. 1) vypisuje „lasowské“ vsi tarnobrzeského okresu: Mokrzyszów, Ocice, Stale, Cygany, Sobów, Żupawa, Jeziórko, Grębów, Jamnica, Krawce, Alfredówka, Tarnowska Wola, Dęba, Rozalin, Dąbrowica, Chmielów a za Sanem Rzeczyca Długa a Jastkowice."
+msgstr "K. Mátyás (1905, p. 1) lists the “Lasowiak” villages of the Tarnobrzeg district: Mokrzyszów, Ocice, Stale, Cygany, Sobów, Żupawa, Jeziórko, Grębów, Jamnica, Krawce, Alfredówka, Tarnowska Wola, Dęba, Rozalin, Dąbrowica, Chmielów and, beyond the San, Rzeczyca Długa and Jastkowice."
+
+msgid "Až k Biłgoraji"
+msgstr "As far as Biłgoraj"
+
+msgid "F. Kotula (1961, podle K. Kowalik 2018, s. 60) vede jejich území na severovýchodě k Zaklikowu, Janowu, Frampolu, Biłgoraji a Krzeszowu."
+msgstr "F. Kotula (1961, as cited by K. Kowalik 2018, p. 60) takes their territory in the north-east to Zaklików, Janów, Frampol, Biłgoraj and Krzeszów."
+
+msgid "R. Reinfuss (1980, podle téže práce) jmenuje mimo jiné obce Rzeczyca Długa, Brandwica, Pławo, Wierzawice, Majdan Sieniawski, Biłgoraj a Tarnogród."
+msgstr "R. Reinfuss (1980, as cited in the same work) names, among others, Rzeczyca Długa, Brandwica, Pławo, Wierzawice, Majdan Sieniawski, Biłgoraj and Tarnogród."
+
+msgid "K. Ruszel (1994, tamtéž) má otázku hranic za otevřenou."
+msgstr "K. Ruszel (1994, as cited there) regards the question of the boundaries as open."
+
 msgid "Vesnice pod vlivem łańcuckého kroje"
 msgstr "Villages influenced by the Łańcut costume"
 
 msgid "Kotula (1955, s. 11–12) k Lasowiakům počítá Dąbrówki, Białobrzegi, Korniaktów, část Bud Łańcuckých, Medynie a Grodzisko."
 msgstr "Kotula (1955, pp. 11–12) counts Dąbrówki, Białobrzegi, Korniaktów, part of Budy Łańcuckie, the two villages called Medynia and Grodzisko among the Lasowiacy."
 
-msgid "<1>Tato mapa</1> má Rzeszowiaky podle Kotuly, u Przeworska jen podle jeho slovního vymezení; přechodné pásmo je šrafované. Lasowiaky nevyznačuje, protože k nim chybí použitelný výčet obcí. Územím Rzeszowiaků vede hranice Malopolska a kraje Ziemia przemyska i sanocka podle správy 16. století."
-msgstr "<1>This map</1> has the Rzeszowiacy according to Kotula, near Przeworsk only according to his verbal definition; the transition zone is hatched. It does not mark the Lasowiacy, because there is no usable list of municipalities for them. The boundary between Małopolska and the region Ziemia przemyska i sanocka, based on 16th-century administration, runs through the territory of the Rzeszowiacy."
+msgid "Přehled krojů strojeludowe.net má Grodzisko Dolne a Górne za enklávu łańcuckého kroje."
+msgstr "The costume overview strojeludowe.net regards Grodzisko Dolne and Grodzisko Górne as an enclave of the Łańcut costume."
+
+msgid "<1>Tato mapa</1> má Rzeszowiaky podle Kotuly, u Przeworska jen podle jeho slovního vymezení; přechodné pásmo je šrafované. Lasowiaky nevyznačuje, protože úplný výčet obcí chybí; prameny uvádějí vsi jen u Tarnobrzegu, jinde hraniční místa. Územím Rzeszowiaků vede hranice Malopolska a kraje Ziemia przemyska i sanocka podle správy 16. století."
+msgstr "<1>This map</1> shows the Rzeszowiacy according to Kotula, near Przeworsk only by the verbal definition given there; the transition zone is hatched. It does not mark the Lasowiacy, because there is no complete list of municipalities; the sources list villages only near Tarnobrzeg and give boundary places elsewhere. The boundary between Małopolska and the region Ziemia przemyska i sanocka, based on 16th-century administration, runs through the territory of the Rzeszowiacy."
 
 msgid "Zařazení v mapě po obcích: Rzeszowiaci a Lasowiaci"
 msgstr "Classification on the map by municipality: Rzeszowiacy and Lasowiacy"
@@ -3172,11 +3361,23 @@ msgstr "A western and an eastern part"
 msgid "P. Olbert (2016, s. 446) klade západní část od Białé po Jasiołku a Wisłok, východní od Wisłoku po střední San."
 msgstr "P. Olbert (2016, p. 446) places the western part from the Biała to the Jasiołka and the Wisłok, the eastern from the Wisłok to the middle San."
 
+msgid "Přehled krojů strojeludowe.net má západní odrůdu kroje u Gorlic, Biecze a Bobowé, východní u Dynowa, Krosna a Brzozowa."
+msgstr "The costume overview strojeludowe.net has the western variety of the costume near Gorlice, Biecz and Bobowa and the eastern one near Dynów, Krosno and Brzozów."
+
 msgid "Stará politická hranice"
 msgstr "An old political border"
 
 msgid "S. Nabywaniec (1995, s. 89, podle M. Parczewského) ji pro 11.–14. století vede přes Dukelský průsmyk, Jasiołku a Babici u Řešova."
 msgstr "S. Nabywaniec (1995, p. 89, according to M. Parczewski) runs it for the 11th–14th centuries through the Dukla Pass, the Jasiołka and Babica near Rzeszów."
+
+msgid "Hranice s Lachy sądeckými"
+msgstr "The boundary with the Lachy Sądeckie"
+
+msgid "Po pěti vesnicích"
+msgstr "Along five villages"
+
+msgid "Portál Etnozagroda ji vede přes obce Jastrzębia, Lipnica Wielka, Korzenna, Posadowa a Cieniawa."
+msgstr "The Etnozagroda portal draws it through the villages of Jastrzębia, Lipnica Wielka, Korzenna, Posadowa and Cieniawa."
 
 msgid "Hranice s Krakovany"
 msgstr "Boundary with the Krakowiacy"
@@ -3184,8 +3385,23 @@ msgstr "Boundary with the Krakowiacy"
 msgid "Jen podle krajiny"
 msgstr "By landscape only"
 
-msgid "Prameny jmenují okolí Tarnowa, Tuchowa, Ryglic, Pilzna a Brzostku, výčet obcí ale neuvádějí."
-msgstr "The sources name the areas of Tarnów, Tuchów, Ryglice, Pilzno and Brzostek but do not give a list of municipalities."
+msgid "Severní hranici Pogórzanů popisují prameny jen okolím Tarnowa, Tuchowa, Ryglic, Pilzna a Brzostku."
+msgstr "The sources describe the northern boundary of the Pogórzanie only by the surroundings of Tarnów, Tuchów, Ryglice, Pilzno and Brzostek."
+
+msgid "Východní Krakované podle nářečí"
+msgstr "Eastern Krakowiacy by dialect"
+
+msgid "S. Urbańczyk (podle přehledu nářečí) je klade mezi čáru Jędrzejów – Miechów – Proszowice – Koszyce – Brzesko a čáru Czarna – Połaniec – Tarnów."
+msgstr "S. Urbańczyk (according to the dialect overview) places them between the line Jędrzejów – Miechów – Proszowice – Koszyce – Brzesko and the line Czarna – Połaniec – Tarnów."
+
+msgid "Východní Krakované podle kroje"
+msgstr "Eastern Krakowiacy by costume"
+
+msgid "Přehled krojů strojeludowe.net uvádí střediska Dąbrowa Tarnowska, Pińczów, Proszowice a Brzesko."
+msgstr "The costume overview strojeludowe.net gives the centres as Dąbrowa Tarnowska, Pińczów, Proszowice and Brzesko."
+
+msgid "Portál Etnozagroda je na pravém břehu Visly klade až po Tarnów a Wojnicz; obě města starší badatelé počítali k západním Krakovanům."
+msgstr "The Etnozagroda portal places them on the right bank of the Vistula as far as Tarnów and Wojnicz; earlier scholars counted both towns with the western Krakowiacy."
 
 msgid "<1>Tato mapa</1> Pogórzany ani východní Krakovany nevyznačuje; území je v Malopolsku a východní část v kraji Ziemia przemyska i sanocka."
 msgstr "<1>This map</1> marks neither the Pogórzanie nor the eastern Krakowiacy; the area is in Małopolska and its eastern part in the region Ziemia przemyska i sanocka."

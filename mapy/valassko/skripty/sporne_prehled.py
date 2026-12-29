@@ -34,7 +34,9 @@ BODY = [
                  ["J. Štika (1973) se ptal, za koho se lidé sami pokládají a za koho je mají sousedé. Rozlišil vlastní jádro, okrajové území "
                   "a přechodnou oblast; výsledek ověřoval na lidové kultuře.",
                   "J. Válek (Naše Valašsko 1930) vycházel ze zjišťování pro národopisnou výstavu roku 1895 s dotazy na místě. "
-                  "K Valašsku počítal i Frenštátsko, Štramberk, Starojicko, Kelečsko a Zlín."]),
+                  "K Valašsku počítal i Frenštátsko, Štramberk, Starojicko, Kelečsko a Zlín.",
+                  "Taneční medailony obcí Valašska, NÚLK 2010 (s. 6), uvádějí asi 200 obcí kolem měst od Štramberka, Starého Jičína a "
+                  "Kelče po Zlín, Vizovice, Valašské Klobouky a Brumov. Vymezení Valašska bylo podle nich vždy velmi sporné."]),
                 ("Podle kroje",
                  ["J. Klvaňa (1916) popsal valašské kroje v osmnácti okrscích od Hranic a Hodslavic po Brumov a Malenovice. O Kelečsku, "
                   "Hranicku, Starojicku a Hodslavsku píše, že je připojil, protože nejsou hanácké ani lašské.",
@@ -46,10 +48,15 @@ BODY = [
                  ["F. Bartoš (Dialektologie moravská 1886) vyjmenoval pohraniční farnosti valašského nářečí: Štítná, Vlachovice, Újezd, Zádveřice, "
                   "Hvozdná, Štípa, Fryšták, Rusava, Rajnochovice, Loučka, Branky, Choryně a Lešná. Proti slovenskému nářečí tu hranici "
                   "vedl podle kroje (haleny).",
+                  "A. V. Šembera (1864, s. 50–52) má Valachy na horní Bečvě, Krásensku, Vsetínsku, Lukovsku, Hukvaldsku a Frýdecku. "
+                  "Valašské různořečí v užším smyslu má jen na jižní straně Beskyd; řeč hukvaldských a frýdeckých Valachů je podle něj "
+                  "bližší lašské.",
                   "Štika (1973) upozorňuje, že se hranice jednotlivých nářečních znaků většinou nekryjí."]),
                 ("Podle panství a správy",
                  ["Popisy panství z 18. a 19. století (F. J. Schwoy, G. Wolny) mluví o Valaších hlavně na panstvích Rožnov a Meziříčí, Vsetín, "
-                  "Brumov a Hukvaldy."])]),
+                  "Brumov a Hukvaldy.",
+                  "F. J. Schwoy (III, 1794, s. 121) mluví o moravském Valašsku v horách panství Meziříčí a Rožnov, na velké části "
+                  "Hukvaldska a v horách Hradišťského kraje při uherské hranici."])]),
             ("Možnost přesné hranice", [
                 ("Přechodná pásma místo čáry",
                  ["R. Jeřábek (Národopisná encyklopedie 2007) soudí, že pokusy o přesnou hranici po katastrech nedávají přijatelné výsledky.",
@@ -87,19 +94,29 @@ BODY = [
                  ["F. Bartoš (1886): slavičínská farnost patří podle nářečí i bývalého kroje ke Slovákům.",
                   "F. V. Peřinka (Val.-Klobucký okres, 1905) to přejímá; kroj označuje za poloslovácký až polovalašský.",
                   "M. Václavek (1898) Slavičínsko mezi obcemi Valašska nemá; J. Válek ho vynechal na mapě z roku 1910 i ve stati z roku 1930.",
-                  "K. Pavlištík (Zlínsko, 1995) kreslí Slavičín a Rokytnici na Slovácku."]),
+                  "K. Pavlištík (Zlínsko, 1995) kreslí Slavičín a Rokytnici na Slovácku.",
+                  "E. Kozlová (O národních krojích moravských, 1893, s. 4) vede hranici Slováků přes Sehradice, Nevšovou, Bohuslavice, "
+                  "Rokytnici a Šanov k uherské hranici. Přes tytéž obce vede podle B. Dudíka (s. 10) i hranici Valachů."]),
                 ("K Luhačovskému Zálesí",
                  ["A. Václavík (1930) a K. Pavlištík (1995) k němu počítají Nevšovou, Lipovou, Rudimov a Petrůvku.",
                   "O. Floriánová a kol. (Lidové stavby známé neznámé, 2009) vedou podle staveb k Zálesí většinu Slavičínska a Vrbětice; Rokytnice "
-                  "je u nich na rozhraní."]),
+                  "je u nich na rozhraní.",
+                  "O. Floriánová (sborník Slovácko 2008, s. 18 a 21) píše, že oblast lze podle staveb jednoznačně zařadit jen obtížně. "
+                  "Blíž k Zálesí má Slavičín, Hrádek, Lipovou, Nevšovou, Šanov, Divnici, Vrbětice, Bohuslavice nad Vláří i Rokytnici."]),
                 ("Krojem k Valašsku",
                  ["B. Dudík (1873) vede hranici valašského kroje přes Šanov, Rokytnici, Bohuslavice nad Vláří a Nevšovou; Slavičín zůstává uvnitř.",
-                  "A. Jeřábková (1968–69) počítá slavičínsko-bojkovický kroj počátku 19. století k valašskému typu."]),
+                  "A. Jeřábková (1968–69) počítá slavičínsko-bojkovický kroj počátku 19. století k valašskému typu.",
+                  "J. Klvaňa (Český lid 1896, s. 273) o ženském kroji na Luhačovsku, Bojkovsku a u Slavičína napsal: „Úplně ráz "
+                  "valašský!“"]),
                 ("Okraj Valašska",
                  ["J. Štika (1973): Valaši z jádra obyvatele Slavičínska za Valachy nemají, cizí sousedé ano; vlastní povědomí je nevýrazné, "
                   "ale spíš valašské. Na obrázku s jeho hranicí z roku 2009 leží Slavičínsko vně.",
                   "J. Klvaňa (1918) popisuje kroj jako valašsko-slovenský: severní obce tíhly k Valachům, jižní k Bánovu.",
-                  "Č. Kramoliš (1925): na Slavičínsku byl kroj „poloslovácký i polovalašský“."]),
+                  "Č. Kramoliš (1925): na Slavičínsku byl kroj „poloslovácký i polovalašský“.",
+                  "J. Štika (2007, podle Tanečních medailonů obcí Valašska, NÚLK 2010, s. 8): předěl Valašska a Zálesí tvoří podle místní "
+                  "tradice kopec mezi Petrůvkou a Nevšovou.",
+                  "J. Vrtalová (Taneční medailony obcí Valašska, NÚLK 2010, s. 8 a 34) řadí Slavičín k okrajovému pásmu Valašska. "
+                  "Pamětnice narozená roku 1928 jí řekla, že se tu mluvilo po valašsku, kroje ale byly spíš jako na Slovácku."]),
                 ("Dnešní vědomí obyvatel",
                  ["M. Šerý a P. Šimáček (Geografie 2013): většina dotázaných na Valašskokloboucku kreslila Slavičín do Valašska.",
                   "Š. Hýblová (diplomová práce UP 2020): na mapách dotázaných ze Slavičínska leží Slavičín v pásmu, které k Valašsku zahrnula "
@@ -148,6 +165,8 @@ BODY = [
                   "Lípa, Jaroslavice a Kudlov.",
                   "F. Bartoš už roku 1886 poznamenal, že podle kroje by Zlínsko patřilo k Valašsku; v druhém dílu Dialektologie (1895) to "
                   "potvrzuje a zlínské nářečí vede mezi valašskými.",
+                  "A. V. Šembera (1864, s. 52 a 66) vede rozhraní valašského nářečí k Fryštáku a Zlínu, rozhraní slovenského jde podle "
+                  "něj na jih od Dřevnice.",
                   "L. Rutte (Naše Valašsko 1941) má Zlínsko i Malenovsko za nejzápadnější výspu Valašska, zároveň za uzel tří oblastí.",
                   "J. Válek (1930) počítá k Valašsku Zlín s Březnicí; V. Kovářů (Zlínsko, 1995) řadí kroj Zlína a okolí k valašským.",
                   "F. V. Peřinka (Vizovský okres, 1907) počítá skoro celé zlínské panství k Valašsku, na jiném místě ale píše, že Zlínsko samo je "
@@ -156,6 +175,8 @@ BODY = [
                  ["Bartoš (1886) řadil zlínské nářečí ke slovenskému; lid panství se podle něj nehlásil k žádnému kmeni a jeho kroj se lišil "
                   "od všech sousedů.",
                   "Mapa L. Klabusaye (1892) má Příluky, Lužkovice, Želechovice, Lípu, Jaroslavice a Kudlov na Slovensku, tedy na Slovácku.",
+                  "E. Kozlová (1893, s. 4) vede hranici Slováků přes Štípu, Hvozdnou, Želechovice, Jaroslavice a Provodov. Tudy vede "
+                  "podle B. Dudíka (s. 10) i hranici Valachů.",
                   "M. Václavek (1898) Zlín ani obce kolem něj k Valašsku nepočítá."]),
                 ("Přechodné území",
                  ["J. Štika (1973) má bývalé zlínské panství v přechodném území, Lípu a Klečůvku na okraji Valašska. Valašský vliv se "
@@ -206,11 +227,15 @@ BODY = [
                   "Mapa L. Klabusaye (1892), výčet M. Václavka (1898) i J. Válek (1910 a 1930) mají bývalé lukovské panství ve Valašsku.",
                   "J. Klvaňa (1916) má Fryštácko mezi valašskými okrsky, krojem poněkud hanácké.",
                   "P. Kvasnička (Holešovský okres, 1929): v Lukovečku a dál na východ je kroj valašský, Fryšták má vlastní zvláštní kroj.",
-                  "B. Dudík (1873) má Fryšták jako nejzazší hranici Valachů a zároveň rozhraní Hanáků, Slováků a Valachů."]),
+                  "B. Dudík (1873) má Fryšták jako nejzazší hranici Valachů a zároveň rozhraní Hanáků, Slováků a Valachů.",
+                  "A. V. Šembera (1864, s. 50–52) počítá Lukovsko k Valachům a rozhraní valašského nářečí vede přes Rusavu k Fryštáku a "
+                  "Zlínu."]),
                 ("Okraj a přechod k Hané",
                  ["J. Štika (1973): Lukoveček, Lukov, Vítová a Štípa se k Valachům hlásí, ale Kašava a Vlčková je za ně nemají; Fryšták je "
                   "nevyhraněný a jeho kultura přechodná. Na obrázku s jeho hranicí z roku 2009 leží všechny vně.",
-                  "K. Pavlištík (Zlínsko, 1995) kreslí Fryšták, Lukov i Držkovou v přechodovém Podřevnicku."]),
+                  "K. Pavlištík (Zlínsko, 1995) kreslí Fryšták, Lukov i Držkovou v přechodovém Podřevnicku.",
+                  "F. Bartoš (Lid a národ, 1885, s. 159–160): Fryšták směrem k Holešovu hraničí s Hanáky, směrem ke Zlínu se Slováky.",
+                  "E. Kozlová (1893, s. 4 a 10) jmenuje Fryšták a Štípu mezi krajními obcemi Slováků a podle B. Dudíka i Valachů."]),
                 ("K Hané",
                  ["G. Wolny (1838) řadí celé lukovské panství k Hanákům a Valachy tu neuvádí.",
                   "V. Kovářů (Zlínsko, 1995) uvádí na Fryštácku kroj východní Hané."])]),
@@ -223,7 +248,9 @@ BODY = [
             ("Rusava", [
                 ("K Valašsku",
                  ["Bartoš (1886), Klabusay (1892), Václavek (1898), Válek i Štika (1973); u Štiky je to nejzápadnější obec jádra.",
-                  "Klvaňa (1916) jí dává samostatný okrsek valašského kroje, A. Jeřábková (2007) zvláštní podobu severního typu."]),
+                  "Klvaňa (1916) jí dává samostatný okrsek valašského kroje, A. Jeřábková (2007) zvláštní podobu severního typu.",
+                  "K. Pavlištík a L. Matelová (Taneční medailony obcí Valašska, NÚLK 2010, s. 37) ji uvádějí jako nejzápadnější "
+                  "valašskou obec. Brusné a Chomýž se podle nich už počítají k Hané."]),
                 ("Enkláva mimo souvislé Valašsko",
                  ["Valašské muzeum v přírodě (2015) ji uvádí mezi valašskými enklávami, které vznikly osídlením v 17. století.",
                   "Dotázaní na Valašskokloboucku roku 2011 kladli Rusavu a Hostýnské vrchy většinou mimo Valašsko (Šerý a Šimáček 2013)."])]),
@@ -257,7 +284,8 @@ BODY = [
                   "A. Jeřábková (2000, 2007) řadí Vizovicko ke smíšenému typu kroje; mužský oděv je bližší severnímu, ženský jižnímu typu."]),
                 ("Valaši i Slováci",
                  ["E. Peck (Holešovské hejtmanství, 1892) píše, že na Vizovicku sídlí Valaši a Slováci.",
-                  "F. V. Peřinka (Vizovský okres, 1907): okres se čítá k valašskému kmeni, ale ne celý."])]),
+                  "F. V. Peřinka (Vizovský okres, 1907): okres se čítá k valašskému kmeni, ale ne celý.",
+                  "F. Bartoš (1885, s. 159–160): Klobouky a Vizovice leží na rozhraní se Slováky."])]),
             ("Zádveřice, Raková a Veselá", [
                 ("K Valašsku",
                  ["F. Bartoš (1886) má Zádveřice mezi pohraničními valašskými farnostmi; Václavek (1898) řadí všechny tři ke Slušovsku.",
@@ -300,15 +328,22 @@ BODY = [
                  ["F. Bartoš (1895) jmenuje Chvalčov mezi pohraničními hanáckými osadami.",
                   "M. Václavek (1898) je mezi valašskými obcemi nemá. J. Válek (1930): dříve byly valašské, dnes tíhnou k Bystřici."]),
                 ("Okraj, nebo přechod",
-                 ["J. Štika (1973) je v textu počítá k okraji Valašska, na mapě k přechodnému hostýnskému Záhoří."]),
+                 ["J. Štika (1973) je v textu počítá k okraji Valašska, na mapě k přechodnému hostýnskému Záhoří.",
+                  "K. Pavlištík a L. Matelová (Taneční medailony obcí Valašska, NÚLK 2010, s. 37) počítají Chvalčov, Chvalčovu Lhotu, "
+                  "Podhradní Lhotu, Podolí a Loučku k okraji Valašska."]),
                 ("Vlastní krojový okrsek",
                  ["A. Kubeša (Naše Valašsko 1947) doplnil ke Klvaňovým okrskům Bystřicko."])]),
             ("Rajnochovice a Podhradní Lhota", [
                 ("K Valašsku",
                  ["Bartoš (1886): Rajnochovice jsou pohraniční valašská farnost; B. Dudík (1873) tudy vede hranici valašského kroje.",
-                  "Klabusay (1892) i Válek (1910) je mají uvnitř, Václavek (1898) v podoblasti Kelecko."]),
+                  "Klabusay (1892) i Válek (1910) je mají uvnitř, Václavek (1898) v podoblasti Kelecko.",
+                  "F. Táborský (Almanach Valašského roku 1925, s. 4) přidal k Valašsku i bystřický okres, a to kvůli Rusavě a "
+                  "Rajnochovicím.",
+                  "L. Uhlíková a kol. (Zlínský kraj v lidové písni IV, 2022, s. 8) řadí podle lidové kultury k Valašsku Rajnochovice, "
+                  "Podhradní Lhotu i Chvalčov."]),
                 ("Okraj Valašska",
-                 ["Štika (1973) u Rajnochovic nerozhoduje, zda patří k jádru, nebo k okraji; na mapě jsou stejně jako Podhradní Lhota na okraji."]),
+                 ["Štika (1973) u Rajnochovic nerozhoduje, zda patří k jádru, nebo k okraji; na mapě jsou stejně jako Podhradní Lhota na okraji.",
+                  "Nerozhodnuté je nechávají i Taneční medailony obcí Valašska, NÚLK 2010 (s. 37)."]),
                 ("Kelečsko jako přilehlé území",
                  ["Valašské muzeum v přírodě (2015) řadí Rajnochovice ke Kelečsku, které uvádí jako území přilehlé k Valašsku."])]),
             ("Bystřice pod Hostýnem", [
@@ -342,13 +377,17 @@ BODY = [
                  ["M. Václavek (1898) má samostatnou podoblast Kelecko s dvaceti obcemi od Rajnochovic po Těšice; J. Válek (1910 a 1930) počítá "
                   "Kelečsko k Valašsku.",
                   "J. Klvaňa (1916) připojil Kelecko k valašským krojům, protože není hanácké ani lašské.",
-                  "Přetisk Dudíkovy práce O národních krojích moravských (1893, s. 10) počítá v dodatku Kelč mezi hlavnější města valašská. F. Bartoš (1885) ji s okolím počítá ještě k Valašsku, řečí se podle něj "
-                  "ale liší."]),
+                  "E. Kozlová (1893, s. 10) počítá Kelč mezi hlavnější města valašská. F. Bartoš (1885) ji s okolím počítá ještě k "
+                  "Valašsku, řečí se podle něj ale liší.",
+                  "Taneční medailony obcí Valašska, NÚLK 2010 (s. 6), jmenují Kelč mezi městy Valašska."]),
                 ("K Záhoří",
-                 ["E. Domluvil (Val.-Meziříčský okres, 1914): obyvatelé Kladerub, Komárovic a Němetic se od Valachů lišili krojem i nářečím."]),
+                 ["E. Domluvil (Val.-Meziříčský okres, 1914): obyvatelé Kladerub, Komárovic a Němetic se od Valachů lišili krojem i nářečím.",
+                  "A. V. Šembera (1864, s. 51) vede polohanácké nářečí kolem Bystřice až ke Kelči a Hranicím."]),
                 ("Přechodné nebo přilehlé území",
                  ["F. Bartoš (1886) má kelecké jako zvláštní různořečí v kapitole o valašském nářečí.",
                   "J. Štika (1973) vede Kelečsko v přechodném území.",
+                  "Popis hranického okresu ve Vlastivědě moravské (1909, s. 34) uvádí v okolí Kelče vlastní různořečí. Na jihu a západě "
+                  "s ním sousedí hanáčtina, na východě valaština.",
                   "Valašské muzeum v přírodě (2015) ho zpracovává s Valašskem jako přilehlé území.",
                   "L. Uhlíková a kol. (Zlínský kraj v lidové písni, 2021) počítají Kelečsko k okrajovým oblastem Valašska."])]),
             ("Kunovice, Police a Komárno", [
@@ -411,7 +450,8 @@ BODY = [
             ("Hustopečsko a Pobečví", [
                 ("K Valašsku",
                  ["Klvaňa (1916) má Hustopečsko mezi valašskými okrsky, Václavek (1898) je připojuje k podoblasti Jicko.",
-                  "Hranický okres (Vlastivěda moravská, 1909) uvádí valašské prvky kroje v Hustopečích a Miloticích."]),
+                  "Hranický okres (Vlastivěda moravská, 1909) uvádí valašské prvky kroje v Hustopečích a Miloticích.",
+                  "Tentýž svazek (s. 34) píše, že se nářečí kolem Hustopečí kloní ke starojickému."]),
                 ("Přechod",
                  ["Štika (1973) má Pobečví až po Špičky v přechodném území.",
                   "Hranicko podle Klvani (1916) krojem i nářečím tíhlo k Hané."])]),
@@ -449,7 +489,11 @@ BODY = [
                   "jako na Rožnovsku, Meziříčsku a Vsetínsku, jen nářečí se poněkud liší.",
                   "M. Václavek (1898) má samostatnou podoblast Frenštátsko; J. Válek (1930) počítá k Valašsku celý frenštátský okres.",
                   "Z. Jelínková (Valašsko, 1994) má Frenštátsko mezi podoblastmi severního Valašska.",
-                  "F. Bartoš (1885) počítá k Valašsku i Frenštát s okolím."]),
+                  "F. Bartoš (1885) počítá k Valašsku i Frenštát s okolím.",
+                  "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 71) cituje rukopis z 30. let 19. století, který řadí k "
+                  "Valachům obce kolem řeky Ostravice a u Trojanovic a k Lachům okolí Frýdku a Brušperku.",
+                  "Z. Jelínková (1991, podle Tanečních medailonů obcí Valašska, NÚLK 2010, s. 72) označila Frenštátsko s Tichou a "
+                  "Trojanovicemi za nejsevernější část Valašska."]),
                 ("K Lašsku",
                  ["F. Bartoš (1886) má okolí Frenštátu v lašském nářečí, i když si tam lidé Laši neříkali; k Lašsku je podle Štiky (1973) "
                   "výslovně zařadil až později.",
@@ -461,7 +505,11 @@ BODY = [
                   "Štika (1973): do poloviny 19. století patřilo k základnímu území Valašska; v době výzkumu bylo valašské povědomí nejvýraznější "
                   "v Trojanovicích, zřejmé v Bordovicích a Frenštátě.",
                   "Valašské muzeum v přírodě (2015) má Frenštátsko jako přilehlé území.",
-                  "D. Stránská (Naše Valašsko 1948) popisuje frenštátský kroj jako vlastní typ s vazbami na Kravařsko."])]),
+                  "D. Stránská (Naše Valašsko 1948) popisuje frenštátský kroj jako vlastní typ s vazbami na Kravařsko.",
+                  "J. Felix (1908, s. 118): Frenštát leží na přechodu valašského nářečí v lašské.",
+                  "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72): Frenštátsko patří nářečím k Lašsku, národopisně spíš "
+                  "k Valašsku.",
+                  "Web obce Trojanovice uvádí kroj valašský a nářečí smíšené, lašské i valašské."])]),
             ("Hodslavice, Hostašovice, Mořkov a Veřovice", [
                 ("K Valašsku",
                  ["Bartoš (1886) řadí starojické různořečí Hodslavic, Mořkova a Veřovic k valašskému nářečí. B. Dudík (1873) vede hranici "
@@ -473,7 +521,11 @@ BODY = [
                  ["Štika (1973) má všechny čtyři obce v okrajovém území.",
                   "Hodslavice se samy představují na rozhraní Kravařska a Valašska, Hostašovice jako kout Kravařska i vstupní brána na Valašsko."]),
                 ("Hranice Lašska",
-                 ["Jelínková (1996) vede přes Hodslavice a Veřovice hranici Lašska."])]),
+                 ["Jelínková (1996) vede přes Hodslavice a Veřovice hranici Lašska."]),
+                ("Lašský kroj",
+                 ["J. Klvaňa (1913, s. 121–124) popisuje kroj Hodslavic, Mořkova a Veřovic jako „lašský“. Připomíná podle něj kroj "
+                  "rožnovský, všední ženský oděv starší slovácký a starší sváteční sukně těšínskou. Mezi valašské okrsky zařadil "
+                  "Hodslavsko až v soupisu z roku 1916."])]),
         ],
         mapy=["**Malach–Válka 2015:** celý pás od Hostašovic po Trojanovice je v přechodné šrafě mezi Lašskem a Valašskem.",
               "**R. Jeřábek (Národopisná encyklopedie 2007):** Valašsko a Lašsko odděluje úzký nevybarvený pás; Frenštát je na jeho valašské straně, "
@@ -499,13 +551,18 @@ BODY = [
                   "Kozlovičtí k Valachům hlásili; obec se tak představuje i dnes.",
                   "M. Václavek (1898) má Kozlovice a Kunčice na Frenštátsku, J. Válek (1910) i Pstruží uvnitř čáry Valašska.",
                   "G. Wolny (1835) uvádí Valachy v horských obcích hukvaldského panství, mimo jiné v Kozlovicích, Měrkovicích, Kunčicích, Pstruží "
-                  "a Lhotce."]),
+                  "a Lhotce.",
+                  "Kozlovičtí tančili podle M. Maňákové (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) roku 1893 na výstavě ve "
+                  "Frenštátě starodávné valašské tance. Na Národopisné výstavě v Praze 1895 byli označeni za Valachy, jejich kroj tam "
+                  "ale byl vystaven mezi lašskými."]),
                 ("Okraj a přechod",
                  ["J. Štika (1973) má Kozlovice, Měrkovice, Kunčice a Pstruží na okraji Valašska jako obce, které dříve patřily k vlastnímu "
                   "Valašsku; Lhotku klade do přechodného území."]),
                 ("K Lašsku",
                  ["R. Malach a M. Válka (2015) i R. Jeřábek (mapa v Národopisné encyklopedii, 2007) je mají v Lašsku.",
-                  "Z. Jelínková (1996) tu má valašsko-lašské pomezí uvnitř Lašska."])]),
+                  "Z. Jelínková (1996) tu má valašsko-lašské pomezí uvnitř Lašska.",
+                  "J. Felix (Frenštátský okres, 1908, s. 36): pro Trojanovské jsou Kozlovičtí Lachy. Totéž píše už F. Bartoš (1886, s. "
+                  "97)."])]),
             ("Čeladná, Ostravice a Staré Hamry", [
                 ("K Valašsku",
                  ["Václavek (1898) řadí Čeladnou a Ostravici k Frenštátsku. Válek (1910) má všechny tři uvnitř čáry Valašska, Ostravici a Staré "
@@ -524,7 +581,8 @@ BODY = [
                   "Příborský okres (1917): ve Větřkovicích, Mniší, Drnholci, Kopřivnici a Závišicích bylo asi před padesáti lety znát valašské "
                   "nářečí."]),
                 ("K Lašsku",
-                 ["F. Bartoš (1906, podle Z. Jelínkové 1996) a sama Jelínková je mají v Lašsku."]),
+                 ["F. Bartoš (1906, podle Z. Jelínkové 1996) a sama Jelínková je mají v Lašsku.",
+                  "A. V. Šembera (1864, s. 50–52) má mezi Štramberkem, Příborem a Frýdkem Lachy."]),
                 ("Přechod",
                  ["Štika (1973) má území od Štramberka po Frýdlant v přechodné oblasti valašsko-lašské."])]),
         ],
@@ -559,14 +617,19 @@ BODY = [
                  ["B. Dudík (1873) vede přes Sehradice hranici valašského kroje.",
                   "A. Vašek (1967) počítal podle Štikova přehledu Sehradice i obě Lhoty nářečím k Valašsku."]),
                 ("Mimo Valašsko",
-                 ["Klabusay (1892) i Válek (1910) je mají vně; Václavík (1930) je počítá k jádru Zálesí."]),
+                 ["Klabusay (1892) i Válek (1910) je mají vně; Václavík (1930) je počítá k jádru Zálesí.",
+                  "E. Kozlová (1893, s. 4) vede hranici Slováků přes Provodov, Kamennou Lhotu a Sehradice. Přes tytéž obce vede podle B. "
+                  "Dudíka (s. 10) i hranici Valachů."]),
                 ("Přechodné území",
                  ["Štika (1973) je klade do přechodné oblasti."])]),
             ("Luhačovice a okolí", [
                 ("Valašský typ kroje na počátku 19. století",
                  ["A. Jeřábková (1968–69) počítá luhačovický okrsek ke starému valašskému typu oděvu; slovácké součásti sem podle ní pronikaly "
                   "během 19. století. Výsledek označuje za jedno z možných řešení, ne za hranici obou oblastí.",
-                  "Klvaňa podle ní názor měnil: Luhačovicko připojoval jednou k valašským, nakonec k moravskoslovenským krojům."]),
+                  "Klvaňa podle ní názor měnil: Luhačovicko připojoval jednou k valašským, nakonec k moravskoslovenským krojům.",
+                  "Roku 1896 (Český lid, s. 273 a 277) o ženském kroji na Luhačovsku napsal: „Úplně ráz valašský!“ Luhačovsko-pozlovský "
+                  "kroj počítal k valašsko-slováckým.",
+                  "F. Kretz (Slovácko, 1924, s. 50) píše, že se kroje z Luhačovicka klonily k Valašsku."]),
                 ("Slovácko nebo samostatné Zálesí",
                  ["Podrobně to popisuje sporné území 5 u mapy Slovácka. Václavík (1930) zařazení nepokládal za vyřešené."])]),
         ],
@@ -589,7 +652,9 @@ BODY = [
              ["Valašské muzeum v přírodě (E. Románková 2015) uvádí Halenkovice, Žlutavu, Jankovice, Košíky, Kudlovice, Novou Dědinu a Rusavu "
               "jako valašské enklávy vzniklé osídlením za hraběte z Rottalu.",
               "J. Štika (1973) má Jankovice a Novou Dědinu mezi místy, kde se salašnictví ujalo jen krátkodobě.",
-              "Zdounecký okres (Vlastivěda moravská, 1910) uvádí Novou Dědinu jako obec osadníků z Valašska."]),
+              "Zdounecký okres (Vlastivěda moravská, 1910) uvádí Novou Dědinu jako obec osadníků z Valašska.",
+              "R. Habartová (sborník Slovácko 2011, s. 23) píše, že Žlutavu a Halenkovice osídlili lidé z Valašska, přizpůsobili se ale "
+              "okolním vsím. Kroj obou obcí řadí k Uherskohradišťsku."]),
             ("Podle pozdějšího kroje a nářečí ke Slovácku nebo Hané",
              ["J. Klvaňa (1918) má Jankovice, Košíky, Kudlovice a Halenkovice v krojových okrscích Slovácka; Halenkovice byly podle něj (1899) "
               "osídleny "

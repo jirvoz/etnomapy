@@ -31,7 +31,10 @@ BODY = [
              [f"{DNES} vyčleňují Bratislavu jako vlastní kulturní region."]),
             ("Okrajové části k Záhorí",
              ["Tatáž kniha z roku 2012 (s. 382) píše, že Záhorie zasahuje až na okraj Bratislavy, a jmenuje Záhorskou Bystricu; "
-              "na s. 395 řadí k vinařským obcím Záhorí i Devínskou Novou Ves, Lamač, Devín a Dúbravku."])]),
+              "na s. 395 řadí k vinařským obcím Záhorí i Devínskou Novou Ves, Lamač, Devín a Dúbravku.",
+              "Malacký kroj (portál Záhorí.sk) zahrnuje Marianku, Záhorskou Bystricu, Devínskou Novou Ves, Dúbravku, Lamač i Devín.",
+              "S. Pápay (Bratislavská župa, 1904, s. 234) píše, že se kroj malackého okresu, hlavně jeho horní části, od kroje zbytku "
+              "župy v mnohém liší."])]),
             ("Severní konec (Smolenice, Lošonec)", [
                 ("K Trnavsku",
                  ["Kniha z roku 2012 končí Malokarpatsko u Horných Orešan a Smolenice s Lošoncem jmenuje v kapitole o Trnavsku (s. 342–343). "
@@ -63,14 +66,17 @@ BODY = [
              ["Tatáž kniha ho popisuje v kapitole o Nitriansku (s. 193 a 197–198)."]),
             ("Žitný ostrov jako samostatný region",
              [f"{DNES} ho mají jako vlastní region.",
-              "Maďarský národopisný lexikon (heslo Csallóköz) ho vymezuje mezi Dunajem a Malým Dunajem od Bratislavy ke Komárnu."]),
+              "Maďarský národopisný lexikon (heslo Csallóköz) ho vymezuje mezi Dunajem a Malým Dunajem od Bratislavy ke Komárnu.",
+              "E. Pápay (Komárenská župa, 1907, s. 165) odlišuje Žitný ostrov od hurbanovského okresu."]),
             ("Horní a dolní ostrov",
              ["Studie ve sborníku Slovenského národního muzea (2001, s. 111) popisuje předválečné rozlišení západní části v Bratislavské župě "
-              "a východní v Komárenské."])]),
+              "a východní v Komárenské.",
+              "S. Pápay (1904, s. 229 a 232) rozlišuje horní a dolní ostrov i uvnitř Bratislavské župy."])]),
             ("Csilizköz", [
                 ("Zvláštní část ostrova",
                  ["J. Liszka (heslo Csilizköz) jmenuje sedm vsí mezi Dunajem a říčkou Čiliž, které obchodovaly s Győrem a Komárnem.",
-                  "Je to týchž sedm obcí, které při sčítání 1910 patřily k Rábské župě (Győr)."])]),
+                  "Je to týchž sedm obcí, které při sčítání 1910 patřily k Rábské župě (Győr).",
+                  "J. Liszka (1992, s. 15) má národopisnou svébytnost Csilizközu za dosud otevřenou otázku."])]),
             ("Hlohovec", [
                 ("K Nitriansku", ["Roku 1910 byl v Nitranské župě (J. Majo, s. 792)."]),
                 ("K Trnavsku",
@@ -96,7 +102,10 @@ BODY = [
              [f"{KNIHA}) vymezuje Trnavsko pahorkatinou po výběžek Považského Inovce (s. 341) a k Trenčiansku řadí Pováží s Čachtickým hradem "
               "(s. 316). Na mapě tradičních regionů tak deset z 26 obcí leží v Trnavsku a šestnáct v Trenčiansku."]),
             ("Celé ke Strednému Považí",
-             [f"Všech 26 obcí tam řadí {DNES}."])]),
+             [f"Všech 26 obcí tam řadí {DNES}."]),
+           ("Rozdíly uvnitř kroje",
+            ["J. Sziklay (Nitranská župa, kolem 1900, s. 209) popisuje jiné zástěry v Brunovcích a Potvoricích, vyšívané žlutě, a jiné v "
+             "Krakovanech a Trebaticích, kde se nosila jen černá, zelená nebo modrá."])]),
             ("Hrachovište", [
                 ("Dva kroje v jedné obci",
                  ["Obecní kronika popisuje katolický kroj blízký piešťanskému a evangelický blízký myjavskému."])])],
@@ -155,13 +164,15 @@ BODY = [
         nazory=[("", [
             ("Trenčiansko a vedle něj Žilinsko s Kysucemi",
              [f"{KNIHA}, s. 316) popisuje Trenčiansko podél středního Váhu od Bílých Karpat a Javorníků po Považský Inovec a Strážovské vrchy. Žilinské kotlině "
-              "a Kysucím věnuje společnou kapitolu (s. 443)."]),
+              "a Kysucím věnuje společnou kapitolu (s. 443).",
+              "Také T. Mrázek a kol. (2018, s. 37) spojují Kysuce s okolím Žiliny a Bytče, i když by se podle nich daly popsat zvlášť."]),
             ("Stredné Považie, Horné Považie a Kysuce",
              [f"{DNES} dělí Pováží na střední a horní. Bytča a Žilina patří k hornímu, Kysuce jsou zvlášť."])]),
             ("Bánovce nad Bebravou", [
                 ("K Trenčiansku",
                  ["Roku 1910 patřily do Trenčínské župy (Majo, s. 838), podle které se na mapě tradičních regionů řadí okrajové obce.",
-                  "Kniha z roku 2012 (s. 317) je jmenuje mezi řemeslnými středisky středního Pováží."]),
+                  "Kniha z roku 2012 (s. 317) je jmenuje mezi řemeslnými středisky středního Pováží.",
+                  "A. V. Šembera (1864, s. 69) počítá nářečí Bánovců k dolnotrenčianskému."]),
                 ("K Ponitří",
                  [f"{DNES} je řadí ke Strednému Ponitrí; členění se opírá i o povodí a Bebrava teče do Nitry."])])],
         mapy=["**Starší členění podle M. Benži (Kontexty 2/2011):** většina vychází z hranic bývalých žup, Kysuce ale podle něj vznikly mimo ně."],
@@ -178,7 +189,9 @@ BODY = [
         nazory=[("Oslany a okolí", [
             ("K Tekovu",
              [f"{KNIHA}, s. 294) jmenuje Oslany v kapitole o Tekově jako středisko řemesel.",
-              "Roku 1910 byly Oslany sídlem okresu v Tekovské župě (J. Majo, s. 835)."]),
+              "Roku 1910 byly Oslany sídlem okresu v Tekovské župě (J. Majo, s. 835).",
+              "Popis lidu Tekovské župy (1903, s. 158–159) jmenuje Oslany mezi obcemi s vyšívanou vestou a kroj Brodzan uvádí jako "
+              "zvláštní."]),
             ("K Ponitří",
              [f"{DNES} řadí část obcí někdejšího okresu k Horné Nitře a část ke Strednému Ponitrí."])]),
             ("Kostoľany pod Tribečom", [
@@ -210,13 +223,18 @@ BODY = [
              [f"{KNIHA}, s. 192) vymezuje Nitriansko na západě a jihu Váhem a státní hranicí, na východě ale bývalou Nitranskou župou. "
               "O Tekovu píše, že ho od státní hranice dělí jen úzký pás (s. 293). Obce Ostřihomské župy výslovně nezařazuje.",
               "Farná, Keť, Kuraľany a Veľké Ludince se na obou mapách řadí k Tekovu."]),
-            ("K Podunajsku", [f"Tak většinu z nich řadí {DNES}."])]),
+            ("K Podunajsku", [f"Tak většinu z nich řadí {DNES}."]),
+          ("Zvláštní část Ostřihomské župy",
+           ["Zs. Móricz (Ostřihomská župa, kolem 1910, s. 76) píše, že se severní okres župy od jižního liší i národopisně."])]),
             ("Bajtava, Chľaba, Salka a okolí", [
-                ("K Hontu", ["Roku 1910 patřily k okresům Szob a Vámosmikola v Hontské župě (J. Majo, s. 783)."]),
+                ("K Hontu", ["Roku 1910 patřily k okresům Szob a Vámosmikola v Hontské župě (J. Majo, s. 783).",
+                             "M. Komoróczy (Hontská župa, 1906, s. 128–129) má Kamenicu nad Hronom a Salku mezi maďarskými obcemi Hontu, "
+                             "které patří k Palócům."]),
                 ("K Podunajsku", [f"Tak je řadí {DNES}."])]),
             ("Podle kroje", [
                 ("Oblast krátkých sukní na dolním Hronu",
-                 ["Program obce Bruty (s. 8) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostřihomské župy."])])],
+                 ["Program obce Bruty (s. 8) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostřihomské župy.",
+                  "Maďarský národopisný lexikon (heslo bényi viselet) popisuje kroj týchž šesti vsí. Obce tvořily i sňatkovou skupinu."])])],
         mapy=["**Mapa podle členění z roku 2025** spojuje obě strany Hronu do Podunajska."],
         vyrez=(["k:Štúrovo", "k:Salka", "k:Pavlová", "k:Bruty", "k:Farná|Levice", "k:Veľké Ludince"], 5),
         ku=[(["k:Bajtava", "k:Chľaba", "k:Kamenica nad Hronom", "k:Leľa", "k:Salka", "k:Malé Kosihy"], "roku 1910 Hontská župa"),
@@ -239,7 +257,8 @@ BODY = [
                  ["U Plachtinců to dokládá kroj (Nosáľová) i župa, u Veľké Čalomije župa podle obecních dějin.",
                  "Kniha z roku 2012 (s. 68) uvádí v kapitole o Hontu místní název strapaček z Plachtinců."]),
                 ("Spojované s Novohradem",
-                 [f"{KNIHA}, s. 235) má výzkum z Horných a Stredných Plachtinců a z „Veľké Čolomije“ v literatuře ke kapitole o Novohradu."])]),
+                 [f"{KNIHA}, s. 235) má výzkum z Horných a Stredných Plachtinců a z „Veľké Čolomije“ v literatuře ke kapitole o Novohradu.",
+                 "E. Jóna (2009, s. 73) má nářečí Plachtinců v modrokamenské skupině novohradských nářečí."])]),
             ("Záhorce", [
                 ("K Hontu", ["Župa i kroj, viz výše.", "Historie Selešťan, dnes části obce, popisuje polohu na styku obou regionů a příslušnost k Hontské stolici."]),
                 ("K Novohradu", [f"Tak je řadí {DNES}."])]),
@@ -262,9 +281,13 @@ BODY = [
             ("K Hontu", [f"Tak je řadí {DNES}."]),
             ("Podle oděvu spolu s Dobrou Nivou",
              ["Popis výšivky z Pliešovců v soukromé sbírce uvádí první čtyři vsi mezi obcemi s podobným oděvem a přidává Dobrou Nivu, kterou dnešní členění "
-              "nechává ve Stredném Pohroní."])]),
+              "nechává ve Stredném Pohroní."]),
+            ("Okraj Podpoľaní",
+             ["Z. Beňušková a V. Kotradyová (2023, s. 8, pozn. 5) uvádějí Dobrou Nivu, Babinou, Pliešovce a Sásu mezi okrajovými obcemi "
+              "Podpoľaní."])]),
             ("Podhorie (Teplá a Žakýl)", [
-                ("K Tekovu", ["Roku 1910 byly obě vsi v Tekovské župě (Majo, s. 833)."]),
+                ("K Tekovu", ["Roku 1910 byly obě vsi v Tekovské župě (Majo, s. 833).",
+                              "V. Nosáľová (Slovenský národopis 1974, s. 225) píše, že Teplá a Žakýl už do Hontu nepatří."]),
                 ("K Hontu", [f"Tak je řadí {DNES}.", "Územní plán obce (s. 16) popisuje polohu na hranici stolic a společného rychtáře v roce 1509."])])],
         mapy=["**Mapa podle členění z roku 2025** posouvá Hont na sever proti tradiční mapě právě o těchto sedm katastrů."],
         vyrez=(["k:Pliešovce", "k:Teplá|Banská Štiavnica", "k:Žakýl", "k:Dobrá Niva", "k:Zaježová"], 6),
@@ -280,7 +303,13 @@ BODY = [
             ("Jeden region Zvolensko",
              [f"{KNIHA}, s. 422–423) ho vymezuje územím župy. Podpoľanie popisuje jako jeho jihovýchodní část s vlastním uměním, hudbou a tancem."]),
             ("Podpoľanie a Stredné Pohronie zvlášť",
-             [f"{DNES} mají Podpoľanie s Detvou samostatně. Zvolen a Banskou Bystrici spojují se severem Tekova do Stredného Pohroní."])]),
+             [f"{DNES} mají Podpoľanie s Detvou samostatně. Zvolen a Banskou Bystrici spojují se severem Tekova do Stredného Pohroní."]),
+           ("Užší a širší Podpoľanie",
+            ["Z. Beňušková a V. Kotradyová (2023, s. 7–8): Podpoľanie zabírá většinu bývalé Zvolenské župy, v užším smyslu jen lazovou "
+             "oblast. Pro kraj severně od Banské Bystrice se to jméno neužívá, kvůli společným znakům se ale někdy mluví o širším "
+             "Podpoľaní.",
+             "M. Lukáč Kinčeš (Slovenský národopis 2024, s. 274–275) s tím u obcí ve Starohorských vrších souhlasí jen zčásti. Byly "
+             "hornické a vázané na Banskou Bystrici, Podpoľanie bylo zemědělské."])]),
             ("Podkriváň a Stará Huta", [
                 ("K Novohradu",
                  ["Studie o stravě Podpoľaní (s. 10) jmenuje Starou Hutu a Trhanovou (dnes část Podkriváně) jako historické výjimky, které patřily k Novohradu.",
@@ -289,7 +318,8 @@ BODY = [
                  [f"Tak je řadí {DNES}.", "Tatáž studie popisuje, že lazové osídlení z Detvy sahalo až sem.",
                   "Nářečí Podkriváně se podle E. Jóny (2009, s. 64) od Novohradu odlišuje a shoduje se se Zvolenem a Detvou."])]),
             ("Horný Tisovník", [
-                ("K Novohradu", ["Studie o Podpoľaní ho uvádí mezi týmiž výjimkami; k Novohradu ho řadí i dnešní členění."])])],
+                ("K Novohradu", ["Studie o Podpoľaní ho uvádí mezi týmiž výjimkami; k Novohradu ho řadí i dnešní členění.",
+                                 "K Novohradu počítá Horný Tisovník i E. Jóna (2009, s. 64–65)."])])],
         mapy=["**Mapa podle členění z roku 2025** nemá Zvolensko vůbec; jeho území dělí mezi Stredné Pohronie a Podpoľanie, okrajově i Hont."],
         vyrez=(["k:Banská Bystrica", "k:Zvolen", "k:Detva", "k:Podkriváň", "k:Stará Huta", "k:Horný Tisovník"], 6),
         ku=[(["k:Zvolen", "k:Banská Bystrica"], "střediska Zvolenska (2012)"),
@@ -309,9 +339,18 @@ BODY = [
               "Místní akční skupina (MAS) Malohont má jiný rozsah, patří k němu například i Drienčany a Teplý Vrch."])]),
             ("Obce mezi Fiľakovem a Rimavskou Sečí", [
                 ("Ke Gemeru", ["Belina, Čamovce, Nová Bašta, Šíd, Šurice a Tachty byly roku 1910 v gemerském okrese Rimavská Seč (J. Majo, s. 773–774).",
-                                "Program rozvoje Nové Bašty (s. 3) počítá obec k plánovacímu území Gemeru."]),
+                                "Program rozvoje Nové Bašty (s. 3) počítá obec k plánovacímu území Gemeru.",
+                                "A. Kiss v popisu Gemersko-malohontské župy (red. J. Hunfalvy, 1867; podle A. Paládiho-Kovácse, 1982, s. "
+                                "7) uvádí na jejím jihozápadě Palóce v Šuricích, Gemerském Jablonci, Petrovcích, Dubně a Bašte."]),
                 ("K Novohradu",
-                 [f"Tak je řadí {DNES}."])]),
+                 [f"Tak je řadí {DNES}."]),
+               ("Jedna oblast přes župní hranici",
+                ["Maďarský národopisný lexikon (heslo Medvesalja) klade tento kraj do Novohradu i Gemeru. L. Cs. Nagy (2006) jmenuje v "
+                 "Medvesalji a okolí mimo jiné Starou a Novou Baštu, Tachty, Studenou, Večelkov, Hajnáčku a Šurice.",
+                 "A. Paládi-Kovács (1982, s. 12, mapa 2) má mezi vesnicemi zvanými barkó třináct obcí na obou stranách hranice, od "
+                 "Vlkyně přes Hajnáčku po Studenou, Večelkov a Tachty. Šurice, Čamovce, Belina a Šíd mezi nimi nejsou.",
+                 "Medvesalju popisuje (s. 14) jako šest vesnic se silným vědomím sounáležitosti. Hajnáčku a Gemerský Jablonec k ní tamní "
+                 "lidé nepočítají."])]),
             ("Horehronie", [
                 ("Od Polomky na východ zvlášť",
                  ["Kniha z roku 2012 (s. 46) ho z Gemera vyčleňuje, i když Polomka a Telgárt roku 1910 patřily ke gemerské župě. Stejně ho má i dnešní členění."])]),
@@ -333,22 +372,28 @@ BODY = [
         uvod="Na východním okraji Gemera leží Turniansko, malá župa připojená v roce 1882 k Abovu, a dvě horské obce na rozhraní se Spiší. Mezi Abovem a Spiší leží německý Medzev. Správa a kultura tu ukazují různými směry.",
         nazory=[("Západ Turnianska (Hrhov, Hrušov, Jablonov nad Turňou)", [
             ("Ke Gemeru podle kultury",
-             [f"{KNIHA}, s. 11) to píše o celém Turniansku. Jeho východ s Turňou nad Bodvou je na obou mapách v Abovu."]),
+             [f"{KNIHA}, s. 11) to píše o celém Turniansku. Jeho východ s Turňou nad Bodvou je na obou mapách v Abovu.",
+             "Popis Abovsko-turnianské župy (red. S. Borovszky, 1896, s. 376–378) uvádí, že obyvatelé Turnianska mají společné rysy s Maďary "
+             "východního Gemeru a severního Borsodu. U kroje jmenuje Hrhov a Hrušov spolu se Zádielem a Turňou."]),
             ("K Abovu",
              ["Roku 1910 patřily všechny tři obce k okresu Turňa nad Bodvou v Abovsko-turnianské župě (J. Majo, s. 761).",
+              "M. Méry (1984, s. 221–222) má Hrhov a Jablonov v jedné krojové skupině s dalšími obcemi bývalé Abovsko-turnianské župy.",
               f"K Abovu je řadí i {DNES}."])]),
             ("Úhorná", [
                 ("Ke Gemeru", ["Obec uvádí příslušnost ke Gemersko-malohontské župě od roku 1881; shoduje se s tím i sčítání 1910 (Majo, s. 777)."]),
-                ("Ke Spiši", [f"Tak ji řadí {DNES}."])]),
+                ("Ke Spiši", [f"Tak ji řadí {DNES}.",
+                "V. Nosáľová (Slovenský národopis 1967, s. 218, pozn. 15) ji oděvem počítá ke Spiši."])]),
             ("Hnilec", [
                 ("Rozdělený řekou",
                  ["Rozvojový program obce rozlišuje gemerské osady Ondrášová a Nový Svet a spišskou osadu pod Spišskou Novou Vsí. Spojily se roku 1926."]),
                 ("Ke Gemeru", ["Sčítání 1910 uvádí jméno v okrese Rožňava (Majo, s. 776)."]),
-                ("Ke Spiši", [f"Tak ho řadí {DNES}."])]),
+                ("Ke Spiši", [f"Tak ho řadí {DNES}.",
+                "Mezi spišská nářečí ho klade G. Múcsková (2009, s. 63–64)."])]),
             ("Medzev a Vyšný Medzev", [
                 ("K Abovu", ["Kniha z roku 2012 (s. 11–13) popisuje Medzev v kapitole o Abovu.",
                               f"Roku 1910 patřily k Abovsko-turnianské župě (J. Majo, s. 758). K Abovu je řadí i {DNES}."]),
-                ("Ke Spiši", ["S. Kovačevičová (Slovenský národopis 1976, s. 253, pozn. 11) jmenuje Medzev jako obec na jihu Spiše."])])],
+                ("Ke Spiši", ["S. Kovačevičová (Slovenský národopis 1976, s. 253, pozn. 11) jmenuje Medzev jako obec na jihu Spiše.",
+                              "D. B. Gardiner (1997) počítá Medzev a Vyšný Medzev podle německého osídlení k městům dolní Spiše."])])],
         mapy=["**Mapa podle členění z roku 2025** zmenšuje Gemer na východě o těchto pět katastrů."],
         vyrez=(["k:Hrhov", "k:Hrušov|Rožňava", "k:Jablonov nad Turňou", "k:Úhorná", "k:Hnilec", "k:Medzev"], 6),
         ku=[(["k:Hrhov", "k:Hrušov|Rožňava", "k:Jablonov nad Turňou"], "Turniansko; roku 1910 Abovsko-turnianská župa"),
@@ -369,7 +414,10 @@ BODY = [
                   f"{KNIHA}, s. 254 a 273) uvádí doklady odtud v kapitole o Spiši."]),
                 ("K Liptovu", [f"Tak ji řadí {DNES}."]),
                 ("Každá část jinam podle nářečí",
-                 ["Přehled nářečí na stránkách obce, založený na textu místního kronikáře z doby kolem roku 1962, připisuje Vyšné silnější liptovský vliv, u Nižné s výhradou převahu spišských prvků. Obce se spojily roku 1974."])]),
+                 ["Přehled nářečí na stránkách obce, založený na textu místního kronikáře z doby kolem roku 1962, připisuje Vyšné silnější liptovský vliv, u Nižné s výhradou převahu spišských prvků. Obce se spojily roku 1974."]),
+                ("Jedno nářečí v obou částech",
+                 ["G. Múcsková (2009, s. 63) má obě Šuňavy ve společné skupině spišsko-liptovských nářečí. S. Czambel (1906, s. 118–119) "
+                  "popisuje v obou stejnou, polsko-slovenskou řeč."])]),
             ("Stankovany", [
                 ("K Liptovu", ["Roku 1910 patřily k Liptovské župě (Majo, s. 789).", f"K Liptovu je řadí i {DNES}."]),
                 ("K dolní Oravě podle oděvu", ["Vlastivedný slovník obcí na Slovensku píše, že se místní oděv kloní k dolnooravské oblasti Párnice."])])],
@@ -393,7 +441,9 @@ BODY = [
               "Atlas je do užšího Zamagurí nepočítá, zahrnul je ale do širšího výzkumu 75 obcí, protože goralské osídlení tam pokračuje (s. 13)."]),
             ("Podtatranská trojice ve stejné nářeční skupině",
              ["Dudášová-Kriššáková (s. 22–23) řadí Tatranskou Javorinu, Ždiar a Lendak spolu se Zamagurím k severní skupině goralských nářečí. "
-              "Lendak přitom obě členění nechávají na Spiši."])]),
+              "Lendak přitom obě členění nechávají na Spiši.",
+              "S. Plucińska (2018) píše, že se mužský kroj Jurgowa zčásti podobá kroji Ždiaru a Lendaku.",
+              "S. Czambel (1906, s. 63–64) má Lendak a Ždiar mezi obcemi severního Spiše, které označuje za polské."])]),
             ("Malý Lipník", [
                 ("K Šariši", ["Roku 1910 patřil k Šarišské župě (J. Majo, s. 827).", f"K Šariši ho řadí i {DNES}."]),
                 ("Do širšího okruhu Zamagurí",
@@ -415,13 +465,18 @@ BODY = [
         nazory=[("Kysak", [
             ("K Šariši",
              ["Roku 1910 patřil k okresu Lemešany v Šarišské župě (J. Majo, s. 829–830). Program rozvoje obce (s. 14) uvádí jižní Šariš a zároveň spádovost ke Košicím.",
+              "R. Krajčovič (1988, s. 281, podle J. Bilského 2012) vede šarišské nářečí na jihu po Kysak.",
               f"K Šariši ho řadí i {DNES}."]),
             ("Doklad v kapitole o Abovu", [f"{KNIHA}, s. 12) tam zmiňuje kysacké proutěné metly."])]),
             ("Trebejov, Kostoľany nad Hornádom, Malá Vieska, Tepličany a Sokoľ", [
                 ("K Šariši", ["Roku 1910 stejný okres jako Kysak.", "Trebejov patřil podle starší vizitace spolu s Kysakem k farnosti Veľká Lodina."]),
                 ("K Abovu", [f"Tak je řadí {DNES}.", "Kostoľany, Malá Vieska, Tepličany a Sokoľ tvořily jeden farní obvod (inventář košického archivu)."])]),
             ("Košice a Kavečany", [
-                ("K Abovu a Šariši", ["Kniha z roku 2012 (s. 11) počítá Košice k Abovu. Kavečany ležely roku 1910 v Šariši."]),
+                ("K Abovu a Šariši", ["Kniha z roku 2012 (s. 11) počítá Košice k Abovu. Kavečany ležely roku 1910 v Šariši.",
+                                      "Krojem patří Kavečany podle M. Méryho (1984, s. 222) do skupiny s Baškou, Košickou Belou, "
+                                      "Myslavou a Popročem.",
+                                      "Popis Abovsko-turnianské župy (1896, s. 371–372 a 378) uvádí, že vsi kolem Košic osídlili Slováci "
+                                      "ze Šariše a jiných krajů a že Slováci v župě mluví většinou šarišsky."]),
                 ("Samostatný region", [f"{DNES} vyčleňují Košice i s Kavečany."])])],
         mapy=["**Mapa podle členění z roku 2025** posouvá hranici Šariše na sever mezi Kysak a Trebejov."],
         vyrez=(["k:Kysak", "k:Trebejov", "k:Kavečany", "k:Tepličany", "k:Košická Nová Ves"], 4),
@@ -438,10 +493,15 @@ BODY = [
             ("K Hornímu Zemplínu",
              ["Nižná a Vyšná Vladiča a obě Driečny jsou v letech 1890 až 1919 v Zemplínské župě (J. Majo, s. 858–859; Vybrané populačné štruktúry obcí, s. 75)."]),
             ("K Šariši",
-             [f"Celou obec tam řadí {DNES}.", "V roce 1850 uvádí Vybrané populačné štruktúry obcí všech pět sídel v Šariši. Suchá patřila k Šariši i roku 1910."]),
+             [f"Celou obec tam řadí {DNES}.", "V roce 1850 uvádí Vybrané populačné štruktúry obcí všech pět sídel v Šariši. Suchá patřila k Šariši i roku 1910.",
+             "Soupis pastýřské kultury Prešovského kraje (2017, s. 42) uvádí, že obě Vladiče, obě Driečny i Suchá patřily roku 1619 k "
+             "panství Makovica."]),
             ("Každá část jinam",
              ["Dnešní profil obce spojuje Nižnou Vladiču se Šarišem a Vyšnou se Zemplínem. V roce 1869 je to v soupisech naopak; archivní inventář sčítání 1869 "
-              "ale vede Driečnu, Suchou i Vladiču v Šarišské župě."])])],
+              "ale vede Driečnu, Suchou i Vladiču v Šarišské župě."]),
+            ("Na rozhraní nářečí",
+             ["J. Dudášová-Kriššáková (2023, s. 432) vede hranici západních a východních rusínských nářečí povodím řek Oľka, Chotčanka a "
+              "Laborec. Vladiča na Chotčance leží, autorka ji ale nejmenuje."])])],
         mapy=["**Mapa podle členění z roku 2025** má celou obec v Šariši, na mapě tradičních regionů vede hranice skrz ni."],
         vyrez=(["Vladiča"], 8),
         ku=[(["k:Driečna", "k:Vladiča"], "v letech 1890–1919 Zemplínská župa"),
@@ -455,7 +515,9 @@ BODY = [
             ("Ruská Bystrá a Ruský Hrabovec k Hornímu Zemplínu",
              [f"{KNIHA}, s. 105) jmenuje Ruskou Bystrou v kapitole o Horním Zemplíně, v širším výčtu jmen spojených s východoslovanským osídlením.",
               f"Stejně je řadí {DNES}.",
-              "Ruská Bystrá je dodnes filiálkou řeckokatolické farnosti Ruský Hrabovec."]),
+              "Ruská Bystrá je dodnes filiálkou řeckokatolické farnosti Ruský Hrabovec.",
+              "F. Virter (Zemplínská župa, 1903, s. 168) píše, že celý sninský okres obývají Rusíni. Ruská Bystrá, Ruský Hrabovec i "
+              "Inovce do něj tehdy patřily."]),
             ("Inovce, Podhoroď a Beňatina k Dolnímu Zemplínu",
              [f"Tak je řadí {DNES}.", "Inovce patřily k farnosti Podhoroď, pravoslavná farnost v Inovcích od roku 1998 spravuje Beňatinu."]),
             ("Sobrance a okolí k Dolnímu Zemplínu", [f"Tak je řadí {DNES}."]),
@@ -465,7 +527,10 @@ BODY = [
              ["Roku 1910 patřily Inovce, Ruská Bystrá i Ruský Hrabovec k okresu Snina v Zemplínské župě (J. Majo, s. 861–862), dnes všechny leží v okrese Sobrance. Podhoroď "
               "a Beňatina byly roku 1910 v okrese Sobrance v Užské župě (s. 853)."]),
             ("Starší farní vazba na sever",
-             ["Soupis z roku 1746 uvádí Inovce jako mateřskou farnost Hrabové Roztoky, která leží v Horním Zemplíně."])])],
+             ["Soupis z roku 1746 uvádí Inovce jako mateřskou farnost Hrabové Roztoky, která leží v Horním Zemplíně."]),
+            ("Rozhraní řeči",
+             ["O. Broch (1897, mapa za s. 8) klade Ruský Hrabovec do čistě rusínského území, Ruskou Bystrou, Podhoroď a Beňatinu do smíšeného pásu.",
+              "S. Czambel (1906, s. 56 a 76) má Podhoroď za krajní východoslovenskou obec a Inovce za rusínské."])])],
         mapy=["**Obě mapy** tu vedou stejnou hranici."],
         vyrez=(["k:Ruská Bystrá", "k:Beňatina", "k:Hrabová Roztoka", "k:Podhoroď", "k:Ruský Hrabovec", "k:Sobrance", "k:Remetské Hámre"], 6),
         ku=[(["k:Ruská Bystrá"], "zmíněná u Horního Zemplína (2012); farnost Ruský Hrabovec"),

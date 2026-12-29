@@ -75,6 +75,8 @@ BODY = [
               "subregiony a na mapce k dílu o Kyjovsku kreslí souseda „Veselsko-Ostrožsko“ zvlášť.",
               "O. Maňák (diplomová práce): Ostrožsko je „uhersko-ostrožský krojový okrsek“ dolňáckých krojů, Veselí "
               "„veselské Dolňácko“.",
+              "R. Habartová (sborník Slovácko 2011, s. 32) popisuje mužský oděv ostrožského Dolňácka ve zvláštním oddíle vedle "
+              "Uherskohradišťska a Veselska.",
               "Veselí a Uherský Ostroh tvoří souvislé území; město Veselí je členem Mikroregionu Ostrožsko–Veselsko."]),
             ("Obojí ke Strážnicku, jen Hluk k Uherskohradišťsku",
              ["Krist (2002): verbuňkem jde o jednu oblast kromě Hluku.",
@@ -105,6 +107,7 @@ BODY = [
              ["Kroj: J. Klvaňa (1899) řadí okrsky straňanský, březovský a starohrozenkovský spolu s veleckým mezi kroje "
               "„horňácké čili kopaničářské“, odděleně od uherskobrodských.",
               "Nářečí: Bartoš, Folprecht, Trávníček i Bělič řadí Strání a Březovou ke kopaničářským nářečím.",
+              "A. V. Šembera (1864, s. 66) má „bělohorskou“ řeč na celém pruhu země od Strážnice k Hrozenkovu.",
               "J. Chloupek a A. Studnička (1955): jádro kopaničářských nářečí tvoří Nová Lhota, Březová s Olšovcem a Starý "
               "Hrozenkov s osadami; Březovsko a Hrozenkovsko jsou nejsvéráznější.",
               "Tanec: Z. Jelínková je popisuje v jednom oddíle s Kopanicemi; NÚLK (2002) uvádí, že podle převládajícího pojetí "
@@ -128,7 +131,13 @@ BODY = [
               "J. Beneš (sborník Slovácko 1968–69) vymezuje Uherskobrodsko pěti krojovými okrsky s 20 obcemi (brodský, "
               "hradčovský, vlčnovský, nivnický, bánovský); Strání a Březovou kreslí mimo ně.",
               "Straňanský soubor Javorina (web souboru, 2026) se nehlásí ke Kopanicím ani k Uherskobrodsku; k vlastním tancům "
-              "přibírá tance z Hrozenkova, Korytné, Dolního Němčí a Myjavy."]),
+              "přibírá tance z Hrozenkova, Korytné, Dolního Němčí a Myjavy.",
+              "R. Habartová (sborník Slovácko 2011, s. 36) Strání do Kopanic nezahrnuje, nářečím a částí tradiční kultury s nimi ale "
+              "podle ní tvoří jednotu.",
+              "M. Kondrová (sborník Slovácko 2017, s. 25) píše o samostatném ostrůvku straňanského kroje, jehož rukávce jsou "
+              "nejpříbuznější kopaničářským.",
+              "Muzeum J. A. Komenského v Uherském Brodě (koncepce sbírek na léta 2021–2025, s. 6–7) odlišuje kroj březovský (Březová, "
+              "Lopeník), straňanský a kopaničářský."]),
         ])],
         mapy=["**Plocek 2002:** Strání a Březová jsou v barvě Uherskobrodska, Lopeník a zčásti Bystřice pod "
               "Lopeníkem v barvě Kopanic.",
@@ -155,9 +164,17 @@ BODY = [
               "Chasa v Moravském Žižkově nosí kroj Hanáckého Slovácka a tančí zavádku; dětský soubor Žižkovjánek se učí tance "
               "„z velké části z Hanáckého Slovácka“ (program festivalu Kraj beze stínu 2023).",
               "B. Žáček (sborník Hodonín, 1935, s. 88–90) řadí Starý Poddvorov a Moravský Žižkov ke kroji hanácko-slovenskému.",
-              "J. Kružík (Kroje na Podluží, asi 1982, mapa) nechává Moravský Žižkov, Velké Bílovice a Čejkovice mimo Podluží."]),
+              "J. Kružík (Kroje na Podluží, asi 1982, mapa) nechává Moravský Žižkov, Velké Bílovice a Čejkovice mimo Podluží.",
+              "J. Noháč (Břeclavský okres, 1911, s. 34, 38 a 45) má ve Velkých Bílovicích a Moravském Žižkově kroj hanácký. O Žižkově "
+              "dál píše (s. 268), že kroj je tu dvojí a v nářečí převládá slovácké, obyvatelé si ale říkají Hanáci.",
+              "Hodonský okres (K. Hlavinka, J. Noháč, 1926, s. 25 a 30) uvádí v Čejkovicích kroj hanácký, ve Starém Poddvorově "
+              "podlužácký.",
+              "Podle Hustopečského okresu (1924, s. 8–9) nosí Rakvice, Bílovice, Žižkov a Čejkovice stejný kroj jako Kobylí a Velké "
+              "Pavlovice. Nářečí je tu směs podlužáckého a hanáckého."]),
             ("Moravský Žižkov, Nový Poddvorov a Podivín k Podluží",
              ["Nový Poddvorov: podlužácký kroj od poloviny 20. století (NÚLK, J. Matuszková 2014), člen Regionu Podluží.",
+              "R. Habartová (sborník Slovácko 2012, s. 52) o Novém Poddvorově píše, že jako původně hanácko-slovácká obec zcela přejal "
+              "kroj Podluží.",
               "J. Kružík (asi 1982) kreslí Starý i Nový Poddvorov uvnitř Podluží.",
               "Moravský Žižkov: dvojí kroj už u Klvani (1899), protože obec osadili zčásti hanáčtí Slováci, zčásti Podlužáci; "
               "dnes je členem Regionu Podluží a obyvatelé se k Podluží hlásí.",
@@ -192,6 +209,9 @@ BODY = [
                   "Klvaňa (1899, 1918) mu dává vlastní okrsek ve skupině valašsko-slováckých krojů; klade ho za hranici slováckého "
                   "kroje a ke Slovácku ho jen „přidružuje“. M. Kondrová (2004) vede „Slavičínsko-Bojkovicko“ jako samostatný "
                   "krojový okrsek.",
+                  "M. Kondrová (sborník Slovácko 2013, s. 84) má záhorovické kordulky střihem mezi luhačovickým Zálesím a "
+                  "Uherskobrodskem, s vazbou i na jižní Valašsko.",
+                  "Web obce Pitín popisuje v místním kroji prvky valašské i slovácké.",
                   "R. Jeřábek (2000) řadí část Luhačovicka, Slavičínska a Bojkovicka k přechodnému pásmu na okraji Valašska."]),
                 ("K Valašsku",
                  ["A. Václavík (1930, s. 620): Luhačovsko a Bojkovsko se Bzovou, Krhovem, Záhorovicemi, Nezdenicemi a Komňou "
@@ -199,6 +219,8 @@ BODY = [
                   "A. Jeřábková (sborník Slovácko 1968–69, s. 21): na počátku 19. století patřily krojem k valašskému typu ještě "
                   "Bojkovice, Komňa, Bzová, Krhov, Pitín a Hostětín; podle její mapky leží Záhorovice ještě uvnitř, Nezdenice "
                   "na hranici a Šumice už mimo.",
+                  "J. Klvaňa (Český lid 1896, s. 273) o ženském kroji z Luhačovska, Bojkovska a Slavičína napsal: „Úplně ráz valašský!“ "
+                  "Valašské znaky viděl i v mužském.",
                   "Mapa Malach–Válka kreslí Bojkovice, Pitín, Krhov, Hostětín a Bzovou už do Valašska."]),
                 ("Ke Kopanicím a Zálesí",
                  ["Bojkovický soubor Světlovan (web souboru, 2026) jmenuje jako oblasti svého regionu Kopanice a Zálesí, "
@@ -208,7 +230,11 @@ BODY = [
                 ("K Luhačovskému Zálesí, nebo obecně ke Slovácku",
                  ["Václavík (1930, s. 8–9) řadí k Zálesí Nevšovou, Lipovou, Rudimov a Petrůvku; Slavičín je dnes sídlem MAS "
                   "Luhačovské Zálesí.",
-                  "Bartoš (1886) i F. V. Peřinka (1905): slavičínská farnost patří ke Slovákům, i bývalým krojem."]),
+                  "Bartoš (1886) i F. V. Peřinka (1905): slavičínská farnost patří ke Slovákům, i bývalým krojem.",
+                  "E. Kozlová (O národních krojích moravských, 1893, s. 4) vede hranici Slováků přes Nevšovou, Bohuslavice, Rokytnici a "
+                  "Šanov.",
+                  "O. Floriánová (sborník Slovácko 2008, s. 18 a 21) má Slavičín, Hrádek, Lipovou, Nevšovou, Šanov, Divnici a Rokytnici "
+                  "podle staveb blíž k Zálesí. Jednoznačně se podle ní oblast zařazuje jen obtížně."]),
                 ("K Valašsku",
                  ["Václavík (1930, s. 9) ostatní Slavičínsko ze Zálesí výslovně vyjímá: obce na Slavičínsku a Bojkovsku "
                   "„nepříslušejí do obvodu luhačovského Zálesí“. Slavičín, Hrádek, Divnice, Rokytnice ani Šanov v jeho výčtu nejsou.",
@@ -219,7 +245,9 @@ BODY = [
                   "Plockova i Malach–Válka."]),
                 ("Přechod mezi oběma",
                  ["Slavičínská cimbálová muzika Slavičan (web muziky, 2026) hraje folklor „jihovýchodního Valašska a Luhačovského "
-                  "Zálesí“."])]),
+                  "Zálesí“.",
+                  "J. Štika (2007, podle publikace Taneční medailony obcí Valašska, s. 8): předěl Valašska a Zálesí je podle místní "
+                  "tradice kopec mezi Petrůvkou a Nevšovou. Petrůvku počítá k Zálesí, ostatní obce k okraji Valašska."])]),
             ("Vlachovsko a Povláří (Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří)", [
                 ("K Valašsku",
                  ["Bartoš (1886) výslovně: Vlachovice jsou pohraniční valašská farnost; Peřinka (1905) to přebírá.",
@@ -258,6 +286,8 @@ BODY = [
                   "jimiž se blíží Valašsku, je nejvíc, hanáckých nejméně, a přesto je Zálesí „v podstatě vlastním celkem“. Slovácké "
                   "vlivy sílí od jihozápadu: Zlámanec přešel ke kroji dolskému, Velkoořechovsko se přizpůsobuje Dolákům.",
                   "Klvaňa (1896, 1899, 1918): kroj je „valašsko-slovácký“ a oblast se ke Slovácku jen „přidružuje“.",
+                  "Roku 1896 Klvaňa napsal o ženském kroji na Luhačovsku i to, že je to „úplně ráz valašský“ (Český lid, s. 273).",
+                  "F. Kretz (Slovácko, 1924, s. 50) počítá kroje z Luhačovicka mezi přechodné, které se kloní k Valašsku.",
                   "A. Jeřábková (sborník Slovácko 1968–69): na počátku 19. století patřil luhačovický kroj k valašskému typu; "
                   "hraničními obcemi proti slováckému kroji byly Zlámanec, Kelníky, Velký Ořechov, Kaňovice a Biskupice. Slovácké "
                   "prvky sem pronikly až během 19. století.",
@@ -304,13 +334,19 @@ BODY = [
                   "Osvětimany patřily k buchlovskému panství.",
                   "L. Tarcalová (sborník Slovácko 2019): chasa z Medlovic, Buchlovic, Ořechova a Polešovic chodí v kroji v průvodu "
                   "Slováckých slavností vína v Uherském Hradišti; Osvětimany jsou v jejím přehledu obcí Uherskohradišťska "
-                  "u masopustu."]),
+                  "u masopustu.",
+                  "F. Gottwald (sborník Kyjov, 1940, s. 31–33) počítá Osvětimansko ke krojovým skupinám kyjovského okresu, kroj ale "
+                  "podle něj připomíná Uherskohradišťsko.",
+                  "Podobné znaky s Uherskohradišťskem uvádí i A. Jeřábková (Vlastivěda moravská 10, 2000, s. 156).",
+                  "R. Habartová (sborník Slovácko 2011, s. 23) počítá dnešní kroj Medlovic, Hostějova a Újezdce k polešovické variantě "
+                  "Uherskohradišťska, stejně jako kroj Syrovína, Domanína a Těmic."]),
                 ("Ke Kyjovsku",
                  ["Klvaňa (1918) typ přeřadil mezi „podhorácké“ kroje vedle severokyjovského; M. Šimša má „Chřibské Podhorácko“ "
                   "v přednášce o Kyjovsku.",
                   "F. Babík a F. Viktorín (1936) vedou Osvětimany, Medlovice, Hostějov, Újezdec a Syrovín mezi skupinami kroje "
                   "na Kyjovsku; podle Náplavové (1968–69) se v Osvětimanech po zániku původního kroje nosí při slavnostech "
                   "kroj kyjovský.",
+                  "R. Habartová (sborník Slovácko 2012, s. 43) má v Osvětimanech kroj severního Kyjovska.",
                   "R. Jeřábek (2000): obcím Kyjovska na jižních svazích Chřibů se v 19. století říkalo Podhoráci; oblast je "
                   "plynulým přechodem k jižní Hané a k Hanáckému Slovácku.",
                   "Plockova mapa kreslí Osvětimany, Medlovice, Hostějov, Újezdec a Ořechov v barvě Kyjovska."])]),
@@ -321,12 +357,16 @@ BODY = [
                   "Slovácko v pohybu."]),
                 ("K Veselsku",
                  ["Z. Jelínková řadí Bzenecko, Moravskopísecko i Těmice tanečně k Veselsku.",
-                  "Klvaňa: v Moravském Písku nosili muži veselský kroj, ženy hradišťský."]),
+                  "Klvaňa: v Moravském Písku nosili muži veselský kroj, ženy hradišťský.",
+                  "J. Pajer (1973, s. 266) uvádí o mužském kroji v Moravském Písku totéž."]),
                 ("K Uherskohradišťsku",
                  ["Plockova mapa tam kreslí Moravský Písek; Bartoš (1886) má Domanín a Syrovín v jedné třídě s Velehradem "
                   "a Polešovicemi."]),
                 ("Samostatné Bzenecko",
                  ["NÚLK (2000) vede Bzenecko-Moravskopísecko jako sousední oblast, ne jako Kyjovsko.",
+                  "F. Kretz (1924, s. 58) klade národopisnou hranici kyjovské krojové oblasti mezi Bzenec a Vlkoš, Bzenec je tedy mimo "
+                  "ni.",
+                  "Žeravice měly podle Klvani (Český lid 1896, s. 276) vlastní, už téměř zaniklý kroj.",
                   "Dnešní Mikroregion Bzenecko má přesně těchto šest obcí."])]),
         ],
         mapy=["**Plocek 2002:** Osvětimany, Medlovice, Hostějov, Újezdec a Ořechov v barvě Kyjovska; Vážany, "
@@ -354,6 +394,9 @@ BODY = [
             ("Lednice ano, Valtice ne",
              ["Lednice má doloženou starou slováckou vrstvu: J. A. Zeman (1811), B. Dudík (1873); Klvaňa (1899) ji má v seznamu "
               "podlužáckého kroje s poznámkou „skorém úplně poněmčilé“. Pro Valtice takový doklad není.",
+              "E. Kozlová (1893, s. 4) i Klvaňa (Český lid 1896, s. 274) mají Lednici na hranici Slovácka.",
+              "J. Teturová (Národopisná revue 4/2020, s. 308) počítá Lednici k jižnímu Podluží. Valtice se k Podluží podle ní kloní od "
+              "konce 20. století, ve výčtech jeho obcí ale nejsou.",
               "A. Káňová (web Lednický kroj) počítá Lednici k západní části Podluží: podlužácký kroj tu podle ní ustoupil tak, že ji "
               "badatelé přestali k Podluží řadit. Dnešní kroj přebírá součásti z celého Podluží i ze sousedních regionů, původní "
               "se teprve obnovuje.",
@@ -364,6 +407,8 @@ BODY = [
               "kurzívou jako region vymezený jen vlastivědným výzkumem.",
               "Jiné texty uvádějí, že Charváti u Břeclavi splynuli s Podlužím už v 18.–19. století a že charvátské obce v užším "
               "smyslu ležely u Mikulova.",
+              "J. Herben (Tři chorvátské osady na Moravě, 1882, s. 18) píše, že lid na lednickém panství, u Valtic a v Hlohovci, kterému "
+              "se říká Chorvati, jsou Slováci. Domnívá se ale, že chorvatských osad tu bývalo víc, až k Břeclavi nebo Podivínu.",
               "J. Kružík (asi 1982) nazývá západní část Podluží Charvátským Podlužím; Úvaly nechává mimo ně a zvlášť píše "
               "o původních charvátských obcích Jevišovka, Nový Přerov a Dobré Pole."]),
         ])],
@@ -384,7 +429,9 @@ BODY = [
             ("Hodonín", [
                 ("K Podluží",
                  ["J. Klvaňa nazval podlužácký kroj „břeclavsko-hodonský“; Z. Jelínková začíná Podluží u Hodonína.",
-                  "Plockova mapa i atlas JMK kreslí Hodonín do Podluží."]),
+                  "Plockova mapa i atlas JMK kreslí Hodonín do Podluží.",
+                  "M. Kondrová (sborník Slovácko 2018, s. 31–32) počítá Hodonín k severnímu Podluží a má ho vedle Břeclavi za přirozené "
+                  "středisko celého kraje."]),
                 ("Mimo Podluží, jako Hodonínsko",
                  ["Mezi obcemi podlužáckého kroje Hodonín nejmenuje Klvaňa (1899) ani NÚLK (2001); NÚLK mluví o „Hodonínsku“ "
                   "a „hodonínském Dolňácku“.",
@@ -392,7 +439,9 @@ BODY = [
             ("Rohatec", [
                 ("Ke Strážnicku",
                  ["NÚLK (J. M. Krist 2002): „má nejblíže ke Strážnicku“; stejně L. Tarcalová (2014) a mapa v nominaci verbuňku (2004).",
-                  "Klvaňa (1899) popisuje jeho kroj jako přechod od jižního Kyjovska ke Strážnicku."]),
+                  "Klvaňa (1899) popisuje jeho kroj jako přechod od jižního Kyjovska ke Strážnicku.",
+                  "A. Jeřábková (Vlastivěda moravská 10, 2000, s. 155) má Rohatec s Veselskem a Strážnicí mezi uherskohradišťskými "
+                  "kroji, mužský kroj se podle ní blíží podlužáckému."]),
                 ("K Podluží",
                  ["J. Vencálek (1999) vede Podluží „k Hodonínu a Rohatci“; k Podluží ukazuje i název tance u Jelínkové."]),
                 ("Samostatně",
@@ -400,10 +449,14 @@ BODY = [
             ("Mutěnsko-Hovoransko", [
                 ("Ke Kyjovsku",
                  ["Mužský kroj je podle Klvani blízký dubňansko-milotskému.",
-                  "Hovorany, Čejč, Karlín a Šardice patří do svazků obcí na Kyjovsku."]),
+                  "Hovorany, Čejč, Karlín a Šardice patří do svazků obcí na Kyjovsku.",
+                  "J. Vrbas (Ždánsko, 1930, s. 90) má Karlín za jedinou obec Ždánska se slováckým krojem, ostatní mají podle něj kroj "
+                  "hanácký."]),
                 ("K Podluží, nebo jako přechod k němu",
                  ["Klvaňa (1918) dal okrsek do skupiny s podlužáckým krojem, ženský kroj se už v roce 1899 klonil k Podluží; "
                   "NÚLK vede Mutěnsko-Hovoransko mimo národopisné Kyjovsko.",
+                  "A. Jeřábková (2000, s. 155) má starší mutěnsko-hovoranský kroj za mezistupeň mezi jihokyjovskými a podlužáckými.",
+                  "Hodonský okres (K. Hlavinka, J. Noháč, 1926, s. 26–27) uvádí jen částečnou podobnost s Podlužím.",
                   "R. Jeřábek (2000) popisuje šíření podlužáckého kroje do obcí na severní hranici Podluží, hlavně na Kyjovsku.",
                   "K. Zigáčková (diplomová práce MU): v Mutěnicích se od meziválečného období nosí severopodlužácký kroj, dnes ve "
                   "všech generacích; v Čejči, Hovoranech, Karlíně a Šardicích nosí svobodní podlužácké červenice, dívky variantu "
@@ -428,12 +481,21 @@ BODY = [
              ["J. Klvaňa (1918) a A. Boháč (1922) je jmenují jako krajní obce Moravského Slovenska.",
               "F. Kretz (1924) vede na své mapě hranici Slovácka po hřebeni Chřibů, Koryčany a jejich dnešní části jsou uvnitř.",
               "F. Bartoš (1886) dokládá slovenský kroj a kyjovské nářečí.",
+              "A. V. Šembera (1864, s. 45) píše, že se obyvatelům na Ždánicku a Koryčansku říká Slováci.",
+              "J. Klvaňa a F. Fintajsl (popis kyjovského hejtmanství, část druhá, 1910, s. 11): obyvatelé Koryčan mluví většinou "
+              "slovácky.",
+              "E. Kozlová (1893, s. 4) vede hranici Slováků přes Bohuslavice, Mouchnice, Blišice a Střílky.",
+              "F. Gottwald (sborník Kyjov, 1940, s. 31–33) počítá Koryčany, Blišice, Lískovec a Jestřabice s Bohuslavicemi a Stupavou k "
+              "jedné z krojových skupin Kyjovska. Kroj podle něj už dávno zanikl.",
               "Do roku 1960 patřily k okresu Kyjov.",
               "Mapa Malach–Válka je má ve Slovácku."]),
             ("Mimo Slovácko, k jižní Hané",
              ["Klvaňa (1899) do hranice zahrnul jen Jestřabice.",
               "NÚLK (2000) označuje území severně od Kyjovska jako „jižní Hanou“; seznam obcí Slovácka z roku 2004 je neuvádí.",
-              "Plockova mapa je kreslí do Hané."]),
+              "Plockova mapa je kreslí do Hané.",
+              "Koryčany nechal za vypsanou hranicí Slovácka i Klvaňa v článku z roku 1896 (Český lid, s. 274).",
+              "L. Uhlíková a kol. (Zlínský kraj v lidové písni IV, 2022, s. 8) počítají Koryčany, Střílky a Zástřizly k jihozápadní Hané "
+              "v podhůří Chřibů."]),
         ])],
         mapy=["**Plocek 2002:** Koryčansko v barvě Hané.",
               "**Malach–Válka 2015:** Koryčany uvnitř Slovácka.",
@@ -449,8 +511,12 @@ BODY = [
               "Brumovice, Krumvíř a Morkůvky; od Klobouk po Ždánice se mluví hanácky.",
               "Klvaňa (1899) vede hranici Podivín – Rakvice – Němčičky – Brumovice – Morkůvky – Krumvíř – Stavěšice – "
               "Strážovice – Sobůlky. Boháč nechává mimo i Starovičky a Bořetice.",
+              "Hustopečský okres (1924, s. 8–9): Bořetice, Kobylí, Němčičky, Velké Pavlovice, Starovičky a Vrbice mají stejný kroj. "
+              "Klvaňa ho nazýval hanáckým, podle převahy slovácké řeči ho ale počítal ke slováckým.",
               "F. Kretz (1924, mapa) má uvnitř Slovácka Krumvíř, Morkůvky, Brumovice, Němčičky, Želetice, Nenkovice a Ostrovánky; Klobouky, "
-              "Boleradice, Dambořice, Žarošice, Ždánice, Archlebov, Hustopeče i Starovičky jsou vně. Věteřov a Násedlovice leží na čáře."]),
+              "Boleradice, Dambořice, Žarošice, Ždánice, Archlebov, Hustopeče i Starovičky jsou vně. Věteřov a Násedlovice leží na čáře.",
+              "J. Vrbas (Ždánsko, 1930, s. 90 a 98) má na celém Ždánsku kromě Karlína hanácký kroj zvláštního krajového rázu. Slovácké "
+              "nářečí uvádí jen v Želeticích, Nenkovicích, Násedlovicích a Karlíně."]),
             ("Široká hranice: celé Kloboucko a Ždánicko",
              ["R. Jeřábek (1996), NÚLK (2001) a Seifertová (2009); kreslí ji tak i mapa Malach–Válka a atlas JMK.",
               "Jeřábek (2000): severozápadní hranice proti Brněnsku je nezřetelná; počítá s Boleradicemi, Diváky, Borkovany "
@@ -459,6 +525,8 @@ BODY = [
               "a Křepice. Otnice, Bošovice a Lovčičky v tom výčtu nejsou; má je seznam Moravského zemského muzea (2024).",
               "Společným znakem je kroj a zvyk, ne nářečí: zavádka žije i v obcích hanáckého nářečí (Klobouky, Boleradice, "
               "Archlebov, Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánicku nosí týž kroj.",
+              "E. Večerková (sborník Slovácko 2006, s. 35): na východě Ždánicka se během 20. století prosadil hodový věnec, znak "
+              "Kyjovska.",
               "Chasa ze Ždánic se představuje jako „soubor zpracovávající písně a tance z Hanáckého Slovácka“ a vystupuje "
               "na jeho přehlídce (program festivalu Kraj beze stínu 2023)."]),
             ("Nejširší hranice: i obce dosídlené po roce 1945",
@@ -492,19 +560,28 @@ BODY = [
                   "a Z. Jelínková.",
                   "Halenkovice uvádí i výčet NÚLK (2002) a seznam z nominace verbuňku (2004); Žlutava v obou chybí.",
                   "F. Kretz (1924, mapa) má obě obce uvnitř hranice Slovácka.",
-                  "Podle Jelínkové byly obě obce osídleny z Valašska a tanečně se přizpůsobily okolí."]),
+                  "Podle Jelínkové byly obě obce osídleny z Valašska a tanečně se přizpůsobily okolí.",
+                  "Totéž uvádí o původu obou obcí R. Habartová (sborník Slovácko 2011, s. 23) a kroj řadí k velehradsko-spytihněvské "
+                  "variantě Uherskohradišťska."]),
                 ("K Hané",
                  ["Tak je kreslí jen Plockova mapa."])]),
             ("Pohořelice a Oldřichovice", [
                 ("Mimo Slovácko",
                  ["F. Kretz (1924, mapa) vede hranici Slovácka mezi Napajedly a oběma obcemi; Komárov a Šarovy jsou uvnitř."]),
+                ("K Valašsku podle kroje",
+                 ["A. Jeřábková (sborník Slovácko 1968–69) má obě obce na počátku 19. století uvnitř valašského typu oděvu.",
+                  "J. Klvaňa (1916) počítá Pohořelice k valašskému krojovému okrsku Malenovsko."]),
+                ("Podřečí zlínské, přechod k Hané",
+                 ["F. Bartoš (Dialektologie moravská II, 1895) obě obce výslovně jmenuje: mají zlínské podřečí a celé bývalé malenovské panství je krojem i "
+                  "nářečím přechodem od Slováků k Hanákům u Holešova."]),
                 ("Bez výslovného zařazení",
-                 ["Ostatní starší prameny ani seznamy NÚLK je nejmenují. Leží mezi Napajedly a Komárovem; mapa Malach–Válka má "
+                 ["J. Klvaňa (1899), A. Boháč (1922) ani seznamy NÚLK je nejmenují. Leží mezi Napajedly a Komárovem; mapa Malach–Válka má "
                   "Oldřichovice ve Slovácku."])]),
             ("Otrokovice, Kvasice a Tlumačov", [
                 ("Mimo Slovácko",
                  ["Boháč (1922) končí hranici u ústí Dřevnice do Moravy a výčet NÚLK (2002) je neuvádí; mapa Malach–Válka řadí "
-                  "Otrokovice k Hané."])]),
+                  "Otrokovice k Hané.",
+                  "A. V. Šembera (1864, s. 51 a 66) klade Otrokovice na hranici polohanáckého nářečí, slovenské začíná až u Napajedel."])]),
         ],
         mapy=["**Plocek 2002:** Napajedla, Spytihněv, Komárov a Topolná v barvě Uherskohradišťska; Halenkovice "
               "a Žlutava v barvě Hané; Pohořelice a Oldřichovice bíle.",
@@ -525,12 +602,15 @@ BODY = [
               "a Uherskoostrožskem, Veselsko s Moravskopíseckem a Bzeneckem, Strážnicko a Kyjovsko.",
               "L. Tarcalová (2014, 2016) vede zvlášť uherskoostrožské a veselské Dolňácko a Mutěnsko-Hovoransko, v Kyjovsku "
               "rozlišuje jih, sever a Vracov.",
+              "Vracov má i M. Kondrová (sborník Slovácko 2013, s. 90) za samostatný krojový ostrůvek; střih kordulky je podle ní odvozen "
+              "z uherskoostrožského typu.",
               "NÚLK (2000–2002) jmenuje jako subregiony i Veselsko a Uherskoostrožsko a dělí Kyjovsko na severní a jižní."]),
             ("Krojové okrsky",
              ["J. Klvaňa (1899) popsal na Slovácku 28 krojových okrsků a v roce 1918 je sdružil do osmi skupin. Je to jediné "
               "členění se seznamem obcí pro celé Slovácko.",
               "Slovácké muzeum s okrsky pracuje dodnes (M. Kondrová 2004). Část z nich je historická, například žeravský "
-              "a bohuslavský kroj už zanikly."]),
+              "a bohuslavský kroj už zanikly.",
+              "F. Kretz (1924, s. 48 a 50) rozlišuje čtyři velké krojové obvody a 28 variant kroje."]),
         ])],
         mapy=["**Plocek 2002:** čtyři oblasti (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko).",
               "**Malach–Válka 2015, Jeřábek, atlas JMK 2017:** Dolňácko uvnitř nedělí."]),

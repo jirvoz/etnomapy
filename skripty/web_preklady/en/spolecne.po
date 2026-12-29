@@ -100,6 +100,9 @@ msgstr "Sources"
 msgid "R. Jeřábek, J. Vařeka, J. Woitsch: Národopisné regiony 1 : 1 500 000, in Atlas krajiny České republiky (MŽP a VÚKOZ 2009), mapa 122"
 msgstr "R. Jeřábek, J. Vařeka, J. Woitsch: Národopisné regiony 1 : 1 500 000, in Atlas krajiny České republiky (MŽP and VÚKOZ 2009), map 122"
 
+msgid "A. V. Šembera: <1>Základové dialektologie československé</1> (Vídeň 1864) – hranice nářečí a jména obyvatel"
+msgstr "A. V. Šembera: <1>Základové dialektologie československé</1> (Vienna 1864) – dialect boundaries and names of the inhabitants"
+
 msgid "Podrobné doklady k jednotlivým sporným územím: <1>přehled v repozitáři projektu</1>"
 msgstr "Detailed evidence for the individual disputed areas (in Czech): <1>overview in the project repository</1>"
 
@@ -352,6 +355,9 @@ msgstr "{1} municipalities, {2} km²."
 msgid "Všech sedmnáct území podrobně: názory, doklady a detailní mapy"
 msgstr "All seventeen areas in detail: views, evidence and detail maps"
 
+msgid "S. Borovszky (red.): <1>Magyarország vármegyéi és városai</1> (kolem 1896–1911) – kapitoly o lidu po župách"
+msgstr "S. Borovszky (ed.): <1>Magyarország vármegyéi és városai</1> (c. 1896–1911) – chapters on the people, county by county"
+
 msgid "Zařazení v mapě po obcích (kliknutím zvětšit)"
 msgstr "Classification on the map by municipality (click to enlarge; labels in Czech)"
 
@@ -388,6 +394,12 @@ msgstr "F. Bartoš: <1>Dialektologie moravská I</1> (1886)"
 msgid "B. Dudík: <1>Catalog der nationalen Hausindustrie und der Volkstrachten in Mähren</1> (1873)"
 msgstr "B. Dudík: <1>Catalog der nationalen Hausindustrie und der Volkstrachten in Mähren</1> (1873)"
 
+msgid "J. Klvaňa: <1>Z mých zápisků krojových</1> (Časopis Vlasteneckého spolku musejního v Olomouci 29–30, 1912–1913)"
+msgstr "J. Klvaňa: <1>Z mých zápisků krojových</1> (Časopis Vlasteneckého spolku musejního v Olomouci 29–30, 1912–1913)"
+
+msgid "M. Maňáková, L. Matelová, K. Pavlištík, J. Vrtalová: <1>Taneční medailony obcí Valašska</1> (NÚLK 2010) – Slavičín, Rusava a Frenštát"
+msgstr "M. Maňáková, L. Matelová, K. Pavlištík, J. Vrtalová: <1>Taneční medailony obcí Valašska</1> (NÚLK 2010) – Slavičín, Rusava and Frenštát"
+
 msgid "Na sloupec „Malach–Válka“ v tabulkách po katastrech u sporných území (orientační strojové čtení této mapy) se licence CC BY 4.0 nevztahuje."
 msgstr "The CC BY 4.0 licence does not apply to the column “Malach–Válka” in the tables by cadastral area for the disputed areas (an approximate machine reading of that map)."
 
@@ -411,6 +423,12 @@ msgstr "Part of Valašsko"
 
 msgid "K Lašsku"
 msgstr "Part of Lašsko"
+
+msgid "Web obce Trojanovice uvádí kroj valašský a nářečí smíšené, lašské i valašské."
+msgstr "The website of the municipality of Trojanovice describes the costume as Wallachian and the dialect as mixed, both Lach and Wallachian."
+
+msgid "Lašský kroj"
+msgstr "Lach costume"
 
 msgid "valašsko-lašské pomezí (Jelínková)"
 msgstr "Valašsko–Lašsko borderland (Jelínková)"
@@ -474,6 +492,21 @@ msgstr "The area and the numbers of municipalities are calculated from the bound
 
 msgid "Hledat obec nebo katastr"
 msgstr "Find a municipality or cadastral area"
+
+msgid "J. Klvaňa: <1>Kolikerý jest kroj na moravském Slovensku?</1> (Český lid 5, 1896)"
+msgstr "J. Klvaňa: <1>Kolikerý jest kroj na moravském Slovensku?</1> (Český lid 5, 1896)"
+
+msgid "E. Kozlová: <1>O národních krojích moravských</1> (Brno 1893)"
+msgstr "E. Kozlová: <1>O národních krojích moravských</1> (Brno 1893)"
+
+msgid "R. Habartová: <1>Lajbl, marínka, kabát, halena…</1> (Slovácko 53–54, 2011–2012) – mužský svrchní oděv"
+msgstr "R. Habartová: <1>Lajbl, marínka, kabát, halena…</1> (Slovácko 53–54, 2011–2012) – men’s outer garments"
+
+msgid "O. Floriánová: <1>Současný stav původního vesnického stavitelství v oblasti Vlárského průsmyku a okolí</1> (Slovácko 2008)"
+msgstr "O. Floriánová: <1>Současný stav původního vesnického stavitelství v oblasti Vlárského průsmyku a okolí</1> (Slovácko 2008)"
+
+msgid "L. Uhlíková, P. Číhal, J. Káčer: Zlínský kraj v lidové písni – <1>Okres Kroměříž</1>"
+msgstr "L. Uhlíková, P. Číhal, J. Káčer: Zlínský kraj v lidové písni – <1>Okres Kroměříž</1>"
 
 msgid "Kopanice"
 msgstr "Kopanice"

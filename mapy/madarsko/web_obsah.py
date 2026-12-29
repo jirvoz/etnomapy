@@ -104,6 +104,16 @@ PRAMENY = [
     ("I. Páll (JAMÉ 21–23, 1980, s. 43–44, a Néprajz a magyar múzeumokban, 1989, s. 205) – severní Nyírség a Rétköz", ""),
     ("Závěrečná zpráva grantu [OTKA T 042789] (2008) – shrnutí kapitoly o kulturních regionech ze svazku Magyar Néprajz I.1",
      "https://real.mtak.hu/794/"),
+    ("L. Kósa, A. Filep: A magyar nép táji-történeti tagolódása (1983), L. Kósa (1998), J. P. Vas (2008) a B. Andrásfalvy – výňatky v [Táncházas Tudásbázis]",
+     "https://tudasbazis.tanchaz.hu/"),
+    ("A. Paládi-Kovács: [A Barkóság és népe] (Miskolc 1982)",
+     "https://mek.oszk.hu/08100/08102/08102.pdf"),
+    ("I. Gyárfás: [A Jászkunok személyes és birtokviszonyainak történelmi és jogi fejtegetése] (1883) – obce Jászság a Kunság",
+     "https://archive.org/details/ajszkunokszemly00gygoog"),
+    ("S. Borovszky (red.): [Magyarország vármegyéi és városai] (kolem 1896–1911) – kapitoly o lidu po župách",
+     "https://mek.oszk.hu/09500/09536/"),
+    ("I. Göcsei, L. Timaffy: [A Rábaköz térszerkezete] (1988)",
+     "https://regscience.hu/bitstreams/db1dc7dc-a06a-4de7-ae97-def3893d8f5d/download"),
     ("[Magyar Wikipédia] – soupisy obcí krajů Őrség, Göcsej, Rábaköz, Szigetköz, Kemenesalja, Zselic, Völgység, Jászság, Rétköz, "
      "Bodrogköz, Hegyköz a dalších (stav prosinec 2026)", "https://hu.wikipedia.org/"),
 ]
