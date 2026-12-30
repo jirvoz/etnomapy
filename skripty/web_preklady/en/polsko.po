@@ -712,8 +712,8 @@ msgstr "<1>Skorowidz miejscowości Rzeczypospolitej Polskiej, vol. 5: Województ
 msgid "K. D. Kadłubiec: <1>O kształtowaniu kulturowego oblicza cieszyńskiej ziemi</1> (Górnośląskie Studia Socjologiczne 12, 2021)"
 msgstr "K. D. Kadłubiec: <1>O kształtowaniu kulturowego oblicza cieszyńskiej ziemi</1> (Górnośląskie Studia Socjologiczne 12, 2021)"
 
-msgid "H. Rusek: <1>„Inny” Śląsk – południowe rubieże województwa śląskiego</1> (Górnośląskie Studia Socjologiczne)"
-msgstr "H. Rusek: <1>„Inny” Śląsk – południowe rubieże województwa śląskiego</1> (Górnośląskie Studia Socjologiczne)"
+msgid "H. Rusek: <1>„Inny” Śląsk – południowe rubieże województwa śląskiego</1> (Górnośląskie Studia Socjologiczne 5, 2014)"
+msgstr "H. Rusek: <1>„Inny” Śląsk – południowe rubieże województwa śląskiego</1> (Górnośląskie Studia Socjologiczne 5, 2014)"
 
 msgid "Z. Gloger: <1>Geografia historyczna ziem dawnej Polski</1> (Kraków 1900)"
 msgstr "Z. Gloger: <1>Geografia historyczna ziem dawnej Polski</1> (Kraków 1900)"

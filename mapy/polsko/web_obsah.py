@@ -160,7 +160,7 @@ PRAMENY = [
      "https://polona.pl/preview/64ead9c3-84f4-4022-bf55-6ce557877cd6"),
     ("K. D. Kadłubiec: [O kształtowaniu kulturowego oblicza cieszyńskiej ziemi] (Górnośląskie Studia Socjologiczne 12, 2021)",
      "https://doi.org/10.31261/GSS_SN.2021.12.02"),
-    ("H. Rusek: [„Inny” Śląsk – południowe rubieże województwa śląskiego] (Górnośląskie Studia Socjologiczne)",
+    ("H. Rusek: [„Inny” Śląsk – południowe rubieże województwa śląskiego] (Górnośląskie Studia Socjologiczne 5, 2014)",
      "https://journals.us.edu.pl/index.php/GSS_SN/article/download/20174/15694/105534"),
     ("Z. Gloger: [Geografia historyczna ziem dawnej Polski] (Kraków 1900)",
      "https://literat.ug.edu.pl/glogre/0005.htm"),
