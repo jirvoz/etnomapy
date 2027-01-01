@@ -658,8 +658,8 @@ msgstr "<1>Wikipedia</1>: Slovácko, Dolňácko, Horňácko, Podluží, Moravsk�
 msgid "Podnětem k mapě byla Folklorní mapa Moravy (J. Plocek, Gnosis Brno 2002). Její kresbu ani rozvržení nepřebírám. Pro porovnání je po katastrech přečtená (sloupec „Plocek 2002“ u sporných území) a podle ní je zařazení Strání a Březové k Uherskobrodsku (sporné území 2)."
 msgstr "The impulse for the map was Folklorní mapa Moravy (J. Plocek, Gnosis Brno 2002). I do not take over its drawing or its layout. For comparison it has been read by cadastral area (the “Plocek 2002” column for the disputed areas), and the classification of Strání and Březová with Uherskobrodsko follows it (disputed area 2)."
 
-msgid "Etnografická mapa Slovácka, verze z {1}. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
-msgstr "Ethnographic map of Slovácko, version of {1}. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+msgid "Etnografická mapa Slovácka, verze z {1}. © 2026–2027 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Ethnographic map of Slovácko, version of {1}. © 2026–2027 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
 
 msgid "Na mapě Slovácka taková obec není."
 msgstr "There is no such municipality on the map of Slovácko."
@@ -967,11 +967,11 @@ msgstr "B. Žáček (the Hodonín volume, 1935, pp. 88–90) assigns Starý Podd
 msgid "J. Kružík (Kroje na Podluží, asi 1982, mapa) nechává Moravský Žižkov, Velké Bílovice a Čejkovice mimo Podluží."
 msgstr "J. Kružík (Kroje na Podluží, c. 1982, map) leaves Moravský Žižkov, Velké Bílovice and Čejkovice outside Podluží."
 
-msgid "J. Noháč (Břeclavský okres, 1911, s. 34, 38 a 45) má ve Velkých Bílovicích a Moravském Žižkově kroj hanácký. O Žižkově dál píše (s. 268), že kroj je tu dvojí a v nářečí převládá slovácké, obyvatelé si ale říkají Hanáci."
-msgstr "J. Noháč (Břeclavský okres, 1911, pp. 34, 38 and 45) gives the Hanak costume for Velké Bílovice and Moravský Žižkov. Of Žižkov the book also says (p. 268) that two kinds of costume are worn there and that the Slovácko dialect prevails, but that the inhabitants call themselves Hanaks."
+msgid "J. Noháč (Břeclavský okres, 1911, s. 38 a 45) má ve Velkých Bílovicích a Moravském Žižkově kroj hanácký, nářečí je tam podle něj směs podlužáckého a hanáckého (s. 34). O Žižkově dál píše (s. 268), že kroj je tu dvojí a v nářečí převládá slovácké, obyvatelé si ale říkají Hanáci."
+msgstr "J. Noháč (Břeclavský okres, 1911, pp. 38 and 45) gives the Hanak costume for Velké Bílovice and Moravský Žižkov; the dialect there is, according to him, a mixture of the Podluží and Hanak dialects (p. 34). Of Žižkov the book also says (p. 268) that two kinds of costume are worn there and that the Slovácko dialect prevails, but that the inhabitants call themselves Hanaks."
 
-msgid "Hodonský okres (K. Hlavinka, J. Noháč, 1926, s. 25 a 30) uvádí v Čejkovicích kroj hanácký, ve Starém Poddvorově podlužácký."
-msgstr "Hodonský okres (K. Hlavinka, J. Noháč, 1926, pp. 25 and 30) gives the Hanak costume for Čejkovice and the Podluží costume for Starý Poddvorov."
+msgid "Hodonský okres (K. Hlavinka, J. Noháč, 1926, s. 25 a 30) uvádí v Čejkovicích a Novém Poddvorově kroj hanácký, ve Starém Poddvorově podlužácký."
+msgstr "Hodonský okres (K. Hlavinka, J. Noháč, 1926, pp. 25 and 30) gives the Hanak costume for Čejkovice and Nový Poddvorov, and the Podluží costume for Starý Poddvorov."
 
 msgid "Podle Hustopečského okresu (1924, s. 8–9) nosí Rakvice, Bílovice, Žižkov a Čejkovice stejný kroj jako Kobylí a Velké Pavlovice. Nářečí je tu směs podlužáckého a hanáckého."
 msgstr "According to Hustopečský okres (1924, pp. 8–9), Rakvice, Bílovice, Žižkov and Čejkovice wear the same costume as Kobylí and Velké Pavlovice. The dialect here is a mixture of those of Podluží and Haná."
@@ -1681,8 +1681,8 @@ msgstr "Plocek’s map draws them in Haná."
 msgid "Koryčany nechal za vypsanou hranicí Slovácka i Klvaňa v článku z roku 1896 (Český lid, s. 274)."
 msgstr "Klvaňa’s article of 1896 (Český lid, p. 274) also left Koryčany outside its listed boundary of Slovácko."
 
-msgid "L. Uhlíková a kol. (Zlínský kraj v lidové písni IV, 2022, s. 8) počítají Koryčany, Střílky a Zástřizly k jihozápadní Hané v podhůří Chřibů."
-msgstr "L. Uhlíková et al. (Zlínský kraj v lidové písni IV, 2022, p. 8) count Koryčany, Střílky and Zástřizly as part of south-western Haná in the foothills of the Chřiby."
+msgid "R. Habartová (úvod ke svazku Zlínský kraj v lidové písni IV, 2022, s. 8) počítá Koryčany, Střílky a Zástřizly k jihozápadní Hané v podhůří Chřibů."
+msgstr "R. Habartová (introduction to the volume Zlínský kraj v lidové písni IV, 2022, p. 8) counts Koryčany, Střílky and Zástřizly as part of south-western Haná in the foothills of the Chřiby."
 
 msgid "<1>Plocek 2002:</1> Koryčansko v barvě Hané."
 msgstr "<1>Plocek 2002:</1> Koryčansko in the colour of Haná."
@@ -1837,8 +1837,8 @@ msgstr "Part of Valašsko by costume"
 msgid "A. Jeřábková (sborník Slovácko 1968–69) má obě obce na počátku 19. století uvnitř valašského typu oděvu."
 msgstr "A. Jeřábková (Slovácko yearbook 1968–69) places both municipalities within the Wallachian type of clothing at the beginning of the 19th century."
 
-msgid "J. Klvaňa (1916) počítá Pohořelice k valašskému krojovému okrsku Malenovsko."
-msgstr "J. Klvaňa (1916) counts Pohořelice as part of the Wallachian costume district of Malenovsko."
+msgid "J. Klvaňa (1916) počítá obě obce k valašskému krojovému okrsku Malenovsko."
+msgstr "J. Klvaňa (1916) counts both villages as part of the Wallachian costume district of Malenovsko."
 
 msgid "Podřečí zlínské, přechod k Hané"
 msgstr "Zlín subdialect, transition to Haná"

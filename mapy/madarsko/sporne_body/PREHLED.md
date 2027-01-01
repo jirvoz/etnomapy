@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Maďarska
 
-Stav k 27. 12. 2026. Území, na jejichž zařazení nebo rozsahu se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. První území se týkají velkých krajů, další malých krajů a skupin. Čísla hesel u Maďarského národopisného lexikonu (Magyar Néprajzi Lexikon, 1977–1982) odpovídají adresám jeho elektronického vydání. Maďarsko nemá katastry v českém smyslu, tabulky proto uvádějí obce.
+Stav k 1. 1. 2027. Území, na jejichž zařazení nebo rozsahu se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. První území se týkají velkých krajů, další malých krajů a skupin. Čísla hesel u Maďarského národopisného lexikonu (Magyar Néprajzi Lexikon, 1977–1982) odpovídají adresám jeho elektronického vydání. Maďarsko nemá katastry v českém smyslu, tabulky proto uvádějí obce.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -454,7 +454,7 @@ Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj na
 
 **I s údolím Répce a s Tóközem**
 
-- I. Göcsei, L. Timaffy a kol. (A Rábaköz térszerkezete, 1988, s. 7–9) dělí Rábaköz na tři malé kraje: vlastní Rábaköz, údolí Répce a Tóköz. Tóköz podle nich začíná na východ od obcí Bősárkány, Maglóca, Barbacs a Bágyogszovát.
+- I. Göcsei (A Rábaköz térszerkezete, 1988, s. 7–9) dělí Rábaköz z hlediska přírodního zeměpisu na tři malé kraje: vlastní Rábaköz, údolí Répce a Tóköz. Tóköz podle něj začíná na východ od obcí Bősárkány, Maglóca, Barbacs a Bágyogszovát.
 
 ### Společné jméno Vízköz
 
@@ -553,8 +553,8 @@ Ormánság v jihozápadní Baranyi patří k nejznámějším malým krajům. Vy
 | Tengeri | Dél-Dunántúl | Wikipedie; Zentai 1978: Közép-Baranya |
 | Téseny | Dél-Dunántúl | Wikipedie; Zentai 1978: Közép-Baranya |
 | Ózdfalu | Dél-Dunántúl | Wikipedie; Zentai 1978: Közép-Baranya |
+| Ipacsfa | Dél-Dunántúl | Wikipedie; Zentai 1978: Drávaszög |
 | Felsőszentmárton | Dél-Dunántúl | jen Wikipedie |
-| Ipacsfa | Dél-Dunántúl | jen Wikipedie |
 
 Podrobné prameny: [skupiny_zadunaji.md](../skupiny_zadunaji.md), oddíly o jednotlivých krajích.
 
@@ -640,7 +640,7 @@ Völgység v Tolně a Hegyhát v severní Baranyi na sebe plynule navazují. Pra
 
 **Szászvár a Mágocs k různým skupinám**
 
-- J. Zentai (Ethnographia 1978, s. 548–549) počítá Szászvár k maďarské katolické skupině Völgységu, která má sedm obcí, Mágocs ke skupině Baranyazug mezi Hegyhátem a Völgységem.
+- J. Zentai (Ethnographia 1978, s. 548–549) počítá Szászvár k maďarské katolické skupině Völgységu, která má sedm obcí, Mágocs ke skupině Baranyazug na severu Hegyhátu, kulturou mezi hegyhátskou a völgységskou.
 
 ### Zomba
 

@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Polska
 
-Stav k 27. 12. 2026. Polsko nemá jedno uznávané národopisné členění. Mapa má vlastní velké kraje podle historických správních hranic a uvnitř nich skupiny tam, kde prameny vyjmenovávají obce. Tady jsou místa, kde se prameny rozcházejí, a kdo který názor zastává. Jména obcí jsou polsky; řádek tabulky je gmina, u dělených gmin vesnice.
+Stav k 1. 1. 2027. Polsko nemá jedno uznávané národopisné členění. Mapa má vlastní velké kraje podle historických správních hranic a uvnitř nich skupiny tam, kde prameny vyjmenovávají obce. Tady jsou místa, kde se prameny rozcházejí, a kdo který názor zastává. Jména obcí jsou polsky; řádek tabulky je gmina, u dělených gmin vesnice.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -180,7 +180,7 @@ Jih a východ dnešního Lodžského vojvodství popisují prameny jako části 
 
 **Hranice Malopolska a Mazovska v nářečí**
 
-- K. Nitsch (1911, s. 59) vede přes Radom hranici mazovské výslovnosti.
+- K. Nitsch (1911, s. 59) vede hranici mazovské výslovnosti mezi městy Radom a Kielce; Radom je na mazovské straně.
 - Týž autor (1960, podle přehledu nářečí) vymezuje severně od čáry Zwoleń – Opoczno pomezní pás.
 - Pásmo styku obou nářečí sahá podle A. Kowalské (podle přehledu nářečí) k čáře Opoczno – Radom, místy až ke Kielcům.
 
@@ -207,7 +207,7 @@ Jih a východ dnešního Lodžského vojvodství popisují prameny jako části 
 | Inowłódz | Małopolska (Opoczyńskie), přechod: Rawskie | společný kroj s okolím Opoczna (Kolberg 1887) |
 | Cielądz | Mazowsze (Rawskie), přechod: Opoczyńskie | levý břeh Pilice v dosahu opočinského kroje |
 | Lubochnia | Mazowsze (Rawskie), přechod: Opoczyńskie | levý břeh Pilice v dosahu opočinského kroje |
-| Radom | Małopolska | hranice mazovské výslovnosti (Nitsch 1911) |
+| Radom | Małopolska | na mazovské straně hranice výslovnosti (Nitsch 1911) |
 | Kozienice | Małopolska | zvláštní kroj okolí (Kolberg 1887) |
 
 ## 4. Kujavy a jejich okraje
@@ -884,7 +884,7 @@ Horní Slezsko dělí prameny podle kroje a podle nářečí a tato členění s
 **Podle sčítání a jazyka**
 
 - J. Partsch (1896, s. 365) vede hranici moravštiny a polštiny podél Cyny k Bohumínu.
-- J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se tehdy ještě mluvilo česky.
+- J. Vyhlídal (1900, s. 22) uvádí směrem k Hlubčicům 25 osad, kde se tehdy ještě mluvilo česky.
 
 ### Co ukazují mapy
 
@@ -1468,7 +1468,7 @@ Mezi Goraly a Krakovany leží pás přechodných skupin: Kliščáci, Zagórzan
 
 **Podle toho, za koho se lidé mají**
 
-- R. Reinfuss (1946, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke Goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům.
+- R. Reinfuss (1946, s. 244): v Kocierzi a Krzeszowě se hlásili ke Goralům, v Tarnawě Dolné, Mucharzi a Dobré k Lachům. Podle sousedů patřily Rzyki ke Goralům, Targanice a Śleszowice k Lachům.
 - K. Mátyás (1884, s. 1): obyvatelé Sosnowic si říkali Lachové a za Goraly měli už lidi od Lanckorony a Kalwarie dál do hor.
 
 ### Kliščáci a Babohorci

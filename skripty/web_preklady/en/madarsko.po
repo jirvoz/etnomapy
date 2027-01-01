@@ -418,8 +418,8 @@ msgstr "A. Paládi-Kovács: <1>A Barkóság és népe</1> (Miskolc 1982)"
 msgid "I. Gyárfás: <1>A Jászkunok személyes és birtokviszonyainak történelmi és jogi fejtegetése</1> (1883) – obce Jászság a Kunság"
 msgstr "I. Gyárfás: <1>A Jászkunok személyes és birtokviszonyainak történelmi és jogi fejtegetése</1> (1883) – the municipalities of Jászság and Kunság"
 
-msgid "I. Göcsei, L. Timaffy: <1>A Rábaköz térszerkezete</1> (1988)"
-msgstr "I. Göcsei, L. Timaffy: <1>A Rábaköz térszerkezete</1> (1988)"
+msgid "J. Rechnitzer (red.): <1>A Rábaköz térszerkezete</1> (1988)"
+msgstr "J. Rechnitzer (ed.): <1>A Rábaköz térszerkezete</1> (1988)"
 
 msgid "<1>Magyar Wikipédia</1> – soupisy obcí krajů Őrség, Göcsej, Rábaköz, Szigetköz, Kemenesalja, Zselic, Völgység, Jászság, Rétköz, Bodrogköz, Hegyköz a dalších (stav prosinec 2026)"
 msgstr "<1>Magyar Wikipédia</1> – lists of municipalities of the regions of Őrség, Göcsej, Rábaköz, Szigetköz, Kemenesalja, Zselic, Völgység, Jászság, Rétköz, Bodrogköz, Hegyköz and others (as of December 2026)"
@@ -442,8 +442,8 @@ msgstr "The CC BY 4.0 licence does not apply to the classification of municipali
 msgid "Podněty, opravy a dotazy posílejte na <1>etnomapy@kosarky.cz</1>. Zvlášť mě zajímají soupisy obcí národopisných skupin a doklady k okrajům regionů."
 msgstr "Please send suggestions, corrections and questions to <1>etnomapy@kosarky.cz</1>. I am particularly interested in lists of municipalities of ethnographic groups and evidence concerning the edges of the regions."
 
-msgid "Etnografická mapa Maďarska, verze z {1}. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
-msgstr "Ethnographic map of Hungary, version of {1}. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+msgid "Etnografická mapa Maďarska, verze z {1}. © 2026–2027 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Ethnographic map of Hungary, version of {1}. © 2026–2027 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
 
 msgid "17 území Maďarska, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."
 msgstr "17 areas of Hungary on whose classification the sources disagree: the individual views, evidence and detail maps."
@@ -1042,8 +1042,8 @@ msgstr "The Magyar Néprajzi Lexikon (entry 4-809) places it in Sopron County, w
 msgid "I s údolím Répce a s Tóközem"
 msgstr "Including the Répce valley and Tóköz"
 
-msgid "I. Göcsei, L. Timaffy a kol. (A Rábaköz térszerkezete, 1988, s. 7–9) dělí Rábaköz na tři malé kraje: vlastní Rábaköz, údolí Répce a Tóköz. Tóköz podle nich začíná na východ od obcí Bősárkány, Maglóca, Barbacs a Bágyogszovát."
-msgstr "I. Göcsei, L. Timaffy et al. (A Rábaköz térszerkezete, 1988, pp. 7–9) divide Rábaköz into three small regions: Rábaköz proper, the Répce valley and Tóköz. According to them, Tóköz begins east of Bősárkány, Maglóca, Barbacs and Bágyogszovát."
+msgid "I. Göcsei (A Rábaköz térszerkezete, 1988, s. 7–9) dělí Rábaköz z hlediska přírodního zeměpisu na tři malé kraje: vlastní Rábaköz, údolí Répce a Tóköz. Tóköz podle něj začíná na východ od obcí Bősárkány, Maglóca, Barbacs a Bágyogszovát."
+msgstr "I. Göcsei (A Rábaköz térszerkezete, 1988, pp. 7–9) divides Rábaköz by physical geography into three small regions: Rábaköz proper, the Répce valley and Tóköz. According to him, Tóköz begins east of Bősárkány, Maglóca, Barbacs and Bágyogszovát."
 
 msgid "Společné jméno Vízköz"
 msgstr "The common name Vízköz"
@@ -1171,6 +1171,9 @@ msgstr "excluded by Kiss, listed by Wikipedia"
 msgid "Wikipedie; Zentai 1978: Közép-Baranya"
 msgstr "Wikipedia; Zentai 1978: Közép-Baranya"
 
+msgid "Wikipedie; Zentai 1978: Drávaszög"
+msgstr "Wikipedia; Zentai 1978: Drávaszög"
+
 msgid "jen Wikipedie"
 msgstr "only Wikipedia"
 
@@ -1282,8 +1285,8 @@ msgstr "The Magyar Néprajzi Lexikon (entry 2-1222) describes Hegyhát as the pa
 msgid "Szászvár a Mágocs k různým skupinám"
 msgstr "Szászvár and Mágocs in different groups"
 
-msgid "J. Zentai (Ethnographia 1978, s. 548–549) počítá Szászvár k maďarské katolické skupině Völgységu, která má sedm obcí, Mágocs ke skupině Baranyazug mezi Hegyhátem a Völgységem."
-msgstr "J. Zentai (Ethnographia 1978, pp. 548–549) counts Szászvár in the Hungarian Catholic group of Völgység, which has seven municipalities, and Mágocs in the Baranyazug group between Hegyhát and Völgység."
+msgid "J. Zentai (Ethnographia 1978, s. 548–549) počítá Szászvár k maďarské katolické skupině Völgységu, která má sedm obcí, Mágocs ke skupině Baranyazug na severu Hegyhátu, kulturou mezi hegyhátskou a völgységskou."
+msgstr "J. Zentai (Ethnographia 1978, pp. 548–549) counts Szászvár in the Hungarian Catholic group of Völgység, which has seven municipalities, and Mágocs in the Baranyazug group in the north of Hegyhát, whose culture lies between those of Hegyhát and Völgység."
 
 msgid "Zomba"
 msgstr "Zomba"

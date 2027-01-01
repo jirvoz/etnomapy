@@ -169,8 +169,8 @@ msgstr "Describes the people by historical lands and by the parts of partitioned
 msgid "A. Fischer: Lud polski (1926)"
 msgstr "A. Fischer: Lud polski (1926)"
 
-msgid "Osm skupin hlavně podle nářečí: Velkopolané, Łęczycané, Sieradzané, Kujavané, Pomořané, Slezané, Malopolané a Mazuři (obyvatelé Mazovska). Kociewie, Bory Tucholské, chełmińskou a dobrzyńskou zemi i Varmii řadí ke Kujavám. Popisuje jen meziválečné Polsko."
-msgstr "Eight groups, mainly by dialect: Wielkopolanie, Łęczycanie, Sieradzanie, Kujawiacy, Pomorzanie, Ślązacy, Małopolanie and Mazurzy (Masovians). It assigns Kociewie, Bory Tucholskie, the Chełmno and Dobrzyń lands and Warmia to Kujawy. It describes interwar Poland only."
+msgid "Osm skupin hlavně podle nářečí: Velkopolané, Łęczycané, Sieradzané, Kujavané, Pomořané, Slezané, Malopolané a Mazuři (obyvatelé Mazovska). Kociewie, Bory Tucholské, chełmińskou a dobrzyńskou zemi i Varmii řadí ke Kujavám. Popisuje hlavně meziválečné Polsko, zmiňuje ale i skupiny za tehdejší hranicí, například Slovince."
+msgstr "Eight groups, mainly by dialect: Wielkopolanie, Łęczycanie, Sieradzanie, Kujawiacy, Pomorzanie, Ślązacy, Małopolanie and Mazurzy (Masovians). It assigns Kociewie, Bory Tucholskie, the Chełmno and Dobrzyń lands and Warmia to Kujawy. It mainly describes interwar Poland, but also mentions groups beyond its border at that time, such as the Slovincians."
 
 msgid "Atlas polských lidových krojů (od roku 1949)"
 msgstr "Atlas of Polish Folk Costumes (Atlas Polskich Strojów Ludowych, since 1949)"
@@ -637,8 +637,8 @@ msgstr "Limanowa powiat: <1>Etnografia Ziemi Limanowskiej</1> – Lachy od Dobre
 msgid "I. Kulak: <1>Spiskie pogranicza i kontakty językowe</1> (Gwary Dziś 18, 2025)"
 msgstr "I. Kulak: <1>Spiskie pogranicza i kontakty językowe</1> (Gwary Dziś 18, 2025)"
 
-msgid "M. Barwiński: <1>Łemkowszczyzna jako region etniczno-historyczny</1> (Folia Geographica Socio-Oeconomica 2, 1999)"
-msgstr "M. Barwiński: <1>Łemkowszczyzna jako region etniczno-historyczny</1> (Folia Geographica Socio-Oeconomica 2, 1999)"
+msgid "M. Barwiński: <1>Współczesna tożsamość etniczna i kulturowa Łemków na obszarze Łemkowszczyzny – uwarunkowania i konsekwencje</1> (Folia Geographica Socio-Oeconomica 2, 1999)"
+msgstr "M. Barwiński: <1>Współczesna tożsamość etniczna i kulturowa Łemków na obszarze Łemkowszczyzny – uwarunkowania i konsekwencje</1> (Folia Geographica Socio-Oeconomica 2, 1999)"
 
 msgid "A. Wilk: <1>Zmiany w rozmieszczeniu i strukturze ludności łemkowskiej na terenie powiatu nowosądeckiego</1> (Studia Geohistorica 8, 2020)"
 msgstr "A. Wilk: <1>Zmiany w rozmieszczeniu i strukturze ludności łemkowskiej na terenie powiatu nowosądeckiego</1> (Studia Geohistorica 8, 2020)"
@@ -724,8 +724,8 @@ msgstr "O. Kolberg: <1>Lud XV</1> (1882) – the extent of Pałuki"
 msgid "K. Mátyás: <1>Rabsice dawnej puszczy sandomierskiej</1> (Lwów 1905) – lasowské vsi"
 msgstr "K. Mátyás: <1>Rabsice dawnej puszczy sandomierskiej</1> (Lwów 1905) – villages of the Lasowiacy"
 
-msgid "K. Kowalik: <1>Z dorobku polskiej dialektologii w zakresie badania gwary lasowskiej</1> (Studia Linguistica 13, 2018)"
-msgstr "K. Kowalik: <1>Z dorobku polskiej dialektologii w zakresie badania gwary lasowskiej</1> (Studia Linguistica 13, 2018)"
+msgid "K. Kowalik: <1>Z dorobku polskiej dialektologii przełomu XX i XXI wieku w zakresie badania gwary lasowskiej</1> (Studia Linguistica 13, 2018)"
+msgstr "K. Kowalik: <1>Z dorobku polskiej dialektologii przełomu XX i XXI wieku w zakresie badania gwary lasowskiej</1> (Studia Linguistica 13, 2018)"
 
 msgid "L. Bednarczuk: <1>Językowe pogranicza polszczyzny</1> (Gwary Dziś 9, 2017) – Dolinané a Suwalsko"
 msgstr "L. Bednarczuk: <1>Językowe pogranicza polszczyzny</1> (Gwary Dziś 9, 2017) – the Dolinianie and Suwalszczyzna"
@@ -757,8 +757,8 @@ msgstr "<1>The surroundings of Poland</1> (borders between neighbouring states, 
 msgid "Podněty, opravy a dotazy posílejte na <1>etnomapy@kosarky.cz</1>. Zvlášť mě zajímají soupisy obcí národopisných skupin a doklady k okrajům krajů."
 msgstr "Please send suggestions, corrections and questions to <1>etnomapy@kosarky.cz</1>. I am particularly interested in lists of municipalities of ethnographic groups and in evidence concerning the edges of regions."
 
-msgid "Etnografická mapa Polska, verze z {1}. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
-msgstr "Ethnographic map of Poland, version of {1}. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+msgid "Etnografická mapa Polska, verze z {1}. © 2026–2027 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Ethnographic map of Poland, version of {1}. © 2026–2027 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
 
 msgid "31 území Polska, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."
 msgstr "31 areas of Poland on whose classification the sources disagree: the individual views, evidence and detail maps."
@@ -967,8 +967,8 @@ msgstr "The Radom area and Kozienice"
 msgid "Hranice Malopolska a Mazovska v nářečí"
 msgstr "Boundary between Małopolska and Mazowsze in dialect"
 
-msgid "K. Nitsch (1911, s. 59) vede přes Radom hranici mazovské výslovnosti."
-msgstr "K. Nitsch (1911, p. 59) runs the boundary of Masovian pronunciation through Radom."
+msgid "K. Nitsch (1911, s. 59) vede hranici mazovské výslovnosti mezi městy Radom a Kielce; Radom je na mazovské straně."
+msgstr "K. Nitsch (1911, p. 59) places the boundary of the Masovian pronunciation between Radom and Kielce; Radom is on the Masovian side."
 
 msgid "Týž autor (1960, podle přehledu nářečí) vymezuje severně od čáry Zwoleń – Opoczno pomezní pás."
 msgstr "The same author (1960, according to the dialect overview) defines a borderland belt north of the line Zwoleń – Opoczno."
@@ -1018,8 +1018,8 @@ msgstr "costume shared with the Opoczno area (Kolberg 1887)"
 msgid "levý břeh Pilice v dosahu opočinského kroje"
 msgstr "left bank of the Pilica within reach of the Opoczno costume"
 
-msgid "hranice mazovské výslovnosti (Nitsch 1911)"
-msgstr "boundary of Masovian pronunciation (Nitsch 1911)"
+msgid "na mazovské straně hranice výslovnosti (Nitsch 1911)"
+msgstr "on the Masovian side of the pronunciation boundary (Nitsch 1911)"
 
 msgid "zvláštní kroj okolí (Kolberg 1887)"
 msgstr "distinct costume of the area (Kolberg 1887)"
@@ -1972,8 +1972,8 @@ msgstr "By census and language"
 msgid "J. Partsch (1896, s. 365) vede hranici moravštiny a polštiny podél Cyny k Bohumínu."
 msgstr "J. Partsch (1896, p. 365) runs the boundary between Moravian and Polish along the Cyna towards Bohumín."
 
-msgid "J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se tehdy ještě mluvilo česky."
-msgstr "J. Vyhlídal (1900, pp. 22–23) lists 25 villages near Kietrz where Czech was still spoken at that time."
+msgid "J. Vyhlídal (1900, s. 22) uvádí směrem k Hlubčicům 25 osad, kde se tehdy ještě mluvilo česky."
+msgstr "J. Vyhlídal (1900, p. 22) lists 25 settlements towards Głubczyce where Czech was still spoken at that time."
 
 msgid "<1>Tato mapa</1> vyznačuje Moravce po vesnicích podle Kowalského; na Hlubčicku jako stav do roku 1945. Tworków a Bieńkowice mají šrafu přechodu. Krojové oblasti nekreslí, protože prameny uvádějí jen slovní meze, ne výčty obcí."
 msgstr "<1>This map</1> marks the Morawcy (Moravians) village by village according to Kowalski; in the Głubczyce area it shows the situation before 1945. Tworków and Bieńkowice have transition hatching. It does not draw costume areas, because the sources give only their limits in words, not lists of municipalities."
@@ -2785,8 +2785,8 @@ msgstr "W. Pol (1851) and S. Udziela (according to Reinfuss) also count a large 
 msgid "Podle toho, za koho se lidé mají"
 msgstr "By self-identification"
 
-msgid "R. Reinfuss (1946, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke Goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům."
-msgstr "R. Reinfuss (1946, p. 244): in Kocierz, Rzyki and Krzeszów people identified as Gorals, in Targanice, Śleszowice, Tarnawa Dolna, Mucharz and Dobra as Lachy."
+msgid "R. Reinfuss (1946, s. 244): v Kocierzi a Krzeszowě se hlásili ke Goralům, v Tarnawě Dolné, Mucharzi a Dobré k Lachům. Podle sousedů patřily Rzyki ke Goralům, Targanice a Śleszowice k Lachům."
+msgstr "R. Reinfuss (1946, p. 244): in Kocierz and Krzeszów people identified as Gorals, in Tarnawa Dolna, Mucharz and Dobra as Lachy. Rzyki was counted as Goral, and Targanice and Śleszowice as Lachy, by their neighbours."
 
 msgid "K. Mátyás (1884, s. 1): obyvatelé Sosnowic si říkali Lachové a za Goraly měli už lidi od Lanckorony a Kalwarie dál do hor."
 msgstr "K. Mátyás (1884, p. 1): the inhabitants of Sosnowice called themselves Lachs, and for them the people from Lanckorona and Kalwaria on into the mountains were already Gorals."

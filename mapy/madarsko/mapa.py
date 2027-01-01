@@ -10,8 +10,8 @@ STATUS_ZDROJ = ("helységnévtáru KSH", "(Forrás: KSH, CC BY 4.0)")
 PORADI = 6
 NA_WEB = True
 
-VERZE = "prosinec 2026"
-DATUM = "27. 12. 2026"
+VERZE = "leden 2027"
+DATUM = "1. 1. 2027"
 
 # --- zobrazení a výřez
 STRED_TM = (19.50, 47.15)

@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Moravy a Slezska
 
-Stav k 27. 12. 2026. Území, na jejichž zařazení se prameny o národopisném členění Moravy a Slezska neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“. Okraje Slovácka popisuje [přehled u jeho mapy](../../slovacko/sporne_body/PREHLED.md).
+Stav k 1. 1. 2027. Území, na jejichž zařazení se prameny o národopisném členění Moravy a Slezska neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“. Okraje Slovácka popisuje [přehled u jeho mapy](../../slovacko/sporne_body/PREHLED.md).
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -43,7 +43,7 @@ Jihozápad Moravy od Kunštátu a Tišnova přes Velké Meziříčí a Třebíč
 - R. Jeřábek popisuje Horácko s Podhoráckem společně a Svobodovu hranici označuje za umělou; upozorňuje, že sám Svoboda v monografii o Horácku zpracoval i doklady z Podhorácka.
 - K. J. Jurende (1815) uvádí Horáky a Podhoráky společně a připisuje jim víc než třetinu země.
 - J. Klvaňa (1897, s. 224) dělí lidové kroje na hanácký, valašský, slovácký a horácký; Podhoráky zvlášť nejmenuje.
-- Popis Tišnovska (1908, s. 48) mluví jen o Horácích: „Naše hejtmanství obydleno je Horáky.“
+- Popis Tišnovska (1908, s. 48) mluví jen o Horácích: „Naše hejtmanství obydleno je Horáky“.
 
 **Podhorácko jako přechod k Hané**
 
@@ -119,7 +119,7 @@ Okolí Brna leží mezi Hanou, Podhoráckem a Slováckem. Prameny se neshodnou, 
 
 - Podle nářečí: A. V. Šembera (1864, s. 42) klade střed horského různořečí mimo jiné k Černé Hoře, Rájci, Kuřimi a Veveří. Směrem k Bučovicům a Ždánicům podle něj slábne a Horáci tamním lidem říkají Doláci.
 - F. Bartoš (1897, s. 178) počítá k Horákům obyvatele celého povodí Svratky a Svitavy.
-- Podle kroje: J. Klvaňa mluví o „Brněnsku horáckém“ ([1907], s. 14–15). V Lulči popisuje „již kroj horácký“, v Milonicích u Bučovic kroj víc hanácký než horácký (1912, s. 109 a 111).
+- Podle kroje: J. Klvaňa mluví o „Brněnsku horáckém“ ([1907], s. 13). V Lulči popisuje „již kroj horácký“, v Milonicích u Bučovic kroj víc hanácký než horácký (1912, s. 109 a 111).
 - Uvnitř hranice Horáků by okolí Brna leželo i na mapě J. Bayera z první poloviny 19. století, jak ji popisuje R. Jeřábek (Národopisná revue 1–2/1994, s. 6).
 
 ### Rozsah
@@ -545,7 +545,7 @@ Mezi Hodslavicemi, Frenštátem a Hukvaldy se setkává valašský kroj a pastev
 - Kroj: podle R. Jeřábka (Národopisná revue 1/2002, s. 9; Vlastivěda moravská 2000, s. 26) se Frenštátsko od ostatního Lašska liší a blíží se Rožnovsku.
 - J. Válek počítá Frenštát k severnímu Valašsku, Z. Jelínková (NÚLK, Valašsko, s. 3) uvádí Frenštátsko mezi jeho podoblastmi.
 - K. J. Jurende vedl valašskou hranici ještě severněji, přes Frenštát a Místek.
-- M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku. Cituje i Z. Jelínkovou (1991), podle které je Frenštátsko s Tichou a Trojanovicemi nejsevernější částí Valašska.
+- M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že se dnešní etnologové přiklánějí k závěru brněnského sjezdu z roku 1924: Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku. Cituje i Z. Jelínkovou (1991), podle které je Frenštátsko s Tichou a Trojanovicemi nejsevernější částí Valašska.
 - Rukopis z 30. let 19. století (cituje M. Maňáková podle J. Štiky, Taneční medailony obcí Valašska, s. 71) počítá k Valachům obce kolem řeky Ostravice a u Trojanovic, k Lachům okolí Frýdku a Brušperku.
 - Podle J. Felixe (Frenštátský okres, 1908) se obyvatelé Frenštátu sami nazývají Valachy a jméno Lach dávají sousedům. Pro Trojanovské jsou Lachy lidé z Kozlovic (už F. Bartoš 1886, s. 97).
 

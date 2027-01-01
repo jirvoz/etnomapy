@@ -51,7 +51,7 @@ BODY = [
               "v monografii o Horácku zpracoval i doklady z Podhorácka.",
               "K. J. Jurende (1815) uvádí Horáky a Podhoráky společně a připisuje jim víc než třetinu země.",
               "J. Klvaňa (1897, s. 224) dělí lidové kroje na hanácký, valašský, slovácký a horácký; Podhoráky zvlášť nejmenuje.",
-              "Popis Tišnovska (1908, s. 48) mluví jen o Horácích: „Naše hejtmanství obydleno je Horáky.“"]),
+              "Popis Tišnovska (1908, s. 48) mluví jen o Horácích: „Naše hejtmanství obydleno je Horáky“."]),
             ("Podhorácko jako přechod k Hané",
              ["A. Maniak (1838) popisuje Podhoráky jako přechod od Horáků k Hanákům.",
               "R. Jeřábek připomíná, že vliv hanáckého nářečí i kultury sahal v 17. a 18. století dál na západ."]),
@@ -102,7 +102,7 @@ BODY = [
              ["Podle nářečí: A. V. Šembera (1864, s. 42) klade střed horského různořečí mimo jiné k Černé Hoře, Rájci, Kuřimi a Veveří. "
               "Směrem k Bučovicům a Ždánicům podle něj slábne a Horáci tamním lidem říkají Doláci.",
               "F. Bartoš (1897, s. 178) počítá k Horákům obyvatele celého povodí Svratky a Svitavy.",
-              "Podle kroje: J. Klvaňa mluví o „Brněnsku horáckém“ ([1907], s. 14–15). V Lulči popisuje „již kroj horácký“, v Milonicích "
+              "Podle kroje: J. Klvaňa mluví o „Brněnsku horáckém“ ([1907], s. 13). V Lulči popisuje „již kroj horácký“, v Milonicích "
               "u Bučovic kroj víc hanácký než horácký (1912, s. 109 a 111).",
               "Uvnitř hranice Horáků by okolí Brna leželo i na mapě J. Bayera z první poloviny 19. století, jak ji popisuje R. Jeřábek "
               "(Národopisná revue 1–2/1994, s. 6)."])]),
@@ -400,8 +400,8 @@ BODY = [
               "a blíží se Rožnovsku.",
               "J. Válek počítá Frenštát k severnímu Valašsku, Z. Jelínková (NÚLK, Valašsko, s. 3) uvádí Frenštátsko mezi jeho podoblastmi.",
               "K. J. Jurende vedl valašskou hranici ještě severněji, přes Frenštát a Místek.",
-              "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že Frenštátsko patří nářečím k Lašsku, národopisně "
-              "spíš k Valašsku. Cituje i Z. Jelínkovou (1991), podle které je Frenštátsko s Tichou a Trojanovicemi nejsevernější částí "
+              "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že se dnešní etnologové přiklánějí k závěru "
+              "brněnského sjezdu z roku 1924: Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku. Cituje i Z. Jelínkovou (1991), podle které je Frenštátsko s Tichou a Trojanovicemi nejsevernější částí "
               "Valašska.",
               "Rukopis z 30. let 19. století (cituje M. Maňáková podle J. Štiky, Taneční medailony obcí Valašska, s. 71) počítá k "
               "Valachům obce kolem řeky Ostravice a u Trojanovic, k Lachům okolí Frýdku a Brušperku.",

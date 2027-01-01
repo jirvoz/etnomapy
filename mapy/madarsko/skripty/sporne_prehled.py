@@ -248,8 +248,8 @@ BODY = [
                 ("Mezi Rábou, Hanságem a lesem Nagyerdő",
                  [f"{MNL} (heslo 4-809) ho klade do Šoproňské župy se středisky Kapuvár a Csorna, obce nevypočítává."]),
                ("I s údolím Répce a s Tóközem",
-                ["I. Göcsei, L. Timaffy a kol. (A Rábaköz térszerkezete, 1988, s. 7–9) dělí Rábaköz na tři malé kraje: vlastní Rábaköz, "
-                 "údolí Répce a Tóköz. Tóköz podle nich začíná na východ od obcí Bősárkány, Maglóca, Barbacs a Bágyogszovát."])]),
+                ["I. Göcsei (A Rábaköz térszerkezete, 1988, s. 7–9) dělí Rábaköz z hlediska přírodního zeměpisu na tři malé kraje: vlastní Rábaköz, "
+                 "údolí Répce a Tóköz. Tóköz podle něj začíná na východ od obcí Bősárkány, Maglóca, Barbacs a Bágyogszovát."])]),
             ("Společné jméno Vízköz", [
                 ("Tóköz se Szigetközem a Csilizközem", [f"{MNL} (heslo 5-1425) zaznamenává toto lidové jméno. Csilizköz leží na Slovensku."]),
               ("Kóny a jeho sousedé",
@@ -293,7 +293,8 @@ BODY = [
             (["Drávakeresztúr", "Drávasztára"], "Kiss vylučuje, Wikipedie uvádí"),
             (["Gilvánfa", "Királyegyháza", "Kisasszonyfa", "Magyartelek", "Sumony", "Hegyszentmárton", "Ózdfalu", "Tengeri", "Téseny"],
              "Wikipedie; Zentai 1978: Közép-Baranya"),
-            (["Felsőszentmárton", "Ipacsfa"], "jen Wikipedie")]),
+            (["Ipacsfa"], "Wikipedie; Zentai 1978: Drávaszög"),
+            (["Felsőszentmárton"], "jen Wikipedie")]),
     dict(
         kod="10_somogy_zselic", cislo="10", nazev="Belső-Somogy, Külső-Somogy a Zselic",
         podklady=[ZADUNAJI],
@@ -334,7 +335,7 @@ BODY = [
              [f"{MNL} (heslo 2-1222) popisuje Hegyhát jako Baranyu severně od Mecseku mezi Zselicem a Völgységem. Obce nejmenuje; Völgység klade jiné heslo (5-1468) do Tolny."]),
            ("Szászvár a Mágocs k různým skupinám",
             ["J. Zentai (Ethnographia 1978, s. 548–549) počítá Szászvár k maďarské katolické skupině Völgységu, která má sedm obcí, "
-             "Mágocs ke skupině Baranyazug mezi Hegyhátem a Völgységem."])]),
+             "Mágocs ke skupině Baranyazug na severu Hegyhátu, kulturou mezi hegyhátskou a völgységskou."])]),
             ("Zomba", [
                 ("K Völgységu", [f"Uvádí ji {MNL} (heslo 5-1468)."]),
                 ("Mimo Völgység", [f"Ve výčtu maďarské Wikipedie chybí."])]),

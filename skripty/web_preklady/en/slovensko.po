@@ -508,8 +508,8 @@ msgstr "<1>Water bodies, roads, railways, settlements, peaks and borders of neig
 msgid "Podněty, opravy a dotazy posílejte na <1>etnomapy@kosarky.cz</1>."
 msgstr "Please send suggestions, corrections and questions to <1>etnomapy@kosarky.cz</1>."
 
-msgid "Etnografická mapa Slovenska, verze z {1}. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
-msgstr "Ethnographic map of Slovakia, version of {1}. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+msgid "Etnografická mapa Slovenska, verze z {1}. © 2026–2027 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Ethnographic map of Slovakia, version of {1}. © 2026–2027 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
 
 msgid "17 území Slovenska, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."
 msgstr "17 areas of Slovakia on whose classification the sources disagree: individual views, evidence and detail maps."
@@ -643,8 +643,8 @@ msgstr "<1>Kultúrne regióny Slovenska</1> (2025) has it as a region of its own
 msgid "Maďarský národopisný lexikon (heslo Csallóköz) ho vymezuje mezi Dunajem a Malým Dunajem od Bratislavy ke Komárnu."
 msgstr "The Hungarian Ethnographic Encyclopaedia (Magyar Néprajzi Lexikon, entry Csallóköz) defines it as lying between the Danube and the Malý Dunaj from Bratislava to Komárno."
 
-msgid "E. Pápay (Komárenská župa, 1907, s. 165) odlišuje Žitný ostrov od hurbanovského okresu."
-msgstr "E. Pápay (Komárno County, 1907, p. 165) distinguishes Žitný ostrov from the Hurbanovo district."
+msgid "E. Pápay (Komárenská župa, 1907, s. 165) odlišuje Žitný ostrov od okresu Dvory nad Žitavou, kam patřilo i Hurbanovo."
+msgstr "E. Pápay (Komárno County, 1907, p. 165) distinguishes Žitný ostrov from the Dvory nad Žitavou district, to which Hurbanovo also belonged."
 
 msgid "Horní a dolní ostrov"
 msgstr "Upper and lower island"

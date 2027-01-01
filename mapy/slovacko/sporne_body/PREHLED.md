@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Slovácka
 
-Území, na jejichž zařazení se prameny o národopisném členění Slovácka neshodnou, stav k 27. 12. 2026. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají (kroj, nářečí, tanec, správa, dnešní praxe), a co ukazují čtyři mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí u každého území detail a sloupec „v mapě“. Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1829 řádků ze 196 pramenů).
+Území, na jejichž zařazení se prameny o národopisném členění Slovácka neshodnou, stav k 1. 1. 2027. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají (kroj, nářečí, tanec, správa, dnešní praxe), a co ukazují čtyři mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí u každého území detail a sloupec „v mapě“. Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1829 řádků ze 196 pramenů).
 
 ## Přehled
 
@@ -167,8 +167,8 @@ Mezi Podivínem a Čejkovicemi leží pás obcí (Velké Bílovice, Moravský Ž
 - Živá praxe: v Bílovicích se tančí zavádka, tanečníci z Bílovic a Rakvic soutěží ve verbuňku za Hanácké Slovácko. Chasa v Moravském Žižkově nosí kroj Hanáckého Slovácka a tančí zavádku; dětský soubor Žižkovjánek se učí tance „z velké části z Hanáckého Slovácka“ (program festivalu Kraj beze stínu 2023).
 - B. Žáček (sborník Hodonín, 1935, s. 88–90) řadí Starý Poddvorov a Moravský Žižkov ke kroji hanácko-slovenskému.
 - J. Kružík (Kroje na Podluží, asi 1982, mapa) nechává Moravský Žižkov, Velké Bílovice a Čejkovice mimo Podluží.
-- J. Noháč (Břeclavský okres, 1911, s. 34, 38 a 45) má ve Velkých Bílovicích a Moravském Žižkově kroj hanácký. O Žižkově dál píše (s. 268), že kroj je tu dvojí a v nářečí převládá slovácké, obyvatelé si ale říkají Hanáci.
-- Hodonský okres (K. Hlavinka, J. Noháč, 1926, s. 25 a 30) uvádí v Čejkovicích kroj hanácký, ve Starém Poddvorově podlužácký.
+- J. Noháč (Břeclavský okres, 1911, s. 38 a 45) má ve Velkých Bílovicích a Moravském Žižkově kroj hanácký, nářečí je tam podle něj směs podlužáckého a hanáckého (s. 34). O Žižkově dál píše (s. 268), že kroj je tu dvojí a v nářečí převládá slovácké, obyvatelé si ale říkají Hanáci.
+- Hodonský okres (K. Hlavinka, J. Noháč, 1926, s. 25 a 30) uvádí v Čejkovicích a Novém Poddvorově kroj hanácký, ve Starém Poddvorově podlužácký.
 - Podle Hustopečského okresu (1924, s. 8–9) nosí Rakvice, Bílovice, Žižkov a Čejkovice stejný kroj jako Kobylí a Velké Pavlovice. Nářečí je tu směs podlužáckého a hanáckého.
 
 **Moravský Žižkov, Nový Poddvorov a Podivín k Podluží**
@@ -656,7 +656,7 @@ Koryčany s dnešními částmi Blišice, Lískovec a Jestřabice leží v okres
 - NÚLK (2000) označuje území severně od Kyjovska jako „jižní Hanou“; seznam obcí Slovácka z roku 2004 je neuvádí.
 - Plockova mapa je kreslí do Hané.
 - Koryčany nechal za vypsanou hranicí Slovácka i Klvaňa v článku z roku 1896 (Český lid, s. 274).
-- L. Uhlíková a kol. (Zlínský kraj v lidové písni IV, 2022, s. 8) počítají Koryčany, Střílky a Zástřizly k jihozápadní Hané v podhůří Chřibů.
+- R. Habartová (úvod ke svazku Zlínský kraj v lidové písni IV, 2022, s. 8) počítá Koryčany, Střílky a Zástřizly k jihozápadní Hané v podhůří Chřibů.
 
 ### Co ukazují mapy
 
@@ -773,7 +773,7 @@ Napajedla, Spytihněv, Komárov a Šarovy počítají ke Slovácku všechny pram
 **K Valašsku podle kroje**
 
 - A. Jeřábková (sborník Slovácko 1968–69) má obě obce na počátku 19. století uvnitř valašského typu oděvu.
-- J. Klvaňa (1916) počítá Pohořelice k valašskému krojovému okrsku Malenovsko.
+- J. Klvaňa (1916) počítá obě obce k valašskému krojovému okrsku Malenovsko.
 
 **Podřečí zlínské, přechod k Hané**
 

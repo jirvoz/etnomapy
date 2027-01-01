@@ -10,8 +10,8 @@ STATUS_ZDROJ = ("PRG", "(GUGiK)")
 PORADI = 7
 NA_WEB = True
 
-VERZE = "prosinec 2026"
-DATUM = "27. 12. 2026"
+VERZE = "leden 2027"
+DATUM = "1. 1. 2027"
 
 # --- zobrazení a výřez
 STRED_TM = (19.40, 52.00)

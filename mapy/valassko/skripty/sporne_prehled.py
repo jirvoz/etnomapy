@@ -339,8 +339,8 @@ BODY = [
                   "Klabusay (1892) i Válek (1910) je mají uvnitř, Václavek (1898) v podoblasti Kelecko.",
                   "F. Táborský (Almanach Valašského roku 1925, s. 4) přidal k Valašsku i bystřický okres, a to kvůli Rusavě a "
                   "Rajnochovicím.",
-                  "L. Uhlíková a kol. (Zlínský kraj v lidové písni IV, 2022, s. 8) řadí podle lidové kultury k Valašsku Rajnochovice, "
-                  "Podhradní Lhotu i Chvalčov."]),
+                  "R. Habartová (úvod ke svazku Zlínský kraj v lidové písni IV, 2022, s. 8) řadí podle lidové kultury k Valašsku "
+                  "Rajnochovice, Podhradní Lhotu i Chvalčov."]),
                 ("Okraj Valašska",
                  ["Štika (1973) u Rajnochovic nerozhoduje, zda patří k jádru, nebo k okraji; na mapě jsou stejně jako Podhradní Lhota na okraji.",
                   "Nerozhodnuté je nechávají i Taneční medailony obcí Valašska, NÚLK 2010 (s. 37)."]),
@@ -389,7 +389,7 @@ BODY = [
                   "Popis hranického okresu ve Vlastivědě moravské (1909, s. 34) uvádí v okolí Kelče vlastní různořečí. Na jihu a západě "
                   "s ním sousedí hanáčtina, na východě valaština.",
                   "Valašské muzeum v přírodě (2015) ho zpracovává s Valašskem jako přilehlé území.",
-                  "L. Uhlíková a kol. (Zlínský kraj v lidové písni, 2021) počítají Kelečsko k okrajovým oblastem Valašska."])]),
+                  "R. Habartová (úvod ke svazku Zlínský kraj v lidové písni III, 2021) počítá Kelečsko k okrajovým oblastem Valašska."])]),
             ("Kunovice, Police a Komárno", [
                 ("K Valašsku",
                  ["B. Dudík (1873) má Police jako hraniční obec Valachů; podle Bartoše (1886) jsou valašským sousedstvím keleckého nářečí.",
@@ -507,8 +507,8 @@ BODY = [
                   "Valašské muzeum v přírodě (2015) má Frenštátsko jako přilehlé území.",
                   "D. Stránská (Naše Valašsko 1948) popisuje frenštátský kroj jako vlastní typ s vazbami na Kravařsko.",
                   "J. Felix (1908, s. 118): Frenštát leží na přechodu valašského nářečí v lašské.",
-                  "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72): Frenštátsko patří nářečím k Lašsku, národopisně spíš "
-                  "k Valašsku.",
+                  "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že se dnešní etnologové přiklánějí k závěru "
+                  "brněnského sjezdu z roku 1924: Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku.",
                   "Web obce Trojanovice uvádí kroj valašský a nářečí smíšené, lašské i valašské."])]),
             ("Hodslavice, Hostašovice, Mořkov a Veřovice", [
                 ("K Valašsku",

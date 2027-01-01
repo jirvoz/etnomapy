@@ -18,9 +18,9 @@ ZDROJE = ("Dane źródłowe: granice gmin i obrębów – Państwowy Rejestr Gra
           "Historii PAN (CC BY 4.0, ze zmianami) · rzeźba terenu: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus "
           "Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Organizacje "
           "odpowiedzialne za program Copernicus nie ponoszą odpowiedzialności za jakiekolwiek wykorzystanie Copernicus WorldDEM-30. · "
-          "Mapa © 2026 Etnomapy Kosárky.cz, licencja CC BY 4.0. Odnośniki do licencji i dane pochodne z OpenStreetMap: "
+          "Mapa © 2026–2027 Etnomapy Kosárky.cz, licencja CC BY 4.0. Odnośniki do licencji i dane pochodne z OpenStreetMap: "
           f"{WEB}/#licence")
-POZN = ("Wydanie z grudnia 2026 · podział własny na podstawie literatury etnograficznej. Granice dużych regionów są przybliżone: biegną "
+POZN = ("Wydanie ze stycznia 2027 · podział własny na podstawie literatury etnograficznej. Granice dużych regionów są przybliżone: biegną "
         "po granicach dzisiejszych gmin, według historycznych granic administracyjnych. Grupy wewnątrz regionów zaznaczono tylko tam, gdzie "
         "źródło wymienia ich miejscowości lub wyznacza ich zasięg. Stan z około 1900 roku, a w regionach zakreskowanych – sprzed wymiany "
         "ludności w latach 40. XX wieku.")

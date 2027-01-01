@@ -182,7 +182,7 @@ použít v dalších materiálech: {e(nazvy)}. U každé mapy najdete PDF pro ti
 <h2>Licence a podkladová data</h2>
 <dl class="tiraz">
 <dt id="licence">Vlastní mapy, texty a tabulky</dt>
-<dd>© 2026 Etnomapy Kosárky.cz, licence {CC_BY} (uveďte zdroj; užít je smíte i komerčně).</dd>
+<dd>© 2026–2027 Etnomapy Kosárky.cz, licence {CC_BY} (uveďte zdroj; užít je smíte i komerčně).</dd>
 <dt>Podkladová data</dt>
 <dd>Podkladová data mají vlastní licence a jejich podmínky platí dál. Každá mapa má jejich seznam, povinná uvedení zdrojů
 a data odvozená z OpenStreetMap na své stránce: {licence}.</dd>

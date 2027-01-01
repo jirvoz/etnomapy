@@ -177,7 +177,7 @@ Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na n
           (f"{round(100 * po_1945 / plocha)} %", "území se po roce 1945 nově osídlilo (na mapě šrafou)")])}
 {regiony}
 <p class="pozn">Šrafa označuje tyto regiony: {W.e(", ".join(MAPA.PO_1945))}. Žilo zde převážně německé obyvatelstvo.
-Jeho vysídlení po roce 1945 přerušil místní tradici. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů.</p>"""),
+Jeho vysídlení po roce 1945 přerušilo místní tradici. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů.</p>"""),
 
         ("deleni", "Různá dělení", "Jak Moravu dělí prameny", f"""<p>Národopisné oblasti nemají ostré hranice a prameny se liší v tom, kolik jich je
 i kam sahají. Pořadí nevyjadřuje jejich váhu.</p>

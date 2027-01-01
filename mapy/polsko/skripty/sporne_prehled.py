@@ -100,7 +100,7 @@ BODY = [
             ("Rawsko", [("Samostatná mazovská skupina", [f"{KAM}, s. 103) má Mazury rawské jako jednu ze tří menších skupin na jihu Mazovska."])]),
             ("Okolí Radomi a Kozienic", [
                 ("Hranice Malopolska a Mazovska v nářečí",
-                 [f"{NITSCH}, s. 59) vede přes Radom hranici mazovské výslovnosti.",
+                 [f"{NITSCH}, s. 59) vede hranici mazovské výslovnosti mezi městy Radom a Kielce; Radom je na mazovské straně.",
                   "Týž autor (1960, podle přehledu nářečí) vymezuje severně od čáry Zwoleń – Opoczno pomezní pás.",
                   "Pásmo styku obou nářečí sahá podle A. Kowalské (podle přehledu nářečí) k čáře Opoczno – Radom, místy až ke Kielcům."]),
                 ("Malopolsko s vlivem Mazovska", [f"{KAM}, s. 27) tak popisuje kroj a kulturu v bývalém radomském pralese.",
@@ -114,7 +114,7 @@ BODY = [
             (["k:Królowa Wola"], "soubor se hlásí k Rawsku (2015)"),
             (["k:Inowłódz"], "společný kroj s okolím Opoczna (Kolberg 1887)"),
             (["Cielądz", "Lubochnia"], "levý břeh Pilice v dosahu opočinského kroje"),
-            (["Radom"], "hranice mazovské výslovnosti (Nitsch 1911)"),
+            (["Radom"], "na mazovské straně hranice výslovnosti (Nitsch 1911)"),
             (["Kozienice"], "zvláštní kroj okolí (Kolberg 1887)")]),
     dict(
         kod="04_kujawy", cislo="4", nazev="Kujavy a jejich okraje",
@@ -428,7 +428,7 @@ BODY = [
                  ["K. Dejna (1949, podle Kowalského, s. 118) počítá k lašskému nářečí i Tworków a Bieńkowice, které se s Moravci neztotožňovaly."]),
                 ("Podle sčítání a jazyka",
                  ["J. Partsch (1896, s. 365) vede hranici moravštiny a polštiny podél Cyny k Bohumínu.",
-                  "J. Vyhlídal (1900, s. 22–23) uvádí u Kietrze 25 obcí, kde se tehdy ještě mluvilo česky."])])],
+                  "J. Vyhlídal (1900, s. 22) uvádí směrem k Hlubčicům 25 osad, kde se tehdy ještě mluvilo česky."])])],
         mapy=["**Tato mapa** vyznačuje Moravce po vesnicích podle Kowalského; na Hlubčicku jako stav do roku 1945. Tworków a Bieńkowice mají šrafu přechodu. "
               "Krojové oblasti nekreslí, protože prameny uvádějí jen slovní meze, ne výčty obcí."],
         vyrez=(["#Morawcy", "#Morawcy (do 1945)", "#Głubczyckie", "k:Tworków"], 6),
@@ -697,7 +697,7 @@ BODY = [
                  [f"{REIN}, s. 250–251) vede hranici pro konec 19. století mimo jiné přes Szczyrk, Pietrzykowice, Krzeszów, Suchou, Maków, Trzebunii, Pcim, Kasinu Wielkou, Jurków a Łącko.",
                   "Severně od ní má přechodný pás, například Wilkowice, Łodygowice, Targanice, Ponikiew, Mucharz, Stryszów, Harbutowice, Dobrou a Słopnice. Domnívá se, že byl původně goralský."]),
                 ("Dál na sever", [f"{POL}) a S. Udziela (podle Reinfusse) počítají ke Goralům i velkou část tohoto pásu a Lachy sądecké."]),
-                ("Podle toho, za koho se lidé mají", [f"{REIN}, s. 244): v Kocierzi, Rzykách a Krzeszowě se hlásili ke Goralům, v Targanicích, Śleszowicích, Tarnawě Dolné, Mucharzi a Dobré k Lachům.",
+                ("Podle toho, za koho se lidé mají", [f"{REIN}, s. 244): v Kocierzi a Krzeszowě se hlásili ke Goralům, v Tarnawě Dolné, Mucharzi a Dobré k Lachům. Podle sousedů patřily Rzyki ke Goralům, Targanice a Śleszowice k Lachům.",
                 "K. Mátyás (1884, s. 1): obyvatelé Sosnowic si říkali Lachové a za Goraly měli už lidi od Lanckorony a Kalwarie dál do "
                 "hor."])]),
             ("Kliščáci a Babohorci", [

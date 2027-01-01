@@ -17,7 +17,7 @@ ZDROJE = ("Podkladové údaje: GKÚ Bratislava, ZBGIS®, licencia CC BY 4.0 (upr
           "mapové údaje z OpenStreetMap, licencia ODbL, openstreetmap.org/copyright · reliéf: produced using Copernicus WorldDEM-30 "
           "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and "
           "ESA; all rights reserved. Organizácie zodpovedné za program Copernicus nenesú zodpovednosť za akékoľvek použitie Copernicus "
-          "WorldDEM-30. · Mapa © 2026 Etnomapy Kosárky.cz, licencia CC BY 4.0. Odkazy na licencie a odvodené údaje "
+          "WorldDEM-30. · Mapa © 2026–2027 Etnomapy Kosárky.cz, licencia CC BY 4.0. Odkazy na licencie a odvodené údaje "
           f"z OpenStreetMap: {WEB}/#licence")
 SPOLECNE = dict(stred=(-1400, -2500), meritko=1080000, zdroje=ZDROJE, pata=51, mesto_od=9000, popis_meritka="pri tlači na A3",
                 reky=[("Váh", 0.3), ("Váh", 0.7), ("Hron", 0.4), ("Hron", 0.8), ("Nitra", 0.5), ("Dunaj", 0.5), ("Hornád", 0.5), ("Ipeľ", 0.5),
@@ -28,7 +28,7 @@ SPOLECNE = dict(stred=(-1400, -2500), meritko=1080000, zdroje=ZDROJE, pata=51, m
 def tradicni():
     prehledna(nacti(MAPA, 70, regiony=MAPA.TRADICNI), "koncept_A_tradicne_regiony", barvy=MAPA.BARVY_TRADICNI, legenda=MAPA.TRADICNI, titul="SLOVENSKO",
               podtitul="tradičné etnografické regióny prvej polovice 20. storočia",
-              poznamka="Vydanie z decembra 2026 · regióny podľa R. Stoličnej-Mikolajovej a K. Novákovej (Ústav etnológie SAV 2012); hranice "
+              poznamka="Vydanie z januára 2027 · regióny podľa R. Stoličnej-Mikolajovej a K. Novákovej (Ústav etnológie SAV 2012); hranice "
                        "vedené po hraniciach obcí, na okrajoch približné, prevažne podľa žúp v roku 1910 (J. Majo, Štatistický úrad SR 2012)",
               nazvy={"Žilinsko a Kysuce": "Žilinsko\na Kysuce", "Dolný Zemplín": "Dolný\nZemplín", "Horný Zemplín": "Horný\nZemplín",
                      "Malokarpatsko": "Malo-\nkarpatsko"}, sloupcu=5, **SPOLECNE)
@@ -37,7 +37,7 @@ def tradicni():
 def dnesni():
     prehledna(nacti(MAPA, 70, sloupec="region_2025"), "koncept_B_kulturne_regiony_2025", barvy=MAPA.BARVY, legenda=MAPA.LEGENDA,
               titul="SLOVENSKO", podtitul="dnešné kultúrne regióny",
-              poznamka="Vydanie z decembra 2026 · regióny podľa publikácie Kultúrne regióny Slovenska (Štatistický úrad SR a Ústav etnológie "
+              poznamka="Vydanie z januára 2027 · regióny podľa publikácie Kultúrne regióny Slovenska (Štatistický úrad SR a Ústav etnológie "
                        "a sociálnej antropológie SAV, 2025), zaradenie jednotlivých obcí",
               nazvy={"Dolný Zemplín": "Dolný\nZemplín", "Horný Zemplín": "Horný\nZemplín", "Stredné Pohronie": "Stredné\nPohronie",
                      "Stredné Ponitrie": "Stredné\nPonitrie", "Stredné Považie": "Stredné\nPovažie", "Dolné Považie": "Dolné\nPovažie",

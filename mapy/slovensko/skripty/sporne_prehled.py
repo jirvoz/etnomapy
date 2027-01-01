@@ -67,7 +67,7 @@ BODY = [
             ("Žitný ostrov jako samostatný region",
              [f"{DNES} ho mají jako vlastní region.",
               "Maďarský národopisný lexikon (heslo Csallóköz) ho vymezuje mezi Dunajem a Malým Dunajem od Bratislavy ke Komárnu.",
-              "E. Pápay (Komárenská župa, 1907, s. 165) odlišuje Žitný ostrov od hurbanovského okresu."]),
+              "E. Pápay (Komárenská župa, 1907, s. 165) odlišuje Žitný ostrov od okresu Dvory nad Žitavou, kam patřilo i Hurbanovo."]),
             ("Horní a dolní ostrov",
              ["Studie ve sborníku Slovenského národního muzea (2001, s. 111) popisuje předválečné rozlišení západní části v Bratislavské župě "
               "a východní v Komárenské.",

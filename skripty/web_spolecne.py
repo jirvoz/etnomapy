@@ -480,7 +480,7 @@ bez tiráže uveďte i povinná znění ze seznamu podkladových dat.</p>
 
 def licence(polozky, citovat):
     """Text oddílu „Licence a podkladová data“: jak mapu citovat (citace()) a seznam podkladových dat (LIC_CUZK, lic_osm …)."""
-    return f"""<p><strong>Vlastní mapy, texty a tabulky:</strong> © 2026 Etnomapy Kosárky.cz, licence
+    return f"""<p><strong>Vlastní mapy, texty a tabulky:</strong> © 2026–2027 Etnomapy Kosárky.cz, licence
 {CC_BY} (uveďte zdroj; užít je smíte i komerčně).</p>
 {citovat}<h3>Podkladová data</h3>
 <p>Podkladová data mají vlastní licence a jejich podmínky platí dál:</p>
@@ -545,7 +545,7 @@ def zahlavi(mapy, zde, titul, podtitul, adresa, vedle=""):
 
 def pata(co, licence="#licence"):
     """Patička; `co` = co je to za stránku (a její verze)."""
-    return f"""<footer class="pata"><p>{co} © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí {CC_BY};
+    return f"""<footer class="pata"><p>{co} © 2026–2027 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí {CC_BY};
 podkladová data mají vlastní licence (<a href="{licence}">Licence a podkladová data</a>).
 Podněty, dotazy a tisk: <a href="mailto:{KONTAKT}">{KONTAKT}</a>, <a href="{REPO}">repozitář</a>.</p></footer>"""
 

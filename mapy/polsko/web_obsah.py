@@ -82,7 +82,8 @@ DELENI = [
      "o Malopolsku."),
     ("A. Fischer: Lud polski (1926)",
      "Osm skupin hlavně podle nářečí: Velkopolané, Łęczycané, Sieradzané, Kujavané, Pomořané, Slezané, Malopolané a Mazuři (obyvatelé Mazovska). Kociewie, Bory "
-     "Tucholské, chełmińskou a dobrzyńskou zemi i Varmii řadí ke Kujavám. Popisuje jen meziválečné Polsko."),
+     "Tucholské, chełmińskou a dobrzyńskou zemi i Varmii řadí ke Kujavám. Popisuje hlavně "
+     "meziválečné Polsko, zmiňuje ale i skupiny za tehdejší hranicí, například Slovince."),
     ("Atlas polských lidových krojů (od roku 1949)",
      "Sešity po jednotlivých krojích v pěti oblastech: Pomoří, Velkopolsko, Slezsko, Mazovsko se Sieradzkem a Malopolsko. Hranice "
      "po obcích neuvádí a na jeho přehledové mapě zůstávají velká bílá místa."),
@@ -117,7 +118,7 @@ PRAMENY = [
     ("F. Kotula: [Strój łańcucki] (Atlas Polskich Strojów Ludowych, 1955)", "https://cyfrowaetnografia.pl/s/cyfrowa-etnografia/item/4176"),
     ("Powiat Limanowa: [Etnografia Ziemi Limanowskiej] – Lachové od Dobré", "https://powiat.limanowski.pl/etnografia/"),
     ("I. Kulak: [Spiskie pogranicza i kontakty językowe] (Gwary Dziś 18, 2025)", "https://doi.org/10.14746/gd.2025.18.6"),
-    ("M. Barwiński: [Łemkowszczyzna jako region etniczno-historyczny] (Folia Geographica Socio-Oeconomica 2, 1999)",
+    ("M. Barwiński: [Współczesna tożsamość etniczna i kulturowa Łemków na obszarze Łemkowszczyzny – uwarunkowania i konsekwencje] (Folia Geographica Socio-Oeconomica 2, 1999)",
      f"{BAZHUM}acta-universitatis-lodziensis-folia-geographica-socio-oeconomica/1999-numer-2/"
      "acta_universitatis_lodziensis_folia_geographica_socio_oeconomica-r1999-t-n2-s53-69.pdf"),
     ("A. Wilk: [Zmiany w rozmieszczeniu i strukturze ludności łemkowskiej na terenie powiatu nowosądeckiego] (Studia Geohistorica 8, 2020)",
@@ -168,7 +169,7 @@ PRAMENY = [
      "https://archive.org/details/lud02kolbgoog"),
     ("K. Mátyás: [Rabsice dawnej puszczy sandomierskiej] (Lwów 1905) – lasowské vsi",
      "https://pl.wikisource.org/wiki/Rabsice_dawnej_puszczy_sandomierskiej"),
-    ("K. Kowalik: [Z dorobku polskiej dialektologii w zakresie badania gwary lasowskiej] (Studia Linguistica 13, 2018)",
+    ("K. Kowalik: [Z dorobku polskiej dialektologii przełomu XX i XXI wieku w zakresie badania gwary lasowskiej] (Studia Linguistica 13, 2018)",
      "https://studialinguistica.uken.krakow.pl/article/download/5213/4885/17255"),
     ("L. Bednarczuk: [Językowe pogranicza polszczyzny] (Gwary Dziś 9, 2017) – Dolinané a Suwalsko",
      "https://doi.org/10.14746/gd.2017.9.7"),

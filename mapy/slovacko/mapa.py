@@ -8,8 +8,8 @@ NAZEV_2P = "Slovácka"          # 2. pád do textů: „mapa Slovácka“
 PORADI = 1                     # pořadí mezi mapami na webu
 NA_WEB = True                  # False = mapa se na web nedává a nikde se tam nezmiňuje
 
-VERZE = "prosinec 2026"        # vydání map, píše se do tiráže
-DATUM = "27. 12. 2026"         # stav textů: patička webu, přehled sporných území, popis dat
+VERZE = "leden 2027"           # vydání map, píše se do tiráže
+DATUM = "1. 1. 2027"           # stav textů: patička webu, přehled sporných území, popis dat
 
 # --- zobrazení a výřez
 STRED_TM = (17.45, 48.95)      # střed místního příčného Mercatoru (délka, šířka): tady míří sever přesně nahoru

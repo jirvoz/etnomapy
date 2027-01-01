@@ -16,9 +16,9 @@ ZDROJE = ("Térképi alapadatok: községhatárok, folyók, települések és ut
           "a települések népességszáma (Forrás: KSH – Magyarország helységnévtára 2026, CC BY 4.0 licenc) · domborzat: produced using Copernicus "
           "WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European "
           "Union and ESA; all rights reserved. A Copernicus programért felelős szervezetek a Copernicus WorldDEM-30 semmilyen "
-          "felhasználásáért nem vállalnak felelősséget. · Térkép © 2026 Etnomapy Kosárky.cz, CC BY 4.0 licenc. Hivatkozások a licencekre "
+          "felhasználásáért nem vállalnak felelősséget. · Térkép © 2026–2027 Etnomapy Kosárky.cz, CC BY 4.0 licenc. Hivatkozások a licencekre "
           f"és az OpenStreetMapből származtatott adatok: {WEB}/#licence")
-POZN = ("2026. decemberi kiadás · a középrégiók Borsos Balázs nyomán (Magyarország Nemzeti Atlasza – Állam és nemzet, 2024), "
+POZN = ("2027. januári kiadás · a középrégiók Borsos Balázs nyomán (Magyarország Nemzeti Atlasza – Állam és nemzet, 2024), "
         "azokon belül csoportok és kistájak a Magyar Néprajzi Lexikon és helyi településjegyzékek alapján. 1900 körüli állapot; "
         "a mai községhatárokat követő határok hozzávetőlegesek.")
 NAZVY = {"Kisalföld és Nyugat-Dunántúl": "Kisalföld és\nNyugat-Dunántúl", "Közép- és Kelet-Dunántúl": "Közép- és\nKelet-Dunántúl",

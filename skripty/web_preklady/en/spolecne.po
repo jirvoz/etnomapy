@@ -109,8 +109,8 @@ msgstr "Detailed evidence for the individual disputed areas (in Czech): <1>overv
 msgid "Licence a podkladová data"
 msgstr "Licence and base data"
 
-msgid "<1>Vlastní mapy, texty a tabulky:</1> © 2026 Etnomapy Kosárky.cz, licence <2>CC BY 4.0</2> (uveďte zdroj; užít je smíte i komerčně)."
-msgstr "<1>Original maps, texts and tables:</1> © 2026 Etnomapy Kosárky.cz, <2>CC BY 4.0</2> licence (you must credit the source; commercial use is allowed)."
+msgid "<1>Vlastní mapy, texty a tabulky:</1> © 2026–2027 Etnomapy Kosárky.cz, licence <2>CC BY 4.0</2> (uveďte zdroj; užít je smíte i komerčně)."
+msgstr "<1>Original maps, texts and tables:</1> © 2026–2027 Etnomapy Kosárky.cz, <2>CC BY 4.0</2> licence (you must credit the source; commercial use is allowed)."
 
 msgid "Jak mapu citovat"
 msgstr "How to cite the map"
@@ -322,8 +322,8 @@ msgstr "The maps are drawn by custom code, which is public. The <1>project repos
 msgid "Vlastní mapy, texty a tabulky"
 msgstr "Original maps, texts and tables"
 
-msgid "© 2026 Etnomapy Kosárky.cz, licence <1>CC BY 4.0</1> (uveďte zdroj; užít je smíte i komerčně)."
-msgstr "© 2026 Etnomapy Kosárky.cz, <1>CC BY 4.0</1> licence (you must credit the source; commercial use is allowed)."
+msgid "© 2026–2027 Etnomapy Kosárky.cz, licence <1>CC BY 4.0</1> (uveďte zdroj; užít je smíte i komerčně)."
+msgstr "© 2026–2027 Etnomapy Kosárky.cz, <1>CC BY 4.0</1> licence (you must credit the source; commercial use is allowed)."
 
 msgid "Podkladová data mají vlastní licence a jejich podmínky platí dál. Každá mapa má jejich seznam, povinná uvedení zdrojů a data odvozená z OpenStreetMap na své stránce: <1>Slovácko</1>, <2>Valašsko</2>, <3>Morava a Slezsko</3>, <4>Česko</4>, <5>Slovensko</5>, <6>Maďarsko</6> a <7>Polsko</7>."
 msgstr "The base data have their own licences, whose terms continue to apply. The page of each map lists them, together with the mandatory credits and the data derived from OpenStreetMap: <1>Slovácko</1>, <2>Valašsko</2>, <3>Moravia and Silesia</3>, <4>Czech Republic</4>, <5>Slovakia</5>, <6>Hungary</6> and <7>Poland</7>."
@@ -334,8 +334,8 @@ msgstr "Website logo and icon"
 msgid "Kohout z loga projektu <1>Kosárky.cz</1> v cihlovém mapovém špendlíku."
 msgstr "The rooster from the logo of the <1>Kosárky.cz</1> project in a brick-red map pin."
 
-msgid "Etnomapy. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
-msgstr "Etnomapy. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+msgid "Etnomapy. © 2026–2027 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Etnomapy. © 2026–2027 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
 
 msgid "Na stránce: <1>mapa</1>, <2>regiony</2>, <3>různá dělení</3>, <4>sporná území</4>, <5>jak mapa vznikla</5>, <6>prameny</6>, <7>licence</7>, <8>kontakt</8>, <9>repozitář na GitHubu</9>."
 msgstr "On this page: <1>map</1>, <2>regions</2>, <3>different divisions</3>, <4>disputed areas</4>, <5>how the map was made</5>, <6>sources</6>, <7>licence</7>, <8>contact</8>, <9>GitHub repository</9>."

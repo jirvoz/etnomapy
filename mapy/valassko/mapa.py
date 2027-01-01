@@ -8,8 +8,8 @@ NAZEV_2P = "Valašska"
 PORADI = 2
 NA_WEB = True
 
-VERZE = "prosinec 2026"
-DATUM = "27. 12. 2026"
+VERZE = "leden 2027"
+DATUM = "1. 1. 2027"
 
 # --- zobrazení a výřez
 STRED_TM = (18.00, 49.31)

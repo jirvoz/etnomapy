@@ -565,8 +565,8 @@ msgstr "Municipality of Trojanovice: <1>Kroj, nářečí, zvyky, řemesla</1>"
 msgid "Všechna sporná území s doklady a tabulkami: <1>přehled v repozitáři projektu</1>"
 msgstr "All disputed areas with evidence and tables: <1>overview in the project repository</1>"
 
-msgid "Etnografická mapa Valašska, verze z {1}. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
-msgstr "Ethnographic map of Valašsko, version of {1}. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+msgid "Etnografická mapa Valašska, verze z {1}. © 2026–2027 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Ethnographic map of Valašsko, version of {1}. © 2026–2027 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
 
 msgid "Na mapě Valašska taková obec není."
 msgstr "There is no such municipality on the map of Valašsko."
@@ -1282,8 +1282,8 @@ msgstr "Both Klabusay (1892) and Válek (1910) have them inside, Václavek (1898
 msgid "F. Táborský (Almanach Valašského roku 1925, s. 4) přidal k Valašsku i bystřický okres, a to kvůli Rusavě a Rajnochovicím."
 msgstr "F. Táborský (Almanach Valašského roku 1925, p. 4) added the Bystřice district to Valašsko as well, because of Rusava and Rajnochovice."
 
-msgid "L. Uhlíková a kol. (Zlínský kraj v lidové písni IV, 2022, s. 8) řadí podle lidové kultury k Valašsku Rajnochovice, Podhradní Lhotu i Chvalčov."
-msgstr "L. Uhlíková et al. (Zlínský kraj v lidové písni IV, 2022, p. 8) assign Rajnochovice, Podhradní Lhota and Chvalčov to Valašsko by folk culture."
+msgid "R. Habartová (úvod ke svazku Zlínský kraj v lidové písni IV, 2022, s. 8) řadí podle lidové kultury k Valašsku Rajnochovice, Podhradní Lhotu i Chvalčov."
+msgstr "R. Habartová (introduction to the volume Zlínský kraj v lidové písni IV, 2022, p. 8) assigns Rajnochovice, Podhradní Lhota and Chvalčov to Valašsko by folk culture."
 
 msgid "Štika (1973) u Rajnochovic nerozhoduje, zda patří k jádru, nebo k okraji; na mapě jsou stejně jako Podhradní Lhota na okraji."
 msgstr "Štika (1973) does not decide whether Rajnochovice belongs to the core or to the edge; on the map it is on the edge, as is Podhradní Lhota."
@@ -1393,8 +1393,8 @@ msgstr "The description of the Hranice district in Vlastivěda moravská (1909, 
 msgid "Valašské muzeum v přírodě (2015) ho zpracovává s Valašskem jako přilehlé území."
 msgstr "The Wallachian Open Air Museum (2015) treats it together with Valašsko as an adjacent area."
 
-msgid "L. Uhlíková a kol. (Zlínský kraj v lidové písni, 2021) počítají Kelečsko k okrajovým oblastem Valašska."
-msgstr "L. Uhlíková et al. (Zlínský kraj v lidové písni, 2021) count Kelečsko among the edge areas of Valašsko."
+msgid "R. Habartová (úvod ke svazku Zlínský kraj v lidové písni III, 2021) počítá Kelečsko k okrajovým oblastem Valašska."
+msgstr "R. Habartová (introduction to the volume Zlínský kraj v lidové písni III, 2021) counts Kelečsko among the edge areas of Valašsko."
 
 msgid "Kunovice, Police a Komárno"
 msgstr "Kunovice, Police and Komárno"
@@ -1639,8 +1639,8 @@ msgstr "D. Stránská (Naše Valašsko 1948) describes the Frenštát costume as
 msgid "J. Felix (1908, s. 118): Frenštát leží na přechodu valašského nářečí v lašské."
 msgstr "J. Felix (1908, p. 118): Frenštát lies at the transition from the Wallachian to the Lach dialect."
 
-msgid "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72): Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku."
-msgstr "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, p. 72): Frenštátsko belongs to Lašsko by dialect, but ethnographically rather to Valašsko."
+msgid "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že se dnešní etnologové přiklánějí k závěru brněnského sjezdu z roku 1924: Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku."
+msgstr "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, p. 72) states that present-day ethnologists lean towards the conclusion of the Brno congress of 1924: Frenštátsko belongs to Lašsko by dialect, but ethnographically rather to Valašsko."
 
 msgid "Hodslavice, Hostašovice, Mořkov a Veřovice"
 msgstr "Hodslavice, Hostašovice, Mořkov and Veřovice"

@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Slovenska
 
-Stav k 27. 12. 2026. Území, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. Slovensko má dvě mapy, A s tradičními regiony první poloviny 20. století a B s dnešními kulturními regiony; tabulky uvádějí obě. Z publikace *Kultúrne regióny Slovenska* (Štatistický úrad SR, 2025) je tu zařazení jen u jmenovaných katastrů. Katastr je slovensky *katastrálne územie*.
+Stav k 1. 1. 2027. Území, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. Slovensko má dvě mapy, A s tradičními regiony první poloviny 20. století a B s dnešními kulturními regiony; tabulky uvádějí obě. Z publikace *Kultúrne regióny Slovenska* (Štatistický úrad SR, 2025) je tu zařazení jen u jmenovaných katastrů. Katastr je slovensky *katastrálne územie*.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -104,7 +104,7 @@ Podrobné prameny: [pomezi.md](../pomezi.md), Malé Karpaty, Záhorie a okraj Br
 
 - *Kultúrne regióny Slovenska* (2025) ho mají jako vlastní region.
 - Maďarský národopisný lexikon (heslo Csallóköz) ho vymezuje mezi Dunajem a Malým Dunajem od Bratislavy ke Komárnu.
-- E. Pápay (Komárenská župa, 1907, s. 165) odlišuje Žitný ostrov od hurbanovského okresu.
+- E. Pápay (Komárenská župa, 1907, s. 165) odlišuje Žitný ostrov od okresu Dvory nad Žitavou, kam patřilo i Hurbanovo.
 
 **Horní a dolní ostrov**
 

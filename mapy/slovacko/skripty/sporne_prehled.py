@@ -165,10 +165,10 @@ BODY = [
               "„z velké části z Hanáckého Slovácka“ (program festivalu Kraj beze stínu 2023).",
               "B. Žáček (sborník Hodonín, 1935, s. 88–90) řadí Starý Poddvorov a Moravský Žižkov ke kroji hanácko-slovenskému.",
               "J. Kružík (Kroje na Podluží, asi 1982, mapa) nechává Moravský Žižkov, Velké Bílovice a Čejkovice mimo Podluží.",
-              "J. Noháč (Břeclavský okres, 1911, s. 34, 38 a 45) má ve Velkých Bílovicích a Moravském Žižkově kroj hanácký. O Žižkově "
-              "dál píše (s. 268), že kroj je tu dvojí a v nářečí převládá slovácké, obyvatelé si ale říkají Hanáci.",
-              "Hodonský okres (K. Hlavinka, J. Noháč, 1926, s. 25 a 30) uvádí v Čejkovicích kroj hanácký, ve Starém Poddvorově "
-              "podlužácký.",
+              "J. Noháč (Břeclavský okres, 1911, s. 38 a 45) má ve Velkých Bílovicích a Moravském Žižkově kroj hanácký, nářečí je tam "
+              "podle něj směs podlužáckého a hanáckého (s. 34). O Žižkově dál píše (s. 268), že kroj je tu dvojí a v nářečí převládá slovácké, obyvatelé si ale říkají Hanáci.",
+              "Hodonský okres (K. Hlavinka, J. Noháč, 1926, s. 25 a 30) uvádí v Čejkovicích a Novém Poddvorově kroj hanácký, "
+              "ve Starém Poddvorově podlužácký.",
               "Podle Hustopečského okresu (1924, s. 8–9) nosí Rakvice, Bílovice, Žižkov a Čejkovice stejný kroj jako Kobylí a Velké "
               "Pavlovice. Nářečí je tu směs podlužáckého a hanáckého."]),
             ("Moravský Žižkov, Nový Poddvorov a Podivín k Podluží",
@@ -494,8 +494,8 @@ BODY = [
               "NÚLK (2000) označuje území severně od Kyjovska jako „jižní Hanou“; seznam obcí Slovácka z roku 2004 je neuvádí.",
               "Plockova mapa je kreslí do Hané.",
               "Koryčany nechal za vypsanou hranicí Slovácka i Klvaňa v článku z roku 1896 (Český lid, s. 274).",
-              "L. Uhlíková a kol. (Zlínský kraj v lidové písni IV, 2022, s. 8) počítají Koryčany, Střílky a Zástřizly k jihozápadní Hané "
-              "v podhůří Chřibů."]),
+              "R. Habartová (úvod ke svazku Zlínský kraj v lidové písni IV, 2022, s. 8) počítá Koryčany, Střílky a Zástřizly k jihozápadní "
+              "Hané v podhůří Chřibů."]),
         ])],
         mapy=["**Plocek 2002:** Koryčansko v barvě Hané.",
               "**Malach–Válka 2015:** Koryčany uvnitř Slovácka.",
@@ -570,7 +570,7 @@ BODY = [
                  ["F. Kretz (1924, mapa) vede hranici Slovácka mezi Napajedly a oběma obcemi; Komárov a Šarovy jsou uvnitř."]),
                 ("K Valašsku podle kroje",
                  ["A. Jeřábková (sborník Slovácko 1968–69) má obě obce na počátku 19. století uvnitř valašského typu oděvu.",
-                  "J. Klvaňa (1916) počítá Pohořelice k valašskému krojovému okrsku Malenovsko."]),
+                  "J. Klvaňa (1916) počítá obě obce k valašskému krojovému okrsku Malenovsko."]),
                 ("Podřečí zlínské, přechod k Hané",
                  ["F. Bartoš (Dialektologie moravská II, 1895) obě obce výslovně jmenuje: mají zlínské podřečí a celé bývalé malenovské panství je krojem i "
                   "nářečím přechodem od Slováků k Hanákům u Holešova."]),

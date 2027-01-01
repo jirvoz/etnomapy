@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Česka
 
-Stav k 27. 12. 2026. Území v Čechách, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Stavební regiony J. Pešty se podle něj (s. 43, pozn. 12) nemusí krýt s národopisnými. Mapa musí každý katastr zařadit jen jednou, nebo ho nechat bez barvy; jak je nakreslený, uvádí detail a sloupec „v mapě“. Území na Moravě a ve Slezsku popisuje [přehled mapy Moravy a Slezska](../../morava/sporne_body/PREHLED.md).
+Stav k 1. 1. 2027. Území v Čechách, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Stavební regiony J. Pešty se podle něj (s. 43, pozn. 12) nemusí krýt s národopisnými. Mapa musí každý katastr zařadit jen jednou, nebo ho nechat bez barvy; jak je nakreslený, uvádí detail a sloupec „v mapě“. Území na Moravě a ve Slezsku popisuje [přehled mapy Moravy a Slezska](../../morava/sporne_body/PREHLED.md).
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 

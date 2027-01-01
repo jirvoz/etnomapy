@@ -112,7 +112,7 @@ PRAMENY = [
      "https://archive.org/details/ajszkunokszemly00gygoog"),
     ("S. Borovszky (red.): [Magyarország vármegyéi és városai] (kolem 1896–1911) – kapitoly o lidu po župách",
      "https://mek.oszk.hu/09500/09536/"),
-    ("I. Göcsei, L. Timaffy: [A Rábaköz térszerkezete] (1988)",
+    ("J. Rechnitzer (red.): [A Rábaköz térszerkezete] (1988)",
      "https://regscience.hu/bitstreams/db1dc7dc-a06a-4de7-ae97-def3893d8f5d/download"),
     ("[Magyar Wikipédia] – soupisy obcí krajů Őrség, Göcsej, Rábaköz, Szigetköz, Kemenesalja, Zselic, Völgység, Jászság, Rétköz, "
      "Bodrogköz, Hegyköz a dalších (stav prosinec 2026)", "https://hu.wikipedia.org/"),

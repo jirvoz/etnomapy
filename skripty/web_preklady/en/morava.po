@@ -142,7 +142,7 @@ msgstr "Javornicko"
 msgid "Javorník, Vidnava a Žulová na severním okraji Slezska."
 msgstr "Javorník, Vidnava and Žulová on the northern edge of Silesia."
 
-msgid "Šrafa označuje tyto regiony: Jesenicko, Podyjí, Šumpersko, Hřebečsko, Kravařsko, Krnovsko – Osoblažsko, Javornicko. Žilo zde převážně německé obyvatelstvo. Jeho vysídlení po roce 1945 přerušil místní tradici. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů."
+msgid "Šrafa označuje tyto regiony: Jesenicko, Podyjí, Šumpersko, Hřebečsko, Kravařsko, Krnovsko – Osoblažsko, Javornicko. Žilo zde převážně německé obyvatelstvo. Jeho vysídlení po roce 1945 přerušilo místní tradici. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů."
 msgstr "Hatching marks these regions: Jesenicko, Podyjí, Šumpersko, Hřebečsko, Kravařsko, Krnovsko – Osoblažsko, Javornicko. The population here was predominantly German. Its expulsion after 1945 interrupted the local tradition. The figures apply to the boundaries on the map; a municipality is counted in the region in which the largest part of its cadastral areas lies."
 
 msgid "Jak Moravu dělí prameny"
@@ -409,8 +409,8 @@ msgstr "Map: Etnomapy Kosárky.cz, etnomapy.kosarky.cz/morava/, CC BY 4.0; base 
 msgid "Podněty, opravy a dotazy posílejte na <1>etnomapy@kosarky.cz</1>. Zvlášť mě zajímají soupisy obcí jednotlivých regionů a doklady k jejich okrajům."
 msgstr "Please send suggestions, corrections and questions to <1>etnomapy@kosarky.cz</1>. I am particularly interested in lists of municipalities of the individual regions and evidence on their edges."
 
-msgid "Etnografická mapa Moravy a Slezska, verze z {1}. © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
-msgstr "Ethnographic map of Moravia and Silesia, version of {1}. © 2026 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
+msgid "Etnografická mapa Moravy a Slezska, verze z {1}. © 2026–2027 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí <1>CC BY 4.0</1>; podkladová data mají vlastní licence (<2>Licence a podkladová data</2>). Podněty, dotazy a tisk: <3>etnomapy@kosarky.cz</3>, <4>repozitář</4>."
+msgstr "Ethnographic map of Moravia and Silesia, version of {1}. © 2026–2027 Etnomapy Kosárky.cz, original maps and texts under the <1>CC BY 4.0</1> licence; the base data have their own licences (<2>Licence and base data</2>). Suggestions, questions and printing: <3>etnomapy@kosarky.cz</3>, <4>repository</4>."
 
 msgid "13 území Moravy a Slezska, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."
 msgstr "13 areas of Moravia and Silesia on whose classification the sources disagree: the individual views, evidence and detail maps."
@@ -466,8 +466,8 @@ msgstr "K. J. Jurende (1815) lists the Horáks and Podhoráks together and attri
 msgid "J. Klvaňa (1897, s. 224) dělí lidové kroje na hanácký, valašský, slovácký a horácký; Podhoráky zvlášť nejmenuje."
 msgstr "J. Klvaňa (1897, p. 224) divides folk costumes into those of the Hanaks, the Wallachs, Slovácko and the Horáks; the Podhoráks are not named separately."
 
-msgid "Popis Tišnovska (1908, s. 48) mluví jen o Horácích: „Naše hejtmanství obydleno je Horáky.“"
-msgstr "The description of Tišnovsko (1908, p. 48) speaks only of Horáks: “Our district is inhabited by Horáks.”"
+msgid "Popis Tišnovska (1908, s. 48) mluví jen o Horácích: „Naše hejtmanství obydleno je Horáky“."
+msgstr "The description of Tišnovsko (1908, p. 48) speaks only of Horáks: “Our district is inhabited by Horáks”."
 
 msgid "Podhorácko jako přechod k Hané"
 msgstr "Podhorácko as a transition to Haná"
@@ -571,8 +571,8 @@ msgstr "By dialect: A. V. Šembera (1864, p. 42) places the centre of the Horák
 msgid "F. Bartoš (1897, s. 178) počítá k Horákům obyvatele celého povodí Svratky a Svitavy."
 msgstr "F. Bartoš (1897, p. 178) counts the inhabitants of the whole Svratka and Svitava basin among the Horáks."
 
-msgid "Podle kroje: J. Klvaňa mluví o „Brněnsku horáckém“ ([1907], s. 14–15). V Lulči popisuje „již kroj horácký“, v Milonicích u Bučovic kroj víc hanácký než horácký (1912, s. 109 a 111)."
-msgstr "By costume: J. Klvaňa speaks of “Horák Brněnsko” ([1907], pp. 14–15), describes “already a Horák costume” in Luleč, and finds the costume in Milonice near Bučovice more Hanak than Horák (1912, pp. 109 and 111)."
+msgid "Podle kroje: J. Klvaňa mluví o „Brněnsku horáckém“ ([1907], s. 13). V Lulči popisuje „již kroj horácký“, v Milonicích u Bučovic kroj víc hanácký než horácký (1912, s. 109 a 111)."
+msgstr "By costume: J. Klvaňa speaks of “Horák Brněnsko” ([1907], p. 13), describes “already a Horák costume” in Luleč, and finds the costume in Milonice near Bučovice more Hanak than Horák (1912, pp. 109 and 111)."
 
 msgid "Uvnitř hranice Horáků by okolí Brna leželo i na mapě J. Bayera z první poloviny 19. století, jak ji popisuje R. Jeřábek (Národopisná revue 1–2/1994, s. 6)."
 msgstr "The surroundings of Brno would also lie within the boundary of the Horáks on J. Bayer’s map from the first half of the 19th century, as described by R. Jeřábek (Národopisná revue 1–2/1994, p. 6)."
@@ -1213,8 +1213,8 @@ msgstr "J. Válek counts Frenštát as part of northern Valašsko; Z. Jelínkov�
 msgid "K. J. Jurende vedl valašskou hranici ještě severněji, přes Frenštát a Místek."
 msgstr "K. J. Jurende drew the boundary of Valašsko even further north, through Frenštát and Místek."
 
-msgid "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku. Cituje i Z. Jelínkovou (1991), podle které je Frenštátsko s Tichou a Trojanovicemi nejsevernější částí Valašska."
-msgstr "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, p. 72) states that Frenštátsko belongs to Lašsko by dialect, but ethnographically rather to Valašsko, and also quotes Z. Jelínková (1991), according to whom Frenštátsko with Tichá and Trojanovice is the northernmost part of Valašsko."
+msgid "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že se dnešní etnologové přiklánějí k závěru brněnského sjezdu z roku 1924: Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku. Cituje i Z. Jelínkovou (1991), podle které je Frenštátsko s Tichou a Trojanovicemi nejsevernější částí Valašska."
+msgstr "M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, p. 72) states that present-day ethnologists lean towards the conclusion of the Brno congress of 1924: Frenštátsko belongs to Lašsko by dialect, but ethnographically rather to Valašsko. She also quotes Z. Jelínková (1991), according to whom Frenštátsko with Tichá and Trojanovice is the northernmost part of Valašsko."
 
 msgid "Rukopis z 30. let 19. století (cituje M. Maňáková podle J. Štiky, Taneční medailony obcí Valašska, s. 71) počítá k Valachům obce kolem řeky Ostravice a u Trojanovic, k Lachům okolí Frýdku a Brušperku."
 msgstr "A manuscript from the 1830s (quoted by M. Maňáková after J. Štika, Taneční medailony obcí Valašska, p. 71) counts the municipalities along the river Ostravice and near Trojanovice as Wallachian and the surroundings of Frýdek and Brušperk as Lach."

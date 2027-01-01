@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Valašska
 
-Stav k 27. 12. 2026. Území, u kterých se prameny neshodnou, zda a kam na Valašsku patří. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“.
+Stav k 1. 1. 2027. Území, u kterých se prameny neshodnou, zda a kam na Valašsku patří. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -465,7 +465,7 @@ Severní úbočí Hostýnských vrchů nad Bystřicí pod Hostýnem. Lesnaté ú
 - Bartoš (1886): Rajnochovice jsou pohraniční valašská farnost; B. Dudík (1873) tudy vede hranici valašského kroje.
 - Klabusay (1892) i Válek (1910) je mají uvnitř, Václavek (1898) v podoblasti Kelecko.
 - F. Táborský (Almanach Valašského roku 1925, s. 4) přidal k Valašsku i bystřický okres, a to kvůli Rusavě a Rajnochovicím.
-- L. Uhlíková a kol. (Zlínský kraj v lidové písni IV, 2022, s. 8) řadí podle lidové kultury k Valašsku Rajnochovice, Podhradní Lhotu i Chvalčov.
+- R. Habartová (úvod ke svazku Zlínský kraj v lidové písni IV, 2022, s. 8) řadí podle lidové kultury k Valašsku Rajnochovice, Podhradní Lhotu i Chvalčov.
 
 **Okraj Valašska**
 
@@ -534,7 +534,7 @@ Kraj mezi Kelčí, Brankami a Hostýnskými vrchy. Obce pod horami se blíží V
 - J. Štika (1973) vede Kelečsko v přechodném území.
 - Popis hranického okresu ve Vlastivědě moravské (1909, s. 34) uvádí v okolí Kelče vlastní různořečí. Na jihu a západě s ním sousedí hanáčtina, na východě valaština.
 - Valašské muzeum v přírodě (2015) ho zpracovává s Valašskem jako přilehlé území.
-- L. Uhlíková a kol. (Zlínský kraj v lidové písni, 2021) počítají Kelečsko k okrajovým oblastem Valašska.
+- R. Habartová (úvod ke svazku Zlínský kraj v lidové písni III, 2021) počítá Kelečsko k okrajovým oblastem Valašska.
 
 ### Kunovice, Police a Komárno
 
@@ -712,7 +712,7 @@ Severní úpatí Beskyd od Hostašovic po Trojanovice. Valašský kroj a pasteve
 - Valašské muzeum v přírodě (2015) má Frenštátsko jako přilehlé území.
 - D. Stránská (Naše Valašsko 1948) popisuje frenštátský kroj jako vlastní typ s vazbami na Kravařsko.
 - J. Felix (1908, s. 118): Frenštát leží na přechodu valašského nářečí v lašské.
-- M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72): Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku.
+- M. Maňáková (Taneční medailony obcí Valašska, NÚLK 2010, s. 72) uvádí, že se dnešní etnologové přiklánějí k závěru brněnského sjezdu z roku 1924: Frenštátsko patří nářečím k Lašsku, národopisně spíš k Valašsku.
 - Web obce Trojanovice uvádí kroj valašský a nářečí smíšené, lašské i valašské.
 
 ### Hodslavice, Hostašovice, Mořkov a Veřovice

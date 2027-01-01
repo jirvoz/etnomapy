@@ -6,7 +6,7 @@ kresba a rozvržení jsou vlastní.
 
 Výsledek: **dvanáct podob mapy** (A–L, seřazené od nejpraktičtější po nejvíc uměleckou; `koncepty/`), přiřazení katastrů
 k podregionům, přehled sporných území s různými názory pramenů a veřejná stránka **https://etnomapy.kosarky.cz/slovacko/**
-s mapami ke stažení, zajímavostmi a spornými územími. Verze: prosinec 2026. Zařazení katastrů v mapě určují pravidla
+s mapami ke stažení, zajímavostmi a spornými územími. Verze: leden 2027. Zařazení katastrů v mapě určují pravidla
 ve `skripty/navrh_regionu.py` a ruční opravy v `seznamy_obci/navrh_regionu_rucni_opravy.csv`.
 
 **Cesty v textech a tabulkách Slovácka:** `literatura/` a `mapy_hranic/` jsou složky v kořeni projektu,
